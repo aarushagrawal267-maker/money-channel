@@ -1,0 +1,872 @@
+{
+  "total_duration": 441.764,
+  "lead_in": 0.4,
+  "tail_out": 8.465,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_a_frozen_market",
+      "caption": "Around 1983, India's whole car industry made about forty thousand cars a year.",
+      "vo": "Around nineteen eighty-three, India's whole car industry made about forty thousand cars a year.",
+      "start": 0.4,
+      "end": 5.354,
+      "duration": 4.954
+    },
+    {
+      "id": 2,
+      "scene": "T01_a_frozen_market",
+      "caption": "In the year to March 2026, one company, Maruti Suzuki, sold more than sixty times as many.",
+      "vo": "In the year to March twenty twenty-six, one company, Maruti Suzuki, sold more than sixty times as many.",
+      "start": 5.804,
+      "end": 11.46,
+      "duration": 5.656
+    },
+    {
+      "id": 3,
+      "scene": "T01_a_frozen_market",
+      "caption": "Forty thousand cars is now about six days of its sales.",
+      "vo": "Forty thousand cars is now about six days of its sales.",
+      "start": 11.86,
+      "end": 14.408,
+      "duration": 2.548
+    },
+    {
+      "id": 4,
+      "scene": "T01_a_frozen_market",
+      "caption": "So how did one small car put India on wheels?",
+      "vo": "So how did one small car put India on wheels?",
+      "start": 14.958,
+      "end": 17.811,
+      "duration": 2.853
+    },
+    {
+      "id": 5,
+      "scene": "T01_a_frozen_market",
+      "caption": "The car was the Maruti 800. Its first buyer got the keys on 14 December 1983.",
+      "vo": "The car was the Maruti eight hundred. Its first buyer got the keys on the fourteenth of December, nineteen eighty-three.",
+      "start": 18.561,
+      "end": 23.943,
+      "duration": 5.382
+    },
+    {
+      "id": 6,
+      "scene": "T01_a_frozen_market",
+      "caption": "He paid about \u20b947,500. Other reports say \u20b948,000 to \u20b950,000.",
+      "vo": "He paid about forty-seven thousand five hundred rupees. Other reports say forty-eight to fifty thousand.",
+      "start": 24.343,
+      "end": 28.74,
+      "duration": 4.397
+    },
+    {
+      "id": 7,
+      "scene": "T01_a_frozen_market",
+      "caption": "In its first year, it drew 1,20,000 bookings, for a plan of 20,000 cars. Why?",
+      "vo": "In its first year, it drew one lakh twenty thousand bookings, for a plan of twenty thousand cars. Why?",
+      "start": 29.34,
+      "end": 34.513,
+      "duration": 5.173
+    },
+    {
+      "id": 8,
+      "scene": "T01_a_frozen_market",
+      "caption": "How did a government company end up controlled by its Japanese partner?",
+      "vo": "How did a government company end up controlled by its Japanese partner?",
+      "start": 35.013,
+      "end": 38.029,
+      "duration": 3.016
+    },
+    {
+      "id": 9,
+      "scene": "T01_a_frozen_market",
+      "caption": "And why did the car itself have to end? That part holds the lesson.",
+      "vo": "And why did the car itself have to end? That part holds the lesson.",
+      "start": 38.479,
+      "end": 42.094,
+      "duration": 3.615
+    },
+    {
+      "id": 10,
+      "scene": "T01_a_frozen_market",
+      "caption": "Go back to 1981. India's car industry was two companies.",
+      "vo": "Go back to nineteen eighty-one. India's car industry was two companies.",
+      "start": 43.094,
+      "end": 46.19,
+      "duration": 3.096
+    },
+    {
+      "id": 11,
+      "scene": "T01_a_frozen_market",
+      "caption": "Hindustan Motors made the Ambassador. Premier made the Padmini.",
+      "vo": "Hindustan Motors made the Ambassador. Premier made the Padmini.",
+      "start": 46.59,
+      "end": 50.008,
+      "duration": 3.418
+    },
+    {
+      "id": 12,
+      "scene": "T01_a_frozen_market",
+      "caption": "Between them, sales had been stuck at around thirty-five to forty thousand cars a year.",
+      "vo": "Between them, sales had been stuck at around thirty-five to forty thousand cars a year.",
+      "start": 50.458,
+      "end": 54.307,
+      "duration": 3.849
+    },
+    {
+      "id": 13,
+      "scene": "T01_a_frozen_market",
+      "caption": "That year, the government set up a company of its own: Maruti Udyog.",
+      "vo": "That year, the government set up a company of its own: Maruti Udyog.",
+      "start": 54.857,
+      "end": 58.383,
+      "duration": 3.526
+    },
+    {
+      "id": 14,
+      "scene": "T01_a_frozen_market",
+      "caption": "Its goal: 1,00,000 cars a year.",
+      "vo": "Its goal: one lakh cars a year.",
+      "start": 58.783,
+      "end": 60.79,
+      "duration": 2.007
+    },
+    {
+      "id": 15,
+      "scene": "T01_a_frozen_market",
+      "caption": "That was two and a half times the whole market.",
+      "vo": "That was two and a half times the whole market.",
+      "start": 61.14,
+      "end": 63.201,
+      "duration": 2.061
+    },
+    {
+      "id": 16,
+      "scene": "T01_a_frozen_market",
+      "caption": "And the government wanted a foreign carmaker as a partner, owning 40%.",
+      "vo": "And the government wanted a foreign carmaker as a partner, owning forty percent.",
+      "start": 63.801,
+      "end": 67.46,
+      "duration": 3.659
+    },
+    {
+      "id": 17,
+      "scene": "T01_a_frozen_market",
+      "caption": "Talks with Suzuki of Japan began in April 1982.",
+      "vo": "Talks with Suzuki of Japan began in April nineteen eighty-two.",
+      "start": 67.91,
+      "end": 71.047,
+      "duration": 3.137
+    },
+    {
+      "id": 18,
+      "scene": "T01_a_frozen_market",
+      "caption": "Maruti's chairman today, R. C. Bhargava, recalls the terms.",
+      "vo": "Maruti's chairman today, R. C. Bhargava, recalls the terms.",
+      "start": 71.447,
+      "end": 74.625,
+      "duration": 3.178
+    },
+    {
+      "id": 19,
+      "scene": "T01_a_frozen_market",
+      "caption": "The whole project was to cost no more than $200 million. Suzuki would take just a quarter of the shares.",
+      "vo": "The whole project was to cost no more than two hundred million dollars. Suzuki would take just a quarter of the shares.",
+      "start": 74.975,
+      "end": 80.168,
+      "duration": 5.193
+    },
+    {
+      "id": 20,
+      "scene": "T01_a_frozen_market",
+      "caption": "They settled on twenty-six percent at the start, rising to forty over five years.",
+      "vo": "They settled on twenty-six percent at the start, rising to forty over five years.",
+      "start": 80.568,
+      "end": 85.151,
+      "duration": 4.583
+    },
+    {
+      "id": 21,
+      "scene": "T01_a_frozen_market",
+      "caption": "The agreement was signed on 2 October 1982.",
+      "vo": "The agreement was signed on the second of October, nineteen eighty-two.",
+      "start": 85.551,
+      "end": 88.71,
+      "duration": 3.159
+    },
+    {
+      "id": 22,
+      "scene": "T01_a_frozen_market",
+      "caption": "Now the partners needed a car that Indian families would actually buy.",
+      "vo": "Now the partners needed a car that Indian families would actually buy.",
+      "start": 89.16,
+      "end": 91.905,
+      "duration": 2.745
+    },
+    {
+      "id": 23,
+      "scene": "T02_the_car",
+      "caption": "Bhargava recalls a market survey: more than nine times in ten, a car carried four people or fewer.",
+      "vo": "Bhargava recalls a market survey: more than nine times in ten, a car carried four people or fewer.",
+      "start": 94.705,
+      "end": 99.6,
+      "duration": 4.895
+    },
+    {
+      "id": 24,
+      "scene": "T02_the_car",
+      "caption": "So the car could be small and light, and cheaper to run.",
+      "vo": "So the car could be small and light, and cheaper to run.",
+      "start": 100.05,
+      "end": 102.78,
+      "duration": 2.73
+    },
+    {
+      "id": 25,
+      "scene": "T02_the_car",
+      "caption": "Its engine was Suzuki's 796 cc, with three cylinders and about 39 horsepower.",
+      "vo": "Its engine was Suzuki's seven hundred and ninety-six c c, with three cylinders and about thirty-nine horsepower.",
+      "start": 103.13,
+      "end": 108.605,
+      "duration": 5.475
+    },
+    {
+      "id": 26,
+      "scene": "T02_the_car",
+      "caption": "It brought front-wheel drive and front disc brakes, which Autocar Professional lists among its firsts.",
+      "vo": "It brought front-wheel drive and front disc brakes, which Autocar Professional lists among its firsts.",
+      "start": 109.005,
+      "end": 113.203,
+      "duration": 4.198
+    },
+    {
+      "id": 27,
+      "scene": "T02_the_car",
+      "caption": "About fourteen months after the agreement, the first car was ready at Gurgaon, now Gurugram.",
+      "vo": "About fourteen months after the agreement, the first car was ready at Gurgaon, now Gurugram.",
+      "start": 113.703,
+      "end": 118.091,
+      "duration": 4.388
+    },
+    {
+      "id": 28,
+      "scene": "T02_the_car",
+      "caption": "Its buyer, Harpal Singh, an Indian Airlines employee, had won the chance in a lucky draw.",
+      "vo": "Its buyer, Harpal Singh, an Indian Airlines employee, had won the chance in a lucky draw.",
+      "start": 118.541,
+      "end": 123.601,
+      "duration": 5.06
+    },
+    {
+      "id": 29,
+      "scene": "T02_the_car",
+      "caption": "That car, restored, is now on display at Maruti Suzuki's headquarters.",
+      "vo": "That car, restored, is now on display at Maruti Suzuki's headquarters.",
+      "start": 124.001,
+      "end": 127.286,
+      "duration": 3.285
+    },
+    {
+      "id": 30,
+      "scene": "T02_the_car",
+      "caption": "In 1983, about \u20b947,500 was roughly fifteen and a half years of the average Indian's income.",
+      "vo": "In nineteen eighty-three, about forty-seven thousand five hundred rupees was roughly fifteen and a half years of the average Indian's income.",
+      "start": 127.786,
+      "end": 133.619,
+      "duration": 5.833
+    },
+    {
+      "id": 31,
+      "scene": "T02_the_car",
+      "caption": "Early buyers were the better-off, as with any car then.",
+      "vo": "Early buyers were the better-off, as with any car then.",
+      "start": 134.069,
+      "end": 136.529,
+      "duration": 2.459
+    },
+    {
+      "id": 32,
+      "scene": "T02_the_car",
+      "caption": "Recently, Maruti's cheapest car cost about a year and a half of average income.",
+      "vo": "Recently, Maruti's cheapest car cost about a year and a half of average income.",
+      "start": 136.929,
+      "end": 140.516,
+      "duration": 3.588
+    },
+    {
+      "id": 33,
+      "scene": "T02_the_car",
+      "caption": "The real test was whether people would book a car they had never seen.",
+      "vo": "The real test was whether people would book a car they had never seen.",
+      "start": 141.116,
+      "end": 144.086,
+      "duration": 2.97
+    },
+    {
+      "id": 34,
+      "scene": "T03_the_queue",
+      "caption": "Bhargava recalls Suzuki's warning: customers don't book cars that aren't even in production.",
+      "vo": "Bhargava recalls Suzuki's warning: customers don't book cars that aren't even in production.",
+      "start": 146.886,
+      "end": 151.034,
+      "duration": 4.149
+    },
+    {
+      "id": 35,
+      "scene": "T03_the_queue",
+      "caption": "Within the first year, Maruti had 1,20,000 bookings.",
+      "vo": "Within the first year, Maruti had one lakh twenty thousand bookings.",
+      "start": 151.484,
+      "end": 154.205,
+      "duration": 2.72
+    },
+    {
+      "id": 36,
+      "scene": "T03_the_queue",
+      "caption": "The plan was 20,000 cars that year, and 40,000 the next.",
+      "vo": "The plan was twenty thousand cars that year, and forty thousand the next.",
+      "start": 154.555,
+      "end": 157.834,
+      "duration": 3.28
+    },
+    {
+      "id": 37,
+      "scene": "T03_the_queue",
+      "caption": "Bookings ran at six times what it planned to make.",
+      "vo": "Bookings ran at six times what it planned to make.",
+      "start": 158.234,
+      "end": 160.498,
+      "duration": 2.264
+    },
+    {
+      "id": 38,
+      "scene": "T03_the_queue",
+      "caption": "Suzuki, Bhargava recalls, was shocked.",
+      "vo": "Suzuki, Bhargava recalls, was shocked.",
+      "start": 160.898,
+      "end": 163.4,
+      "duration": 2.501
+    },
+    {
+      "id": 39,
+      "scene": "T03_the_queue",
+      "caption": "Its president, Toshihiro Suzuki, has since said that back then, Suzuki had no idea how big the Indian market would become.",
+      "vo": "Its president, Toshihiro Suzuki, has since said that back then, Suzuki had no idea how big the Indian market would become.",
+      "start": 163.85,
+      "end": 169.855,
+      "duration": 6.006
+    },
+    {
+      "id": 40,
+      "scene": "T03_the_queue",
+      "caption": "So why the rush?",
+      "vo": "So why the rush?",
+      "start": 170.355,
+      "end": 171.539,
+      "duration": 1.184
+    },
+    {
+      "id": 41,
+      "scene": "T03_the_queue",
+      "caption": "Two makers had shared the market for decades.",
+      "vo": "Two makers had shared the market for decades.",
+      "start": 171.839,
+      "end": 174.049,
+      "duration": 2.21
+    },
+    {
+      "id": 42,
+      "scene": "T03_the_queue",
+      "caption": "Here was a new, light car that was cheap to run and to keep.",
+      "vo": "Here was a new, light car that was cheap to run and to keep.",
+      "start": 174.399,
+      "end": 177.841,
+      "duration": 3.443
+    },
+    {
+      "id": 43,
+      "scene": "T03_the_queue",
+      "caption": "Within five or six years, it was making more than one lakh cars a year, its first goal.",
+      "vo": "Within five or six years, it was making more than one lakh cars a year, its first goal.",
+      "start": 178.341,
+      "end": 182.035,
+      "duration": 3.694
+    },
+    {
+      "id": 44,
+      "scene": "T03_the_queue",
+      "caption": "Waiting lists stayed long: the plant could not expand further until the early nineties, because that needed foreign exchange.",
+      "vo": "Waiting lists stayed long: the plant could not expand further until the early nineties, because that needed foreign exchange.",
+      "start": 182.435,
+      "end": 188.284,
+      "duration": 5.848
+    },
+    {
+      "id": 45,
+      "scene": "T03_the_queue",
+      "caption": "Autocar India later wrote that some buyers were willing to pay more than \u20b91 lakh.",
+      "vo": "Autocar India later wrote that some buyers were willing to pay more than one lakh rupees.",
+      "start": 188.734,
+      "end": 192.896,
+      "duration": 4.163
+    },
+    {
+      "id": 46,
+      "scene": "T03_the_queue",
+      "caption": "And in 1987, a first lot of five hundred went abroad, to Hungary.",
+      "vo": "And in nineteen eighty-seven, a first lot of five hundred went abroad, to Hungary.",
+      "start": 193.346,
+      "end": 197.279,
+      "duration": 3.933
+    },
+    {
+      "id": 47,
+      "scene": "T03_the_queue",
+      "caption": "But where did all its parts come from?",
+      "vo": "But where did all its parts come from?",
+      "start": 197.779,
+      "end": 199.411,
+      "duration": 1.632
+    },
+    {
+      "id": 48,
+      "scene": "T04_the_suppliers",
+      "caption": "The first cars came as kits from Japan, assembled at Gurgaon.",
+      "vo": "The first cars came as kits from Japan, assembled at Gurgaon.",
+      "start": 202.211,
+      "end": 205.269,
+      "duration": 3.058
+    },
+    {
+      "id": 49,
+      "scene": "T04_the_suppliers",
+      "caption": "Then a phased plan set out to make more of the car in India, year by year.",
+      "vo": "Then a phased plan set out to make more of the car in India, year by year.",
+      "start": 205.669,
+      "end": 209.72,
+      "duration": 4.051
+    },
+    {
+      "id": 50,
+      "scene": "T04_the_suppliers",
+      "caption": "Parts makers set up to supply it, many of them helped by Maruti itself.",
+      "vo": "Parts makers set up to supply it, many of them helped by Maruti itself.",
+      "start": 210.12,
+      "end": 213.397,
+      "duration": 3.277
+    },
+    {
+      "id": 51,
+      "scene": "T04_the_suppliers",
+      "caption": "Some from those years, like Bharat Seats and SKH Metals, are still partners, part-owned by Maruti.",
+      "vo": "Some from those years, like Bharat Seats and S K H Metals, are still partners, part-owned by Maruti.",
+      "start": 213.797,
+      "end": 219.009,
+      "duration": 5.212
+    },
+    {
+      "id": 52,
+      "scene": "T04_the_suppliers",
+      "caption": "Twenty-five years in, Maruti counted about 225 vendors, many of them listed on stock exchanges.",
+      "vo": "Twenty-five years in, Maruti counted about two hundred and twenty-five vendors, many of them listed on stock exchanges.",
+      "start": 219.459,
+      "end": 224.568,
+      "duration": 5.109
+    },
+    {
+      "id": 53,
+      "scene": "T04_the_suppliers",
+      "caption": "Today it buys from more than 450 direct suppliers.",
+      "vo": "Today it buys from more than four hundred and fifty direct suppliers.",
+      "start": 224.968,
+      "end": 228.305,
+      "duration": 3.337
+    },
+    {
+      "id": 54,
+      "scene": "T04_the_suppliers",
+      "caption": "Of every hundred rupees it spends on materials, about ninety-one go to suppliers in India.",
+      "vo": "Of every hundred rupees it spends on materials, about ninety-one go to suppliers in India.",
+      "start": 228.705,
+      "end": 232.867,
+      "duration": 4.161
+    },
+    {
+      "id": 55,
+      "scene": "T04_the_suppliers",
+      "caption": "When the economy opened up, those parts makers became a base for global carmakers too, Maruti says.",
+      "vo": "When the economy opened up, those parts makers became a base for global carmakers too, Maruti says.",
+      "start": 233.367,
+      "end": 238.276,
+      "duration": 4.91
+    },
+    {
+      "id": 56,
+      "scene": "T04_the_suppliers",
+      "caption": "Bhargava says India's component makers now export more than $20 billion a year.",
+      "vo": "Bhargava says India's component makers now export more than twenty billion dollars a year.",
+      "start": 238.726,
+      "end": 242.755,
+      "duration": 4.029
+    },
+    {
+      "id": 57,
+      "scene": "T04_the_suppliers",
+      "caption": "Maruti also set up service points for owners outside the big cities.",
+      "vo": "Maruti also set up service points for owners outside the big cities.",
+      "start": 243.255,
+      "end": 246.848,
+      "duration": 3.593
+    },
+    {
+      "id": 58,
+      "scene": "T04_the_suppliers",
+      "caption": "By the late nineties, Maruti had about 83% of India's car market.",
+      "vo": "By the late nineties, Maruti had about eighty-three percent of India's car market.",
+      "start": 247.248,
+      "end": 250.903,
+      "duration": 3.655
+    },
+    {
+      "id": 59,
+      "scene": "T04_the_suppliers",
+      "caption": "Then rivals arrived, and so did a question: who controls Maruti?",
+      "vo": "Then rivals arrived, and so did a question: who controls Maruti?",
+      "start": 251.403,
+      "end": 255.173,
+      "duration": 3.771
+    },
+    {
+      "id": 60,
+      "scene": "T05_control",
+      "caption": "Remember the deal: Suzuki began with twenty-six percent.",
+      "vo": "Remember the deal: Suzuki began with twenty-six percent.",
+      "start": 257.973,
+      "end": 260.701,
+      "duration": 2.727
+    },
+    {
+      "id": 61,
+      "scene": "T05_control",
+      "caption": "In 1987, it went to forty. By 1992, it was an equal partner, at fifty.",
+      "vo": "In nineteen eighty-seven, it went to forty. By nineteen ninety-two, it was an equal partner, at fifty.",
+      "start": 261.051,
+      "end": 266.316,
+      "duration": 5.266
+    },
+    {
+      "id": 62,
+      "scene": "T05_control",
+      "caption": "In 1997, a dispute over the appointment of a senior executive went to arbitration. It was settled in 1998.",
+      "vo": "In nineteen ninety-seven, a dispute over the appointment of a senior executive went to arbitration. It was settled in nineteen ninety-eight.",
+      "start": 266.816,
+      "end": 273.104,
+      "duration": 6.288
+    },
+    {
+      "id": 63,
+      "scene": "T05_control",
+      "caption": "Rivals kept coming. By 2000, Maruti's share had fallen to 56.8%.",
+      "vo": "Rivals kept coming. By two thousand, Maruti's share had fallen to fifty-six point eight percent.",
+      "start": 273.554,
+      "end": 278.275,
+      "duration": 4.721
+    },
+    {
+      "id": 64,
+      "scene": "T05_control",
+      "caption": "Its edge, Bhargava says, was low cost of ownership and easy access to dealers.",
+      "vo": "Its edge, Bhargava says, was low cost of ownership and easy access to dealers.",
+      "start": 278.725,
+      "end": 283.132,
+      "duration": 4.407
+    },
+    {
+      "id": 65,
+      "scene": "T05_control",
+      "caption": "In May 2002, through a rights issue the government passed up, Suzuki took a majority: 54.2%.",
+      "vo": "In May two thousand two, through a rights issue the government passed up, Suzuki took a majority: fifty-four point two percent.",
+      "start": 283.632,
+      "end": 289.633,
+      "duration": 6.001
+    },
+    {
+      "id": 66,
+      "scene": "T05_control",
+      "caption": "It paid the government a control premium of \u20b91,000 crore.",
+      "vo": "It paid the government a control premium of one thousand crore rupees.",
+      "start": 289.983,
+      "end": 293.26,
+      "duration": 3.277
+    },
+    {
+      "id": 67,
+      "scene": "T05_control",
+      "caption": "In June 2003, the government sold shares to the public, at \u20b9125 each.",
+      "vo": "In June two thousand three, the government sold shares to the public, at one hundred and twenty-five rupees each.",
+      "start": 293.71,
+      "end": 298.664,
+      "duration": 4.955
+    },
+    {
+      "id": 68,
+      "scene": "T05_control",
+      "caption": "The offer was about ten times oversubscribed.",
+      "vo": "The offer was about ten times oversubscribed.",
+      "start": 299.014,
+      "end": 301.224,
+      "duration": 2.209
+    },
+    {
+      "id": 69,
+      "scene": "T05_control",
+      "caption": "Later, in two steps, it sold the rest to financial institutions.",
+      "vo": "Later, in two steps, it sold the rest to financial institutions.",
+      "start": 301.624,
+      "end": 304.871,
+      "duration": 3.247
+    },
+    {
+      "id": 70,
+      "scene": "T05_control",
+      "caption": "The last 10.27% went in May 2007, and the government left.",
+      "vo": "The last ten point two seven percent went in May two thousand seven, and the government left.",
+      "start": 305.271,
+      "end": 309.835,
+      "duration": 4.564
+    },
+    {
+      "id": 71,
+      "scene": "T05_control",
+      "caption": "That year, the company was renamed Maruti Suzuki India.",
+      "vo": "That year, the company was renamed Maruti Suzuki India.",
+      "start": 310.235,
+      "end": 314.0,
+      "duration": 3.765
+    },
+    {
+      "id": 72,
+      "scene": "T05_control",
+      "caption": "Suzuki's stake has since reached 58.53%.",
+      "vo": "Suzuki's stake has since reached fifty-eight point five three percent.",
+      "start": 314.4,
+      "end": 317.708,
+      "duration": 3.308
+    },
+    {
+      "id": 73,
+      "scene": "T05_control",
+      "caption": "So control moved step by step, by agreement, over twenty years.",
+      "vo": "So control moved step by step, by agreement, over twenty years.",
+      "start": 318.158,
+      "end": 321.805,
+      "duration": 3.647
+    },
+    {
+      "id": 74,
+      "scene": "T05_control",
+      "caption": "And the little car that started it all? Its time was running out.",
+      "vo": "And the little car that started it all? Its time was running out.",
+      "start": 322.305,
+      "end": 325.532,
+      "duration": 3.227
+    },
+    {
+      "id": 75,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "By 2010, Autocar India wrote, rising aspirations and its own sibling, the Alto, were pulling buyers away.",
+      "vo": "By twenty ten, Autocar India wrote, rising aspirations and its own sibling, the Alto, were pulling buyers away.",
+      "start": 328.332,
+      "end": 334.653,
+      "duration": 6.321
+    },
+    {
+      "id": 76,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Maruti chose not to upgrade it for tighter emission rules, so from April 2010 it left thirteen big cities.",
+      "vo": "Maruti chose not to upgrade it for tighter emission rules, so from April twenty ten it left thirteen big cities.",
+      "start": 335.103,
+      "end": 340.582,
+      "duration": 5.478
+    },
+    {
+      "id": 77,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "On 18 January 2014, the last one left the Gurgaon plant: Firebrick Red, bound for a dealer in Shillong.",
+      "vo": "On the eighteenth of January, twenty fourteen, the last one left the Gurgaon plant: Firebrick Red, bound for a dealer in Shillong.",
+      "start": 341.082,
+      "end": 347.265,
+      "duration": 6.183
+    },
+    {
+      "id": 78,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "In about thirty years, some twenty-nine lakh had been made. About 2.4 lakh were exported.",
+      "vo": "In about thirty years, some twenty-nine lakh had been made. About two point four lakh were exported.",
+      "start": 347.865,
+      "end": 352.761,
+      "duration": 4.897
+    },
+    {
+      "id": 79,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "That's less than fifteen months of Maruti Suzuki's sales today.",
+      "vo": "That is less than fifteen months of Maruti Suzuki's sales today.",
+      "start": 353.211,
+      "end": 355.886,
+      "duration": 2.675
+    },
+    {
+      "id": 80,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Why stop? Buyers wanted a more modern car, and new rules would have meant costly re-engineering.",
+      "vo": "Why stop? Buyers wanted a more modern car, and new rules would have meant costly re-engineering.",
+      "start": 356.386,
+      "end": 361.491,
+      "duration": 5.104
+    },
+    {
+      "id": 81,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "The company had outgrown its first car.",
+      "vo": "The company had outgrown its first car.",
+      "start": 361.991,
+      "end": 364.126,
+      "duration": 2.135
+    },
+    {
+      "id": 82,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "In the year to March 2026, Maruti Suzuki sold 24,22,713 cars.",
+      "vo": "In the year to March twenty twenty-six, Maruti Suzuki sold over twenty-four lakh cars.",
+      "start": 364.726,
+      "end": 369.353,
+      "duration": 4.627
+    },
+    {
+      "id": 83,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Its net sales were about \u20b91.74 lakh crore, and its profit about \u20b914,445 crore.",
+      "vo": "Its net sales were about one point seven four lakh crore rupees, and its profit about fourteen thousand four hundred and forty-five crore.",
+      "start": 369.703,
+      "end": 376.586,
+      "duration": 6.883
+    },
+    {
+      "id": 84,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "In the quarter to September 2026, it sold a record 6,96,654 cars, but its profit fell 26.9%.",
+      "vo": "In the quarter to September twenty twenty-six, it sold a record six lakh ninety-six thousand cars, but its profit fell twenty-six point nine percent.",
+      "start": 377.036,
+      "end": 383.584,
+      "duration": 6.548
+    },
+    {
+      "id": 85,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "On 29 December 2026, the stock market valued it at about \u20b94.08 lakh crore.",
+      "vo": "On the twenty-ninth of December, twenty twenty-six, the stock market valued it at about four point zero eight lakh crore rupees.",
+      "start": 384.084,
+      "end": 389.928,
+      "duration": 5.844
+    },
+    {
+      "id": 86,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Past results do not predict future returns.",
+      "vo": "Past results do not predict future returns.",
+      "start": 390.328,
+      "end": 392.617,
+      "duration": 2.289
+    },
+    {
+      "id": 87,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "So what can an ordinary person honestly take from this?",
+      "vo": "So what can an ordinary person honestly take from this?",
+      "start": 393.217,
+      "end": 395.927,
+      "duration": 2.711
+    },
+    {
+      "id": 88,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Size a product to what people can afford to buy, and to keep.",
+      "vo": "Size a product to what people can afford to buy, and to keep.",
+      "start": 396.377,
+      "end": 399.326,
+      "duration": 2.949
+    },
+    {
+      "id": 89,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Borrow the know-how you don't have.",
+      "vo": "Borrow the know-how you do not have.",
+      "start": 399.676,
+      "end": 401.31,
+      "duration": 1.634
+    },
+    {
+      "id": 90,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Build the supply chain around you.",
+      "vo": "Build the supply chain around you.",
+      "start": 401.66,
+      "end": 403.155,
+      "duration": 1.495
+    },
+    {
+      "id": 91,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "And running cost and reliability matter as much as the price.",
+      "vo": "And running cost and reliability matter as much as the price.",
+      "start": 403.505,
+      "end": 406.502,
+      "duration": 2.996
+    },
+    {
+      "id": 92,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "In Bhargava's words, Maruti succeeded in growing because it actually met the real needs of the market.",
+      "vo": "In Bhargava's words, Maruti succeeded in growing because it actually met the real needs of the market.",
+      "start": 407.002,
+      "end": 411.87,
+      "duration": 4.869
+    },
+    {
+      "id": 93,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "But be honest about the limits: a protected market, a government owner, reported tax help, and good timing.",
+      "vo": "But be honest about the limits: a protected market, a government owner, reported tax help, and good timing.",
+      "start": 412.37,
+      "end": 417.592,
+      "duration": 5.222
+    },
+    {
+      "id": 94,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "This is a survivor's story. A later people's car drew huge bookings too, and still failed.",
+      "vo": "This is a survivor's story. A later people's car drew huge bookings too, and still failed.",
+      "start": 418.092,
+      "end": 423.164,
+      "duration": 5.071
+    },
+    {
+      "id": 95,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Forty thousand cars a year was once the whole country.",
+      "vo": "Forty thousand cars a year was once the whole country.",
+      "start": 426.164,
+      "end": 428.625,
+      "duration": 2.462
+    },
+    {
+      "id": 96,
+      "scene": "T06_the_end_and_the_lesson",
+      "caption": "Now it's about six days, built on one small car and many hands.",
+      "vo": "Now it is about six days, built on one small car and many hands.",
+      "start": 429.075,
+      "end": 433.299,
+      "duration": 4.223
+    }
+  ]
+}

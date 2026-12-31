@@ -1,0 +1,33 @@
+L038_maruti_800: THE FACT BASE of the film (read STATE.md first). Every figure, date and quote on screen or in the voice
+comes from here. Built in stage 1 (31 Dec 2026) by tools/long_film/L038/assemble_facts38.py:
+
+  1. this header (the care rules in short),
+  2. the research file's docstring, VERBATIM (every source tag, what was READ / READ* / SECOND),
+  3. THE MODEL BLOCK: pipeline/specs/L038_maruti_800_research.py lines 234-693 copied VERBATIM (constants, source
+     comments, derived values, every assert, TRUE_SCALE, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE,
+     STORY, PHOTOS). LATER STAGES NEVER EDIT IT.
+  4. the stage-1 FILM BLOCK: formatters, dated source labels, honesty labels, the unit, every on-screen string of
+     chapter 1, the voice's figures for chapters II-VI (asserted now, so later stages only lay them out), the J plates,
+     the U plates, the legend.
+  5. later stages append their own blocks at the END (above the "later stages" line), never inside 3 or 4, and never
+     re-run the assembler. Scan for names already bound before adding one.
+
+CARE (from the research file's CARE section and the brief; follow it exactly):
+  - NO INVESTMENT ADVICE: never buy / hold / sell, no price target, no "if you had invested". The market value is shown
+    ONCE, dated (MCAP_S + SRC_MCAP), with PAST_RESULTS and NOT_ADVICE on screen; the bad with the good (Q2 profit -26.9%).
+  - NO POLITICS: "the government" with dates; no minister, party or Prime Minister named or shown; no ceremony photos;
+    "the 1991 economic reforms"; "car making was delicensed in 1993"; "a GST cut on 22 Sep 2025" (no credit to anyone).
+  - LIVING PEOPLE (R. C. Bhargava, Toshihiro Suzuki, Hisashi Takeuchi, C. V. Raman, Puneet Dhawan, Hormazd Sorabjee):
+    roles, dates and their own published words only; "Bhargava recalls" for his memories; no praise adjectives.
+  - THE DEAD: Osamu Suzuki (death date SECOND: not used) and Harpal Singh, a private person: name, "an Indian Airlines
+    employee", "won the chance in a lucky draw", "paid about Rs 47,500"; nothing more; no photo of him or his family.
+  - NO HERO WORSHIP: many hands (the government company and its managers, Suzuki's engineers, suppliers, dealers,
+    workers, buyers, timing). COMPETITORS factually (Ambassador, Premier Padmini); never 148's numbers or lesson line.
+  - THE PRICE: "about Rs 47,500" (the first buyer's price, Autocar); other reports Rs 48,000-50,000; city / ex-showroom
+    basis undocumented. "About 29 lakh" 800s (company: "over 29 lakh"), never 2.87 million. All Rs figures NOMINAL.
+  - DIFFERENT MEASURES (market share; localisation): label every dot; never join them into one trend line. The 1980s
+    localisation percentages and 1982 rival prices are SECOND: left out.
+  - DATES THAT WON'T GO STALE: "today" = FY2025-26 (year to March 2026) as the main numbers; Q2 FY2026-27 only with
+    QUARTER TO SEP 2026; the market value only AS OF 29 DEC 2026 · COMPUTED FROM THE NSE CLOSE. Never "latest" / "now worth".
+  - Maruti, Suzuki, Hindustan Motors, Premier in PLAIN TYPE only; no logo drawn as artwork; drawn cars are GENERIC small-car
+    silhouettes (items.draw_car), never the real 800's design; real cars only in credited photos.

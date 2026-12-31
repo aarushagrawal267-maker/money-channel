@@ -1,0 +1,9 @@
+0e93367f1e42231aa00124051fc14385  audio/takes/T01_a_frozen_market.wav
+26d7fb9d2447ba8ba6ffd98fc138958a  audio/takes/T02_the_car.wav
+8e40158e6e5edaeb4575dac874cd0e9d  audio/takes/T03_the_queue.wav
+d17096cf0f060129b7327150219f1f3f  audio/takes/T04_the_suppliers.wav
+47ed1b111df3452d600537c113dcd65a  audio/takes/T05_control.wav
+378b1b66dcfd1fb006ec985e4fb603c5  audio/takes/T06_the_end_and_the_lesson.wav
+27650b093e26dfc0b746c1206bb0ba73  audio/narration.m4a
+18e2b0540d141f66affaf7b464c71d14  audio/timing.json
+c1d4a8e6a9b1dfb35f21d58f2d8909da  audio/words.json

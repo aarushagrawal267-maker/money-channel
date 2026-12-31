@@ -1,0 +1,30 @@
+Durable copy of the L038_maruti_800 stage helper scripts (from scratchpad/L038/tools and scratchpad/L038/facts).
+Paths inside point at /tmp/claude-0/s/304593061043/scratchpad/L038/; if the scratchpad is gone, copy this folder back there
+(*.py -> scratchpad/L038/tools, facts/ -> scratchpad/L038/facts, names.txt / script_voiced.json / script_frozen.json /
+voice_hash.txt -> scratchpad/L038/). Most are adapted from tools/long_film/L037/ (same usage).
+
+Stage 1 (31 Dec 2026):
+  make_script38.py     wrote script.json's text / spoken / gap_after (do NOT re-run: the voice is frozen)
+  heroes38.py          hero / typed of every line (1-22 built, 23-96 PLAN) and the fact_notes; asserts text / spoken /
+                       gap unchanged against script_voiced.json; then run make_beats.py
+  assemble_facts38.py  built facts.py = header + research docstring + MODEL BLOCK (research lines 234-693, verbatim) +
+                       facts/film_block.py (do NOT re-run once a later stage appends a block to facts.py)
+  make_meta38.py       writes meta.json from facts.py + timing and measures the description as pipeline/upload.py builds it
+                       (re-run after any timing change; it keeps meta.json's lead / tail / thumb_t)
+  set_tail38.py        sets meta.json tail so the end screen is exactly the last 16 s from L(95) - 0.4
+  chtable38.py         the chapter table for STATE.md
+  make_est38.py        a scratch copy with an ESTIMATED timing (probe it with L038_PROJECT=scratchpad/L038/est)
+  name_test38.py       the pronunciation test (names.txt; tts-venv python)
+  checks38.py + checks_lib.py   layout checks at every hold (EDGE 5 % / 7 %, LOW under 74 %, SMALL under 20 px caps at
+                       1080p with L038's cap heights: Rajdhani 0.643, Big Shoulders Stencil 0.80, Courier Prime 0.58),
+                       OVER overlaps): python3 checks38.py PROJECT T0 T1 [step]
+  rule438.py           show a phrase one way: texts on screen repeating 3+ consecutive spoken words of the line
+  splice38.py          re-voice ONE line and splice it into its take (tts-venv python; ALWAYS REQUIRE=word), then
+                       KEEP_TAKES=1 voice + set_tail38.py + KEEP_TAKES=1 voice + word_times.py
+  medium_check.py      Whisper medium.en, beam 5, on line clips (audio/voice_check_medium.json; ids to merge)
+  sheet38.py, still38.py, strips.py, frames.py   1080p sheets, one 1080p still (optionally cropped), camera-move strips,
+                       frames from a video
+  line_retest35.py, merge_vc.py, word_mask35.py, landcheck35.py, times35.py   generic helpers copied from L035 / L036 / L037
+  facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
+  names.txt, script_voiced.json, script_frozen.json, voice_hash.txt   the name test, the voiced / frozen script, md5s
+Later stages: copy L037's insert_block37_sN.py pattern (insert_block38_sN.py with stage 1's facts.py as the protected base).

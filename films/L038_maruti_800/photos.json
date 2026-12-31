@@ -1,0 +1,39 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Premier Padmini (left, maroon) and a Hindustan Ambassador (right, white) parked side by side in Goa, October 1994 (Andrew Bone, Flickr, CC BY 2.0; the top photo of his two-photo scan, number plate blurred): USED in 1D (lines 10-12, the two makers), labelled PREMIER · PADMINI and HINDUSTAN MOTORS · AMBASSADOR, A LATER PHOTO: GOA, OCTOBER 1994",
+   "kind": "photo",
+   "file": "P01_ambassador_padmini_goa_1994.jpg",
+   "asset": "ambassador_padmini_goa_1994",
+   "credit": "Andrew Bone",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/andreboeni/16463607441/",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R0",
+   "what": "THE LINE: the whole drawn world (an assembly hall from above, the conveyor, bays, columns, props, the courier car). Drawn in code; no real plant is shown (no freely licensed photo of the Gurgaon plant exists: research PHOTOS). Drawn cars are GENERIC small-car shapes, never the real Maruti 800's design."
+  },
+  {
+   "id": "R1",
+   "what": "THE UNIT: car-shape tokens (1 shape = 1,000 cars) in trays of 40 (= 40,000 cars = India's whole car output around 1983, Maruti Suzuki 13 Dec 2008). Every count is computed in facts.py."
+  },
+  {
+   "id": "R2",
+   "what": "1B: a manila key tag (FIRST DELIVERY · WED 14 DEC 1983 · GURGAON PLANT) and a price tag (≈ ₹47,500 · THE FIRST BUYER · AUTOCAR): drawn labels, not real tags."
+  },
+  {
+   "id": "R3",
+   "what": "1C: three cars under dust covers with tags A / B / C: the film's open questions (drawn)."
+  },
+  {
+   "id": "R4",
+   "what": "1F: a rubber-stamp impression SIGNED · SAT 2 OCT 1982: a drawn label carrying the documented date (2 Oct 1982: Reuters 2006, Autocar 2023, Suzuki history), not a copy of the agreement."
+  }
+ ]
+}

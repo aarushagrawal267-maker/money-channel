@@ -1,0 +1,138 @@
+"""Sets hero / typed of every line of films/L038_maruti_800/script.json (lines 1-22 = what chapter 1 builds; 23-96 =
+stage 1's PLAN, marked "PLAN": later stages refine them with their own heroes38_sN.py) and the fact_notes. Asserts that
+id / text / spoken / gap_after are unchanged against script_voiced.json (the frozen voice). Then run make_beats.py."""
+import json, pathlib
+P = pathlib.Path("/home/user/money-channel/films/L038_maruti_800/script.json")
+REF = pathlib.Path("/tmp/claude-0/s/304593061043/scratchpad/L038/script_voiced.json")
+H = {
+ 1: ("1A at frame 0: the question; ONE tray (1983, the whole industry) pings on 'forty'", "HOW DID ONE SMALL CAR / PUT INDIA ON WHEELS? · AROUND 1983 · ≈ 40,000 · A YEAR · THE WHOLE INDUSTRY · ALL OF INDIA · TWO MAKERS · ONE CAR SHAPE = 1,000 CARS · ONE TRAY = 40 SHAPES = 40,000 CARS"),
+ 2: ("1A: the 60.6-tray yard (Maruti Suzuki, FY2025-26) bracketed on 'sixty'; 24,22,713", "FY2025-26 · MARUTI SUZUKI ALONE · 24,22,713 · SOLD · = 60.6 TRAYS · FY2025-26 RESULTS · 28 APR 2026"),
+ 3: ("1A: one tray of the yard glows; ≈ 6 DAYS lands on 'six'", "≈ 6 DAYS · = ONE TRAY · AT THE FY2025-26 PACE · ≈ 6,638 CARS A DAY"),
+ 4: ("1A: the question underlined in firebrick on 'wheels'", "(the frame-0 question)"),
+ 5: ("1B: a generic car shape; the key tag lights on 'fourteenth'", "THE CAR · MARUTI 800 · FIRST DELIVERY · WED 14 DEC 1983 · GURGAON PLANT · DRAWN CARS ARE GENERIC SHAPES, NOT THE REAL DESIGN"),
+ 6: ("1B: the price tag ≈ ₹47,500 on 'forty'; the card of other reports on 'Other'", "PRICE PAID · ≈ ₹47,500 · BY THE FIRST BUYER · (AUTOCAR) · THE PRICE, REPORTED · OTHER REPORTS: ₹48,000–50,000 · CITY AND EX-SHOWROOM BASIS NOT DOCUMENTED"),
+ 7: ("1C: three cars under dust covers; card A lights on 'Why'", "THREE OPEN QUESTIONS · QUESTION A · 1,20,000 BOOKED · 20,000 PLANNED · WHY? · ANSWERED IN III"),
+ 8: ("1C: card B lights on 'Japanese'", "QUESTION B · STATE-OWNED, THEN · SUZUKI-CONTROLLED: HOW? · ANSWERED IN V"),
+ 9: ("1C: card C lights on 'end'", "QUESTION C · WHY STOP MAKING IT, · AS THE COMPANY GREW? · ANSWERED IN VI"),
+ 10: ("1D: the credited photo of the two cars (P01); 1981 · TWO MAKERS lights on 'nineteen'", "1981 · TWO MAKERS · A LATER PHOTO: GOA, OCTOBER 1994 · PHOTO: ANDREW BONE · CC BY 2.0"),
+ 11: ("1D: the makers' names light under each car", "HINDUSTAN MOTORS / AMBASSADOR · PREMIER / PADMINI"),
+ 12: ("1D: the whole market in one tray: 35 shapes lit of 40 on 'thirty'", "THE WHOLE MARKET, IN A YEAR · 35,000–40,000 · EACH YEAR · 35 TO 40 SHAPES · “STAGNANT” · R. C. BHARGAVA, ON THE MARKET THEN · AUTOCAR PROFESSIONAL · 14 AUG 2022"),
+ 13: ("1E: 1981 · MARUTI UDYOG lights on 'Udyog'", "1981 · MARUTI UDYOG · SET UP BY THE GOVERNMENT · ESTABLISHED 1981 · MARUTI SUZUKI · ANNUAL REPORT 2025-26 · THE MARKET: 1 TRAY"),
+ 14: ("1E: the goal, 2.5 dashed trays, on 'lakh'", "GOAL: 1,00,000 A YEAR"),
+ 15: ("1E: = 2.5 TRAYS and 2½× land on 'two'", "= 2.5 TRAYS · 2½× · ALL CARS SOLD THEN · BHARGAVA · AUTOCAR PROFESSIONAL · 14 AUG 2022"),
+ 16: ("1F: the share rack; GOVERNMENT'S AIM: 40% FOREIGN on 'forty'", "THE PARTNER · FOREIGN PARTNER'S SHARE OF MARUTI · 0% · 50% · 100% · GOVERNMENT'S AIM: 40% FOREIGN"),
+ 17: ("1F: TALKS BEGAN · APRIL 1982 lights on 'April'", "TALKS BEGAN · APRIL 1982"),
+ 18: ("1F: the job card BHARGAVA RECALLS lights", "BHARGAVA RECALLS · MARUTI SINCE 1981 · CHAIRMAN TODAY"),
+ 19: ("1F: Suzuki's conditions ($200 million cap) on 'hundred'; SUZUKI'S OFFER: 25% on 'quarter'", "SUZUKI'S CONDITIONS · PROJECT CAP: $200 MILLION · BHARGAVA · AUTOCAR PROFESSIONAL · 15 DEC 2023 · SUZUKI'S OFFER: 25%"),
+ 20: ("1F: the slider lands at 26% on 'twenty'; the dashed 40% ghost on 'forty'", "26% · TO 40% WITHIN 5 YEARS"),
+ 21: ("1F: the stamp SIGNED · SAT 2 OCT 1982 slams on 'second'", "SIGNED · SAT 2 OCT 1982"),
+ 22: ("1F: NEXT: II · THE CAR on 'car'; the firebrick arrow out RIGHT; the turn to U1 / J2", "NEXT: II · THE CAR · (U1) STOP I · A FROZEN MARKET / ≈ 40,000 CARS A YEAR, TWO MAKERS / A NEW COMPANY, A PARTNER"),
+}
+PLAN = {
+ 23: "2A PLAN: a survey card (MORE THAN 90% · OF THE TIME: 4 OR FEWER ON BOARD) beside a generic car with 4 seats lit of 4 (Bhargava, 2022)",
+ 24: "2A PLAN: the car sized to the need (a small, light shape vs a dashed larger outline: illustration, no figures)",
+ 25: "2B PLAN: the engine: 796 cc · 3 CYLINDERS · 39 BHP (Autocar Professional 2022; Autocar India 2009)",
+ 26: "2B PLAN: FRONT-WHEEL DRIVE · FRONT DISC BRAKES on job cards (Autocar Professional's list of firsts)",
+ 27: "2C PLAN: 14 MONTHS (2 OCT 1982 -> 14 DEC 1983, COMPUTED) on a date strip; GURGAON (NOW GURUGRAM) stencilled",
+ 28: "2C PLAN: the first buyer: name, 'an Indian Airlines employee', 'won the chance in a lucky draw' on a typed card (no photo, nothing more)",
+ 29: "2C PLAN: the restored first car on display at Maruti Suzuki's headquarters (PTI 2023): a job card, no photo",
+ 30: "2D PLAN: price in years of income: two bars of year-tokens 15.6 vs 1.6 (World Bank, per person, COMPUTED)",
+ 31: "2D PLAN: note EARLY BUYERS WERE THE BETTER-OFF · AVERAGE PER PERSON, NOT A HOUSEHOLD",
+ 32: "2E PLAN: ALTO K10 FROM ₹3.70 LAKH · EX-SHOWROOM · 22 SEP 2025 = ≈ 1.6 YEARS (COMPUTED)",
+ 33: "2F PLAN: NEXT: III · THE QUEUE; a covered car (question A) waits",
+ 34: "3A PLAN: Suzuki's doubt (Bhargava recalls) on a card",
+ 35: "3A PLAN: 120 car shapes (1 = 1,000 bookings) pour onto the floor: 1,20,000",
+ 36: "3B PLAN: 20 shapes lit for year one's plan, 40 dashed for year two",
+ 37: "3B PLAN: 6× bracket (COMPUTED)",
+ 38: "3B PLAN: Bhargava recalls: 'they were shocked'",
+ 39: "3C PLAN: Toshihiro Suzuki, 16 Nov 2026, a typed card (his words)",
+ 40: "3C PLAN: QUESTION A's NEW covered car is uncovered (stage 2 answers loop A)",
+ 41: "3C PLAN: two makers, decades (Ward's 'decades-old duopoly')",
+ 42: "3D PLAN: cheap to run and to keep (Autocar Professional: 'reliability and frugality', 'low cost of maintenance')",
+ 43: "3D PLAN: MORE THAN 1,00,000 A YEAR within 5-6 years (Bhargava 2022): the 2.5 dashed trays of 1E fill",
+ 44: "3E PLAN: CAPACITY NOT RAISED UNTIL 1992–93 · NEEDED FOREIGN EXCHANGE (Bhargava 2023); the queue of shapes stays long",
+ 45: "3E PLAN: “MORE THAN RS 1 LAKH” · AUTOCAR INDIA, 14 DEC 2013 (attributed: 'willing to pay')",
+ 46: "3F PLAN: 1987 · 500 CARS · HUNGARY (Maruti Suzuki annual report 2025-26); M800 MILESTONES 1 LAKH (1986-87) / 5 LAKH (1992-93) on screen (PTI)",
+ 47: "3F PLAN: NEXT: IV · THE SUPPLIERS",
+ 48: "4A PLAN: CKD kit crates from Japan (plain type) at Gurgaon (Autocar Professional 2022)",
+ 49: "4A PLAN: Bhargava's own words on a typed RECREATION sheet: 'reduce the level of global content in the car by about 93 percent within five years' (2022)",
+ 50: "4B PLAN: supplier bays feed the line ('set up and nurtured by Maruti Suzuki', 2008)",
+ 51: "4B PLAN: BHARAT SEATS (1986) 14.81% · SKH METALS (1986) 37.03% · JAY BHARAT MARUTI (1987) 29.28% (annual report 2025-26)",
+ 52: "4C PLAN: ≈ 225 VENDORS · DEC 2008 (many listed)",
+ 53: "4C PLAN: 450+ TIER-I SUPPLIERS · FY2025-26",
+ 54: "4D PLAN: a 100-coin tray, 91 lit: 91.06% OF INPUTS BOUGHT IN INDIA · FY2025-26 (94.36% FY2024-25; lower 'largely on account of EVs')",
+ 55: "4D PLAN: 'the foundation for global car companies as well' (Maruti, 13 Dec 2008)",
+ 56: "4E PLAN: MORE THAN $20 BILLION A YEAR · COMPONENT EXPORTS, WHOLE INDUSTRY (Bhargava, Dec 2023)",
+ 57: "4E PLAN: service points for owners outside the cities (Bhargava 2022)",
+ 58: "4F PLAN: ≈ 83% · CARS · ABOUT 1998 (Ward's, May 2001) as a labelled dot",
+ 59: "4F PLAN: NEXT: V · CONTROL",
+ 60: "5A PLAN: the share rack from 1F returns: 26% (1982)",
+ 61: "5A PLAN: the slider steps to 40% (1987), then 50% (1992) (Autocar Professional 2007)",
+ 62: "5B PLAN: 1997 ARBITRATION · SETTLED JUN 1998 (Suzuki history), no names, no blame",
+ 63: "5B PLAN: market-share dots: ≈ 83% (≈ 1998, cars) -> 56.8% (2000, cars) (Ward's), never joined to later measures",
+ 64: "5B PLAN: LOW COST OF OWNERSHIP · ACCESS TO DEALERS (Bhargava 2022)",
+ 65: "5C PLAN: the slider to 54.2% (15-16 May 2002): rights issue ₹400 crore, the government renounced (Suzuki; Economic Survey 2002-03)",
+ 66: "5C PLAN: CONTROL PREMIUM ₹1,000 CRORE",
+ 67: "5D PLAN: JUNE 2003 · ₹125 A SHARE · 27.5% SOLD (Economic Survey 2003-04)",
+ 68: "5D PLAN: 10.68× OVERSUBSCRIBED (Business Today 2006)",
+ 69: "5D PLAN: two tranches to financial institutions (UNI 2007)",
+ 70: "5E PLAN: 10 MAY 2007 · 10.27% · ₹2,360 CRORE: the government leaves (UNI; Ward's)",
+ 71: "5E PLAN: RENAMED MARUTI SUZUKI INDIA · 2007",
+ 72: "5F PLAN: 58.53% · 31 MAR 2026; QUESTION B's NEW covered car uncovered (stage 3 answers loop B)",
+ 73: "5F PLAN: step by step, by agreement, 1982 -> 2002",
+ 74: "5F PLAN: NEXT: VI · THE END OF THE CAR",
+ 75: "6A PLAN: 'rising buyer aspirations' and the Alto (Autocar India, 13 Feb 2010)",
+ 76: "6A PLAN: 13 CITIES · FROM APRIL 2010 · BS IV (not upgraded)",
+ 77: "6B PLAN: SAT 18 JAN 2014 · FIREBRICK RED · TO SHILLONG: the courier car turns firebrick and the line stops; RECREATION card of C. V. Raman's words",
+ 78: "6B PLAN: 29.2 LAKH MADE (2,920 shapes = 73 trays) · 26.8 LAKH IN INDIA · 2.4 LAKH EXPORTED (PTI 2023)",
+ 79: "6B PLAN: = LESS THAN 15 MONTHS OF FY2025-26 SALES (COMPUTED); QUESTION C's NEW covered car uncovered (stage 4 answers loop C)",
+ 80: "6C PLAN: 'people wanted a more modern car' (Dhawan, AFP 2014); 'considerable investment in re-engineering' (just-auto)",
+ 81: "6C PLAN: the company outgrew its first car",
+ 82: "6D PLAN: FY2025-26: 24,22,713 CARS (60.6 trays again) · 28 APR 2026",
+ 83: "6D PLAN: NET SALES ₹1.74 LAKH CRORE · PROFIT ₹14,445 CRORE",
+ 84: "6D PLAN: QUARTER TO SEP 2026: 6,96,654 (A RECORD) · PROFIT -26.9% ('mark-to-market losses on invested surplus')",
+ 85: "6E PLAN: ≈ ₹4.08 LAKH CRORE · AS OF 29 DEC 2026 · COMPUTED FROM THE NSE CLOSE (shown ONCE)",
+ 86: "6E PLAN: PAST RESULTS DO NOT PREDICT FUTURE RETURNS · FOR EDUCATION ONLY · NOT INVESTMENT ADVICE",
+ 87: "6F PLAN: the lesson: four job cards",
+ 88: "6F PLAN: SIZE IT TO THE NEED",
+ 89: "6F PLAN: BORROW KNOW-HOW",
+ 90: "6F PLAN: BUILD THE CHAIN AROUND YOU",
+ 91: "6F PLAN: RUNNING COST COUNTS",
+ 92: "6F PLAN: Bhargava's own line (spoken, not typed)",
+ 93: "6F PLAN: the limits: A PROTECTED MARKET · A GOVERNMENT OWNER · REPORTED TAX HELP (Sorabjee, 2013, attributed) · TIMING",
+ 94: "6F PLAN: SURVIVORSHIP: a later 'people's car' (see the Nano film), no numbers",
+ 95: "FINALE PLAN: back to the hook: one tray (1983: the whole country) beside the yard",
+ 96: "FINALE PLAN: the whole hall, right 40 % empty from the end-screen start",
+}
+NOTES = [
+ "NO NEW RESEARCH: every figure, date and quote comes from pipeline/specs/L038_maruti_800_research.py and L038_maruti_800_sources.md (built 30 Dec 2026); facts.py copies its MODEL BLOCK verbatim and computes every on-screen string (FILM BLOCK, asserted).",
+ "CARE: no investment advice (the market value once, dated, with PAST_RESULTS and NOT_ADVICE); no politics ('the government' with dates; no minister, party or Prime Minister; no ceremony photo); living people only by role, date and own words ('Bhargava recalls'); Harpal Singh: name, job, lucky draw, price paid, nothing more; many hands; rivals factually.",
+ "Lines 1-4 (hook): industry 'at a volume of 40,000 cars annually' with two companies [MSIL-PR-2008] Maruti Suzuki press release, 13 Dec 2008; FY2025-26 total sales 24,22,713 [MSIL-FY26] results release, 28 Apr 2026, marutisuzuki.com; 24,22,713 / 40,000 = 60.6 (COMPUTED); 24,22,713 / 365 = 6,638 a day; 40,000 / 6,638 = 6.0 days (COMPUTED).",
+ "Lines 5-6: first delivery Wed 14 Dec 1983 at the Gurgaon plant [MSIL-PR-2008] [ACI-SORABJEE-2013] [ACP-BHARGAVA-2023] [PTI-2023]; the first buyer paid Rs 47,500 [ACI-SORABJEE-2013 14 Dec 2013] [ACI-2018 14 Dec 2018] [ACP-BHARGAVA-2023 15 Dec 2023]; other reports Rs 48,000 [ACI-30Y-2013] [ACI-2009] and Rs 50,000 (rounded) [ACI-SORABJEE-2023] [AFP-DAWN-2014]; city / ex-showroom basis not documented, so 'about'.",
+ "Line 7: 1,20,000 bookings '[within the first year]' and the first-year target of 20,000 (40,000 the next) [ACP-BHARGAVA-2023] Autocar Professional, 15 Dec 2023; 6x COMPUTED. Lines 8-9: open loops (no new facts).",
+ "Lines 10-12: two companies [MSIL-PR-2008]; Hindustan Motors (Ambassador) and Premier (Padmini), the duopoly [PTI-2023] [WARDS-2001]; 'stagnant at around 35,000-40,000 cars' [ACP-BHARGAVA-2022] Autocar Professional, 14 Aug 2022. Photo P01: Andrew Bone, Goa, Oct 1994, CC BY 2.0 (a later photo), plate blurred.",
+ "Lines 13-15: 'established in 1981' [MSIL-AR2026] annual report 2025-26; 'an ambitious goal to make 1,00,000 cars a year' [ACP-BHARGAVA-2022] [REUTERS-2006]; 1,00,000 / 40,000 = 2.5 (asserted in the research file).",
+ "Lines 16-21: 'the government had directed us to get 40 percent foreign equity'; negotiations from April 1982; project cost 'limited to USD200 million', Suzuki 'would only take 25 percent equity'; 'increase to 40 percent, but over a period of five years, starting with an initial 26 percent stake' [ACP-BHARGAVA-2023] (Bhargava recalls); 26% [REUTERS-2006] [ACI-30Y-2013] [ACP-2007]; signed Sat 2 Oct 1982 [REUTERS-2006] [ACI-SORABJEE-2023] [SMC-HIST]. Bhargava: chairman, with Maruti since 1981 [MSIL-FIVA-2026] and the CARE section.",
+ "Lines 23-33: survey 'more than 90 percent of the time, a car had four or less people in it' [ACP-BHARGAVA-2022]; 796 cc three-cylinder [ACP-800-2022] [ACI-2009], 39 bhp [ACI-2009]; front-wheel drive and front disc brakes among the firsts listed [ACP-800-2022]; about 14 months from 2 Oct 1982 to 14 Dec 1983 (COMPUTED, asserted); Harpal Singh, Indian Airlines employee [ACP-800-2022], lucky draw [PTI-2023], the restored car at the headquarters [PTI-2023]; Rs 47,500 / Rs 3,039.58 (World Bank GNI per person 1983) = 15.6 years; Alto K10 Rs 3.70 lakh ex-showroom 22 Sep 2025 [ACI-GST-2025] / Rs 2,32,986.41 (2025) = 1.6 years (COMPUTED, World Bank WDI, 16 Dec 2026 update).",
+ "Lines 34-47: Suzuki's doubt and 'they were shocked' (Bhargava recalls) [ACP-BHARGAVA-2023]; Toshihiro Suzuki: 'At that time, Suzuki had no idea how big the Indian market would become.' [MSIL-FIVA-2026] 16 Nov 2026; 'decades-old duopoly' [WARDS-2001]; 'reliability and frugality', 'low cost of maintenance' [ACP-800-2022]; more than 1,00,000 a year after about 5-6 years [ACP-BHARGAVA-2022] [REUTERS-2006]; capacity not raised till 1992-93, needed foreign exchange [ACP-BHARGAVA-2023]; 'willing to pay more than Rs 1 lakh' [ACI-30Y-2013] (attributed); first lot of 500 cars to Hungary, 1987 [MSIL-AR2026].",
+ "Lines 48-59: CKD kits from Japan assembled at Gurgaon [ACP-800-2022]; phased manufacturing programme [ACP-BHARGAVA-2022]; suppliers 'set up and nurtured by Maruti Suzuki', 'the foundation for global car companies as well', around 225 vendors, many listed [MSIL-PR-2008]; Bharat Seats (1986) 14.81%, SKH Metals (1986) 37.03% [MSIL-AR2026]; 450+ Tier-I suppliers, 91.06% of input material by value sourced directly within India FY2025-26 [MSIL-AR2026]; component exports more than USD20 billion (whole industry) [ACP-BHARGAVA-2023]; service stations for owners outside cities [ACP-BHARGAVA-2022]; 83% of passenger cars about 1998 [WARDS-2001].",
+ "Lines 60-74: stake 26% (1982) -> 40% (1987) -> 50% (1992) [ACP-2007]; arbitration Sep 1997, settled Jun 1998 [SMC-HIST]; share 56.8% in 2000 [WARDS-2001]; 'Low cost of ownership, and convenience in terms of access to dealers' [ACP-BHARGAVA-2022]; 54.2% and Rs 1,000 crore (Rs 10 billion) control premium, May 2002 [SMC-2002] [ES-2002-03]; June 2003 public offer at Rs 125, 10.68 times [BT-2006], 27.5% [ES-2003-04]; two tranches [UNI-2007]; 10.27% on 10 May 2007 [UNI-2007] [WARDS-2007]; renamed 2007 [SMC-HIST] [ACP-2007]; 58.53% as of 31 Mar 2026 [MSIL-AR2026]; 1982 -> 2002 = 20 years.",
+ "Lines 75-96: 'rising buyer aspirations', the Alto; not upgraded for BS IV, 13 cities from April 2010 [ACI-2010] [PTI-2023]; last car 18 Jan 2014, Firebrick Red, to a dealership in Shillong [DRIVESPARK-2014] [PTI-JA-2014]; 29.2 lakh made, 26.8 lakh in India, 2.4 lakh exported [PTI-2023]; 29.2 lakh / 24,22,713 x 12 = 14.5 months (COMPUTED); 'people wanted a more modern car' [AFP-DAWN-2014]; re-engineering [PTI-JA-2014]; FY2025-26 [MSIL-FY26]; Q2 FY2026-27: 6,96,654 units, net profit Rs 2,414.9 crore vs Rs 3,302.8 crore = -26.9% [MSIL-Q2FY27] 27 Oct 2026; market value Rs 12,963.0 (NSE close 29 Dec 2026, [YF-NSE]) x 31,44,02,574 shares [MSIL-AR2026] = Rs 4.08 lakh crore (COMPUTED); Bhargava's line [ACP-BHARGAVA-2022]; tax concessions (Sorabjee's view) [ACI-SORABJEE-2013]; the Nano: see film 088 (no numbers).",
+ "All Rs figures NOMINAL. The 1980s localisation percentages, 1982 rival prices, the 2.87 million figure, booking-date snippets and Osamu Suzuki's death date are SECOND or replaced: not used.",
+ "CHRONOLOGY (make_beats reads any 4-digit 1000-2099 number in text as a year): take 1 (exempt) 1983, 2026, 1983, 1981, 1982, 1982; take 2: 1983; take 3: 1987; take 4: none; take 5: 1987, 1992, 1997, 1998, 2000, 2002, 2003, 2007; take 6: 2010, 2010, 2014, 2026, 2026, 2026. Other years are ON SCREEN ONLY.",
+ "PRONUNCIATION (name_test38.py, 31 Dec 2026; Chatterbox, Whisper small.en + medium.en beam 5): Maruti, Suzuki, Harpal Singh, Ambassador, Padmini, Shillong, lakh, crore, rupees, Toshihiro heard right; 'Udyog' heard 'Ujog', 'Gurgaon' 'Gurgon', 'Gurugram' 'Gudagram', 'Bhargava' 'Bargava', 'Takeuchi' 'Takuchi', 'lakh' sometimes 'LAC': the sounds match; accepted.",
+]
+d = json.loads(P.read_text())
+ref = json.loads(REF.read_text())
+rl = {l["id"]: l for t in ref["takes"] for l in t["lines"]}
+for t in d["takes"]:
+    for l in t["lines"]:
+        r = rl[l["id"]]
+        assert (l["text"], l["spoken"], l["gap_after"]) == (r["text"], r["spoken"], r["gap_after"]), l["id"]
+        if l["id"] in H:
+            l["hero"], l["typed"] = H[l["id"]]
+        else:
+            l["hero"], l["typed"] = PLAN[l["id"]], "PLAN (stage 2-4 sets the typed text)"
+d["fact_notes"] = NOTES
+P.write_text(json.dumps(d, indent=1, ensure_ascii=False))
+print("hero / typed / fact_notes written for", sum(len(t["lines"]) for t in d["takes"]), "lines")
