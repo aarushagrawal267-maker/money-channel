@@ -1,0 +1,42 @@
+Durable copy of the L043_sip_explained stage helper scripts (from scratchpad/L043/tools and scratchpad/L043/facts).
+Paths inside point at /tmp/claude-0/s/304593061043/scratchpad/L043/; if the scratchpad is gone, copy this folder back there
+(*.py / *.sh -> scratchpad/L043/tools, facts/ -> scratchpad/L043/facts, names.txt / script_voiced.json / script_frozen.json /
+voice_hash.txt -> scratchpad/L043/). Most are adapted from tools/long_film/L042/ (same usage; "42" -> "43" in the names).
+
+Stage 1 (1 Jan 2027 UTC):
+  make_script43.py     wrote script.json's text / spoken / gap_after (do NOT re-run: the voice is frozen); prints words per take
+                       and per stage; flags digits and banned words (today, now, currently, this year, this month, XIRR, we, our,
+                       dollars) in spoken. SIP_SP / NAV_SP = the spellings chosen by the pronunciation test ("S-I-P", "N-A-V").
+  heroes43.py          hero / typed of every line (1-24 built, 25-96 PLAN) and the fact_notes; asserts id / text / spoken / gap
+                       unchanged against script_voiced.json; then run make_beats.py (0 warnings)
+  assemble_facts43.py  built facts.py = header + research docstring + MODEL BLOCK (research lines 215-1063, verbatim) +
+                       facts/film_block.py (do NOT re-run once a later stage appends a block to facts.py)
+  make_meta43.py       writes meta.json (title, description, tags, localizations, sources, chapters, end screen) and measures
+                       the description as pipeline/upload.py builds it (re-run after any timing change; keeps lead / tail /
+                       thumb_t)
+  set_tail43.py        sets meta.json tail so the end screen is the last 16 s from L(95) - 0.4 (finale lines 94-96)
+  make_est43.py        a scratch copy with an ESTIMATED timing (probe it with L043_PROJECT=scratchpad/L043/est)
+  name_test43.py       the pronunciation test (names.txt; tts-venv python; Whisper small.en + medium.en with word times)
+  chatterbox43.py      a copy of tools/chatterbox_film.py whose norm() reads "S-I-P" / "S-I-Ps" / "N-A-V" as the acronyms
+                       Whisper writes. Run: nohup setsid /home/user/tts-venv/bin/python chatterbox43.py films/L043_sip_explained
+                       > films/L043_sip_explained/audio/chatterbox.log 2>&1 &   then KEEP_TAKES=1 tools/film_build.sh ... voice
+  medium_check43.py    Whisper medium.en, beam 5, on line clips (audio/voice_check_medium.json; ids to merge); letter spellings
+  splice43.py          re-voice ONE line and splice it into its take (tts-venv python; ALWAYS REQUIRE=<word>), then
+                       KEEP_TAKES=1 voice + word_times.py. Re-split (split_takes.py) between two splices in the SAME take.
+  freeze43.sh          voice_hash.txt + the frozen script copies
+  checks43.py + checks_lib.py   layout checks at every hold (EDGE 5 % / 7 %, LOW under 74 %, SMALL under 20 px caps at 1080p
+                       with L043's cap heights: Yantramanav 0.625, Kadwa 0.705, Vesper Libre 0.676, Dekko 0.556; OVER overlaps):
+                       python3 checks43.py PROJECT T0 T1 [step]
+  rule443.py           show a phrase one way: texts on screen repeating 3+ consecutive spoken words of the line (RecCard quotes
+                       are reported as "QUOTE (RECREATION, accepted)")
+  words43.py           every spoken word of lines A..B with its heard time (pick W() words; spot "two" inside "twenty-two")
+  tw43.py              text widths in world px with the film's fonts: python3 tw43.py 'TEXT|size|font' ...
+  still43.py, sheet43.py, strips.py, frames.py, landcheck35.py, endcheck35.py, merge_vc.py, line_retest35.py, times43.py,
+  chtable43.py         1080p stills and sheets, camera-move strips, frames from a video, landing crops, the end-screen check,
+                       voice-check merging, the chapter table for STATE.md
+  insert_block43_s2.py a TEMPLATE for stage 2 (from L042's): set STAGE1_MD5 to facts.py's md5 after stage 1 (STATE.md), write
+                       facts/stage2_block.py, then run it (markers "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2 BLOCK END" above
+                       the "later stages" line)
+  facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
+  names.txt, script_voiced.json, script_frozen.json, voice_hash.txt   the name test, the voiced / frozen script, md5s of the
+                       frozen voice files

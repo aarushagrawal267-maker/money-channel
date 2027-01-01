@@ -1,0 +1,546 @@
+# L043_sip_explained: build state (read this first, then LAYOUT.md)
+
+STATE: STAGE 1 DONE (1 Jan 2027 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
+script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en; see "The voice"; FROZEN), meta.json,
+photos.json (P01 planned for IV; R1 in 1C), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I
+(with the hook) to the full standard, with self-review (probe sheet, strips, a 720p draft, checks). Chapters II-VI and the finale
+are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+
+Long cinematic film, 1920x1080, **7:53.6 (473.590 s)**, 96 lines, **1,459 spoken words** (`split()` of `spoken`), 6 takes (= the 6
+chapters; lines 94-96, the finale, are inside take 6). **"How Does SIP Work? ₹10,000 a Month: ₹15 Lakh or ₹41 Lakh"** (56
+characters). Chosen over the research's TITLE_IDEA ("SIP Explained: Same ₹10,000 a Month, ₹15 Lakh or ₹41 Lakh") because the
+channel's analytics (docs/analytics/2026-12-30.md: search 35% of views; question-style titles found and held; "keep the
+searchable question first") favour the question form, and it keeps "a month" (the alternate "How Does SIP Work? Same ₹10,000,
+₹15 Lakh or ₹41 Lakh" drops it). True as stated: past ten-year index windows (Oct 2000 - Sep 2010: ₹40.8 lakh; Apr 2010 - Mar
+2020: ₹15.2 lakh, asserted to round to 41 and 15); the curiosity gap (why 15 or 41?) is paid by the hook and by IV ("the dates
+decided"). Frame 0 and the thumbnail carry PAST · 10 YEARS · INDEX, NOT A FUND (the slate at 1A); the description gives both date
+ranges. `title_alternates` in meta.json keep TITLE_IDEA and the research's four. Airs **Fri 12 Feb 2027, 23:30 IST**
+(= 2027-02-12T18:00:00Z). A NEW topic, pillar **money_math**, currency INR (lakh / crore), India first. Facts ONLY from the verified
+research of 31 Dec 2026 (`pipeline/specs/L043_sip_explained_research.py`, `..._sources.md`): no new research. Related films (no
+repeats): 177_step_up_sip_10_percent (its ₹99 lakh / ₹1.97 crore, 12% and end-of-month convention are NOT used: this film uses
+AMFI's start-of-month method, 10% and a 5% step-up), 053_crash_and_sip (its 100 -> 50 -> 100 prices and S&P figures are NOT used:
+this film's averaging uses ₹10 / 12 / 15 / 20 / 25 and real Indian index crashes), L022_compounding and L020_index_funds (no $
+figure, no active-vs-index verdict). Built in 4 stages: stage 1 (this) facts, script, voice, metadata, photos, layout, scaffold and
+chapter I; stage 2 chapters II-III; stage 3 IV-V; stage 4 VI, the finale, continuity, sound, the full render, thumbnail and
+pipeline files.
+
+## CARE RULES (every stage, every frame; from the research file's CARE / LEFT_OUT sections and the brief)
+
+- **NO ADVICE AS INSTRUCTIONS.** Never "start a SIP", "choose direct", "switch", "stop", "don't stop", "pick an index fund". No
+  fund, AMC, app, platform, broker, bank or distributor named, shown or recommended; no logos (the exchange photo is a place, not a
+  brand). The closing (VI) offers habits (gerunds: "Knowing ...", "Reading ...", "Asking ...", "Deciding ...", "Checking ...")
+  and questions only; the voice says "So, not advice". On screen: `F.EDUCATION` ("FOR EDUCATION ONLY · NOT FINANCIAL ADVICE") is
+  FIXED IN THE FRAME (top right, `ctx.disclaimer`) from L(6) to the finale's start (`ctx.t_final`); keep station content out of
+  the top 7 %; it is OFF for the end screen (stage 4: closing rows in the world, left of 54 %).
+- **NO PROMISE OR FORECAST.** Every assumed rate stamped `F.ILLUS` ("ILLUSTRATION · ASSUMED 10% A YEAR · NOT A FORECAST · AMFI
+  CALCULATOR METHOD"); AMFI's disclaimer ("Mutual Funds do not have a fixed rate of return and it is not possible to predict the
+  rate of return.") may appear on a RECREATION card (III, line 52 quotes its first part aloud). Real windows carry `F.PAST`
+  ("PAST · INDEX, NOT A FUND · BEFORE COSTS AND TAX · COMPUTED") and `F.SRC_TRI` on every frame they are on screen (the hook's
+  slate carries the same words). A fund's own return is after its expense ratio; an investor's also after tax.
+- **AVERAGING, HONESTLY** (II). What it does (more units when cheap; average cost ₹14.71 at or below the average price ₹16.40,
+  COMPUTED) and what it does not do (the reversed prices end at ₹34,000 for ₹50,000); the lump sum did better in about 7 of 10 past
+  12-month windows WITH THE MONEY ALREADY IN HAND (waiting cash earning nothing; about 61% if it earned 6%); FINRA's words (19 May
+  2026) and its flip side: money invested as it is earned (a salary) is not a choice against a lump sum.
+- **STOPPING IS NOT SELLING** (VI, lines 83-84): stopping ends new purchases; the units stay; a loss or gain is locked in only
+  when units are sold. Never blur the two.
+- **NO SHAMING.** People stop SIPs for many reasons (line 82); AMFI's "discontinued" count includes SIPs that completed their
+  tenure and those with three failed instalments (line 81); FY 2020-21 as data, no cause guessed (line 79 says only "in the year
+  the index jumped 72.5%"); no "smart vs dumb investor"; no city or group singled out (SEBI Table 69's city split is OUT).
+- **THE GAP STUDIES** together (lines 85-86): Morningstar's US 1.2 points (decade to Dec 2025) with the FAJ study's 0.10 (12 May
+  2026, same US data); both labelled US and dated; "The size is disputed."
+- **COSTS** (V): the BER slabs are MAXIMUMS; brokerage (up to 0.06% of trade value), transaction costs and levies come ON TOP;
+  "the cost caps were cut in April 2026" (line 76), never "costs fell by X"; the direct-vs-regular gap is SEBI's FY 2021-22 data,
+  "about one point" (0.87-1.12 in total TER), `F.SRC_DVR`; no judgement of distributors (a distributor's service has value to some).
+- **NOMINAL VS REAL.** Every XIRR is nominal; the worst decade's 4.6% did not keep up with prices (CPI about 5.9% a year, Apr
+  2011 - Mar 2020, COMPUTED, `F.SRC_CPI`). Real XIRR only for Jan 2016 - Dec 2025 (9.5%) if shown.
+- **COMPUTED labels** on every window, ratio, average, per-account and per-day figure (2.7×, ₹3,200 per account, 8.2×, ₹14.71,
+  7 in 10, ₹29,768, ₹9.7 lakh ...); the conventions on screen once (`F.CONV`, the hook's slate: "₹10,000 ON THE FIRST TRADING DAY OF
+  EACH MONTH · VALUED AT THE LAST CLOSE · XIRR").
+- **NO POLITICS.** "The government", "SEBI", "AMFI", "the Income Tax Department" with dates; no minister, chairperson or party;
+  no cause given for market falls (no "geopolitics", no "pandemic caused").
+- **THE DATE RULE (strict): every "today" figure carries its date and source ON SCREEN**: `F.SRC_AMFI` ("AMFI · NOVEMBER 2026 ·
+  RELEASED 10 DEC 2026"), `F.SRC_TRI` ("NIFTY 50 TRI · NSE INDICES · TO 31 DEC 2026") + `F.PAST` on every real-window frame,
+  `F.SRC_REGS` ("SEBI (MUTUAL FUNDS) REGULATIONS, 2026 · IN FORCE 1 APR 2026"), `F.SRC_DVR` ("SEBI DATA · FY 2021-22 · PUBLISHED MAY
+  2023"), `F.SRC_TAX` ("TAX LAW IN FORCE DEC 2026 · RATES SINCE 23 JUL 2024 · BEFORE SURCHARGE AND CESS"), `F.ILLUS` on every
+  illustration; also `F.SRC_MC`, `F.SRC_AMFI_PAGE`, `F.SRC_MFSH`, `F.SRC_FINRA`, `F.SRC_MSTAR`, `F.SRC_FAJ`, `F.SRC_CPI`.
+  **TIME_SENSITIVE (the voice is frozen and dates itself):** AMFI's December 2026 data lands about 8-12 Jan 2027 and January 2027
+  data about 9-11 Feb 2027 (one to three days before airing), so the voice says "In November 2026, by AMFI data released on 10
+  December 2026, SIPs brought in ₹31,965 crore" (line 22); the Union Budget 2027-28 (about 1 Feb 2027) may change the capital-gains
+  lines, so the voice says "Tax is dated too: rates in place since 23 July 2024, under the tax law in force in December 2026"
+  (line 74), the two rules (line 75) and "a Union Budget can change the tax" (line 76): a two-line, self-contained passage a dated
+  description note can cover; "The latest decade, to December 2026" (line 78). The voice never says today / now / currently /
+  this year / this month about a figure or rule (checked by make_script43.py).
+- **PHOTOS:** no identifiable private person as the subject, no fund / AMC logo, no politician or official, no ad; the BSE tower is
+  never captioned as the source of the Nifty 50; `stock_screens_tokyo_chart.jpg` is never used.
+
+## Honesty rules (screen)
+
+- **Facts land at once** (the `Land` rule): `ctx.Land(...)` / ch01's `land()` (no roll; `q_from=` shows "?" for each digit until
+  the word), labels with a figure hidden until their word (`Inlay(lit_t=)` without ghost; `txt(..., t_in=word time)`); `ghost=True`
+  only for labels WITHOUT figures. Figures never roll; pictures move (bins fill, heaps grow, sacks drop, bars roll up, chalk lines
+  snap). A chart never invents values between known points: draw paths only from the research's embedded monthly values
+  (`TRI_FIRST` / `TRI_LAST` / `TRI_DAYS`, `S2008_PATH`, `UNITS_2008`, `SIP_MONTHLY`, `SIP_ACCOUNTS`); where a value is missing,
+  show a labelled gap.
+- **Rule 5 (show a phrase one way)**: no on-screen string repeats 3+ consecutive words of the line being spoken (`rule443.py`
+  reads spoken words, digits dropped; `make_beats.py` checks typed phrases of 3+ words, digits kept, as substrings of `text`).
+  Quotes on RECREATION cards (`RecCard.quote`) are the accepted exception. Planned short labels where the voice says the full
+  phrase: "HOW DOES SIP WORK?" (voice "how a systematic investment plan ... really works": never type SYSTEMATIC INVESTMENT PLAN
+  in line 7); "NAV" only (never type NET ASSET VALUE in line 14); "CLOSING NAV OF THE DAY" (voice "that day's closing N-A-V");
+  "AMC" (voice "An asset management company": never type ASSET MANAGEMENT COMPANY in line 20); "9.99 CRORE SIP ACCOUNTS" (text
+  "9.99 crore accounts"); "₹12 LAKH PUT IN, BOTH" (never "PUT IN ₹12 LAKH": voice "put in twelve lakh"). Watch in later lines:
+  "rupee cost averaging" (29: never type RUPEE-COST AVERAGING then), "the same average cost" (31), "investing all at once"
+  (37), "lower returns" (38, FINRA's card is a quote), "as it is earned" (39), "a steady ten percent" (41), "three times the
+  years, eleven times the money" (44: type "3× THE YEARS · 11× THE MONEY"), "growth earns growth" (45), "a fixed rate of return"
+  (52, card quote), "lost money" (55, 65), "the dates decided" (56), "the last month did it" (63), "base expense ratio" (67),
+  "no distributor commission" (70), "regular plans of equity funds" (71), "the tax law in force" (74), "cost caps were cut"
+  (76), "the latest decade" (78), "discontinued or completed" (80), "stopping is not selling" (83: type "STOP ≠ SALE"), "bad
+  timing" (85), "habits and questions" (87), "units, not returns" (88), the finale's "one decade never described".
+- **Chronology lint** (make_beats reads any 4-digit 1000-2099 number in `text` as a year; take 1 is exempt): after take 1 the years
+  in `text` only move forward: II and III none; IV 1999 (54), 2000 (57), 2008 (58), 2010 + 2020 (60), 2020 (61), 2021 (64); V 2021
+  (71, "2021-22"), 2024 then 2026 (74), 2026 (76); VI 2026 (78, 80, 86). The 2008 unit path (II), the real 20-year path (V, 73)
+  and FY 2020-21 (VI, 79) are dated ON SCREEN only. The voice is frozen anyway.
+- Honesty labels in facts.py: `F.EDUCATION`, `F.COMPUTED`, `F.RECREATION`, `F.PAST`, `F.CONV`, `F.ILLUS`, `F.ILLUS_NAV`.
+  Recreations go in photos.json `recreations` (R1 in chapter I: AMFI's definition).
+
+## The look (details in LAYOUT.md)
+
+**THE GODOWN AT DUSK.** A wholesale grain godown's floor from straight above at dusk: six long aisles of dark basalt flagstones
+dusted with spilled wheat (one per chapter; rows go DOWN; odd rows run right, even rows left); the stack bays of plain jute
+sacks on timber dunnage between them, under the burned captions; a cross-aisle with an iron platform weighing scale at each row's
+end (the turn crosses it); hurricane lanterns hanging low over each station (warm, flickering pools on the cool dusk floor); an
+open sack with a scoop, iron scale weights and a broom, a folded tarpaulin, a steel trunk, a wooden grain measure between the
+stations; teak-framed slate boards (J: the chapter; the numeral lights vermilion) at each row's start and tally slates (U: the
+payoff chalked on line by line) at its end. **THE UNIT: 1 SACK = ONE MONTH'S ₹10,000** (stencilled in 1C), **the grain in it =
+the units it buys**; money PUT IN is jute (one band a year in a bin), the GAIN is wheat gold. **ONE accent: VERMILION** (238, 84,
+48): red chalk / stencil red. Type: Kadwa Bold (fig / head), Yantramanav (cond / condm / condb / label), Vesper Libre (serif:
+RECREATION cards), Dekko (hand: chalked prices). New for the channel (checked against `films/*/STATE.md` and
+`pipeline/briefs/looks_used.txt`: no godown, mandi, grain or sack world before; 163's jute sack was one prop).
+
+## Done (stage 1, 1 Jan 2027 UTC)
+
+- `facts.py`: a header (the film, CARE short form), the research file's docstring VERBATIM (every source tag), then **lines
+  215-1063 of the research file copied VERBATIM between the ==== markers: THE MODEL BLOCK** (TRI_RAW / TRI_FIRST / TRI_LAST /
+  TRI_DAYS, FACTSHEET_2026_12, add_months / xirr / sip_window / all_windows / median, WIN / W10 / BEST10 / WORST10 / MEDIAN10 / STATS /
+  WORST / BEST / HIST10, the crash paths (CRASH_2008 / 2020, S2008_10M / 24M / 10Y / PATH, S2020_LOWDAY / PLUS12, LATEST10 / 20),
+  UNITS_2008, LUMP_12M (+ CASH6), the factsheet checks, CPI, real_xirr / REAL_DECADE, SIP_MONTHLY / SIP_FY_TOTAL / SIP_ACCOUNTS,
+  the SEBI tables, BER_EQUITY_2026 / TER_EQUITY_2018 / blended_cap, DIRECT_VS_REGULAR_FY22, TAX_EQUITY_MF, fv / fv_step / RATES /
+  GRID / MAIN / late / catch_up / STEP5, the cost gaps, NAVS_UP / NAVS_DOWN / rca, every derived value, TRUE_SCALE, every assert,
+  TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS; checked equal line by line by
+  `assemble_facts43.py`). Below it the stage-1 **FILM BLOCK** (all asserted): formatters `grp()` (Indian grouping), `rs()`,
+  `lakh_s()`, `crore_s()`, `pct()`, `dmy()`, `my()`; `_DOC`, `_SRC_TEXT`; `AIR_DATE`; the honesty labels (`EDUCATION`, `COMPUTED`,
+  `RECREATION`, `PAST`, `CONV`, `ILLUS`, `ILLUS_NAV`); the dated labels (`SRC_AMFI`, `SRC_TRI`, `SRC_REGS`, `SRC_DVR`, `SRC_TAX`,
+  `SRC_MC`, `SRC_AMFI_PAGE`, `SRC_MFSH`, `SRC_FINRA`, `SRC_MSTAR`, `SRC_FAJ`, `SRC_CPI`); THE UNIT (`UNIT`, `UNIT_SUB`); `CHAPTERS`
+  (the J boards), `PAYOFF` (the U slates: drafts; a later stage overrides one with `PAYOFF_OVERRIDE.update({n: (...)})` in its own
+  block), `LEGEND`, `LOOPS` (1B's slates); every on-screen string of chapter I (`A_*`, `B_*`, `C_*` incl. the RECREATION lines
+  `C_REC`, `D_*`, `E_*`, `F_*` incl. `F_BARS`); and an assert for every figure and rounding the VOICE says in all 96 lines (grouped
+  by chapter, line numbers in the comments: "almost three times", "about 2,270", "eleven months later", "about 7 of 10", "nearly
+  ₹30,000", "more than the first twenty", "about ₹62,000", "31%", "38%", "above ₹50,000 crore", "about one point", "just once",
+  ...). `python3 films/L043_sip_explained/facts.py` re-runs every assert. **md5 of facts.py after stage 1: f13bb4c793823b2672b11ab9b9b5129d** (stage 2's
+  protected base). Later stages add their blocks at the END of facts.py, above the "later stages" line (`insert_block43_sN.py`),
+  and never re-run the assembler.
+- `script.json`: 96 lines in 6 takes, `text` / `spoken` / `hero` / `typed` / `gap_after`, and 11 `fact_notes` (no new research,
+  the title windows, one note per chapter with every computation, the DATE RULE, CARE and chronology, the pronunciation test).
+  Lint: **0 warnings**; `beats.md` timed. Written by `make_script43.py` (text / spoken / gap; do NOT re-run), hero / typed and
+  fact_notes by `heroes43.py` (lines 1-24 = what chapter I builds; 25-96 = stage 1's PLAN marked "PLAN": refine them with your own
+  heroes43_sN.py, asserting against `script_voiced.json`).
+  **Story** (time only moves forward after take 1; each chapter ends on a hand-off): HOOK (1-11: ₹10,000 a month into the Nifty
+  50 for exactly ten years; one saver from October 2000 -> about ₹40.8 lakh, another from April 2010 -> about ₹15.2 lakh; both put
+  in ₹12 lakh; "almost three times the money"; past index results, not any fund, before fees or tax; "systematic investment plan,
+  or S-I-P"; **OPEN LOOP A** "what did the second saver do wrong? Nothing. The answer is in the dates." (-> IV), **B** "S-I-Ps are
+  said to average out the market. They do, but not the way most people think." (-> II), **C** "one cost compounds just as surely
+  as the returns" (-> V); "First, the machine itself.") · I THE MACHINE (12-24: AMFI's definition; ₹500 minimum; units at the
+  day's N-A-V; net assets ÷ units outstanding, daily, SEBI's rules; the 3 pm cut-off; more units on a cheap day; a trust under
+  SEBI's rules in force since April 2026: trustee, AMC, custodian; November 2026 by AMFI data released 10 Dec 2026: ₹31,965 crore,
+  9.99 crore accounts, about ₹3,200 each; "what happens to all those units when prices swing?") · II AVERAGING, HONESTLY (25-40)
+  · III THE MATHS OF TIME (41-53) · IV REAL HISTORY (54-66) · V COSTS AND TAX (67-77) · VI STAYING POWER (78-93) · FINALE (94-96:
+  "The same ₹10,000 a month, the same index: ₹40.8 lakh, or ₹15.2 lakh." / "Behind them stand 211 ten-year runs, each with its
+  own dates." / "One decade never described all of them."). The stations of II-VI are planned in LAYOUT.md.
+  Cut from the researcher's STORY (not voiced): the real-decade deflation (Jan 2016 - Dec 2025, 14.5% nominal = 9.5% real: screen
+  only if wanted), SIP AUM ₹19.47 lakh crore / 21.9% of ₹88.89 lakh crore (screen only), the folio-size table (76% at ₹3,000 or
+  less: screen only), the exit-load "generally 1-2%", the 15- and 20-year windows (screen only), the ₹3 lakh tax example
+  (₹21,875, screen only as ILLUSTRATION), the 8% / 12% grid values (no hero number). The chapter ORDER is the brief's; years in
+  the voice are arranged so the chronology lint passes (see "Honesty rules").
+- **Voice: Chatterbox** (see "The voice": built, checked, FROZEN).
+- `meta.json`: title (56 characters), `title_alternates` (TITLE_IDEA + the research's four), description **2,699 bytes before photo
+  credits and chapters** (summary with search phrases and BOTH date ranges, "past index results, not a fund, before costs and
+  tax"; notes: the computed windows and conventions, the illustrations (assumed rates), what else is computed, the dated figures
+  (AMFI Nov 2026 released 10 Dec 2026; SEBI regulations in force 1 Apr 2026; SEBI FY 2021-22 data; tax law in force Dec 2026, rates
+  since 23 Jul 2024; a Union Budget can change tax rules); short sources with dates; "For education only. Not financial advice.";
+  5 hashtags); as `pipeline/upload.py` `build_body` builds it with the photo credit and 18 chapters: **3,736 bytes**. Tags (16),
+  localizations es / pt / hi / id / de / fr (titles 53-58 characters; Hindi in Devanagari), `sources` (18, with URLs),
+  `disclaimer`, `care`, a thumbnail block (the real thumbnail is the hook frame: `thumb_t` 21.0 s = 1A just after line 5, before the frame-fixed disclaimer fades in (both bins
+  risen, the red chalk line, 2.7×, the slate PAST · 10 YEARS · INDEX, NOT A FUND); stage 4 decides on the render and LOOKS at the
+  png), `pillar` **money_math**, `currency`, `airs`, YouTube chapters as `{"title", "line"}` (18, the first at line 1, the shortest
+  10 s: "What an SIP is" 0:44-0:54; stage 4 may merge it), `end_screen` {start 457.590, end 473.590, after_line 93}, `lead` 0.4,
+  `tail` 4.507 (set by `set_tail43.py`: the end screen is the last 16 s from L(94) - 0.4; lines 94-96 last 11.1 s and are all
+  spoken over the end-screen composition). Generator: `make_meta43.py` (re-run after any timing change).
+- `photos.json` + `assets/`: **P01** `P01_dalal_street_mumbai.jpg` (Niyantha, CC BY 2.0, Flickr via Openverse; already credited in
+  the repo as `assets/photos/dalal_street_mumbai.{jpg,json}` (the spec name), the credit json also beside the film's copy; looked
+  at: a street of stone office buildings, distant pedestrians from behind, a bank's blue sign at the top-left edge: crop
+  0.24,0.04,1.0,0.96 cuts the sign and the nearest walkers; label "DALAL STREET, MUMBAI"; never the source of the Nifty 50). NOT
+  placed in chapter I (PLAN: 4A). The research's new Commons lead (the NSE building, PD, 2006) was tried through
+  `tools/fetch_photo.py search` once: Openverse throttled (no answer in 150 s); not pursued (the film is drawn). The BSE tower photo
+  is not used. `recreations`: **R1** (1C): AMFI's SIP definition (real words). `credits.md`: a draft.
+- `LAYOUT.md`: the world, the accent, the unit, the type, the geometry, sizes, the turns, the open loops, the stations per chapter
+  (chapter I as built, II-VI planned), the finale and the end screen.
+- `scene.py` (the scaffold, made from L042's: the look (charcoal-based, dark), the board (`items.GodownBoard`), the dusk light
+  (`DuskLight`, lanterns flicker), the caption mask (`BoardBand`, top 0.80), the U-slate payoffs (`PayoffSlate`, chalked on from
+  E(last) - 0.20, a flash at E + 1.00; `F.PAYOFF_OVERRIDE` honoured), the J numerals (`NumeralLit`, vermilion), the turns (over the
+  cross-aisle with the weighing scale at zoom 0.46), placeholders, the placeholder finale with the end-screen composition, and
+  the frame-fixed `ctx.disclaimer` = `F.EDUCATION` from L(6) to the finale's start), `items.py` (this film's items; the docstring
+  lists them), `probe_ch.py` (contact sheet per chapter; `L043_PROJECT=<dir>` probes a scratch copy), `fonts/` (LICENSES.txt),
+  `credits.md` (draft).
+- **Chapter I complete**: `chapters/ch01.py`, lines 1-24. See below.
+
+### What chapter I contains (`chapters/ch01.py`, row 1, running RIGHT, stations 1A..1F at x = 0 ... 27,000)
+
+- **1A (lines 1-7), frame 0, moving**: two long wooden grain bins on ONE linear ₹ scale (₹0-45 lakh chalked, `PPU` 24 world px per
+  lakh, base y + 480; bins centred x - 1,250 / x - 600, 380 wide; axis at x - 1,490), OCT 2000 – SEP 2010 / APR 2010 – MAR 2020 under
+  them; the slate (x + 880, y - 390, 1,900 x 760): PAST · 10 YEARS · INDEX, NOT A FUND / NIFTY 50 TRI · NSE INDICES · TO 31 DEC 2026 /
+  BEFORE COSTS AND TAX · COMPUTED / ₹10,000 ON THE FIRST TRADING DAY OF EACH MONTH / VALUED AT THE LAST CLOSE · XIRR, all on screen at
+  t = 0. From before frame 0 (T0 = -2.6) the jute (money put in, a band a year, a falling stream of sacking) rises in both bins to
+  ₹12 lakh as line 1 ends, while the camera eases in (zoom 0.895 -> 0.915); line 2 "forty": the left bin's wheat pours up to ₹40.8
+  lakh (1.1 s, a falling grain stream), **₹40.8 LAKH** lands ("?" from L(2)) with XIRR 23.2% A YEAR; line 3 "fifteen": the right bin
+  to **₹15.2 LAKH** (XIRR 4.6% A YEAR); line 4 "twelve": the red chalk line snaps across both at ₹12 lakh (a puff of chalk dust) and
+  **₹12 LAKH PUT IN, BOTH**; line 5 "three": 2.7 dashed copies of the short bin stacked along the tall one, **2.7×** ("?" before) /
+  COMPUTED · 40.8 ÷ 15.2; line 6: the slate's first and third lines underlined vermilion on "past" and "fees"; line 7 "S-I-P": HOW
+  DOES SIP WORK? stencilled (a tin plate lifts away). `ctx.hook` holds the bins (binL, binR), x, y, XL, XR, base, ppu for the finale.
+- **1B (lines 8-11)**: THREE OPEN QUESTIONS; three clerk's slates (x - 1,220 / x / x + 1,220), printed pale from arrival and lit on
+  their lines with a flash (`ctx.loops`): A THE LATER START: / A MISTAKE? / ANSWER: CHAPTER IV; B AVERAGING: / WHAT IT REALLY DOES /
+  ANSWER: CHAPTER II; C A COST THAT / COMPOUNDS / ANSWER: CHAPTER V; line 11 "machine": NEXT: THE MACHINE + arrow.
+- **1C (lines 12-13)**: WHAT AN SIP IS; AMFI's definition on a RECREATION card (R1; Vesper Libre 76; "a fixed amount" marked on
+  "fixed", "say once a month" on "once"); twelve chalked slots JAN ... DEC that fill with sacks one by one from "once" (0.13 s apart);
+  then **1 SACK = ONE MONTH'S ₹10,000** stencilled (THE UNIT) / THE GRAIN IN IT = THE UNITS IT BUYS; MINIMUM ₹500 A MONTH · ₹250 UNDER
+  CHHOTI SIP on "five".
+- **1D (lines 14-17)**: NAV · THE PRICE OF ONE UNIT; the formula slate (NAV = on L(14) + 0.5; NET ASSETS on "net"; ÷ UNITS
+  OUTSTANDING on "divided"; WORKED OUT DAILY · REG. 43 and SEBI MF REGULATIONS, 2026 on "every"); the clerk's clock at 3:00 (its hands
+  spin in from L(16), the cut-off sector fills vermilion on "three"), MONEY IN BY 3:00 PM / CLOSING NAV OF THE DAY / EQUITY SCHEMES ·
+  SEBI MASTER / CIRCULAR · 20 MAR 2026; two SAME ₹10,000 sacks, a big wheat heap grows on "cheap" (CHEAP DAY / MORE UNITS) and a small
+  one on "dear" (DEAR DAY / FEWER UNITS), no figures.
+- **1E (lines 18-21)**: THE TRUST (lit on "trust") / SEBI (MUTUAL FUNDS) REGULATIONS, 2026 · IN FORCE 1 APR 2026; the sealed godown
+  (`TrustPlan`, x + 180, y + 130, 1,400 x 940; twelve sacks inside, warm once lit); the padlock on the door turns vermilion on
+  "trustee" (TRUSTEE COMPANY / HOLDS IT IN TRUST · REG. 2(1)(BBB), an arrow to the lock), unit-holder tokens on "holders" (UNIT
+  HOLDERS / OWN THE UNITS), the register on "asset" (AMC / MANAGES THE SCHEME / REG. 12), the strongbox and key on "custodian"
+  (CUSTODIAN / SAFEKEEPING OF ASSETS / REG. 13).
+- **1F (lines 22-24)**: SIP MONEY, EVERY NOVEMBER; eleven jute bars 2016 ... 2026 on one scale (1,120 px = ₹31,965 crore), the past
+  ten roll up from L(22) + 0.2, the 2026 bar on "thirty-one" (rimmed vermilion); **₹31,965 CRORE** ("?" from L(22)) / AMFI · NOVEMBER
+  2026 · RELEASED 10 DEC 2026 / 8.2× IN TEN YEARS · COMPUTED; **9.99 CRORE SIP ACCOUNTS** on "nine" / CONTRIBUTING · NOVEMBER 2026;
+  **≈ ₹3,200 PER ACCOUNT** on "three" / A MONTH · COMPUTED · ACCOUNTS, NOT PEOPLE; line 24: NEXT: II · AVERAGING, HONESTLY and the
+  arrow out RIGHT; the station sinks back (Veil 0.30) at E(24) + 0.1. Last key E(24) - 0.15.
+- Then scene.py's turn: U1's payoff is chalked on from E(24) - 0.20 (CLOSED · I · THE MACHINE / FIXED SUM · FIXED DATE · THAT DAY'S
+  NAV / UNITS, HELD IN A TRUST, the last line vermilion and underlined), the camera lands on it (E + 0.55), holds, glides over the
+  cross-aisle (the weighing scale) to J2 (II · AVERAGING, HONESTLY · AVERAGE COST · REVERSED PRICES · LUMP SUM), whose numeral lights
+  vermilion at L(25) - 0.30; chapter 2 lands on 2A (a placeholder until stage 2).
+
+### Checked (stage 1; final code, final timing, words.json)
+
+- `out/contact_ch01.jpg` (frame 0, 2.5 s and 14.5 s, and a still per line at its landed moment) and `out/strips_ch01.jpg` (the hook
+  0-6 s, and every move: 1A->1B, 1B->1C, 1C->1D, 1D->1E, 1E->1F (6 frames each) and 1F->U1->the cross-aisle->J2->2A (8 frames)): no
+  empty frame (the props, the lanterns and the stack bays pass by); the turn shows the payoff chalked on U1, the weighing scale in
+  the cross-aisle and J2's numeral lit. A 1080p still of the hook (`scratchpad/L043/still_18.jpg`): the bins read as wooden bins of
+  sacking and wheat, the basalt as stone flags, the slate as slate, the sacks under the captions as sacks; type sharp.
+- The 720p draft with the voice **`out/draft_ch01.mp4`** (0-114.5 s, 3,435 frames on 3 workers, about 7 min) and frames pulled
+  from it at 24 landing moments (`out/draft_ch01_frames.jpg`): every figure lands on its word, "?" before, the value at once, never a
+  value in between (₹40.8 LAKH on "forty", ₹15.2 LAKH on "fifteen", ₹12 LAKH PUT IN, BOTH on "twelve", 2.7× on "three", ₹31,965 CRORE
+  on "thirty-one", 9.99 CRORE SIP ACCOUNTS on "nine", ≈ ₹3,200 PER ACCOUNT on "three"); the bins move from frame 0 (the jute and its
+  falling stream rise from before frame 0, the camera eases in); the sacks drop into their slots on "once"; the heaps grow on
+  "cheap" / "dear"; the padlock, register and strongbox light on their words; U1's payoff and J2's numeral in the turn.
+- `checks43.py films/L043_sip_explained 0 113 0.25`: **0 findings** (no text closer than 5 % to a side or 7 % to the top in a
+  hold, nothing readable under the 74 % line, no text under 20 px caps at 1080p, no overlaps). `rule443.py films/L043_sip_explained
+  1 24`: **clean** but for the accepted RECREATION quote (R1, lines 12-13). `make_beats.py`: **0 warnings** (96 beats, timed).
+  `facts.py`: every assert passes. The voice files' md5 match `voice_hash.txt`. The whole film builds and probes end to end
+  (placeholders for II-VI; the placeholder finale parks the whole godown 6-54 % across from L(94) - 0.45: `out/contact_custom.jpg`).
+- Fixed after the passes: the hook's camera offsets pushed the scale labels and the slate into the 5 % margins (26 EDGE flags:
+  every hold now within ± 30 of its station at zoom 0.9105; the axis moved right 40; frame 0 at zoom 0.895 so 72-px notes keep 20
+  px caps); the frame-0 slate's conventions line was auto-shrunk to 19.8 px caps (the slate widened to 1,900); RecCard footers
+  66 -> 72; 1D's "SEBI MF REGULATIONS, 2026 · REG. 43" shrank (split into two lines); 1E's right labels and 1F's right column ran
+  past x + 1,830 (moved in; the bars re-pitched 180); "9.99 CRORE ACCOUNTS" collided with the caption text (make_beats: now "9.99
+  CRORE SIP ACCOUNTS"); 1B's slates were mostly empty (larger type); NEXT arrows crossed their labels (placed after the measured
+  text); the frame-0 bins looked static (the jute now starts rising 2.6 s before frame 0 with a falling stream of sacking, and a
+  grain stream while the wheat pours); the wheat texture read as sand at 1080p (grains drawn larger); the dusk too flat (stronger
+  lamp pools, a flicker); the dear-day heap landed 0.3 s before the whip (pinned: it grows earlier and 1D's last key is E(17) +
+  0.15). md5 after stage 1: scene.py 89c4476d333301e4f5d0334eb3e14627, items.py 052b2faf06cf094eef83e2facc2ebc24, chapters/ch01.py b9f97f97c43b9ed2c31c285d030bb8d1, facts.py
+  f13bb4c793823b2672b11ab9b9b5129d.
+
+### Unsure (stage 1)
+
+- **The title** is the question form ("How Does SIP Work? ₹10,000 a Month: ₹15 Lakh or ₹41 Lakh"), not the research's TITLE_IDEA
+  ("SIP Explained: ..."): analytics favour the searchable question first. Both are in meta.json (`title_alternates`).
+- **The hook's push-in is gentle** (zoom 0.895 -> 0.915 over line 1): a deeper push would cut the slate or the scale (the 5 %
+  margins) or drop the 72-px notes under 20 px caps at frame 0; the motion from frame 0 is the two bins filling with their falling
+  streams, then the surges on "forty" / "fifteen" and the chalk line on "twelve". Stage 4 may judge it on the render.
+- **Line 18 "in force since April 2026"** is heard "enforced since" by both Whisper models (same meaning; the captions read "in
+  force"); accepted, not re-voiced. **"AMFI"** is written "ANFI" by Whisper (lines 12, 22; the narrator says "am-fee").
+- **Word balance**: 336 / 430 / 428 / 265 words for stages 1-4 (the guide: about 300 / 380 / 380 / 300); stage 4 carries the fewest
+  words (it also carries the sound, the render and the pipeline work).
+- **GrainBin cannot show a value BELOW the money put in** (it keeps total >= put): II's reversed-price result (₹34,000 for ₹50,000)
+  needs a small extension (e.g. a `loss=` key that drains the jute below the red line, or two bins).
+- **The YouTube chapter "What an SIP is" is exactly 10 s** (0:44-0:54); stage 4 may merge it with the next ("What an SIP is · NAV
+  and the 3 pm cut-off") when it re-runs make_meta43.py.
+- **P01 is not on screen yet** (PLAN: 4A). The NSE-building lead (Commons, PD) was not fetched (Openverse throttled); the film is
+  drawn. `pipeline/briefs/looks_used.txt` was NOT edited (pipeline is read-only): see the checklist.
+- **1F shows ten past November values only as bar heights** (no figures; context; ₹3,884 crore for Nov 2016 is in facts.py if a
+  later stage wants it with the 8.2×).
+- The J1 board (chapter I's title) sits in the left end bay and is never on screen in chapter I (the film opens on 1A, as in
+  L040-L042); stage 4 may show it in the whole-world view.
+
+## The voice (Chatterbox; built, checked, lines 3, 57, 63, 67 re-voiced, FROZEN)
+
+- **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **4.507 s** (`meta.json`;
+  set by `set_tail43.py` so the end screen is exactly the last 16.0 s from L(94) - 0.4 = 457.590 s: the finale's three lines last
+  11.1 s), one take per chapter (each line voiced on its own, seed 1000 x id + attempt, joined with 0.65 s pauses), chapter pauses
+  **2.8 s** (`gap_after` of lines 24, 40, 53, 66, 77), line 93's `gap_after` **3.0 s** (the finale's lift-off), breathing gaps
+  0.35-0.7 s. Total **473.590 s (7:53.6)**.
+- Spellings in `spoken` (keep them in any splice): numbers in words, Indian style ("ten thousand rupees a month", "forty point eight
+  lakh rupees", "thirty-one thousand, nine hundred and sixty-five crore rupees", "nine point nine nine crore", "fourteen point
+  seven one rupees", "two point two eight crore", "thirteen point five percent a year", "twenty twenty-one to twenty-two", "July
+  nineteen ninety-nine", "October two thousand", "January two thousand eight", "the twenty-third of July twenty twenty-four");
+  "systematic investment plan" once (line 7), then **"S-I-P" / "S-I-Ps"** (letters; Whisper writes SIP); **"N-A-V"** (letters; "the
+  net asset value" said once, line 14); **"SEBI"** and **"AMFI"** as written ("the mutual-fund industry body, AMFI" once, line 12;
+  "the industry body's calculator" in III); "Nifty fifty"; "rupee cost averaging" (no hyphen in `spoken`; `text` keeps
+  "rupee-cost"); "three in the afternoon" (text "3 pm"); "A US regulator's investor guide" (FINRA is never said); XIRR is never said
+  ("a year"); no dollar figure.
+- How it was built (all logged): the pronunciation test first (`name_test43.py`, `names.txt`, log `tools/long_film/L043/
+  names_test.log`; small.en + medium.en, beam 5, word times; 16 phrases): "S-I-P", "S. I. P.", "S I P" and "ess eye pee" all heard
+  "SIP" with 0.56-0.68 s tokens (letters, not the word "sip"): "S-I-P" chosen; "N-A-V" heard "NAV" (0.50 s, letters; "N. A. V." was
+  clipped to 0.32 s); "SEBI" heard "SEBI" ("see-bee" heard "CB": not used); "AMFI" heard "AMFI"; lakh / crore, custodian, trustee,
+  expense ratio, exit load, capital gains heard right; "rupee-cost" heard "root-be-cost" by medium (the spoken text drops the
+  hyphen; line 29 then heard right by both models); "cess" heard "SES" (screen only); FINRA heard "FINRES" / "FINRAZ" (never said).
+  Then the voice: `chatterbox43.py` (log `audio/chatterbox.log`; 96 lines in about 35 min, **0 below 0.85**, small.en mean 0.985),
+  then `KEEP_TAKES=1 tools/film_build.sh films/L043_sip_explained voice` (split, narration, fonts, assets; **0 flagged**),
+  `set_tail43.py`, the build again, `word_times.py`. Then **medium.en, beam 5, on ALL 96 lines** (`medium_check43.py`,
+  `audio/voice_check_medium.json`, log `scratchpad/L043/medium.log`; soundfile -> numpy).
+- **Fixed after the checks** (`splice_chain43.sh` -> `splice43.py`, one line at a time with a re-split between, `REQUIRE=` a word both
+  models must hear; every first attempt heard 1.00 / 1.00): **3** "about fifteen point two lakh" (medium "15.2 laughs" / "laps" in all
+  four windows of `line_retest35.py`; small right) -> `spoken` "... fifteen point two lakh rupees." (as line 2) and re-voiced
+  (REQUIRE=lakh: both "15.2 lakh rupees"); **57** "and rode a boom" (both models "wrote a boom") -> re-voiced (both "rode"); **63** "The
+  last month did it" (both "the last monk") -> re-voiced (both "month"); **67** "SEBI caps ..." at a line's start (both "SC Buy" /
+  "SCBuy") -> re-voiced (both "SEBI"). The re-voiced lines and their neighbours (2-4, 56-58, 62-64, 66-68) were re-checked with
+  medium and merged; `audio/voice_check.json` (small.en) has the splices merged. The first takes are in `scratchpad/L043/takes_v1/`.
+- **Accepted** (the remaining differences; small.en mean 0.988, medium.en mean 0.986, 83 of 96 lines at 0.97 or more): number
+  formats (12 more / 14th / 2021-22 / "Tax is dated 2" for "too", 61, 64, 74), spellings ("installment", "U.S.", "ANFI" for AMFI in
+  12 and 22, "NAV,"), **18** "enforced since April 2026" for "in force since" (both models; the meaning is the same and the
+  captions read "in force"), **19** medium "holds his property" / small "property and trust" (each model slips on a different word;
+  `line_retest35.py` hears "holds its property in trust" in all four windows), 34 / 54 / 58 / 81 (formats only).
+- **THE VOICE IS FINAL. Do not edit `text` / `spoken` / `gap_after` and do not run `tools/film_build.sh ... voice` (except with
+  `KEEP_TAKES=1`, which only re-splits the same takes):** every time in every chapter would move. (`hero` / `typed` may be edited;
+  then run only `python3 .claude/skills/cinematic-film/scripts/make_beats.py --project films/L043_sip_explained`.) md5 of the frozen
+  files: `tools/long_film/L043/voice_hash.txt` (check: `cd films/L043_sip_explained && md5sum -c ../../tools/long_film/L043/voice_hash.txt`);
+  a copy of the frozen script: `tools/long_film/L043/script_frozen.json` (voice fields) and `script_voiced.json` (as voiced, with
+  heroes).
+- `audio/voice_check.json` (small.en, all 96, the re-voiced lines merged by splice43.py) and `audio/voice_check_medium.json`
+  (medium.en, all 96, the re-voiced lines and their neighbours re-checked and merged) are complete; `audio/words.json` is written.
+  **Commit** `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
+  `fonts/` with the film (the owner's job).
+
+## Chapters: lines and times
+
+| Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
+|---|---|---|---|---|---|---|---|---|
+| 1 I The machine (with the hook) | `chapters/ch01.py` | 1-24 | 0.40 | 109.71 | 109.3 s | 336 | row 1 (y 0), right | BUILT (stage 1) |
+| 2 II Averaging, honestly | `chapters/ch02.py` | 25-40 | 112.51 | 187.82 | 75.3 s | 243 | row 2 (y 3,000), left | placeholder (stage 2) |
+| 3 III The maths of time | `chapters/ch03.py` | 41-53 | 190.62 | 247.44 | 56.8 s | 187 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 4 IV Real history | `chapters/ch04.py` | 54-66 | 250.24 | 314.82 | 64.6 s | 217 | row 4 (y 9,000), left | placeholder (stage 3) |
+| 5 V Costs and tax | `chapters/ch05.py` | 67-77 | 317.62 | 381.25 | 63.6 s | 211 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 6 VI Staying power | `chapters/ch06.py` | 78-93 | 384.05 | 454.99 | 70.9 s | 226 | row 6 (y 15,000), left | placeholder (stage 4) |
+| Finale | `chapters/finale.py` | 94-96 | 457.99 | 469.08 | 11.1 s + 4.51 s tail (end 473.59) | 39 | U6, then the lift-off to the whole station | placeholder (stage 4) |
+
+Total 473.590 s (7:53.6), 1459 spoken words (1459 by split()), 96 lines; end screen 457.590-473.590
+lines 1-24: 336 words, 109.3 s
+lines 25-53: 430 words, 134.9 s
+lines 54-77: 428 words, 131.0 s
+lines 78-96: 265 words, 85.0 s
+
+Word balance per stage: stage 1 (lines 1-24) 336 words / 109.3 s; stage 2 (25-53) 430 / 134.9 s; stage 3 (54-77) 428 / 131.0 s;
+stage 4 (78-96) 265 / 85.0 s + the sound, render and pipeline work (the brief's guide: about 300 / 380 / 380 / 300). Pauses between
+chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+
+## What stages 2-4 must know
+
+- **The voice is final** (see "The voice"). Timing: `ctx.L(i)` / `ctx.E(i)` / `ctx.W(i, word)` (words.json; a case-insensitive
+  SUBSTRING of the SPOKEN text: check the word is not inside an earlier word of its line: e.g. "two" inside "twenty-two", "one"
+  inside "twenty-one" / "thirty-one", "four" inside "fourteen" / "forty", "ten" inside "often" / "fifteen", "eight" inside
+  "eighteen", "six" inside "sixty", "five" inside "twenty-five" (line 25: ask "twenty-five" for the last price), "day" inside
+  "days", "cost" inside "costs", "unit" inside "units", "fund" inside "funds", "S-I-P" inside "S-I-Ps"; use `nth=` for a repeat;
+  `python3 words43.py PROJECT A B` lists every word with its heard time). The turn lands on chapter n's J board at L(first) - 0.45;
+  the chapter's first key is due at L(first) + 0.35 .. 0.55 on station A (even chapters: x = 27,000, travelling LEFT).
+- **Rows go DOWN** (y = (ch - 1) x 3,000). Even chapters travel LEFT (station A at x = 27,000; arrows out point left).
+- **The stack bay is the bottom of the frame** (the aisle's kerb from y + 900, its edge at y + 960): nothing readable below y + 759
+  (the 74 % line at the hold zoom 0.9105); content x ± 1,830, y - 800 .. y + 780 (top 7 %); **keep camera centres within ± 30-40
+  of the station and the zoom at Z = 0.9105 (+ at most 0.006)** (move the light with `light=` instead): any wider offset pushes
+  the station's outer labels into the 5 % margin (checks43 flags EDGE; stage 1 fixed 26 of them this way).
+- **No station may arrive half-empty or show a blank card**: lay every station out on arrival (objects, chalked slots, ghost
+  labels without figures, pale slates, "?" figures) and light things on their words. **A label that carries a figure is never
+  readable before its word** (`txt(..., t_in=word)`, `ctx.Land(..., spin_from=)` / ch01's `land(..., q_from=)`).
+- **One unit**: 1 SACK = ONE MONTH'S ₹10,000; the grain = the units (`draw_sack`, `SackRow`, `GrainHeap`, `GrainBin`). Money PUT IN
+  is jute (`GrainBin` put keys, `JuteBar`), the GAIN wheat (`GrainBin` total keys); amounts of one kind on ONE linear ₹ scale (bins
+  and bars from 0); the red chalk line (`ChalkLine`) marks money put in. Vermilion = the key figure / the mark; gold `GRAIN` =
+  XIRR / growth notes; nothing else is coloured for meaning.
+- **Build stations from physical objects that move and change** (bins that fill and pour, sacks that drop into chalked slots,
+  heaps that grow, slates lit line by line, chalk lines that snap, stencils sprayed, the clock's sector, the padlock turning
+  vermilion, jute bars rolling up); labels only for sources. Charts only from the embedded data (no invented in-between values;
+  a labelled gap where a value is missing).
+- **Callbacks set up in chapter I**: (a) **1B's slates** (`ctx.loops`, A B C): answer **B in II** (2C), **A in IV** (4D or 4F), **C
+  in V** (5C), each with a NEW small `items.Slate` carrying the question and a vermilion tick (or a `Ring` / `Rule` tick) on the
+  answering line; stage 4 may tick 1B's three in the whole-world view. (b) **1A's bins** (`ctx.hook`: binL, binR, base, ppu, XL,
+  XR): the finale brings the two bins back (big) with the 211-window histogram behind them; IV's histogram can mark the two
+  windows (23.2% and 4.6%). (c) **1C's twelve sacks / the unit**: II's five monthly sacks and 2D's 24 monthly heaps; III's yearly
+  step-up sacks; VI's "stop" (sacks stop arriving, the stack stays). (d) **1D's cheap / dear heaps**: II's five heaps at five
+  prices. (e) **1F's November bars**: VI's yearly SIP money bars (FY 2020-21's dip). (f) the 1E trust: V (costs are taken inside
+  the trust: the BER is a share of the scheme's assets).
+- **CARE per chapter**: II (ILLUSTRATION · MADE-UP PRICES on the averaging; PAST + SRC_TRI on 2D and 2E; the lump-sum count
+  with its condition "waiting cash earning nothing"; FINRA's words on a RECREATION card with its date, and the salary flip side);
+  III (`F.ILLUS` on every frame; AMFI's method; 8% / 12% only as faint marks, never a hero number for 12%'s ₹99.9 lakh; AMFI's
+  disclaimer RECREATION card); IV (PAST + SRC_TRI on every window frame; CONV is already on 1A's slate; the 4.6% vs CPI ≈ 5.9%
+  COMPUTED with SRC_CPI; no cause for the crashes; P01 with its credit line if used); V (BER slabs labelled MAXIMUMS, extras on
+  top; SRC_REGS; the direct-vs-regular table dated with SRC_DVR, "about one point", no judgement; the one-point gap ILLUS and the
+  real path PAST; the tax slate with SRC_TAX and "before surcharge and cess"; "A UNION BUDGET CAN CHANGE THE TAX"); VI (no cause
+  for FY 2020-21; AMFI's footnote as a RECREATION card; STOP ≠ SALE; the two gap studies side by side, US, dated, DISPUTED;
+  habits and questions as gerunds / questions, never orders; `F.EDUCATION` in the world for the end screen).
+- **Sizes** that read (world px at the hold zoom 0.9105; 1 world px ≈ 0.455 px at 1080p): headings (Kadwa head) 100-110; hero
+  figures (fig) 110-190; labels (Kadwa head) 74-84; notes (Yantramanav condb) **72** (70.4 is the 20 px floor; checks43 flags
+  under); cards (Vesper) 76, footers 72; Dekko (hand) ≥ 80. At a wider zoom scale up (1A's frame 0 is 0.895: 72 still reads).
+  `Slate` shrinks a line to fit its width (watch the SMALL flag: widen the slate or split the line).
+- **Photos**: P01 `assets/photos/P01_dalal_street_mumbai.jpg` (Niyantha, CC BY 2.0; crop 0.24,0.04,1.0,0.96; PLAN 4A). Place with
+  `engine.Print("P01", x, y, w, rot, t_in, pin=False, sfx=False)` on a slate or the floor, with a credit line beside it (72: "PHOTO:
+  NIYANTHA · CC BY 2.0 · DALAL STREET, MUMBAI"); mark "used" in photos.json and update credits.md. Never captioned as the source of
+  the Nifty 50; no logo as the hero.
+- **Sound** (stage 4): items cue their own sounds (`SackRow` "thud" / "tick", `GrainBin` and `GrainHeap` "pour" (with a dur),
+  `ChalkLine` "snap", `Slate` / `PayoffSlate` / `NumeralLit` / `Rule(sfx=True)` / `Bracket` "chalk", `Stencil` "spray", `ClockDial`
+  "tick", `TrustPlan` "thud" / "lock" / "paper", `Copies` "tick", `Flash` "stamp", `RecCard` "pencil", `Slip` / `Ping` "pop"):
+  synthesise them for THE GODOWN AT DUSK (grain pouring, a sack dropped on dunnage, chalk on slate, a mason's line snapped, a
+  stencil spray, a padlock, the lantern's hiss, a far temple bell or dusk birds once, the weighing scale's iron clank at each
+  turn); no cash register, no siren, no crowd chatter, no stock-ticker beeps.
+- **The end screen**: `meta.json` `end_screen` {start = L(94) - 0.4 = **457.590**, end = **473.590** (the film's last 16 s)}; the
+  placeholder finale parks the whole godown 6-54 % across from L(94) - 0.45 (the right 40 % is the dark beyond). Keep any
+  frame-fixed overlay (`ctx.disclaimer`, off from `ctx.t_final`) and every closing text left of about 54 % then; key figures at 20
+  px caps or more (the two bins' values, the histogram's labels).
+
+## How a chapter is written
+
+Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the chapter
+is a placeholder (the camera visits its six stations over a TO BUILD line), so the film always builds. Copy the shape of
+`chapters/ch01.py` (one block per station, A ... F, each ending with its camera keys (`hold()`)). `ctx.Land(...)` RETURNS a Num;
+wrap it in `add(...)` (ch01's local `land()` does both, with `q_from=` for the "?").
+
+Rules:
+1. **Own time only.** Camera / focus keys of chapter n lie in `[L(first) - 0.3, E(last) + 0.4]`. Items may appear up to 0.8 s before
+   `L(first)`. **Do not add keys in the pause between chapters: `scene.py` adds the TURN there.** First key at `L(first) + 0.35 ..
+   0.55`, last key at `E(last) - 0.15`. Chapter 6 ends on its last station at `E(93) - 0.15`; the finale owns everything after.
+2. **Own stations only.** `ctx.st(n, 0)` ... `ctx.st(n, 5)` in visiting order. Keep content within `x ± 1830`, `y - 800 .. y + 759`.
+   Do not draw on the J boards / U slates. End the chapter with a vermilion `Arrow` out of station F in `ctx.along(n)` and a
+   `Veil(ctx.board, ..., strength=0.30)`.
+3. **Facts from `ctx.F` only**, each with its date and source on screen. No number that is not in `facts.py` (derived arithmetic is
+   fine when facts.py asserts it: add the assert in a NEW block at the END of facts.py, above the "later stages" line, with
+   insert_block43_sN.py; scan for names already bound first). **A fact lands at once**; never a rolling number.
+4. **Honesty labels and CARE rules** above. Recreations go in `photos.json` `recreations` (R2 ...).
+5. **Show a phrase one way** (`rule443.py PROJECT first last`; `make_beats.py`).
+6. **One accent: VERMILION** (`ACC` marks, lit numerals, key figures; `ACC_DK` type on cream paper). `FINK` chalk type, `FMUTE`
+   notes, `GHOST` unlit; `GRAIN` gold only for growth / XIRR notes; `JUTE` / wheat for money in / gain.
+7. Do not edit `films/_kit/kit.py`, `scene.py` geometry, `script.json` text / spoken / gap_after or other chapters. New reusable
+   items go at the END of `items.py` (add a line to its docstring).
+
+### ctx (everything a chapter needs)
+
+| Field | What |
+|---|---|
+| `ctx.L(i)`, `ctx.E(i)`, `ctx.W(i, "word", nth=0)` | line start, line end, heard time of a spoken word (`kit.Timing` + `audio/words.json`) |
+| `ctx.add(item)`, `ctx.Land(x, y, size, value, t, **Num_kwargs)` | `film.add`; a fact that lands at once (font fig by default; returns the Num: add it) |
+| `ctx.st(ch, k)` | centre of station k (0..5) in visiting order; `ctx.ulabel(ch)` its U slate, `ctx.jlabel(ch)` its J board, `ctx.along(ch)` the direction, `ctx.row_y(ch)`, `ctx.wood_y(ch)` (the middle of the stack bay) |
+| `ctx.frame(t, x, y, w=3660, h=1580, zoom=None, rot=0, strength=0.22, radius=None, light=None)` | camera + light key framing a block (its centre 42 % down); returns the zoom; ch01 uses zoom 0.9105 |
+| `ctx.cam(t, x, y, zoom, ...)` | `kit.Cam`: a hero POINT at 50 % across, 40 % down |
+| `ctx.head(text, x, y, t, size=118)`, `ctx.note(text, x, y, t, size=80)` | a heading chalked on the floor (`Inlay`); a small note (condb) |
+| `ctx.loops`, `ctx.hook` | 1B's three `Slate`s (A, B, C); 1A's bins and geometry (binL, binR, x, y, XL, XR, base, ppu) |
+| `ctx.F`, `ctx.S`, `ctx.INK`, `ctx.MUTE`, `ctx.FINK`, `ctx.FMUTE`, `ctx.ACC`, `ctx.ACC_DK`, `ctx.ACC_LT`, `ctx.ON_ACC`, `ctx.GHOST`, `ctx.CARD`, `ctx.GRAIN`, `ctx.JUTE` | facts and colours (more in items.py) |
+| `ctx.board`, `ctx.band`, `ctx.disclaimer`, `ctx.marks[n]`, `ctx.BOARD`, `ctx.B_CX/B_CY`, `ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`, `ctx.P_END`, `ctx.t_final` | the board (`items.GodownBoard`; `Veil(ctx.board, x0, y0, x1, y1, t, strength=)`), the caption mask, the frame-fixed honesty line, the payoffs (`PayoffSlate`, `.tack` its `Flash`), the end-screen composition, the finale's start (= `E(93) + 0.1`) |
+
+Items (items.py docstring): `GodownBoard`, `DuskLight`, `basalt_tex`, `jute_tex`, `grain_tex`, `wood_tex`, `slate_tex`, `draw_sack`,
+`SackRow` (`xy(i)`, `slots=True`), `GrainBin` (`top_y(v)`; put / total keys; `bands`), `ChalkLine`, `Slate` (lines lit on times,
+marks, auto-fit, `row_y()`), `Copies`, `GrainHeap` (`radius(t)`), `PriceChalk`, `ClockDial`, `TrustPlan` (`spots()`), `JuteBar`
+(`top()`), `Stencil`, `PayoffSlate`, `NumeralLit`; from L042: `Slip` (a manila sack tag), `Inlay`, `LitTxt`, `RecCard` (`need_h`,
+`.quote`), `Rule`, `Arrow`, `Bracket` (`vertical=True`), `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `type_fade`,
+`Disclaimer`.
+
+## Probing one chapter
+
+```bash
+cd /home/user/money-channel
+python3 films/L043_sip_explained/probe_ch.py 2                      # a still per line -> out/contact_ch02.jpg
+python3 films/L043_sip_explained/probe_ch.py 2 --extra 120.5,130    # add in-between moments
+python3 films/L043_sip_explained/probe_ch.py 0 --times 103,104.5 --cols 2   # any times -> out/contact_custom.jpg
+python3 films/L043_sip_explained/probe_ch.py 7                      # the finale (lines 94-96 + the last frame)
+python3 .claude/skills/cinematic-film/scripts/render.py --project films/L043_sip_explained --t0 T0 --t1 T1 \
+    --size 1280x720 --out out/draft_ch02.mp4 --audio audio/narration.m4a --workers 3     # 720p draft (run it detached)
+python3 /tmp/claude-0/s/304593061043/scratchpad/L043/tools/checks43.py films/L043_sip_explained T0 T1 0.25   # layout checks
+python3 /tmp/claude-0/s/304593061043/scratchpad/L043/tools/rule443.py films/L043_sip_explained FIRST LAST   # rule 5
+python3 /tmp/claude-0/s/304593061043/scratchpad/L043/tools/strips.py films/L043_sip_explained OUT.jpg t0:t1:6 ...
+python3 /tmp/claude-0/s/304593061043/scratchpad/L043/tools/frames.py out/draft_ch02.mp4 OUT.jpg t1,t2,... 5 "labels|..."
+python3 /tmp/claude-0/s/304593061043/scratchpad/L043/tools/landcheck35.py films/L043_sip_explained OUT.jpg t:x0,y0,x1,y1 ...
+python3 /tmp/claude-0/s/304593061043/scratchpad/L043/tools/still43.py films/L043_sip_explained OUT.jpg t [x0,y0,x1,y1]
+```
+A probe sheet takes about 20-60 s; checks43 over a 110 s chapter about a minute (no rendering). render.py leaves `out/chunks/`:
+delete it; keep 8 GB free (the disk had about 15 GB free on 1 Jan 2027). `L043_PROJECT=<dir>` makes probe_ch.py probe a scratch
+copy (`make_est43.py` builds one with symlinks and an estimated timing).
+
+## Helper scripts
+
+Scratch: `/tmp/claude-0/s/304593061043/scratchpad/L043/tools/`; durable copy with a README: `tools/long_film/L043/` (copy it back to
+the scratchpad if the scratchpad is gone: `*.py` / `*.sh` -> `scratchpad/L043/tools`, `facts/` -> `scratchpad/L043/facts`,
+`names.txt` / `script_voiced.json` / `script_frozen.json` / `voice_hash.txt` -> `scratchpad/L043/`). Stage 1 wrote: `make_script43.py`
+(text / spoken / gap: do NOT re-run), `heroes43.py` (hero / typed / fact_notes; asserts the voice fields against
+`script_voiced.json`), `assemble_facts43.py` (built facts.py: do NOT re-run once a later block exists), `make_meta43.py` (meta.json +
+the description measured as upload.py builds it), `set_tail43.py`, `chtable43.py`, `make_est43.py`, `name_test43.py` (+ `names.txt`),
+`chatterbox43.py`, `splice43.py` + `splice_chain43.sh` (re-voice ONE line; ALWAYS pass `REQUIRE=<word>`; re-split between two splices
+in one take), `medium_check43.py`, `freeze43.sh` (voice_hash.txt + the frozen script copies), `checks43.py` + `checks_lib.py` (L043 cap
+heights), `rule443.py` (RecCard quotes reported as accepted), `words43.py`, `tw43.py`, `still43.py`, `sheet43.py`, `strips.py`,
+`frames.py`, `times43.py`; generic copies: `line_retest35.py`, `merge_vc.py`, `landcheck35.py`, `endcheck35.py`;
+`insert_block43_s2.py` (a TEMPLATE for stage 2: set `STAGE1_MD5` to facts.py's stage-1 md5 above, write `facts/stage2_block.py`).
+Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes43.py` as
+`heroes43_sN.py`.
+
+## Known quirks and traps
+
+- Fonts: `fig` / `head` Kadwa Bold (caps 0.705; wide: measure with `tw43.py`; ₹ × · – → ÷ ≈ ½), `cond` / `condm` / `condb` /
+  `label` / `labelm` Yantramanav Regular / Medium / Bold (caps 0.625: **72 is the 20 px floor** at the hold zoom; ₹ × · – ÷ ≈ ½; NO
+  →: draw `items.Arrow`), `serif` / `serifb` Vesper Libre (caps 0.676; NO →), `hand` Dekko (caps 0.556; ≥ 80).
+- The look is dark (chalk-white type on basalt, vermilion marks): `Txt` shadows are off (kit style "charcoal", overridden in
+  scene.py); `Veil` redraws the floor (not a dark shade). `DuskLight` cools the view by 0.22 and adds warm flickering lamp pools
+  (screen blend) over every station, J board and U slate.
+- `Slate(x, y, w, h, t_in, lines=[(text, size, font, rgb, lit_t)])`: lines are PALE from t_in and lit at lit_t (no blank slate);
+  each line shrinks to fit `w - 2 x pad` (can fall under 72: checks43 flags SMALL); `marks=[(i, t)]` underline in vermilion.
+- `GrainBin(x, base_y, w, ppu, top_units, t_in, put=[(t, v)], total=[(t, v)], bands=...)`: total >= put always; a falling stream
+  shows while put or total rises; `top_y(v)` for labels. A value BELOW the money put in (II's ₹34,000 for ₹50,000) needs total <
+  put: draw it as a second bin or extend the item (it clamps total to put).
+- `SackRow(x0, y0, pitch, cols, rows, t_in, times=[...], slots=True)`: empty chalked slots (with ghost labels) until each sack lands.
+- `Stencil` draws vermilion type with one bridge bar across it (a stencil's tie); `PayoffSlate` types its three lines on at 0.35 s
+  steps from t_in.
+- `checks43` counts a `Txt` as visible from its `t_in`; items with `texts_for_check` from `t_in + 0.6`. It reads texts from
+  `texts_for_check` (Slate, SackRow labels, PriceChalk, Stencil, PayoffSlate, Slip, RecCard).
+- `GodownBoard` caches a far view below zoom 0.09. The cross-aisles (with the weighing scale) are drawn by the board (`_bay`).
+- A render worker re-loads scene.py, the chapters, items.py and facts.py for every chunk: never leave a half-written file in the
+  film folder while a render runs; never change the timing while a render runs (stage 1 stopped a draft for the re-voiced lines).
+- make_beats' chronology lint reads ANY 4-digit 1000-2099 number in `text` as a year ("2021-22" is read as 2021). Its rule-5 check
+  is a SUBSTRING test of typed phrases (3+ words, split at "+ · , ;") against the caption text, digits included ("9.99 CRORE
+  ACCOUNTS" collided with "9.99 crore accounts"; rule443 drops digits and would not see it).
+- `nohup setsid CMD &` prints "Done" at once (setsid forks): check with `pgrep -fa`.
+- Chatterbox voiced 96 lines in about 35 min (08:29-09:04 UTC) with 4 threads while probes ran; Whisper medium on all 96 line clips
+  about 20 min.
+- `tools/film_build.sh ... voice` without `KEEP_TAKES=1` would re-voice everything (the voice would change): never run it.
+
+## Remaining checklist
+
+- [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice (built,
+      checked with small.en and medium.en, re-voiced lines spliced, FROZEN), meta.json, photos.json (P01 planned; R1) + credits.md
+      (draft), LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py), chapter I built, probed, checked (checks43, rule443,
+      make_beats), stripped, 720p draft with its frames sheet; helper scripts in `tools/long_film/L043/`.
+- [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
+      `fonts/` with the film (the owner's job: this stage does not commit or push).
+- [ ] `pipeline/briefs/looks_used.txt`: add THE GODOWN AT DUSK (L043) (pipeline is read-only for film stages: the owner's job).
+- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 25-53); answer B (2C).
+- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 54-77); answers A (IV) and C (5C); P01 at 4A if used.
+- [ ] Stage 4: chapter VI (`ch06.py`; lines 78-93), the finale (`finale.py`; lines 94-96: the two bins + the 211-window
+      histogram; the end screen), continuity, sound and score, the full render and captions, the thumbnail (`thumb_t`), the
+      pipeline files (`tools/film_spec.py`), credits.md final. Re-check AMFI's page on build day (newer data only changes screen
+      labels: the voice is dated) and the Budget 2027-28's capital-gains lines (if changed: a dated description note; the tax
+      passage is lines 74-76).
+

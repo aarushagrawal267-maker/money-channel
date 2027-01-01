@@ -1,0 +1,32 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Dalal Street, Mumbai (a street of stone office buildings; distant pedestrians from behind; no exchange or index claimed)",
+   "kind": "photo",
+   "file": "P01_dalal_street_mumbai.jpg",
+   "asset": "dalal_street_mumbai",
+   "credit": "Niyantha",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
+   "license_ok": true,
+   "crop": [0.24, 0.04, 1.0, 0.96],
+   "used": "NOT PLACED (stage 1). PLAN: chapter IV (REAL HISTORY), station 4A, as a small print lying on a slate beside the 211-window histogram ('India's markets'), label 'DALAL STREET, MUMBAI' and the credit line 'PHOTO: NIYANTHA · CC BY 2.0'; never captioned as the source of the Nifty 50 (the data is NSE Indices'). Looked at (1 Jan 2027): a street of stone office buildings, a few distant pedestrians seen from behind, parked cars; a bank's blue sign at the top left edge: the crop 0.24,0.04,1.0,0.96 cuts the sign and the nearest walkers. Already credited in the repo as assets/photos/dalal_street_mumbai.{jpg,json} (the spec name).",
+   "label": "DALAL STREET, MUMBAI"
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R1",
+   "where": "1C (chapter I, lines 12-13)",
+   "kind": "typed RECREATION card (items.RecCard, Vesper Libre), no emblem, no letterhead, no logo",
+   "header": "AMFI · WHAT SIP MEANS",
+   "footer": "RECREATION · AMFI WEBSITE · READ 31 DEC 2026",
+   "words": "... one could invest a fixed amount in a mutual fund Scheme periodically at fixed intervals - say once a month instead of making a lump-sum investment.",
+   "source": "[AMFI-SIP-PAGE] AMFI, www.amfiindia.com/mutual-fund, read 31 Dec 2026 (the research file quotes it exactly); facts.py asserts C_REC word for word against the research docstring",
+   "marked": "line 1 ('a fixed amount') on 'fixed' (line 12), line 3 ('say once a month') on 'once' (line 13)"
+  }
+ ]
+}

@@ -1,0 +1,872 @@
+{
+  "total_duration": 473.59,
+  "lead_in": 0.4,
+  "tail_out": 4.507,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T1_hook_machine",
+      "caption": "\u20b910,000 a month into the Nifty 50, India's top-50 index, for exactly ten years.",
+      "vo": "Ten thousand rupees a month into the Nifty fifty, India's top-fifty index, for exactly ten years.",
+      "start": 0.4,
+      "end": 5.578,
+      "duration": 5.178
+    },
+    {
+      "id": 2,
+      "scene": "T1_hook_machine",
+      "caption": "One saver started in October 2000 and ended with about \u20b940.8 lakh.",
+      "vo": "One saver started in October two thousand and ended with about forty point eight lakh rupees.",
+      "start": 5.928,
+      "end": 10.19,
+      "duration": 4.262
+    },
+    {
+      "id": 3,
+      "scene": "T1_hook_machine",
+      "caption": "Another started in April 2010 and ended with about \u20b915.2 lakh.",
+      "vo": "Another started in April twenty ten and ended with about fifteen point two lakh rupees.",
+      "start": 10.54,
+      "end": 14.701,
+      "duration": 4.161
+    },
+    {
+      "id": 4,
+      "scene": "T1_hook_machine",
+      "caption": "Both put in \u20b912 lakh.",
+      "vo": "Both put in twelve lakh rupees.",
+      "start": 15.101,
+      "end": 16.664,
+      "duration": 1.564
+    },
+    {
+      "id": 5,
+      "scene": "T1_hook_machine",
+      "caption": "Same amount. Same index. Ten years each. Almost three times the money.",
+      "vo": "Same amount. Same index. Ten years each. Almost three times the money.",
+      "start": 17.114,
+      "end": 20.851,
+      "duration": 3.737
+    },
+    {
+      "id": 6,
+      "scene": "T1_hook_machine",
+      "caption": "These are past results of the index itself: not any fund, and before fees or tax.",
+      "vo": "These are past results of the index itself: not any fund, and before fees or tax.",
+      "start": 21.351,
+      "end": 25.723,
+      "duration": 4.371
+    },
+    {
+      "id": 7,
+      "scene": "T1_hook_machine",
+      "caption": "They show how a systematic investment plan, or SIP, really works.",
+      "vo": "They show how a systematic investment plan, or S-I-P, really works.",
+      "start": 26.123,
+      "end": 29.76,
+      "duration": 3.638
+    },
+    {
+      "id": 8,
+      "scene": "T1_hook_machine",
+      "caption": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+      "vo": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+      "start": 30.31,
+      "end": 34.28,
+      "duration": 3.969
+    },
+    {
+      "id": 9,
+      "scene": "T1_hook_machine",
+      "caption": "SIPs are said to average out the market. They do, but not the way most people think.",
+      "vo": "S-I-Ps are said to average out the market. They do, but not the way most people think.",
+      "start": 34.73,
+      "end": 39.666,
+      "duration": 4.936
+    },
+    {
+      "id": 10,
+      "scene": "T1_hook_machine",
+      "caption": "And one cost compounds just as surely as the returns.",
+      "vo": "And one cost compounds just as surely as the returns.",
+      "start": 40.066,
+      "end": 43.052,
+      "duration": 2.987
+    },
+    {
+      "id": 11,
+      "scene": "T1_hook_machine",
+      "caption": "First, the machine itself.",
+      "vo": "First, the machine itself.",
+      "start": 43.752,
+      "end": 45.033,
+      "duration": 1.281
+    },
+    {
+      "id": 12,
+      "scene": "T1_hook_machine",
+      "caption": "The mutual-fund industry body, AMFI, defines an SIP as a fixed amount, invested at fixed intervals.",
+      "vo": "The mutual-fund industry body, AMFI, defines an S-I-P as a fixed amount, invested at fixed intervals.",
+      "start": 45.483,
+      "end": 51.86,
+      "duration": 6.377
+    },
+    {
+      "id": 13,
+      "scene": "T1_hook_machine",
+      "caption": "Say once a month, from as little as \u20b9500.",
+      "vo": "Say once a month, from as little as five hundred rupees.",
+      "start": 52.21,
+      "end": 55.048,
+      "duration": 2.838
+    },
+    {
+      "id": 14,
+      "scene": "T1_hook_machine",
+      "caption": "Each instalment buys units at that day's NAV: the net asset value.",
+      "vo": "Each instalment buys units at that day's N-A-V: the net asset value.",
+      "start": 55.498,
+      "end": 59.159,
+      "duration": 3.661
+    },
+    {
+      "id": 15,
+      "scene": "T1_hook_machine",
+      "caption": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+      "vo": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+      "start": 59.559,
+      "end": 64.775,
+      "duration": 5.216
+    },
+    {
+      "id": 16,
+      "scene": "T1_hook_machine",
+      "caption": "In an equity fund, money that reaches the scheme's account by 3 pm gets that day's closing NAV.",
+      "vo": "In an equity fund, money that reaches the scheme's account by three in the afternoon gets that day's closing N-A-V.",
+      "start": 65.225,
+      "end": 70.623,
+      "duration": 5.398
+    },
+    {
+      "id": 17,
+      "scene": "T1_hook_machine",
+      "caption": "So the same \u20b910,000 buys more units on a cheap day, and fewer on a dear one.",
+      "vo": "So the same ten thousand rupees buys more units on a cheap day, and fewer on a dear one.",
+      "start": 71.073,
+      "end": 76.306,
+      "duration": 5.233
+    },
+    {
+      "id": 18,
+      "scene": "T1_hook_machine",
+      "caption": "Where does the money sit? Under SEBI's rules, in force since April 2026, a mutual fund is a trust.",
+      "vo": "Where does the money sit? Under SEBI's rules, in force since April twenty twenty-six, a mutual fund is a trust.",
+      "start": 76.856,
+      "end": 82.317,
+      "duration": 5.461
+    },
+    {
+      "id": 19,
+      "scene": "T1_hook_machine",
+      "caption": "A trustee company holds its property in trust for the unit holders.",
+      "vo": "A trustee company holds its property in trust for the unit holders.",
+      "start": 82.717,
+      "end": 85.779,
+      "duration": 3.061
+    },
+    {
+      "id": 20,
+      "scene": "T1_hook_machine",
+      "caption": "An asset management company, appointed by the trustee, runs the money.",
+      "vo": "An asset management company, appointed by the trustee, runs the money.",
+      "start": 86.129,
+      "end": 89.643,
+      "duration": 3.515
+    },
+    {
+      "id": 21,
+      "scene": "T1_hook_machine",
+      "caption": "And a custodian keeps the assets safe.",
+      "vo": "And a custodian keeps the assets safe.",
+      "start": 89.993,
+      "end": 91.986,
+      "duration": 1.993
+    },
+    {
+      "id": 22,
+      "scene": "T1_hook_machine",
+      "caption": "In November 2026, by AMFI data released on 10 December 2026, SIPs brought in \u20b931,965 crore.",
+      "vo": "In November twenty twenty-six, by AMFI data released on the tenth of December, twenty twenty-six, S-I-Ps brought in thirty-one thousand, nine hundred and sixty-five crore rupees.",
+      "start": 92.586,
+      "end": 100.818,
+      "duration": 8.232
+    },
+    {
+      "id": 23,
+      "scene": "T1_hook_machine",
+      "caption": "That came from about 9.99 crore accounts: roughly \u20b93,200 each.",
+      "vo": "That came from about nine point nine nine crore accounts: roughly three thousand, two hundred rupees each.",
+      "start": 101.218,
+      "end": 106.004,
+      "duration": 4.787
+    },
+    {
+      "id": 24,
+      "scene": "T1_hook_machine",
+      "caption": "So what happens to all those units when prices swing?",
+      "vo": "So what happens to all those units when prices swing?",
+      "start": 106.554,
+      "end": 109.709,
+      "duration": 3.155
+    },
+    {
+      "id": 25,
+      "scene": "T2_averaging",
+      "caption": "Take five months, \u20b910,000 each, with the NAV at \u20b910, \u20b912, \u20b915, \u20b920 and \u20b925.",
+      "vo": "Take five months, ten thousand rupees each, with the N-A-V at ten, twelve, fifteen, twenty and twenty-five rupees.",
+      "start": 112.509,
+      "end": 118.464,
+      "duration": 5.955
+    },
+    {
+      "id": 26,
+      "scene": "T2_averaging",
+      "caption": "At \u20b910, the money buys 1,000 units. At \u20b925, just 400.",
+      "vo": "At ten rupees, the money buys a thousand units. At twenty-five, just four hundred.",
+      "start": 118.864,
+      "end": 122.925,
+      "duration": 4.061
+    },
+    {
+      "id": 27,
+      "scene": "T2_averaging",
+      "caption": "In all, \u20b950,000 buys 3,400 units.",
+      "vo": "In all, fifty thousand rupees buys three thousand, four hundred units.",
+      "start": 123.325,
+      "end": 126.851,
+      "duration": 3.526
+    },
+    {
+      "id": 28,
+      "scene": "T2_averaging",
+      "caption": "So a unit cost \u20b914.71 on average, while the average price was \u20b916.40.",
+      "vo": "So a unit cost fourteen point seven one rupees on average, while the average price was sixteen point four.",
+      "start": 127.251,
+      "end": 132.644,
+      "duration": 5.393
+    },
+    {
+      "id": 29,
+      "scene": "T2_averaging",
+      "caption": "That is rupee-cost averaging: more units when they are cheap.",
+      "vo": "That is rupee cost averaging: more units when they are cheap.",
+      "start": 133.094,
+      "end": 136.103,
+      "duration": 3.009
+    },
+    {
+      "id": 30,
+      "scene": "T2_averaging",
+      "caption": "Then run the same five prices backwards, from \u20b925 down to \u20b910.",
+      "vo": "Then run the same five prices backwards, from twenty-five rupees down to ten.",
+      "start": 136.653,
+      "end": 140.438,
+      "duration": 3.785
+    },
+    {
+      "id": 31,
+      "scene": "T2_averaging",
+      "caption": "Again 3,400 units, at the same average cost.",
+      "vo": "Again three thousand, four hundred units, at the same average cost.",
+      "start": 140.838,
+      "end": 144.305,
+      "duration": 3.467
+    },
+    {
+      "id": 32,
+      "scene": "T2_averaging",
+      "caption": "But at \u20b910 a unit, they are worth \u20b934,000, for \u20b950,000 put in.",
+      "vo": "But at ten rupees a unit, they are worth thirty-four thousand rupees, for fifty thousand put in.",
+      "start": 144.705,
+      "end": 148.979,
+      "duration": 4.274
+    },
+    {
+      "id": 33,
+      "scene": "T2_averaging",
+      "caption": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+      "vo": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+      "start": 149.429,
+      "end": 153.818,
+      "duration": 4.39
+    },
+    {
+      "id": 34,
+      "scene": "T2_averaging",
+      "caption": "On the real index, rescaled to \u20b910 near a market top, the first instalment bought 1,000 units.",
+      "vo": "On the real index, rescaled to ten rupees near a market top, the first instalment bought a thousand units.",
+      "start": 154.418,
+      "end": 159.77,
+      "duration": 5.351
+    },
+    {
+      "id": 35,
+      "scene": "T2_averaging",
+      "caption": "Eleven months later, after a crash, the same amount bought about 2,270.",
+      "vo": "Eleven months later, after a crash, the same amount bought about two thousand, two hundred and seventy.",
+      "start": 160.17,
+      "end": 164.906,
+      "duration": 4.737
+    },
+    {
+      "id": 36,
+      "scene": "T2_averaging",
+      "caption": "Does spreading money out beat putting it all in at once?",
+      "vo": "Does spreading money out beat putting it all in at once?",
+      "start": 165.456,
+      "end": 167.999,
+      "duration": 2.543
+    },
+    {
+      "id": 37,
+      "scene": "T2_averaging",
+      "caption": "With the money already in hand, investing all at once did better in about 7 of 10 past 12-month windows.",
+      "vo": "With the money already in hand, investing all at once did better in about seven of ten past twelve-month windows.",
+      "start": 168.399,
+      "end": 173.598,
+      "duration": 5.198
+    },
+    {
+      "id": 38,
+      "scene": "T2_averaging",
+      "caption": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+      "vo": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+      "start": 173.998,
+      "end": 178.691,
+      "duration": 4.694
+    },
+    {
+      "id": 39,
+      "scene": "T2_averaging",
+      "caption": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+      "vo": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+      "start": 179.091,
+      "end": 183.677,
+      "duration": 4.586
+    },
+    {
+      "id": 40,
+      "scene": "T2_averaging",
+      "caption": "If the timing of each rupee matters this much, what does time itself do?",
+      "vo": "If the timing of each rupee matters this much, what does time itself do?",
+      "start": 184.227,
+      "end": 187.821,
+      "duration": 3.594
+    },
+    {
+      "id": 41,
+      "scene": "T3_time",
+      "caption": "Assume, for illustration only, a steady 10% a year, by the industry body's calculator method.",
+      "vo": "Assume, for illustration only, a steady ten percent a year, by the industry body's calculator method.",
+      "start": 190.621,
+      "end": 196.075,
+      "duration": 5.454
+    },
+    {
+      "id": 42,
+      "scene": "T3_time",
+      "caption": "Ten years of \u20b910,000 a month: \u20b912 lakh in, about \u20b920.7 lakh at the end.",
+      "vo": "Ten years of ten thousand a month: twelve lakh in, about twenty point seven lakh at the end.",
+      "start": 196.475,
+      "end": 201.431,
+      "duration": 4.956
+    },
+    {
+      "id": 43,
+      "scene": "T3_time",
+      "caption": "Twenty years: about \u20b976.6 lakh.",
+      "vo": "Twenty years: about seventy-six point six lakh.",
+      "start": 201.831,
+      "end": 204.56,
+      "duration": 2.729
+    },
+    {
+      "id": 44,
+      "scene": "T3_time",
+      "caption": "Thirty years: about \u20b92.28 crore. Three times the years, eleven times the money.",
+      "vo": "Thirty years: about two point two eight crore. Three times the years, eleven times the money.",
+      "start": 204.96,
+      "end": 209.226,
+      "duration": 4.266
+    },
+    {
+      "id": 45,
+      "scene": "T3_time",
+      "caption": "The last ten years add more than the first twenty did, because growth earns growth.",
+      "vo": "The last ten years add more than the first twenty did, because growth earns growth.",
+      "start": 209.676,
+      "end": 213.698,
+      "duration": 4.022
+    },
+    {
+      "id": 46,
+      "scene": "T3_time",
+      "caption": "Start at 30 and stop at 60: that is the \u20b92.28 crore.",
+      "vo": "Start at thirty and stop at sixty: that is the two point two eight crore.",
+      "start": 214.298,
+      "end": 218.085,
+      "duration": 3.786
+    },
+    {
+      "id": 47,
+      "scene": "T3_time",
+      "caption": "Start at 35 instead: about \u20b91.34 crore. Start at 40: about \u20b976.6 lakh.",
+      "vo": "Start at thirty-five instead: about one point three four crore. Start at forty: about seventy-six point six lakh.",
+      "start": 218.485,
+      "end": 223.943,
+      "duration": 5.458
+    },
+    {
+      "id": 48,
+      "scene": "T3_time",
+      "caption": "Catching up from 40 would take nearly \u20b930,000 a month.",
+      "vo": "Catching up from forty would take nearly thirty thousand rupees a month.",
+      "start": 224.343,
+      "end": 227.194,
+      "duration": 2.851
+    },
+    {
+      "id": 49,
+      "scene": "T3_time",
+      "caption": "Or raise the \u20b910,000 by 5% every year.",
+      "vo": "Or raise the ten thousand by five percent every year.",
+      "start": 227.744,
+      "end": 230.506,
+      "duration": 2.763
+    },
+    {
+      "id": 50,
+      "scene": "T3_time",
+      "caption": "Over twenty years, about \u20b939.7 lakh goes in, and it grows to about \u20b91.08 crore.",
+      "vo": "Over twenty years, about thirty-nine point seven lakh goes in, and it grows to about one point zero eight crore.",
+      "start": 230.906,
+      "end": 235.943,
+      "duration": 5.036
+    },
+    {
+      "id": 51,
+      "scene": "T3_time",
+      "caption": "At 8% or 12% instead, every one of these numbers moves.",
+      "vo": "At eight or twelve percent instead, every one of these numbers moves.",
+      "start": 236.493,
+      "end": 239.229,
+      "duration": 2.736
+    },
+    {
+      "id": 52,
+      "scene": "T3_time",
+      "caption": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+      "vo": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+      "start": 239.629,
+      "end": 244.101,
+      "duration": 4.472
+    },
+    {
+      "id": 53,
+      "scene": "T3_time",
+      "caption": "So nobody gets a steady rate. What did real years do?",
+      "vo": "So nobody gets a steady rate. What did real years do?",
+      "start": 244.651,
+      "end": 247.44,
+      "duration": 2.788
+    },
+    {
+      "id": 54,
+      "scene": "T4_history",
+      "caption": "Take every ten-year run of monthly instalments since July 1999. There are 211 of them.",
+      "vo": "Take every ten-year run of monthly instalments since July nineteen ninety-nine. There are two hundred and eleven of them.",
+      "start": 250.24,
+      "end": 255.734,
+      "duration": 5.494
+    },
+    {
+      "id": 55,
+      "scene": "T4_history",
+      "caption": "Not one lost money. The middle one made 13.5% a year.",
+      "vo": "Not one lost money. The middle one made thirteen point five percent a year.",
+      "start": 256.134,
+      "end": 259.428,
+      "duration": 3.295
+    },
+    {
+      "id": 56,
+      "scene": "T4_history",
+      "caption": "But five made less than 8%, and the dates decided which.",
+      "vo": "But five made less than eight percent, and the dates decided which.",
+      "start": 259.828,
+      "end": 262.989,
+      "duration": 3.161
+    },
+    {
+      "id": 57,
+      "scene": "T4_history",
+      "caption": "The best began in October 2000, after a fall, and rode a boom: 23.2% a year.",
+      "vo": "The best began in October two thousand, after a fall, and rode a boom: twenty-three point two percent a year.",
+      "start": 263.539,
+      "end": 268.676,
+      "duration": 5.136
+    },
+    {
+      "id": 58,
+      "scene": "T4_history",
+      "caption": "Even a start in January 2008, near the peak, turned \u20b91 lakh into about \u20b962,000 after ten instalments.",
+      "vo": "Even a start in January two thousand eight, near the peak, turned one lakh rupees into about sixty-two thousand after ten instalments.",
+      "start": 269.126,
+      "end": 275.509,
+      "duration": 6.383
+    },
+    {
+      "id": 59,
+      "scene": "T4_history",
+      "caption": "After two years, it was up 31%. Over ten years, 12.7% a year.",
+      "vo": "After two years, it was up thirty-one percent. Over ten years, twelve point seven percent a year.",
+      "start": 275.909,
+      "end": 280.882,
+      "duration": 4.974
+    },
+    {
+      "id": 60,
+      "scene": "T4_history",
+      "caption": "The worst began in April 2010 and ended in March 2020, inside a crash.",
+      "vo": "The worst began in April twenty ten and ended in March twenty twenty, inside a crash.",
+      "start": 281.432,
+      "end": 285.708,
+      "duration": 4.275
+    },
+    {
+      "id": 61,
+      "scene": "T4_history",
+      "caption": "From 14 January to 23 March 2020, the index fell 38%.",
+      "vo": "From the fourteenth of January to the twenty-third of March twenty twenty, the index fell thirty-eight percent.",
+      "start": 286.108,
+      "end": 291.154,
+      "duration": 5.046
+    },
+    {
+      "id": 62,
+      "scene": "T4_history",
+      "caption": "Its 4.6% a year did not keep up with prices, which rose about 5.9% a year.",
+      "vo": "Its four point six percent a year did not keep up with prices, which rose about five point nine percent a year.",
+      "start": 291.554,
+      "end": 296.872,
+      "duration": 5.319
+    },
+    {
+      "id": 63,
+      "scene": "T4_history",
+      "caption": "That saver did nothing wrong. The last month did it.",
+      "vo": "That saver did nothing wrong. The last month did it.",
+      "start": 297.322,
+      "end": 300.317,
+      "duration": 2.994
+    },
+    {
+      "id": 64,
+      "scene": "T4_history",
+      "caption": "Twelve more instalments, to March 2021, and it was worth \u20b927.8 lakh, for \u20b913.2 lakh put in.",
+      "vo": "Twelve more instalments, to March twenty twenty-one, and it was worth twenty-seven point eight lakh, for thirteen point two lakh put in.",
+      "start": 300.867,
+      "end": 306.889,
+      "duration": 6.022
+    },
+    {
+      "id": 65,
+      "scene": "T4_history",
+      "caption": "And over five years, one window did lose money, ending in the same crash.",
+      "vo": "And over five years, one window did lose money, ending in the same crash.",
+      "start": 307.339,
+      "end": 311.032,
+      "duration": 3.694
+    },
+    {
+      "id": 66,
+      "scene": "T4_history",
+      "caption": "But these are index figures. A real fund takes its costs first.",
+      "vo": "But these are index figures. A real fund takes its costs first.",
+      "start": 311.582,
+      "end": 314.821,
+      "duration": 3.238
+    },
+    {
+      "id": 67,
+      "scene": "T5_costs_tax",
+      "caption": "SEBI caps what an equity fund may charge as its base expense ratio.",
+      "vo": "SEBI caps what an equity fund may charge as its base expense ratio.",
+      "start": 317.621,
+      "end": 321.359,
+      "duration": 3.738
+    },
+    {
+      "id": 68,
+      "scene": "T5_costs_tax",
+      "caption": "Up to 2.10% a year on its first \u20b9500 crore of assets, falling in steps to 0.95% above \u20b950,000 crore.",
+      "vo": "Up to two point one percent a year on its first five hundred crore of assets, falling in steps to zero point nine five percent above fifty thousand crore.",
+      "start": 321.759,
+      "end": 328.887,
+      "duration": 7.128
+    },
+    {
+      "id": 69,
+      "scene": "T5_costs_tax",
+      "caption": "Brokerage, transaction costs and levies come on top, and an exit load can take up to 3%.",
+      "vo": "Brokerage, transaction costs and levies come on top, and an exit load can take up to three percent.",
+      "start": 329.287,
+      "end": 334.103,
+      "duration": 4.816
+    },
+    {
+      "id": 70,
+      "scene": "T5_costs_tax",
+      "caption": "Direct plans pay no distributor commission, so they cost less.",
+      "vo": "Direct plans pay no distributor commission, so they cost less.",
+      "start": 334.653,
+      "end": 337.579,
+      "duration": 2.926
+    },
+    {
+      "id": 71,
+      "scene": "T5_costs_tax",
+      "caption": "In SEBI's data for 2021-22, regular plans of equity funds cost about one point more a year.",
+      "vo": "In SEBI's data for twenty twenty-one to twenty-two, regular plans of equity funds cost about one point more a year.",
+      "start": 337.979,
+      "end": 343.966,
+      "duration": 5.986
+    },
+    {
+      "id": 72,
+      "scene": "T5_costs_tax",
+      "caption": "Over twenty years, at an assumed 10% against 9%, that is \u20b976.6 lakh against \u20b967.3 lakh.",
+      "vo": "Over twenty years, at an assumed ten percent against nine, that is seventy-six point six lakh against sixty-seven point three.",
+      "start": 344.516,
+      "end": 350.171,
+      "duration": 5.656
+    },
+    {
+      "id": 73,
+      "scene": "T5_costs_tax",
+      "caption": "On the real index over twenty years, one point more cost about \u20b99.7 lakh.",
+      "vo": "On the real index over twenty years, one point more cost about nine point seven lakh rupees.",
+      "start": 350.621,
+      "end": 355.499,
+      "duration": 4.878
+    },
+    {
+      "id": 74,
+      "scene": "T5_costs_tax",
+      "caption": "Tax is dated too: rates in place since 23 July 2024, under the tax law in force in December 2026.",
+      "vo": "Tax is dated too: rates in place since the twenty-third of July twenty twenty-four, under the tax law in force in December twenty twenty-six.",
+      "start": 356.099,
+      "end": 363.168,
+      "duration": 7.069
+    },
+    {
+      "id": 75,
+      "scene": "T5_costs_tax",
+      "caption": "Gains on units held up to twelve months: 20%. Held longer: 12.5% on gains above \u20b91.25 lakh a year.",
+      "vo": "Gains on units held up to twelve months: twenty percent. Held longer: twelve point five percent on gains above one point two five lakh a year.",
+      "start": 363.568,
+      "end": 370.83,
+      "duration": 7.262
+    },
+    {
+      "id": 76,
+      "scene": "T5_costs_tax",
+      "caption": "Rules change: the cost caps were cut in April 2026, and a Union Budget can change the tax.",
+      "vo": "Rules change: the cost caps were cut in April twenty twenty-six, and a Union Budget can change the tax.",
+      "start": 371.28,
+      "end": 377.114,
+      "duration": 5.834
+    },
+    {
+      "id": 77,
+      "scene": "T5_costs_tax",
+      "caption": "The maths and the costs can be worked out. The hardest part is the investor.",
+      "vo": "The maths and the costs can be worked out. The hardest part is the investor.",
+      "start": 377.664,
+      "end": 381.254,
+      "duration": 3.59
+    },
+    {
+      "id": 78,
+      "scene": "T6_staying_power",
+      "caption": "The latest decade, to December 2026, made 11.8% a year, with falls along the way.",
+      "vo": "The latest decade, to December twenty twenty-six, made eleven point eight percent a year, with falls along the way.",
+      "start": 384.054,
+      "end": 389.373,
+      "duration": 5.319
+    },
+    {
+      "id": 79,
+      "scene": "T6_staying_power",
+      "caption": "In AMFI's yearly table, SIP money fell just once: in the year the index jumped 72.5%.",
+      "vo": "In AMFI's yearly table, S-I-P money fell just once: in the year the index jumped seventy-two point five percent.",
+      "start": 389.823,
+      "end": 395.778,
+      "duration": 5.955
+    },
+    {
+      "id": 80,
+      "scene": "T6_staying_power",
+      "caption": "In October 2026, after a September fall, 59.12 lakh SIPs were discontinued or completed, against 50.68 lakh new.",
+      "vo": "In October twenty twenty-six, after a September fall, fifty-nine point one two lakh S-I-Ps were discontinued or completed, against fifty point six eight lakh new.",
+      "start": 396.228,
+      "end": 404.321,
+      "duration": 8.093
+    },
+    {
+      "id": 81,
+      "scene": "T6_staying_power",
+      "caption": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+      "vo": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+      "start": 404.721,
+      "end": 410.092,
+      "duration": 5.371
+    },
+    {
+      "id": 82,
+      "scene": "T6_staying_power",
+      "caption": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+      "vo": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+      "start": 410.492,
+      "end": 414.89,
+      "duration": 4.398
+    },
+    {
+      "id": 83,
+      "scene": "T6_staying_power",
+      "caption": "And stopping is not selling: the units already bought stay invested.",
+      "vo": "And stopping is not selling: the units already bought stay invested.",
+      "start": 415.34,
+      "end": 418.534,
+      "duration": 3.194
+    },
+    {
+      "id": 84,
+      "scene": "T6_staying_power",
+      "caption": "A loss or a gain is locked in only when units are sold.",
+      "vo": "A loss or a gain is locked in only when units are sold.",
+      "start": 418.934,
+      "end": 421.725,
+      "duration": 2.791
+    },
+    {
+      "id": 85,
+      "scene": "T6_staying_power",
+      "caption": "How much does bad timing cost? In US data, Morningstar puts the gap at 1.2 points a year.",
+      "vo": "How much does bad timing cost? In US data, Morningstar puts the gap at one point two points a year.",
+      "start": 422.325,
+      "end": 427.828,
+      "duration": 5.503
+    },
+    {
+      "id": 86,
+      "scene": "T6_staying_power",
+      "caption": "A 2026 study in the Financial Analysts Journal puts it nearer 0.1. The size is disputed.",
+      "vo": "A twenty twenty-six study in the Financial Analysts Journal puts it nearer zero point one. The size is disputed.",
+      "start": 428.228,
+      "end": 433.909,
+      "duration": 5.681
+    },
+    {
+      "id": 87,
+      "scene": "T6_staying_power",
+      "caption": "So, not advice: habits and questions.",
+      "vo": "So, not advice: habits and questions.",
+      "start": 434.509,
+      "end": 437.009,
+      "duration": 2.499
+    },
+    {
+      "id": 88,
+      "scene": "T6_staying_power",
+      "caption": "Knowing that an SIP buys units, not returns.",
+      "vo": "Knowing that an S-I-P buys units, not returns.",
+      "start": 437.459,
+      "end": 440.147,
+      "duration": 2.688
+    },
+    {
+      "id": 89,
+      "scene": "T6_staying_power",
+      "caption": "Reading the assumed rate behind every illustration.",
+      "vo": "Reading the assumed rate behind every illustration.",
+      "start": 440.547,
+      "end": 443.044,
+      "duration": 2.498
+    },
+    {
+      "id": 90,
+      "scene": "T6_staying_power",
+      "caption": "Asking what a plan costs each year, and how its gains are taxed.",
+      "vo": "Asking what a plan costs each year, and how its gains are taxed.",
+      "start": 443.444,
+      "end": 446.576,
+      "duration": 3.132
+    },
+    {
+      "id": 91,
+      "scene": "T6_staying_power",
+      "caption": "Deciding in advance what a fall would mean for you.",
+      "vo": "Deciding in advance what a fall would mean for you.",
+      "start": 446.976,
+      "end": 449.091,
+      "duration": 2.115
+    },
+    {
+      "id": 92,
+      "scene": "T6_staying_power",
+      "caption": "Checking whether a planned stop is a stop, or a sale.",
+      "vo": "Checking whether a planned stop is a stop, or a sale.",
+      "start": 449.491,
+      "end": 452.245,
+      "duration": 2.754
+    },
+    {
+      "id": 93,
+      "scene": "T6_staying_power",
+      "caption": "And asking of any number: which dates?",
+      "vo": "And asking of any number: which dates?",
+      "start": 452.645,
+      "end": 454.99,
+      "duration": 2.345
+    },
+    {
+      "id": 94,
+      "scene": "T6_staying_power",
+      "caption": "The same \u20b910,000 a month, the same index: \u20b940.8 lakh, or \u20b915.2 lakh.",
+      "vo": "The same ten thousand rupees a month, the same index: forty point eight lakh, or fifteen point two.",
+      "start": 457.99,
+      "end": 462.502,
+      "duration": 4.512
+    },
+    {
+      "id": 95,
+      "scene": "T6_staying_power",
+      "caption": "Behind them stand 211 ten-year runs, each with its own dates.",
+      "vo": "Behind them stand two hundred and eleven ten-year runs, each with its own dates.",
+      "start": 462.952,
+      "end": 466.541,
+      "duration": 3.589
+    },
+    {
+      "id": 96,
+      "scene": "T6_staying_power",
+      "caption": "One decade never described all of them.",
+      "vo": "One decade never described all of them.",
+      "start": 467.041,
+      "end": 469.083,
+      "duration": 2.042
+    }
+  ]
+}

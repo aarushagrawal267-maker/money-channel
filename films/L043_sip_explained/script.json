@@ -1,0 +1,816 @@
+{
+ "title": "How Does SIP Work? ₹10,000 a Month: ₹15 Lakh or ₹41 Lakh",
+ "takes": [
+  {
+   "take": "T1_hook_machine",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹10,000 a month into the Nifty 50, India's top-50 index, for exactly ten years.",
+     "spoken": "Ten thousand rupees a month into the Nifty fifty, India's top-fifty index, for exactly ten years.",
+     "hero": "1A frame 0 (moving): two grain bins on one linear ₹ scale, the jute (money put in) rising in both as the camera pushes in; the slate PAST · 10 YEARS · INDEX, NOT A FUND",
+     "typed": "PAST · 10 YEARS · INDEX, NOT A FUND · NIFTY 50 TRI · NSE INDICES · TO 31 DEC 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "One saver started in October 2000 and ended with about ₹40.8 lakh.",
+     "spoken": "One saver started in October two thousand and ended with about forty point eight lakh rupees.",
+     "hero": "1A: the left bin's wheat surges to ₹40.8 lakh on 'forty'; XIRR lit",
+     "typed": "OCT 2000 – SEP 2010 · ₹40.8 LAKH · XIRR 23.2% A YEAR",
+     "gap_after": 0.35
+    },
+    {
+     "id": 3,
+     "text": "Another started in April 2010 and ended with about ₹15.2 lakh.",
+     "spoken": "Another started in April twenty ten and ended with about fifteen point two lakh rupees.",
+     "hero": "1A: the right bin's wheat rises to ₹15.2 lakh on 'fifteen'",
+     "typed": "APR 2010 – MAR 2020 · ₹15.2 LAKH · XIRR 4.6% A YEAR",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Both put in ₹12 lakh.",
+     "spoken": "Both put in twelve lakh rupees.",
+     "hero": "1A: the red chalk line snaps across both bins at ₹12 lakh on 'twelve'",
+     "typed": "₹12 LAKH PUT IN, BOTH",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "Same amount. Same index. Ten years each. Almost three times the money.",
+     "spoken": "Same amount. Same index. Ten years each. Almost three times the money.",
+     "hero": "1A: dashed copies of the short bin stacked along the tall one on 'three'",
+     "typed": "2.7× · COMPUTED · 40.8 ÷ 15.2",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "These are past results of the index itself: not any fund, and before fees or tax.",
+     "spoken": "These are past results of the index itself: not any fund, and before fees or tax.",
+     "hero": "1A: the slate's honesty lines underlined vermilion on 'past' and 'fees'",
+     "typed": "BEFORE COSTS AND TAX · COMPUTED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "They show how a systematic investment plan, or SIP, really works.",
+     "spoken": "They show how a systematic investment plan, or S-I-P, really works.",
+     "hero": "1A: HOW DOES SIP WORK? stencilled on the floor on 'S-I-P'",
+     "typed": "HOW DOES SIP WORK?",
+     "gap_after": 0.55
+    },
+    {
+     "id": 8,
+     "text": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+     "spoken": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+     "hero": "1B: slate A lights (the open question)",
+     "typed": "A · THE LATER START: A MISTAKE? · ANSWER: CHAPTER IV",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "SIPs are said to average out the market. They do, but not the way most people think.",
+     "spoken": "S-I-Ps are said to average out the market. They do, but not the way most people think.",
+     "hero": "1B: slate B lights",
+     "typed": "B · AVERAGING: WHAT IT REALLY DOES · ANSWER: CHAPTER II",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "And one cost compounds just as surely as the returns.",
+     "spoken": "And one cost compounds just as surely as the returns.",
+     "hero": "1B: slate C lights",
+     "typed": "C · A COST THAT COMPOUNDS · ANSWER: CHAPTER V",
+     "gap_after": 0.7
+    },
+    {
+     "id": 11,
+     "text": "First, the machine itself.",
+     "spoken": "First, the machine itself.",
+     "hero": "1B: the hand-off to 1C, an arrow",
+     "typed": "NEXT: THE MACHINE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 12,
+     "text": "The mutual-fund industry body, AMFI, defines an SIP as a fixed amount, invested at fixed intervals.",
+     "spoken": "The mutual-fund industry body, AMFI, defines an S-I-P as a fixed amount, invested at fixed intervals.",
+     "hero": "1C: AMFI's definition on a RECREATION card, 'a fixed amount' marked",
+     "typed": "WHAT AN SIP IS · AMFI · WHAT SIP MEANS · RECREATION",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "Say once a month, from as little as ₹500.",
+     "spoken": "Say once a month, from as little as five hundred rupees.",
+     "hero": "1C: twelve monthly sacks drop into their chalked slots on 'once'; THE UNIT stencilled",
+     "typed": "1 SACK = ONE MONTH'S ₹10,000 · THE GRAIN IN IT = THE UNITS IT BUYS · MINIMUM ₹500 A MONTH · ₹250 UNDER CHHOTI SIP",
+     "gap_after": 0.45
+    },
+    {
+     "id": 14,
+     "text": "Each instalment buys units at that day's NAV: the net asset value.",
+     "spoken": "Each instalment buys units at that day's N-A-V: the net asset value.",
+     "hero": "1D: the formula slate, NAV = lit",
+     "typed": "NAV · THE PRICE OF ONE UNIT",
+     "gap_after": 0.4
+    },
+    {
+     "id": 15,
+     "text": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+     "spoken": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+     "hero": "1D: the formula fills in on 'net' and 'divided'; worked out daily",
+     "typed": "NAV = NET ASSETS ÷ UNITS OUTSTANDING · REG. 43",
+     "gap_after": 0.45
+    },
+    {
+     "id": 16,
+     "text": "In an equity fund, money that reaches the scheme's account by 3 pm gets that day's closing NAV.",
+     "spoken": "In an equity fund, money that reaches the scheme's account by three in the afternoon gets that day's closing N-A-V.",
+     "hero": "1D: the clock at 3:00, the cut-off sector fills on 'three'",
+     "typed": "MONEY IN BY 3:00 PM · CLOSING NAV OF THE DAY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 17,
+     "text": "So the same ₹10,000 buys more units on a cheap day, and fewer on a dear one.",
+     "spoken": "So the same ten thousand rupees buys more units on a cheap day, and fewer on a dear one.",
+     "hero": "1D: the same ₹10,000 sack pours a big heap (cheap day) and a small heap (dear day)",
+     "typed": "SAME ₹10,000 · CHEAP DAY · MORE UNITS · DEAR DAY · FEWER UNITS",
+     "gap_after": 0.55
+    },
+    {
+     "id": 18,
+     "text": "Where does the money sit? Under SEBI's rules, in force since April 2026, a mutual fund is a trust.",
+     "spoken": "Where does the money sit? Under SEBI's rules, in force since April twenty twenty-six, a mutual fund is a trust.",
+     "hero": "1E: the trust as a sealed godown; the regulations dated",
+     "typed": "THE TRUST · SEBI (MUTUAL FUNDS) REGULATIONS, 2026 · IN FORCE 1 APR 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 19,
+     "text": "A trustee company holds its property in trust for the unit holders.",
+     "spoken": "A trustee company holds its property in trust for the unit holders.",
+     "hero": "1E: the trustee's padlock on the door lights; unit-holder tokens outside",
+     "typed": "TRUSTEE COMPANY · HOLDS IT IN TRUST · UNIT HOLDERS",
+     "gap_after": 0.35
+    },
+    {
+     "id": 20,
+     "text": "An asset management company, appointed by the trustee, runs the money.",
+     "spoken": "An asset management company, appointed by the trustee, runs the money.",
+     "hero": "1E: the AMC's register lights",
+     "typed": "AMC · MANAGES THE SCHEME · REG. 12",
+     "gap_after": 0.35
+    },
+    {
+     "id": 21,
+     "text": "And a custodian keeps the assets safe.",
+     "spoken": "And a custodian keeps the assets safe.",
+     "hero": "1E: the custodian's strongbox and key light",
+     "typed": "CUSTODIAN · SAFEKEEPING OF ASSETS · REG. 13",
+     "gap_after": 0.6
+    },
+    {
+     "id": 22,
+     "text": "In November 2026, by AMFI data released on 10 December 2026, SIPs brought in ₹31,965 crore.",
+     "spoken": "In November twenty twenty-six, by AMFI data released on the tenth of December, twenty twenty-six, S-I-Ps brought in thirty-one thousand, nine hundred and sixty-five crore rupees.",
+     "hero": "1F: eleven November jute bars; the 2026 bar and ₹31,965 CRORE land on 'thirty-one'",
+     "typed": "SIP MONEY, EVERY NOVEMBER · ₹31,965 CRORE · AMFI · NOVEMBER 2026 · RELEASED 10 DEC 2026 · 8.2× IN TEN YEARS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 23,
+     "text": "That came from about 9.99 crore accounts: roughly ₹3,200 each.",
+     "spoken": "That came from about nine point nine nine crore accounts: roughly three thousand, two hundred rupees each.",
+     "hero": "1F: 9.99 CRORE SIP ACCOUNTS on 'nine', ≈ ₹3,200 PER ACCOUNT on 'three'",
+     "typed": "9.99 CRORE SIP ACCOUNTS · ≈ ₹3,200 PER ACCOUNT · COMPUTED · ACCOUNTS, NOT PEOPLE",
+     "gap_after": 0.55
+    },
+    {
+     "id": 24,
+     "text": "So what happens to all those units when prices swing?",
+     "spoken": "So what happens to all those units when prices swing?",
+     "hero": "1F: the hand-off; then U1 (the payoff chalked on) and the turn over the weighing scale to J2",
+     "typed": "NEXT: II · AVERAGING, HONESTLY",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T2_averaging",
+   "lines": [
+    {
+     "id": 25,
+     "text": "Take five months, ₹10,000 each, with the NAV at ₹10, ₹12, ₹15, ₹20 and ₹25.",
+     "spoken": "Take five months, ten thousand rupees each, with the N-A-V at ten, twelve, fifteen, twenty and twenty-five rupees.",
+     "hero": "PLAN 2A: five SAME ₹10,000 sacks at five chalked price slates (₹10 ... ₹25)",
+     "typed": "ILLUSTRATION · MADE-UP PRICES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 26,
+     "text": "At ₹10, the money buys 1,000 units. At ₹25, just 400.",
+     "spoken": "At ten rupees, the money buys a thousand units. At twenty-five, just four hundred.",
+     "hero": "PLAN 2A: heaps sized true to units: 1,000 ... 400",
+     "typed": "1,000 UNITS · 400 UNITS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 27,
+     "text": "In all, ₹50,000 buys 3,400 units.",
+     "spoken": "In all, fifty thousand rupees buys three thousand, four hundred units.",
+     "hero": "PLAN 2A: the five heaps add up",
+     "typed": "3,400 UNITS · ₹50,000",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "So a unit cost ₹14.71 on average, while the average price was ₹16.40.",
+     "spoken": "So a unit cost fourteen point seven one rupees on average, while the average price was sixteen point four.",
+     "hero": "PLAN 2A: two lines on one ₹ axis: average cost vs average price",
+     "typed": "AVERAGE COST ₹14.71 · AVERAGE PRICE ₹16.40 · COMPUTED",
+     "gap_after": 0.45
+    },
+    {
+     "id": 29,
+     "text": "That is rupee-cost averaging: more units when they are cheap.",
+     "spoken": "That is rupee cost averaging: more units when they are cheap.",
+     "hero": "PLAN 2A: more grain in the cheap months (never type the spoken name of the method)",
+     "typed": "MORE UNITS WHEN CHEAP",
+     "gap_after": 0.55
+    },
+    {
+     "id": 30,
+     "text": "Then run the same five prices backwards, from ₹25 down to ₹10.",
+     "spoken": "Then run the same five prices backwards, from twenty-five rupees down to ten.",
+     "hero": "PLAN 2B: the same five prices reversed",
+     "typed": "₹25 → ₹10",
+     "gap_after": 0.4
+    },
+    {
+     "id": 31,
+     "text": "Again 3,400 units, at the same average cost.",
+     "spoken": "Again three thousand, four hundred units, at the same average cost.",
+     "hero": "PLAN 2B: the same heaps in reverse",
+     "typed": "3,400 UNITS · ₹14.71",
+     "gap_after": 0.4
+    },
+    {
+     "id": 32,
+     "text": "But at ₹10 a unit, they are worth ₹34,000, for ₹50,000 put in.",
+     "spoken": "But at ten rupees a unit, they are worth thirty-four thousand rupees, for fifty thousand put in.",
+     "hero": "PLAN 2B: a bin ending below the red chalk line",
+     "typed": "WORTH ₹34,000 · ₹50,000 IN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+     "spoken": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+     "hero": "PLAN 2C: two bins side by side (₹85,000 / ₹34,000), the red line at ₹50,000; answer B",
+     "typed": "B · ANSWERED",
+     "gap_after": 0.6
+    },
+    {
+     "id": 34,
+     "text": "On the real index, rescaled to ₹10 near a market top, the first instalment bought 1,000 units.",
+     "spoken": "On the real index, rescaled to ten rupees near a market top, the first instalment bought a thousand units.",
+     "hero": "PLAN 2D: the real 2008 path: 24 monthly heaps, rescaled",
+     "typed": "INDEX RESCALED TO ₹10 ON 1 JAN 2008 · NOT A FUND NAV",
+     "gap_after": 0.4
+    },
+    {
+     "id": 35,
+     "text": "Eleven months later, after a crash, the same amount bought about 2,270.",
+     "spoken": "Eleven months later, after a crash, the same amount bought about two thousand, two hundred and seventy.",
+     "hero": "PLAN 2D: the biggest heap, 1 Dec 2008",
+     "typed": "≈ 2,270 UNITS · 1 DEC 2008 · ₹4.41",
+     "gap_after": 0.55
+    },
+    {
+     "id": 36,
+     "text": "Does spreading money out beat putting it all in at once?",
+     "spoken": "Does spreading money out beat putting it all in at once?",
+     "hero": "PLAN 2E: a strip of 319 twelve-month windows",
+     "typed": "319 PAST 12-MONTH WINDOWS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 37,
+     "text": "With the money already in hand, investing all at once did better in about 7 of 10 past 12-month windows.",
+     "spoken": "With the money already in hand, investing all at once did better in about seven of ten past twelve-month windows.",
+     "hero": "PLAN 2E: 223 lump-sum ahead",
+     "typed": "≈ 7 IN 10 · COMPUTED · WAITING CASH EARNING NOTHING",
+     "gap_after": 0.4
+    },
+    {
+     "id": 38,
+     "text": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+     "spoken": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+     "hero": "PLAN 2E: FINRA's words on a RECREATION card",
+     "typed": "FINRA (US REGULATOR) · 19 MAY 2026 · RECREATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 39,
+     "text": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+     "spoken": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+     "hero": "PLAN 2E: the salary flip side lit",
+     "typed": "A SALARY SIP IS NOT A CHOICE AGAINST A LUMP SUM",
+     "gap_after": 0.55
+    },
+    {
+     "id": 40,
+     "text": "If the timing of each rupee matters this much, what does time itself do?",
+     "spoken": "If the timing of each rupee matters this much, what does time itself do?",
+     "hero": "PLAN 2F: the hand-off",
+     "typed": "NEXT: III · THE MATHS OF TIME",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T3_time",
+   "lines": [
+    {
+     "id": 41,
+     "text": "Assume, for illustration only, a steady 10% a year, by the industry body's calculator method.",
+     "spoken": "Assume, for illustration only, a steady ten percent a year, by the industry body's calculator method.",
+     "hero": "PLAN 3A: the calculator formula chalked; the ILLUSTRATION stamp",
+     "typed": "ILLUSTRATION · ASSUMED 10% A YEAR · NOT A FORECAST",
+     "gap_after": 0.4
+    },
+    {
+     "id": 42,
+     "text": "Ten years of ₹10,000 a month: ₹12 lakh in, about ₹20.7 lakh at the end.",
+     "spoken": "Ten years of ten thousand a month: twelve lakh in, about twenty point seven lakh at the end.",
+     "hero": "PLAN 3A: a 10-year bin",
+     "typed": "₹20.7 LAKH · ₹12 LAKH PUT IN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 43,
+     "text": "Twenty years: about ₹76.6 lakh.",
+     "spoken": "Twenty years: about seventy-six point six lakh.",
+     "hero": "PLAN 3B: the 20-year bin",
+     "typed": "₹76.6 LAKH",
+     "gap_after": 0.4
+    },
+    {
+     "id": 44,
+     "text": "Thirty years: about ₹2.28 crore. Three times the years, eleven times the money.",
+     "spoken": "Thirty years: about two point two eight crore. Three times the years, eleven times the money.",
+     "hero": "PLAN 3B: the 30-year bin runs off the top; the camera pans up",
+     "typed": "₹2.28 CRORE · 3× THE YEARS · 11× THE MONEY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 45,
+     "text": "The last ten years add more than the first twenty did, because growth earns growth.",
+     "spoken": "The last ten years add more than the first twenty did, because growth earns growth.",
+     "hero": "PLAN 3B: a bracket on the last ten years",
+     "typed": "YEARS 21-30 ADD ₹1.51 CRORE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 46,
+     "text": "Start at 30 and stop at 60: that is the ₹2.28 crore.",
+     "spoken": "Start at thirty and stop at sixty: that is the two point two eight crore.",
+     "hero": "PLAN 3C: start at 30, stop at 60",
+     "typed": "AGE 30 → 60 · ₹2.28 CRORE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 47,
+     "text": "Start at 35 instead: about ₹1.34 crore. Start at 40: about ₹76.6 lakh.",
+     "spoken": "Start at thirty-five instead: about one point three four crore. Start at forty: about seventy-six point six lakh.",
+     "hero": "PLAN 3C: start at 35 / 40",
+     "typed": "AGE 35 → ₹1.34 CRORE · AGE 40 → ₹76.6 LAKH",
+     "gap_after": 0.4
+    },
+    {
+     "id": 48,
+     "text": "Catching up from 40 would take nearly ₹30,000 a month.",
+     "spoken": "Catching up from forty would take nearly thirty thousand rupees a month.",
+     "hero": "PLAN 3C: the catch-up",
+     "typed": "≈ ₹29,768 A MONTH FROM 40 · COMPUTED",
+     "gap_after": 0.55
+    },
+    {
+     "id": 49,
+     "text": "Or raise the ₹10,000 by 5% every year.",
+     "spoken": "Or raise the ten thousand by five percent every year.",
+     "hero": "PLAN 3D: yearly sacks growing 5% a row",
+     "typed": "+5% A YEAR",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "Over twenty years, about ₹39.7 lakh goes in, and it grows to about ₹1.08 crore.",
+     "spoken": "Over twenty years, about thirty-nine point seven lakh goes in, and it grows to about one point zero eight crore.",
+     "hero": "PLAN 3D: the step-up bin beside the flat one",
+     "typed": "₹39.7 LAKH IN · ₹1.08 CRORE",
+     "gap_after": 0.55
+    },
+    {
+     "id": 51,
+     "text": "At 8% or 12% instead, every one of these numbers moves.",
+     "spoken": "At eight or twelve percent instead, every one of these numbers moves.",
+     "hero": "PLAN 3E: 8% and 12% as ghost marks (no hero number for 12%)",
+     "typed": "8% · 12% · ASSUMED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 52,
+     "text": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+     "spoken": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+     "hero": "PLAN 3E: AMFI's disclaimer on a RECREATION card",
+     "typed": "AMFI CALCULATOR PAGE · RECREATION",
+     "gap_after": 0.55
+    },
+    {
+     "id": 53,
+     "text": "So nobody gets a steady rate. What did real years do?",
+     "spoken": "So nobody gets a steady rate. What did real years do?",
+     "hero": "PLAN 3F: the hand-off",
+     "typed": "NEXT: IV · REAL HISTORY",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T4_history",
+   "lines": [
+    {
+     "id": 54,
+     "text": "Take every ten-year run of monthly instalments since July 1999. There are 211 of them.",
+     "spoken": "Take every ten-year run of monthly instalments since July nineteen ninety-nine. There are two hundred and eleven of them.",
+     "hero": "PLAN 4A: the 211-window histogram",
+     "typed": "211 WINDOWS · JUL 1999 – DEC 2026 · PAST · COMPUTED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 55,
+     "text": "Not one lost money. The middle one made 13.5% a year.",
+     "spoken": "Not one lost money. The middle one made thirteen point five percent a year.",
+     "hero": "PLAN 4A: none below zero; the median marked",
+     "typed": "NONE LOST · MEDIAN 13.5%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 56,
+     "text": "But five made less than 8%, and the dates decided which.",
+     "spoken": "But five made less than eight percent, and the dates decided which.",
+     "hero": "PLAN 4A: the 5 under 8% lit",
+     "typed": "5 UNDER 8%",
+     "gap_after": 0.55
+    },
+    {
+     "id": 57,
+     "text": "The best began in October 2000, after a fall, and rode a boom: 23.2% a year.",
+     "spoken": "The best began in October two thousand, after a fall, and rode a boom: twenty-three point two percent a year.",
+     "hero": "PLAN 4B: the best window lit; its monthly path",
+     "typed": "OCT 2000 – SEP 2010 · 23.2%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "Even a start in January 2008, near the peak, turned ₹1 lakh into about ₹62,000 after ten instalments.",
+     "spoken": "Even a start in January two thousand eight, near the peak, turned one lakh rupees into about sixty-two thousand after ten instalments.",
+     "hero": "PLAN 4C: the 2008 ride: value vs money in",
+     "typed": "₹1 LAKH → ≈ ₹62,000 · INDEX −59.5% PEAK TO LOW",
+     "gap_after": 0.4
+    },
+    {
+     "id": 59,
+     "text": "After two years, it was up 31%. Over ten years, 12.7% a year.",
+     "spoken": "After two years, it was up thirty-one percent. Over ten years, twelve point seven percent a year.",
+     "hero": "PLAN 4C: +31% after 24; 12.7% over ten years",
+     "typed": "+31% · 12.7% XIRR",
+     "gap_after": 0.55
+    },
+    {
+     "id": 60,
+     "text": "The worst began in April 2010 and ended in March 2020, inside a crash.",
+     "spoken": "The worst began in April twenty ten and ended in March twenty twenty, inside a crash.",
+     "hero": "PLAN 4D: the worst window lit",
+     "typed": "APR 2010 – MAR 2020",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "From 14 January to 23 March 2020, the index fell 38%.",
+     "spoken": "From the fourteenth of January to the twenty-third of March twenty twenty, the index fell thirty-eight percent.",
+     "hero": "PLAN 4D: the crash days",
+     "typed": "14 JAN → 23 MAR 2020 · −38%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "Its 4.6% a year did not keep up with prices, which rose about 5.9% a year.",
+     "spoken": "Its four point six percent a year did not keep up with prices, which rose about five point nine percent a year.",
+     "hero": "PLAN 4D: 4.6% vs prices",
+     "typed": "4.6% VS CPI ≈ 5.9% A YEAR · COMPUTED",
+     "gap_after": 0.45
+    },
+    {
+     "id": 63,
+     "text": "That saver did nothing wrong. The last month did it.",
+     "spoken": "That saver did nothing wrong. The last month did it.",
+     "hero": "PLAN 4D: answer A",
+     "typed": "A · ANSWERED · THE DATES DECIDED",
+     "gap_after": 0.55
+    },
+    {
+     "id": 64,
+     "text": "Twelve more instalments, to March 2021, and it was worth ₹27.8 lakh, for ₹13.2 lakh put in.",
+     "spoken": "Twelve more instalments, to March twenty twenty-one, and it was worth twenty-seven point eight lakh, for thirteen point two lakh put in.",
+     "hero": "PLAN 4E: twelve more instalments",
+     "typed": "₹27.8 LAKH · ₹13.2 LAKH IN · 12.9%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 65,
+     "text": "And over five years, one window did lose money, ending in the same crash.",
+     "spoken": "And over five years, one window did lose money, ending in the same crash.",
+     "hero": "PLAN 4F: five-year windows: one lost",
+     "typed": "APR 2015 – MAR 2020 · −2.8% A YEAR",
+     "gap_after": 0.55
+    },
+    {
+     "id": 66,
+     "text": "But these are index figures. A real fund takes its costs first.",
+     "spoken": "But these are index figures. A real fund takes its costs first.",
+     "hero": "PLAN 4F: the hand-off",
+     "typed": "NEXT: V · COSTS AND TAX",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T5_costs_tax",
+   "lines": [
+    {
+     "id": 67,
+     "text": "SEBI caps what an equity fund may charge as its base expense ratio.",
+     "spoken": "SEBI caps what an equity fund may charge as its base expense ratio.",
+     "hero": "PLAN 5A: the BER staircase, 2026 beside 2018",
+     "typed": "MAXIMUMS · SEBI (MUTUAL FUNDS) REGULATIONS, 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 68,
+     "text": "Up to 2.10% a year on its first ₹500 crore of assets, falling in steps to 0.95% above ₹50,000 crore.",
+     "spoken": "Up to two point one percent a year on its first five hundred crore of assets, falling in steps to zero point nine five percent above fifty thousand crore.",
+     "hero": "PLAN 5A: the slabs",
+     "typed": "2.10% → 0.95%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 69,
+     "text": "Brokerage, transaction costs and levies come on top, and an exit load can take up to 3%.",
+     "spoken": "Brokerage, transaction costs and levies come on top, and an exit load can take up to three percent.",
+     "hero": "PLAN 5A: extras on top; the exit-load cap",
+     "typed": "BROKERAGE UP TO 0.06% · EXIT LOAD ≤ 3% OF NAV",
+     "gap_after": 0.55
+    },
+    {
+     "id": 70,
+     "text": "Direct plans pay no distributor commission, so they cost less.",
+     "spoken": "Direct plans pay no distributor commission, so they cost less.",
+     "hero": "PLAN 5B: direct vs regular",
+     "typed": "DIRECT PLANS: NO COMMISSION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "In SEBI's data for 2021-22, regular plans of equity funds cost about one point more a year.",
+     "spoken": "In SEBI's data for twenty twenty-one to twenty-two, regular plans of equity funds cost about one point more a year.",
+     "hero": "PLAN 5B: SEBI's FY 2021-22 table",
+     "typed": "SEBI DATA · FY 2021-22 · PUBLISHED MAY 2023 · ≈ 0.9-1.1 POINTS",
+     "gap_after": 0.55
+    },
+    {
+     "id": 72,
+     "text": "Over twenty years, at an assumed 10% against 9%, that is ₹76.6 lakh against ₹67.3 lakh.",
+     "spoken": "Over twenty years, at an assumed ten percent against nine, that is seventy-six point six lakh against sixty-seven point three.",
+     "hero": "PLAN 5C: 10% vs 9% over 20 years (ILLUSTRATION)",
+     "typed": "₹76.6 LAKH · ₹67.3 LAKH",
+     "gap_after": 0.45
+    },
+    {
+     "id": 73,
+     "text": "On the real index over twenty years, one point more cost about ₹9.7 lakh.",
+     "spoken": "On the real index over twenty years, one point more cost about nine point seven lakh rupees.",
+     "hero": "PLAN 5C: the real path minus 1% vs 2%; answer C",
+     "typed": "₹9.7 LAKH · JAN 2007 – DEC 2026 · C · ANSWERED",
+     "gap_after": 0.6
+    },
+    {
+     "id": 74,
+     "text": "Tax is dated too: rates in place since 23 July 2024, under the tax law in force in December 2026.",
+     "spoken": "Tax is dated too: rates in place since the twenty-third of July twenty twenty-four, under the tax law in force in December twenty twenty-six.",
+     "hero": "PLAN 5D: the tax slate dated",
+     "typed": "TAX LAW IN FORCE DEC 2026 · RATES SINCE 23 JUL 2024",
+     "gap_after": 0.4
+    },
+    {
+     "id": 75,
+     "text": "Gains on units held up to twelve months: 20%. Held longer: 12.5% on gains above ₹1.25 lakh a year.",
+     "spoken": "Gains on units held up to twelve months: twenty percent. Held longer: twelve point five percent on gains above one point two five lakh a year.",
+     "hero": "PLAN 5D: the two rules",
+     "typed": "≤ 12 MONTHS: 20% · LONGER: 12.5% ABOVE ₹1.25 LAKH · BEFORE SURCHARGE AND CESS",
+     "gap_after": 0.45
+    },
+    {
+     "id": 76,
+     "text": "Rules change: the cost caps were cut in April 2026, and a Union Budget can change the tax.",
+     "spoken": "Rules change: the cost caps were cut in April twenty twenty-six, and a Union Budget can change the tax.",
+     "hero": "PLAN 5E: the old caps struck, the new chalked",
+     "typed": "CAPS CUT · 1 APR 2026",
+     "gap_after": 0.55
+    },
+    {
+     "id": 77,
+     "text": "The maths and the costs can be worked out. The hardest part is the investor.",
+     "spoken": "The maths and the costs can be worked out. The hardest part is the investor.",
+     "hero": "PLAN 5F: the hand-off",
+     "typed": "NEXT: VI · STAYING POWER",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T6_staying_power",
+   "lines": [
+    {
+     "id": 78,
+     "text": "The latest decade, to December 2026, made 11.8% a year, with falls along the way.",
+     "spoken": "The latest decade, to December twenty twenty-six, made eleven point eight percent a year, with falls along the way.",
+     "hero": "PLAN 6A: the latest decade bin",
+     "typed": "JAN 2017 – DEC 2026 · 11.8%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "In AMFI's yearly table, SIP money fell just once: in the year the index jumped 72.5%.",
+     "spoken": "In AMFI's yearly table, S-I-P money fell just once: in the year the index jumped seventy-two point five percent.",
+     "hero": "PLAN 6A: yearly SIP money, FY 2020-21's dip beside the index's rise",
+     "typed": "FY 2020-21 · −4.0% · INDEX +72.5%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 80,
+     "text": "In October 2026, after a September fall, 59.12 lakh SIPs were discontinued or completed, against 50.68 lakh new.",
+     "spoken": "In October twenty twenty-six, after a September fall, fifty-nine point one two lakh S-I-Ps were discontinued or completed, against fifty point six eight lakh new.",
+     "hero": "PLAN 6B: new vs discontinued-or-completed pairs, Oct 2026 lit",
+     "typed": "OCT 2026 · 50.68 LAKH NEW SIPS · 59.12 LAKH ENDED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 81,
+     "text": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+     "spoken": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+     "hero": "PLAN 6B: AMFI's footnote on a RECREATION card",
+     "typed": "AMFI · FOOTNOTE · RECREATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+     "spoken": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+     "hero": "PLAN 6B: no reasons in the data",
+     "typed": "NO REASONS RECORDED",
+     "gap_after": 0.45
+    },
+    {
+     "id": 83,
+     "text": "And stopping is not selling: the units already bought stay invested.",
+     "spoken": "And stopping is not selling: the units already bought stay invested.",
+     "hero": "PLAN 6C: new sacks stop arriving; the stack stays",
+     "typed": "STOP ≠ SALE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 84,
+     "text": "A loss or a gain is locked in only when units are sold.",
+     "spoken": "A loss or a gain is locked in only when units are sold.",
+     "hero": "PLAN 6C: a sale carries sacks out",
+     "typed": "LOCKED IN ONLY ON REDEMPTION",
+     "gap_after": 0.6
+    },
+    {
+     "id": 85,
+     "text": "How much does bad timing cost? In US data, Morningstar puts the gap at 1.2 points a year.",
+     "spoken": "How much does bad timing cost? In US data, Morningstar puts the gap at one point two points a year.",
+     "hero": "PLAN 6D: Morningstar's US gap",
+     "typed": "1.2 POINTS · MORNINGSTAR · US · DECADE TO DEC 2025",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "A 2026 study in the Financial Analysts Journal puts it nearer 0.1. The size is disputed.",
+     "spoken": "A twenty twenty-six study in the Financial Analysts Journal puts it nearer zero point one. The size is disputed.",
+     "hero": "PLAN 6D: the FAJ study beside it",
+     "typed": "0.10 · FAJ · 12 MAY 2026 · DISPUTED",
+     "gap_after": 0.6
+    },
+    {
+     "id": 87,
+     "text": "So, not advice: habits and questions.",
+     "spoken": "So, not advice: habits and questions.",
+     "hero": "PLAN 6E: habits and questions, not advice",
+     "typed": "NOT ADVICE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 88,
+     "text": "Knowing that an SIP buys units, not returns.",
+     "spoken": "Knowing that an S-I-P buys units, not returns.",
+     "hero": "PLAN 6E: habit 1",
+     "typed": "UNITS, NOT RETURNS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 89,
+     "text": "Reading the assumed rate behind every illustration.",
+     "spoken": "Reading the assumed rate behind every illustration.",
+     "hero": "PLAN 6E: habit 2",
+     "typed": "WHAT RATE WAS ASSUMED?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 90,
+     "text": "Asking what a plan costs each year, and how its gains are taxed.",
+     "spoken": "Asking what a plan costs each year, and how its gains are taxed.",
+     "hero": "PLAN 6E: habit 3",
+     "typed": "WHAT DOES IT COST? HOW IS IT TAXED?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 91,
+     "text": "Deciding in advance what a fall would mean for you.",
+     "spoken": "Deciding in advance what a fall would mean for you.",
+     "hero": "PLAN 6E: habit 4",
+     "typed": "WHAT WOULD A FALL MEAN?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 92,
+     "text": "Checking whether a planned stop is a stop, or a sale.",
+     "spoken": "Checking whether a planned stop is a stop, or a sale.",
+     "hero": "PLAN 6E: habit 5",
+     "typed": "A STOP OR A SALE?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 93,
+     "text": "And asking of any number: which dates?",
+     "spoken": "And asking of any number: which dates?",
+     "hero": "PLAN 6F: the last question; then U6 and the lift-off",
+     "typed": "WHICH DATES?",
+     "gap_after": 3.0
+    },
+    {
+     "id": 94,
+     "text": "The same ₹10,000 a month, the same index: ₹40.8 lakh, or ₹15.2 lakh.",
+     "spoken": "The same ten thousand rupees a month, the same index: forty point eight lakh, or fifteen point two.",
+     "hero": "PLAN finale: the two bins again, over the whole godown",
+     "typed": "₹40.8 LAKH · ₹15.2 LAKH",
+     "gap_after": 0.45
+    },
+    {
+     "id": 95,
+     "text": "Behind them stand 211 ten-year runs, each with its own dates.",
+     "spoken": "Behind them stand two hundred and eleven ten-year runs, each with its own dates.",
+     "hero": "PLAN finale: the 211-window histogram behind them",
+     "typed": "211 TEN-YEAR WINDOWS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 96,
+     "text": "One decade never described all of them.",
+     "spoken": "One decade never described all of them.",
+     "hero": "PLAN finale: the end screen (nothing in the right 40 %)",
+     "typed": "FOR EDUCATION ONLY · NOT FINANCIAL ADVICE",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NO NEW RESEARCH: every fact, figure, date and quote is from pipeline/specs/L043_sip_explained_research.py and L043_sip_explained_sources.md (built 31 Dec 2026); facts.py holds the research file's MODEL BLOCK verbatim and asserts every on-screen and spoken figure (FILM BLOCK). SECOND-hand items (SEBI Handbook Table 69 'premature terminations', the 8-digit account counts, fund-house behaviour-gap figures, the ~1.35 crore FY17 accounts, FIFO per instalment) are left out.",
+  "THE TITLE WINDOWS (PAST, INDEX NOT A FUND, BEFORE COSTS AND TAX, COMPUTED): ₹10,000 on the first trading day of each month into the Nifty 50 TRI (NSE Indices daily closes), valued at the last close of month 120: Oct 2000 - Sep 2010 -> ₹40,82,833 (XIRR 23.2%); Apr 2010 - Mar 2020 -> ₹15,21,288 (XIRR 4.6%); ₹12 lakh in both; 40.8 / 15.2 = 2.7 ('almost three times'). Title 'How Does SIP Work? ₹10,000 a Month: ₹15 Lakh or ₹41 Lakh' rounds them (asserted).",
+  "I · THE MACHINE: AMFI's definition (exact, RECREATION R1) and minimums ₹500 / ₹250 (Chhoti SIP) [AMFI-SIP-PAGE]; NAV computed daily = net assets ÷ units outstanding, reg. 43 [SEBI-MFREGS-2026]; the 3:00 pm cut-off and closing NAV of the day funds are available, master circular paras 9.4.2-9.4.3 [SEBI-MC-2026]; trust (reg. 9(1)), trustee company holds in trust (2(1)(bbb)), appoints the AMC (12(1)(a)), custodian for safekeeping (13) [SEBI-MFREGS-2026], regulations in force 1 Apr 2026; November 2026: ₹31,965 crore, 998.92 lakh contributing accounts (9.99 crore), released 10 Dec 2026 [AMFI-SIP-PAGE, AMFI-NOTE-2026-11]; ₹3,200 per account = 31,965 crore ÷ 998.92 lakh (COMPUTED); Nov 2016 ₹3,884 crore -> 8.2× (COMPUTED).",
+  "II · AVERAGING (ILLUSTRATION, made-up prices ₹10 / 12 / 15 / 20 / 25): 1,000 / 833.3 / 666.7 / 500 / 400 units = 3,400 for ₹50,000; average cost ₹14.71 vs average price ₹16.40; reversed: the same 3,400, worth ₹34,000 at ₹10. Real path: the index rescaled to ₹10 on 1 Jan 2008: 1,000 units, then 2,269 ('about 2,270') on 1 Dec 2008 at ₹4.41 (eleven months later). Lump sum vs 12-month SIP: the lump sum ahead in 223 of 319 past windows (70%, cash earning nothing; 195 = 61% at 6%) [NI-TRI, COMPUTED]; FINRA 19 May 2026 (exact words).",
+  "III · TIME (ILLUSTRATION, assumed 10%, AMFI calculator method FV = P((1+i)^n - 1)/i × (1+i), i = rate/12) [AMFI-MFSH]: 10 years ₹20,65,520; 20 ₹76,56,969; 30 ₹2,27,93,253 (11.0×); years 21-30 add ₹1.51 crore > ₹76.6 lakh; start 35 ₹1.34 crore, 40 ₹76.6 lakh; catch-up from 40 ₹29,768 a month ('nearly ₹30,000'); 5% step-up 20 years ₹1,08,25,700 for ₹39,67,914 put in; the AMFI calculator page's disclaimer (exact). 177's 12% / end-of-month / ₹99 lakh figures are NOT used.",
+  "IV · HISTORY [NI-TRI, COMPUTED]: 211 ten-year windows Jul 1999 - Dec 2026: none negative, median 13.5%, 5 under 8%, 151 at 12%+; best Oct 2000 - Sep 2010 23.2% (the index fell from Feb 2000's close to Oct 2000); S2008: Jan 2008, ten instalments ₹1 lakh -> ₹61,868 ('about ₹62,000', -38.1%), 24 -> +31.2%, ten years 12.7%; index -59.5% 8 Jan -> 27 Oct 2008; worst Apr 2010 - Mar 2020 4.6% vs CPI 5.9% a year (Apr 2011 - Mar 2020, MoSPI, COMPUTED); the index -38.3% 14 Jan -> 23 Mar 2020; +12 instalments to Mar 2021 ₹27.8 lakh for ₹13.2 lakh (12.9%); five-year windows: one negative (Apr 2015 - Mar 2020, -2.8%).",
+  "V · COSTS AND TAX: BER caps (maximums) 2.10% first ₹500 crore ... 0.95% above ₹50,000 crore (500 + 250 + 1,250 + 3,000 + 5,000 + 40,000), in force 1 Apr 2026, every slab below 2018's; brokerage up to 0.06% and levies on top; exit load ≤ 3% of NAV [SEBI-MFREGS-2026]; direct plans (no distribution commission, separate NAV) [SEBI-MC-2026]; FY 2021-22 regular minus direct total TER 0.87-1.12 points ('about one point') [SEBI-CP-TER-2023]; 10% vs 9% over 20 years ₹76.6 vs ₹67.3 lakh (ILLUSTRATION); real Jan 2007 - Dec 2026 path minus 1% vs 2% a year ₹78.3 vs ₹68.6 lakh = ₹9.7 lakh (COMPUTED); tax in force Dec 2026 (Income-tax Act, 2025 ss. 196 / 198; rates since 23 Jul 2024): 20% up to 12 months, 12.5% above ₹1.25 lakh a year, before surcharge and cess [ITA-2025-ICAI, CBDT-FAQ-2024].",
+  "VI · STAYING POWER: latest decade Jan 2017 - Dec 2026 11.8% [NI-TRI]; FY 2020-21 SIP money -4.0% (the only fall FY17-FY26) while the index rose 72.5% Apr 2020 - Mar 2021 [AMFI-SIP-PAGE, NI-TRI]; Oct 2026 50.68 lakh new vs 59.12 lakh discontinued / tenure completed, after Sep 2026's -6.0%; the SEBI guideline footnote (3 failed consecutive instalments) [AMFI-SIP-PAGE]; Morningstar Mind the Gap 2026 (US, decade to Dec 2025) 1.2 points; FAJ 12 May 2026 0.10% a year on the same data, disputed.",
+  "THE DATE RULE / TIME_SENSITIVE: the voice dates the scale ('In November 2026, by AMFI data released on 10 December 2026') and the tax ('rates in place since 23 July 2024, under the tax law in force in December 2026'; 'a Union Budget can change the tax'), says 'the latest decade, to December 2026', and never says today / now / currently / this year / this month about a figure or rule. On screen: SRC_AMFI, SRC_TRI + PAST, SRC_REGS, SRC_DVR, SRC_TAX, ILLUS (facts.py).",
+  "CARE: no instructions (habits are gerunds, questions; 'So, not advice'); no fund, AMC, app, platform or distributor named; stopping is not selling (lines 83-84); no shaming ('People stop for many [reasons]'); the gap studies in one breath (85-86); costs 'cut in April 2026', 'about one point', dated 2021-22; nominal vs real (62). Chronology lint: after take 1 the years in `text` only move forward (IV 1999 -> 2021, V 2021 -> 2026, VI 2026); the 2008 unit path (II), the FY 2020-21 dip and the real 20-year path are dated ON SCREEN only.",
+  "PRONUNCIATION TEST (31 Dec / 1 Jan, tools/long_film/L043/name_test43.py, names.txt): 'S-I-P' read as letters (Whisper 'SIP', 0.58-0.68 s a token, like 'ess eye pee'), 'N-A-V' as letters, 'SEBI' and 'AMFI' as written, lakh / crore heard right; 'see-bee' heard 'CB' (not used); 'rupee-cost' heard 'root-be-cost' by medium (the spoken text drops the hyphen); FINRA is never said aloud ('A US regulator's investor guide'); 'cess' heard 'SES' (screen only)."
+ ]
+}

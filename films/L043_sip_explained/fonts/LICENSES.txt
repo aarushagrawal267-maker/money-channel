@@ -1,0 +1,18 @@
+L043_sip_explained fonts (all from the google/fonts repository, fetched 1 Jan 2027 UTC, static files as published there). All SIL
+Open Font License 1.1 (the OFL texts are in the same google/fonts folders: ofl/kadwa/OFL.txt, ofl/yantramanav/OFL.txt,
+ofl/vesperlibre/OFL.txt, ofl/dekko/OFL.txt). None of these families was used by an earlier film (checked against
+films/*/fonts/LICENSES.txt on 1 Jan 2027).
+fig.ttf:    Kadwa Bold, Copyright 2014 The Kadwa Project Authors (Sol Matas), https://raw.githubusercontent.com/google/fonts/main/ofl/kadwa/Kadwa-Bold.ttf
+            (hero figures stencilled / painted on the godown floor and on slates; caps 0.705 em; has ₹ × · – → ÷ ≈ ½)
+head.ttf:   Kadwa Bold (as fig): headings, boards, the hook
+cond.ttf:   Yantramanav Regular, Copyright 2015 Erin McLaughlin, https://raw.githubusercontent.com/google/fonts/main/ofl/yantramanav/Yantramanav-Regular.ttf
+            (notes; caps 0.625 em; ₹ × · – ÷ ≈ ½; NO →: draw items.Arrow)
+condm.ttf:  Yantramanav Medium, same family and licence, .../ofl/yantramanav/Yantramanav-Medium.ttf
+condb.ttf:  Yantramanav Bold, same family and licence, .../ofl/yantramanav/Yantramanav-Bold.ttf (labels, source lines)
+label.ttf:  Yantramanav Bold (as condb)
+labelm.ttf: Yantramanav Medium (as condm)
+serif.ttf:  Vesper Libre Regular, Copyright 2014 Mota Italic (Juan Pablo del Peral), https://raw.githubusercontent.com/google/fonts/main/ofl/vesperlibre/VesperLibre-Regular.ttf
+            (RECREATION cards; caps 0.676 em; ₹ × · – ÷ ≈ ½; NO →)
+serifb.ttf: Vesper Libre Medium, same family and licence, .../ofl/vesperlibre/VesperLibre-Medium.ttf
+hand.ttf:   Dekko Regular, Copyright 2014 Indian Type Foundry, https://raw.githubusercontent.com/google/fonts/main/ofl/dekko/Dekko-Regular.ttf
+            (chalk on the price slates; caps 0.556 em; ₹ × · – → ÷ ≈ ½)

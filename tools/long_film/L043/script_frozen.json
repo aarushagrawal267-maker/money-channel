@@ -1,0 +1,804 @@
+{
+ "title": "How Does SIP Work? ₹10,000 a Month: ₹15 Lakh or ₹41 Lakh",
+ "takes": [
+  {
+   "take": "T1_hook_machine",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹10,000 a month into the Nifty 50, India's top-50 index, for exactly ten years.",
+     "spoken": "Ten thousand rupees a month into the Nifty fifty, India's top-fifty index, for exactly ten years.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "One saver started in October 2000 and ended with about ₹40.8 lakh.",
+     "spoken": "One saver started in October two thousand and ended with about forty point eight lakh rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 3,
+     "text": "Another started in April 2010 and ended with about ₹15.2 lakh.",
+     "spoken": "Another started in April twenty ten and ended with about fifteen point two lakh rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Both put in ₹12 lakh.",
+     "spoken": "Both put in twelve lakh rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "Same amount. Same index. Ten years each. Almost three times the money.",
+     "spoken": "Same amount. Same index. Ten years each. Almost three times the money.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "These are past results of the index itself: not any fund, and before fees or tax.",
+     "spoken": "These are past results of the index itself: not any fund, and before fees or tax.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "They show how a systematic investment plan, or SIP, really works.",
+     "spoken": "They show how a systematic investment plan, or S-I-P, really works.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 8,
+     "text": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+     "spoken": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "SIPs are said to average out the market. They do, but not the way most people think.",
+     "spoken": "S-I-Ps are said to average out the market. They do, but not the way most people think.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "And one cost compounds just as surely as the returns.",
+     "spoken": "And one cost compounds just as surely as the returns.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 11,
+     "text": "First, the machine itself.",
+     "spoken": "First, the machine itself.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 12,
+     "text": "The mutual-fund industry body, AMFI, defines an SIP as a fixed amount, invested at fixed intervals.",
+     "spoken": "The mutual-fund industry body, AMFI, defines an S-I-P as a fixed amount, invested at fixed intervals.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "Say once a month, from as little as ₹500.",
+     "spoken": "Say once a month, from as little as five hundred rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 14,
+     "text": "Each instalment buys units at that day's NAV: the net asset value.",
+     "spoken": "Each instalment buys units at that day's N-A-V: the net asset value.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 15,
+     "text": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+     "spoken": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 16,
+     "text": "In an equity fund, money that reaches the scheme's account by 3 pm gets that day's closing NAV.",
+     "spoken": "In an equity fund, money that reaches the scheme's account by three in the afternoon gets that day's closing N-A-V.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 17,
+     "text": "So the same ₹10,000 buys more units on a cheap day, and fewer on a dear one.",
+     "spoken": "So the same ten thousand rupees buys more units on a cheap day, and fewer on a dear one.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 18,
+     "text": "Where does the money sit? Under SEBI's rules, in force since April 2026, a mutual fund is a trust.",
+     "spoken": "Where does the money sit? Under SEBI's rules, in force since April twenty twenty-six, a mutual fund is a trust.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 19,
+     "text": "A trustee company holds its property in trust for the unit holders.",
+     "spoken": "A trustee company holds its property in trust for the unit holders.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 20,
+     "text": "An asset management company, appointed by the trustee, runs the money.",
+     "spoken": "An asset management company, appointed by the trustee, runs the money.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 21,
+     "text": "And a custodian keeps the assets safe.",
+     "spoken": "And a custodian keeps the assets safe.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 22,
+     "text": "In November 2026, by AMFI data released on 10 December 2026, SIPs brought in ₹31,965 crore.",
+     "spoken": "In November twenty twenty-six, by AMFI data released on the tenth of December, twenty twenty-six, S-I-Ps brought in thirty-one thousand, nine hundred and sixty-five crore rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 23,
+     "text": "That came from about 9.99 crore accounts: roughly ₹3,200 each.",
+     "spoken": "That came from about nine point nine nine crore accounts: roughly three thousand, two hundred rupees each.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 24,
+     "text": "So what happens to all those units when prices swing?",
+     "spoken": "So what happens to all those units when prices swing?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T2_averaging",
+   "lines": [
+    {
+     "id": 25,
+     "text": "Take five months, ₹10,000 each, with the NAV at ₹10, ₹12, ₹15, ₹20 and ₹25.",
+     "spoken": "Take five months, ten thousand rupees each, with the N-A-V at ten, twelve, fifteen, twenty and twenty-five rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 26,
+     "text": "At ₹10, the money buys 1,000 units. At ₹25, just 400.",
+     "spoken": "At ten rupees, the money buys a thousand units. At twenty-five, just four hundred.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 27,
+     "text": "In all, ₹50,000 buys 3,400 units.",
+     "spoken": "In all, fifty thousand rupees buys three thousand, four hundred units.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "So a unit cost ₹14.71 on average, while the average price was ₹16.40.",
+     "spoken": "So a unit cost fourteen point seven one rupees on average, while the average price was sixteen point four.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 29,
+     "text": "That is rupee-cost averaging: more units when they are cheap.",
+     "spoken": "That is rupee cost averaging: more units when they are cheap.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 30,
+     "text": "Then run the same five prices backwards, from ₹25 down to ₹10.",
+     "spoken": "Then run the same five prices backwards, from twenty-five rupees down to ten.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 31,
+     "text": "Again 3,400 units, at the same average cost.",
+     "spoken": "Again three thousand, four hundred units, at the same average cost.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 32,
+     "text": "But at ₹10 a unit, they are worth ₹34,000, for ₹50,000 put in.",
+     "spoken": "But at ten rupees a unit, they are worth thirty-four thousand rupees, for fifty thousand put in.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+     "spoken": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 34,
+     "text": "On the real index, rescaled to ₹10 near a market top, the first instalment bought 1,000 units.",
+     "spoken": "On the real index, rescaled to ten rupees near a market top, the first instalment bought a thousand units.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 35,
+     "text": "Eleven months later, after a crash, the same amount bought about 2,270.",
+     "spoken": "Eleven months later, after a crash, the same amount bought about two thousand, two hundred and seventy.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 36,
+     "text": "Does spreading money out beat putting it all in at once?",
+     "spoken": "Does spreading money out beat putting it all in at once?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 37,
+     "text": "With the money already in hand, investing all at once did better in about 7 of 10 past 12-month windows.",
+     "spoken": "With the money already in hand, investing all at once did better in about seven of ten past twelve-month windows.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 38,
+     "text": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+     "spoken": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 39,
+     "text": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+     "spoken": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 40,
+     "text": "If the timing of each rupee matters this much, what does time itself do?",
+     "spoken": "If the timing of each rupee matters this much, what does time itself do?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T3_time",
+   "lines": [
+    {
+     "id": 41,
+     "text": "Assume, for illustration only, a steady 10% a year, by the industry body's calculator method.",
+     "spoken": "Assume, for illustration only, a steady ten percent a year, by the industry body's calculator method.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 42,
+     "text": "Ten years of ₹10,000 a month: ₹12 lakh in, about ₹20.7 lakh at the end.",
+     "spoken": "Ten years of ten thousand a month: twelve lakh in, about twenty point seven lakh at the end.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 43,
+     "text": "Twenty years: about ₹76.6 lakh.",
+     "spoken": "Twenty years: about seventy-six point six lakh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 44,
+     "text": "Thirty years: about ₹2.28 crore. Three times the years, eleven times the money.",
+     "spoken": "Thirty years: about two point two eight crore. Three times the years, eleven times the money.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 45,
+     "text": "The last ten years add more than the first twenty did, because growth earns growth.",
+     "spoken": "The last ten years add more than the first twenty did, because growth earns growth.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 46,
+     "text": "Start at 30 and stop at 60: that is the ₹2.28 crore.",
+     "spoken": "Start at thirty and stop at sixty: that is the two point two eight crore.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 47,
+     "text": "Start at 35 instead: about ₹1.34 crore. Start at 40: about ₹76.6 lakh.",
+     "spoken": "Start at thirty-five instead: about one point three four crore. Start at forty: about seventy-six point six lakh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 48,
+     "text": "Catching up from 40 would take nearly ₹30,000 a month.",
+     "spoken": "Catching up from forty would take nearly thirty thousand rupees a month.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 49,
+     "text": "Or raise the ₹10,000 by 5% every year.",
+     "spoken": "Or raise the ten thousand by five percent every year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "Over twenty years, about ₹39.7 lakh goes in, and it grows to about ₹1.08 crore.",
+     "spoken": "Over twenty years, about thirty-nine point seven lakh goes in, and it grows to about one point zero eight crore.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 51,
+     "text": "At 8% or 12% instead, every one of these numbers moves.",
+     "spoken": "At eight or twelve percent instead, every one of these numbers moves.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 52,
+     "text": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+     "spoken": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 53,
+     "text": "So nobody gets a steady rate. What did real years do?",
+     "spoken": "So nobody gets a steady rate. What did real years do?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T4_history",
+   "lines": [
+    {
+     "id": 54,
+     "text": "Take every ten-year run of monthly instalments since July 1999. There are 211 of them.",
+     "spoken": "Take every ten-year run of monthly instalments since July nineteen ninety-nine. There are two hundred and eleven of them.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 55,
+     "text": "Not one lost money. The middle one made 13.5% a year.",
+     "spoken": "Not one lost money. The middle one made thirteen point five percent a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 56,
+     "text": "But five made less than 8%, and the dates decided which.",
+     "spoken": "But five made less than eight percent, and the dates decided which.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 57,
+     "text": "The best began in October 2000, after a fall, and rode a boom: 23.2% a year.",
+     "spoken": "The best began in October two thousand, after a fall, and rode a boom: twenty-three point two percent a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "Even a start in January 2008, near the peak, turned ₹1 lakh into about ₹62,000 after ten instalments.",
+     "spoken": "Even a start in January two thousand eight, near the peak, turned one lakh rupees into about sixty-two thousand after ten instalments.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 59,
+     "text": "After two years, it was up 31%. Over ten years, 12.7% a year.",
+     "spoken": "After two years, it was up thirty-one percent. Over ten years, twelve point seven percent a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 60,
+     "text": "The worst began in April 2010 and ended in March 2020, inside a crash.",
+     "spoken": "The worst began in April twenty ten and ended in March twenty twenty, inside a crash.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "From 14 January to 23 March 2020, the index fell 38%.",
+     "spoken": "From the fourteenth of January to the twenty-third of March twenty twenty, the index fell thirty-eight percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 62,
+     "text": "Its 4.6% a year did not keep up with prices, which rose about 5.9% a year.",
+     "spoken": "Its four point six percent a year did not keep up with prices, which rose about five point nine percent a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 63,
+     "text": "That saver did nothing wrong. The last month did it.",
+     "spoken": "That saver did nothing wrong. The last month did it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 64,
+     "text": "Twelve more instalments, to March 2021, and it was worth ₹27.8 lakh, for ₹13.2 lakh put in.",
+     "spoken": "Twelve more instalments, to March twenty twenty-one, and it was worth twenty-seven point eight lakh, for thirteen point two lakh put in.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 65,
+     "text": "And over five years, one window did lose money, ending in the same crash.",
+     "spoken": "And over five years, one window did lose money, ending in the same crash.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 66,
+     "text": "But these are index figures. A real fund takes its costs first.",
+     "spoken": "But these are index figures. A real fund takes its costs first.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T5_costs_tax",
+   "lines": [
+    {
+     "id": 67,
+     "text": "SEBI caps what an equity fund may charge as its base expense ratio.",
+     "spoken": "SEBI caps what an equity fund may charge as its base expense ratio.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 68,
+     "text": "Up to 2.10% a year on its first ₹500 crore of assets, falling in steps to 0.95% above ₹50,000 crore.",
+     "spoken": "Up to two point one percent a year on its first five hundred crore of assets, falling in steps to zero point nine five percent above fifty thousand crore.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 69,
+     "text": "Brokerage, transaction costs and levies come on top, and an exit load can take up to 3%.",
+     "spoken": "Brokerage, transaction costs and levies come on top, and an exit load can take up to three percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 70,
+     "text": "Direct plans pay no distributor commission, so they cost less.",
+     "spoken": "Direct plans pay no distributor commission, so they cost less.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "In SEBI's data for 2021-22, regular plans of equity funds cost about one point more a year.",
+     "spoken": "In SEBI's data for twenty twenty-one to twenty-two, regular plans of equity funds cost about one point more a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 72,
+     "text": "Over twenty years, at an assumed 10% against 9%, that is ₹76.6 lakh against ₹67.3 lakh.",
+     "spoken": "Over twenty years, at an assumed ten percent against nine, that is seventy-six point six lakh against sixty-seven point three.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 73,
+     "text": "On the real index over twenty years, one point more cost about ₹9.7 lakh.",
+     "spoken": "On the real index over twenty years, one point more cost about nine point seven lakh rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 74,
+     "text": "Tax is dated too: rates in place since 23 July 2024, under the tax law in force in December 2026.",
+     "spoken": "Tax is dated too: rates in place since the twenty-third of July twenty twenty-four, under the tax law in force in December twenty twenty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 75,
+     "text": "Gains on units held up to twelve months: 20%. Held longer: 12.5% on gains above ₹1.25 lakh a year.",
+     "spoken": "Gains on units held up to twelve months: twenty percent. Held longer: twelve point five percent on gains above one point two five lakh a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 76,
+     "text": "Rules change: the cost caps were cut in April 2026, and a Union Budget can change the tax.",
+     "spoken": "Rules change: the cost caps were cut in April twenty twenty-six, and a Union Budget can change the tax.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 77,
+     "text": "The maths and the costs can be worked out. The hardest part is the investor.",
+     "spoken": "The maths and the costs can be worked out. The hardest part is the investor.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T6_staying_power",
+   "lines": [
+    {
+     "id": 78,
+     "text": "The latest decade, to December 2026, made 11.8% a year, with falls along the way.",
+     "spoken": "The latest decade, to December twenty twenty-six, made eleven point eight percent a year, with falls along the way.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "In AMFI's yearly table, SIP money fell just once: in the year the index jumped 72.5%.",
+     "spoken": "In AMFI's yearly table, S-I-P money fell just once: in the year the index jumped seventy-two point five percent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 80,
+     "text": "In October 2026, after a September fall, 59.12 lakh SIPs were discontinued or completed, against 50.68 lakh new.",
+     "spoken": "In October twenty twenty-six, after a September fall, fifty-nine point one two lakh S-I-Ps were discontinued or completed, against fifty point six eight lakh new.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 81,
+     "text": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+     "spoken": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+     "spoken": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 83,
+     "text": "And stopping is not selling: the units already bought stay invested.",
+     "spoken": "And stopping is not selling: the units already bought stay invested.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 84,
+     "text": "A loss or a gain is locked in only when units are sold.",
+     "spoken": "A loss or a gain is locked in only when units are sold.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 85,
+     "text": "How much does bad timing cost? In US data, Morningstar puts the gap at 1.2 points a year.",
+     "spoken": "How much does bad timing cost? In US data, Morningstar puts the gap at one point two points a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "A 2026 study in the Financial Analysts Journal puts it nearer 0.1. The size is disputed.",
+     "spoken": "A twenty twenty-six study in the Financial Analysts Journal puts it nearer zero point one. The size is disputed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 87,
+     "text": "So, not advice: habits and questions.",
+     "spoken": "So, not advice: habits and questions.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 88,
+     "text": "Knowing that an SIP buys units, not returns.",
+     "spoken": "Knowing that an S-I-P buys units, not returns.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 89,
+     "text": "Reading the assumed rate behind every illustration.",
+     "spoken": "Reading the assumed rate behind every illustration.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 90,
+     "text": "Asking what a plan costs each year, and how its gains are taxed.",
+     "spoken": "Asking what a plan costs each year, and how its gains are taxed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 91,
+     "text": "Deciding in advance what a fall would mean for you.",
+     "spoken": "Deciding in advance what a fall would mean for you.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 92,
+     "text": "Checking whether a planned stop is a stop, or a sale.",
+     "spoken": "Checking whether a planned stop is a stop, or a sale.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 93,
+     "text": "And asking of any number: which dates?",
+     "spoken": "And asking of any number: which dates?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 3.0
+    },
+    {
+     "id": 94,
+     "text": "The same ₹10,000 a month, the same index: ₹40.8 lakh, or ₹15.2 lakh.",
+     "spoken": "The same ten thousand rupees a month, the same index: forty point eight lakh, or fifteen point two.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 95,
+     "text": "Behind them stand 211 ten-year runs, each with its own dates.",
+     "spoken": "Behind them stand two hundred and eleven ten-year runs, each with its own dates.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 96,
+     "text": "One decade never described all of them.",
+     "spoken": "One decade never described all of them.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": []
+}

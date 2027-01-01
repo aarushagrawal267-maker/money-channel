@@ -1,0 +1,674 @@
+[
+ [
+  1,
+  1.0,
+  true,
+  "Ten thousand rupees a month into the Nifty fifty, India's top-fifty index, for exactly ten years.",
+  " 10,000 rupees a month into the Nifty 50, India's top 50 index for exactly 10 years."
+ ],
+ [
+  2,
+  1.0,
+  true,
+  "One saver started in October two thousand and ended with about forty point eight lakh rupees.",
+  " One saver started in October 2000 and ended with about 40.8 lakh rupees."
+ ],
+ [
+  3,
+  1.0,
+  true,
+  "Another started in April twenty ten and ended with about fifteen point two lakh rupees.",
+  "Another started in April 2010 and ended with about 15.2 lakh rupees."
+ ],
+ [
+  4,
+  1.0,
+  true,
+  "Both put in twelve lakh rupees.",
+  " Both put in 12 lakh rupees."
+ ],
+ [
+  5,
+  1.0,
+  true,
+  "Same amount. Same index. Ten years each. Almost three times the money.",
+  " Same amount, same index, 10 years each, almost 3 times the money."
+ ],
+ [
+  6,
+  1.0,
+  true,
+  "These are past results of the index itself: not any fund, and before fees or tax.",
+  " These are past results of the index itself, not any fund, and before fees or tax."
+ ],
+ [
+  7,
+  1.0,
+  true,
+  "They show how a systematic investment plan, or S-I-P, really works.",
+  " they show how a Systematic Investment Plan, or SIP, really works."
+ ],
+ [
+  8,
+  1.0,
+  true,
+  "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+  " So what did the second saver do wrong? Nothing. The answer is in the dates."
+ ],
+ [
+  9,
+  1.0,
+  true,
+  "S-I-Ps are said to average out the market. They do, but not the way most people think.",
+  " SIPs are said to average out the market.  They do, but not the way most people think."
+ ],
+ [
+  10,
+  1.0,
+  true,
+  "And one cost compounds just as surely as the returns.",
+  " and one-cost compounds just as surely as the returns."
+ ],
+ [
+  11,
+  1.0,
+  true,
+  "First, the machine itself.",
+  " First, the machine itself."
+ ],
+ [
+  12,
+  0.94,
+  true,
+  "The mutual-fund industry body, AMFI, defines an S-I-P as a fixed amount, invested at fixed intervals.",
+  " The Mutual Fund Industry Body, ANFI, defines an SIP as a fixed amount invested at fixed intervals."
+ ],
+ [
+  13,
+  1.0,
+  true,
+  "Say once a month, from as little as five hundred rupees.",
+  " say once a month, from as little as 500 rupees."
+ ],
+ [
+  14,
+  0.92,
+  true,
+  "Each instalment buys units at that day's N-A-V: the net asset value.",
+  " Each installment buys units at that day's NAV, the net asset value."
+ ],
+ [
+  15,
+  1.0,
+  true,
+  "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+  " SEBI's rules make the fund company work it out every day, net assets, divided by units  outstanding."
+ ],
+ [
+  16,
+  0.95,
+  true,
+  "In an equity fund, money that reaches the scheme's account by three in the afternoon gets that day's closing N-A-V.",
+  " In an equity fund, money that reaches the scheme's account by 3 in the afternoon gets  that day's closing and AV."
+ ],
+ [
+  17,
+  1.0,
+  true,
+  "So the same ten thousand rupees buys more units on a cheap day, and fewer on a dear one.",
+  " So the same 10,000 rupees buys more units on a cheap day and fewer on a dear one."
+ ],
+ [
+  18,
+  0.91,
+  true,
+  "Where does the money sit? Under SEBI's rules, in force since April twenty twenty-six, a mutual fund is a trust.",
+  " Where does the money sit?  Under SEBI's rules, enforced since April 2026, a mutual fund is a trust."
+ ],
+ [
+  19,
+  0.95,
+  true,
+  "A trustee company holds its property in trust for the unit holders.",
+  " A trustee company holds its property and trust for the unit holders."
+ ],
+ [
+  20,
+  1.0,
+  true,
+  "An asset management company, appointed by the trustee, runs the money.",
+  " An asset management company appointed by the trustee runs the money."
+ ],
+ [
+  21,
+  1.0,
+  true,
+  "And a custodian keeps the assets safe.",
+  " And a custodian keeps the assets safe."
+ ],
+ [
+  22,
+  0.9,
+  true,
+  "In November twenty twenty-six, by AMFI data released on the tenth of December, twenty twenty-six, S-I-Ps brought in thirty-one thousand, nine hundred and sixty-five crore rupees.",
+  " In November 2026, by ANFI data released on the 10th of December 2026, SIPs brought in  31,965 crore rupees."
+ ],
+ [
+  23,
+  1.0,
+  true,
+  "That came from about nine point nine nine crore accounts: roughly three thousand, two hundred rupees each.",
+  " That came from about 9.99 crore accounts, roughly 3,200 rupees each."
+ ],
+ [
+  24,
+  1.0,
+  true,
+  "So what happens to all those units when prices swing?",
+  " So what happens to all those units when prices swing?"
+ ],
+ [
+  25,
+  1.0,
+  true,
+  "Take five months, ten thousand rupees each, with the N-A-V at ten, twelve, fifteen, twenty and twenty-five rupees.",
+  " Take 5 months, 10,000 Rupees each, with the NAV at 10, 12, 15, 20, and 25 Rupees."
+ ],
+ [
+  26,
+  1.0,
+  true,
+  "At ten rupees, the money buys a thousand units. At twenty-five, just four hundred.",
+  " At 10 rupees, the money buys 1000 units.  At 25, just 400."
+ ],
+ [
+  27,
+  1.0,
+  true,
+  "In all, fifty thousand rupees buys three thousand, four hundred units.",
+  " In all, 50,000 rupees buys 3,400 units."
+ ],
+ [
+  28,
+  1.0,
+  true,
+  "So a unit cost fourteen point seven one rupees on average, while the average price was sixteen point four.",
+  " So, a unit cost 14.71 Rupees on average, while the average price was 16.4."
+ ],
+ [
+  29,
+  1.0,
+  true,
+  "That is rupee cost averaging: more units when they are cheap.",
+  " That is rupee cost averaging, more units when they are cheap."
+ ],
+ [
+  30,
+  1.0,
+  true,
+  "Then run the same five prices backwards, from twenty-five rupees down to ten.",
+  " then run the same five prices backwards, from 25 rupees down to 10."
+ ],
+ [
+  31,
+  1.0,
+  true,
+  "Again three thousand, four hundred units, at the same average cost.",
+  " Again, 3,400 units at the same average cost."
+ ],
+ [
+  32,
+  1.0,
+  true,
+  "But at ten rupees a unit, they are worth thirty-four thousand rupees, for fifty thousand put in.",
+  " but at 10 rupees a unit, they are worth 34,000 rupees for 50,000 put in."
+ ],
+ [
+  33,
+  1.0,
+  true,
+  "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+  " Averaging sets what a unit costs.  The price on the day you value or sell sets the result."
+ ],
+ [
+  34,
+  0.93,
+  true,
+  "On the real index, rescaled to ten rupees near a market top, the first instalment bought a thousand units.",
+  " On the real index, rescaled to 10 rupees near a market top, the first installment bought  a thousand units."
+ ],
+ [
+  35,
+  1.0,
+  true,
+  "Eleven months later, after a crash, the same amount bought about two thousand, two hundred and seventy.",
+  " 11 months later, after a crash, the same amount bought about 2,270."
+ ],
+ [
+  36,
+  1.0,
+  true,
+  "Does spreading money out beat putting it all in at once?",
+  " Does spreading money out beat putting it all in at once?"
+ ],
+ [
+  37,
+  1.0,
+  true,
+  "With the money already in hand, investing all at once did better in about seven of ten past twelve-month windows.",
+  " With the money already in hand, investing all at once did better in about 7 of 10 past  12 month windows."
+ ],
+ [
+  38,
+  1.0,
+  true,
+  "A US regulator's investor guide warns that spreading out often brings lower returns.",
+  " A US regulator's investor guide warns that spreading out often brings lower returns."
+ ],
+ [
+  39,
+  1.0,
+  true,
+  "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+  " But for money invested as it is earned, like a monthly salary, that comparison does not  apply."
+ ],
+ [
+  40,
+  1.0,
+  true,
+  "If the timing of each rupee matters this much, what does time itself do?",
+  " If the timing of each rupee matters this much, what does time itself do?"
+ ],
+ [
+  41,
+  1.0,
+  true,
+  "Assume, for illustration only, a steady ten percent a year, by the industry body's calculator method.",
+  " Assume, for illustration only, a steady 10% a year by the industry body's calculator  method."
+ ],
+ [
+  42,
+  1.0,
+  true,
+  "Ten years of ten thousand a month: twelve lakh in, about twenty point seven lakh at the end.",
+  " 10 years of 10,000 a month, 12 lakh in, about 20.7 lakh at the end."
+ ],
+ [
+  43,
+  1.0,
+  true,
+  "Twenty years: about seventy-six point six lakh.",
+  " 20 years, about 76.6 lakh."
+ ],
+ [
+  44,
+  1.0,
+  true,
+  "Thirty years: about two point two eight crore. Three times the years, eleven times the money.",
+  " 30 years, about 2.28 crore.  Three times the years, 11 times the money."
+ ],
+ [
+  45,
+  1.0,
+  true,
+  "The last ten years add more than the first twenty did, because growth earns growth.",
+  " The last 10 years add more than the first 20 did because growth earns growth."
+ ],
+ [
+  46,
+  1.0,
+  true,
+  "Start at thirty and stop at sixty: that is the two point two eight crore.",
+  " Start at 30 and stop at 60, that is the 2.28 crore."
+ ],
+ [
+  47,
+  1.0,
+  true,
+  "Start at thirty-five instead: about one point three four crore. Start at forty: about seventy-six point six lakh.",
+  " Start at 35 instead, about 1.34 crore.  Start at 40, about 76.6 lakh."
+ ],
+ [
+  48,
+  1.0,
+  true,
+  "Catching up from forty would take nearly thirty thousand rupees a month.",
+  " Catching up from 40 would take nearly 30,000 rupees a month."
+ ],
+ [
+  49,
+  1.0,
+  true,
+  "Or raise the ten thousand by five percent every year.",
+  " or raise the 10,000 by 5% every year."
+ ],
+ [
+  50,
+  1.0,
+  true,
+  "Over twenty years, about thirty-nine point seven lakh goes in, and it grows to about one point zero eight crore.",
+  " Over 20 years, about 39.7 lakh goes in, and it grows to about 1.08 crore."
+ ],
+ [
+  51,
+  1.0,
+  true,
+  "At eight or twelve percent instead, every one of these numbers moves.",
+  " At 8 or 12 percent instead, every one of these numbers moves."
+ ],
+ [
+  52,
+  1.0,
+  true,
+  "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+  " The calculator page itself says it plainly,  mutual funds do not have a fixed rate of return."
+ ],
+ [
+  53,
+  1.0,
+  true,
+  "So nobody gets a steady rate. What did real years do?",
+  " so nobody gets a steady rate.  What did real years do?"
+ ],
+ [
+  54,
+  0.92,
+  true,
+  "Take every ten-year run of monthly instalments since July nineteen ninety-nine. There are two hundred and eleven of them.",
+  " Take every 10-year run of monthly installments since July 1999.  There are 211 of them."
+ ],
+ [
+  55,
+  1.0,
+  true,
+  "Not one lost money. The middle one made thirteen point five percent a year.",
+  " not one lost money. The middle one made 13.5% a year."
+ ],
+ [
+  56,
+  1.0,
+  true,
+  "But five made less than eight percent, and the dates decided which.",
+  " but five made less than 8% and the dates decided which."
+ ],
+ [
+  57,
+  1.0,
+  true,
+  "The best began in October two thousand, after a fall, and rode a boom: twenty-three point two percent a year.",
+  "The best began in October 2000, after a fall, and rode a boom 23.2% a year."
+ ],
+ [
+  58,
+  0.93,
+  true,
+  "Even a start in January two thousand eight, near the peak, turned one lakh rupees into about sixty-two thousand after ten instalments.",
+  " even a start in January 2008 near the peak, turned 1 lakh rupees into about 62,000 after  ten installments."
+ ],
+ [
+  59,
+  1.0,
+  true,
+  "After two years, it was up thirty-one percent. Over ten years, twelve point seven percent a year.",
+  " After two years, it was up 31%, over 10 years, 12.7% a year."
+ ],
+ [
+  60,
+  1.0,
+  true,
+  "The worst began in April twenty ten and ended in March twenty twenty, inside a crash.",
+  " The worst began in April 2010 and ended in March 2020, inside a crash."
+ ],
+ [
+  61,
+  0.92,
+  true,
+  "From the fourteenth of January to the twenty-third of March twenty twenty, the index fell thirty-eight percent.",
+  " From the 14th of January to the 23rd of March 2020, the index fell 38%."
+ ],
+ [
+  62,
+  1.0,
+  true,
+  "Its four point six percent a year did not keep up with prices, which rose about five point nine percent a year.",
+  " Its 4.6% a year did not keep up with prices, which rose about 5.9% a year."
+ ],
+ [
+  63,
+  1.0,
+  true,
+  "That saver did nothing wrong. The last month did it.",
+  "That saver did nothing wrong.  The last month did it."
+ ],
+ [
+  64,
+  0.92,
+  true,
+  "Twelve more instalments, to March twenty twenty-one, and it was worth twenty-seven point eight lakh, for thirteen point two lakh put in.",
+  " 12 more installments to March 2021, and it was worth 27.8 lakh for 13.2 lakh put in."
+ ],
+ [
+  65,
+  1.0,
+  true,
+  "And over five years, one window did lose money, ending in the same crash.",
+  " And over five years, one window did lose money ending in the same crash."
+ ],
+ [
+  66,
+  0.91,
+  true,
+  "But these are index figures. A real fund takes its costs first.",
+  " But these are index figures.  A real fun takes its costs first."
+ ],
+ [
+  67,
+  1.0,
+  true,
+  "SEBI caps what an equity fund may charge as its base expense ratio.",
+  "SEBI caps what an equity fund may charge as its base expense ratio."
+ ],
+ [
+  68,
+  1.0,
+  true,
+  "Up to two point one percent a year on its first five hundred crore of assets, falling in steps to zero point nine five percent above fifty thousand crore.",
+  " up to 2.1% a year on its first 500 crore of assets, falling in steps to 0.95% above 50,000  crore."
+ ],
+ [
+  69,
+  1.0,
+  true,
+  "Brokerage, transaction costs and levies come on top, and an exit load can take up to three percent.",
+  " Brokerage, transaction costs and levies come on top, and an exit load can take up to 3%."
+ ],
+ [
+  70,
+  1.0,
+  true,
+  "Direct plans pay no distributor commission, so they cost less.",
+  " Direct plans pay no distributor commission, so they cost less."
+ ],
+ [
+  71,
+  0.97,
+  true,
+  "In SEBI's data for twenty twenty-one to twenty-two, regular plans of equity funds cost about one point more a year.",
+  " In SEBI's data for 2021-22, regular plans of equity funds cost about one point more  a year."
+ ],
+ [
+  72,
+  1.0,
+  true,
+  "Over twenty years, at an assumed ten percent against nine, that is seventy-six point six lakh against sixty-seven point three.",
+  " Over 20 years, at an assumed 10% against 9, that is 76.6 lakh against 67.3,"
+ ],
+ [
+  73,
+  0.95,
+  true,
+  "On the real index over twenty years, one point more cost about nine point seven lakh rupees.",
+  " On the real index over 20 years, 1.4 cost about 9.7 lakh rupees."
+ ],
+ [
+  74,
+  0.92,
+  true,
+  "Tax is dated too: rates in place since the twenty-third of July twenty twenty-four, under the tax law in force in December twenty twenty-six.",
+  " Tax is dated too. Rates in place since 23 July 2024 under the tax law in force in December  2026."
+ ],
+ [
+  75,
+  1.0,
+  true,
+  "Gains on units held up to twelve months: twenty percent. Held longer: twelve point five percent on gains above one point two five lakh a year.",
+  " Gains on units held up to 12 months, 20 percent. Held longer, 12.5 percent on gains above 1.25  lakh a year."
+ ],
+ [
+  76,
+  1.0,
+  true,
+  "Rules change: the cost caps were cut in April twenty twenty-six, and a Union Budget can change the tax.",
+  " Rules change. The cost caps were cut in April 2026, and a union budget can change the tax."
+ ],
+ [
+  77,
+  1.0,
+  true,
+  "The maths and the costs can be worked out. The hardest part is the investor.",
+  " The maths and the costs can be worked out.  The hardest part is the investor."
+ ],
+ [
+  78,
+  1.0,
+  true,
+  "The latest decade, to December twenty twenty-six, made eleven point eight percent a year, with falls along the way.",
+  " The latest decade, to December 2026, made 11.8% a year with falls along the way."
+ ],
+ [
+  79,
+  1.0,
+  true,
+  "In AMFI's yearly table, S-I-P money fell just once: in the year the index jumped seventy-two point five percent.",
+  " In AMFI's yearly table, SIP money fell just once in the year the index jumped 72.5%."
+ ],
+ [
+  80,
+  1.0,
+  true,
+  "In October twenty twenty-six, after a September fall, fifty-nine point one two lakh S-I-Ps were discontinued or completed, against fifty point six eight lakh new.",
+  " In October 2026, after a September fall, 59.12 lakh SIPs were discontinued or completed against  50.68 lakh new."
+ ],
+ [
+  81,
+  0.94,
+  true,
+  "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+  " The count treats three failed monthly installments in a row as a stop and includes plans that  simply ran their course."
+ ],
+ [
+  82,
+  1.0,
+  true,
+  "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+  " The data gives no reasons. People stop for many, from a lost job to a finished plan."
+ ],
+ [
+  83,
+  1.0,
+  true,
+  "And stopping is not selling: the units already bought stay invested.",
+  " and stopping is not selling, the units already bought stay invested."
+ ],
+ [
+  84,
+  1.0,
+  true,
+  "A loss or a gain is locked in only when units are sold.",
+  " A loss or a gain is locked in only when units are sold."
+ ],
+ [
+  85,
+  1.0,
+  true,
+  "How much does bad timing cost? In US data, Morningstar puts the gap at one point two points a year.",
+  " How much does bad timing cost?  In US data, Morningstar puts the gap at 1.2 points a year."
+ ],
+ [
+  86,
+  1.0,
+  true,
+  "A twenty twenty-six study in the Financial Analysts Journal puts it nearer zero point one. The size is disputed.",
+  " A 2026 study in the Financial Analysts Journal puts it nearer 0.1.  The size is disputed."
+ ],
+ [
+  87,
+  1.0,
+  true,
+  "So, not advice: habits and questions.",
+  " So, not advice, habits, and questions."
+ ],
+ [
+  88,
+  1.0,
+  true,
+  "Knowing that an S-I-P buys units, not returns.",
+  " knowing that an SIP buys units, not returns."
+ ],
+ [
+  89,
+  1.0,
+  true,
+  "Reading the assumed rate behind every illustration.",
+  " reading the assumed rate behind every illustration."
+ ],
+ [
+  90,
+  1.0,
+  true,
+  "Asking what a plan costs each year, and how its gains are taxed.",
+  " asking what a plan costs each year and how its gains are taxed."
+ ],
+ [
+  91,
+  1.0,
+  true,
+  "Deciding in advance what a fall would mean for you.",
+  " Deciding in advance what a fall would mean for you."
+ ],
+ [
+  92,
+  1.0,
+  true,
+  "Checking whether a planned stop is a stop, or a sale.",
+  " checking whether a planned stop is a stop or a sale."
+ ],
+ [
+  93,
+  1.0,
+  true,
+  "And asking of any number: which dates?",
+  " and asking of any number which dates."
+ ],
+ [
+  94,
+  1.0,
+  true,
+  "The same ten thousand rupees a month, the same index: forty point eight lakh, or fifteen point two.",
+  " the same 10,000 rupees a month, the same index 40.8 lakh or 15.2."
+ ],
+ [
+  95,
+  1.0,
+  true,
+  "Behind them stand two hundred and eleven ten-year runs, each with its own dates.",
+  " Behind them stand 211 10-year runs, each with its own dates."
+ ],
+ [
+  96,
+  1.0,
+  true,
+  "One decade never described all of them.",
+  " One decade never described all of them."
+ ]
+]

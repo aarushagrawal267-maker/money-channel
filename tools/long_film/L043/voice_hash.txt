@@ -1,0 +1,9 @@
+25428cdafe442795e5667c49d265a5a6  audio/takes/T1_hook_machine.wav
+713a45155d1509c272b2244f6ce105da  audio/takes/T2_averaging.wav
+911b60b239cea489178f7bcc8b1f3b45  audio/takes/T3_time.wav
+fb6975f3d0b527a798abaf77dac5f69d  audio/takes/T4_history.wav
+34aa93aa40ef50b90808ca5b22aecf30  audio/takes/T5_costs_tax.wav
+79c93aaf6fb01c9a65e8c3117b5251dd  audio/takes/T6_staying_power.wav
+a3eae4e78ed413e344c456e0940da02b  audio/narration.m4a
+f4447eedd9098a172eca39fc11d6130d  audio/timing.json
+59b407fe78685b999c7cbe7bffd880d5  audio/words.json

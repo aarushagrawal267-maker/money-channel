@@ -1,0 +1,29 @@
+L043_sip_explained facts: HOW DOES SIP WORK? ₹10,000 A MONTH: ₹15 LAKH OR ₹41 LAKH (16:9 long film, 1920x1080; airs Fri 12 Feb
+2027, 23:30 IST). Pillar: money_math. Currency INR (lakh / crore). India audience first; global viewers welcome.
+
+THIS FILE = (1) the research file's docstring VERBATIM (every source tag: [NI-TRI], [AMFI-SIP-PAGE], [AMFI-NOTE-2026-11],
+[AMFI-MFSH], [SEBI-MFREGS-2026], [SEBI-MC-2026], [SEBI-CP-TER-2023], [ITA-2025-ICAI], [CBDT-FAQ-2024], [MOSPI-CPI],
+[FINRA-DCA-2026], [MSTAR-MTG-2026], [FAJ-2026] ...), then (2) THE MODEL BLOCK: pipeline/specs/L043_sip_explained_research.py
+lines 215-1063 copied VERBATIM (TRI_RAW / TRI_FIRST / TRI_LAST / TRI_DAYS, the window functions sip_window / all_windows / xirr,
+WIN / STATS / WORST / BEST / HIST10, the 2008 and 2020 paths, UNITS_2008, LUMP_12M, CPI and REAL_DECADE, SIP_MONTHLY /
+SIP_ACCOUNTS, the SEBI tables, BER_EQUITY_2026 / TER_EQUITY_2018, DIRECT_VS_REGULAR_FY22, TAX_EQUITY_MF, RATES / GRID / MAIN, fv /
+fv_step, NAVS_UP / NAVS_DOWN, every derived value, TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE,
+LEFT_OUT, CARE, STORY, PHOTOS). LATER STAGES NEVER CHANGE IT. Then (3) the stage-1 FILM BLOCK: every on-screen string and spoken
+figure of the film, computed from the MODEL BLOCK and asserted (no new research). Later stages add their own blocks at the END
+(above the "later stages" line) with insert_block43_sN.py, and never re-run assemble_facts43.py.
+`python3 films/L043_sip_explained/facts.py` re-runs every assert.
+
+CARE (short form; the full text is the MODEL BLOCK's CARE / LEFT_OUT): NO ADVICE AS INSTRUCTIONS (no "start a SIP", "choose
+direct", "switch", "stop", "don't stop", "pick an index fund"; no fund, AMC, app, platform, broker, bank or distributor named or
+shown; no logos; the closing offers habits (gerunds) and questions only; EDUCATION line through the film). NO PROMISE OR FORECAST
+(every assumed rate stamped ILLUS; AMFI's disclaimer on a RECREATION card). AVERAGING, HONESTLY (what it does and does not do;
+the lump-sum comparison with its conditions and FINRA's flip side: a salary SIP is not a choice against a lump sum). STOPPING IS
+NOT SELLING. NO SHAMING (people stop SIPs for many reasons; "discontinued" includes completed tenures; 2020-21 as data, no cause).
+THE GAP STUDIES together (Morningstar 1.2 with FAJ 0.10; both US). COSTS (BER slabs are MAXIMUMS; brokerage, transaction costs and
+levies on top; "the caps were cut in April 2026"; direct vs regular dated FY 2021-22, "about one point"; no judgement of
+distributors). NOMINAL VS REAL (every XIRR nominal; the worst decade's 4.6% below CPI's ~5.9% a year). COMPUTED labels on every
+window, ratio, average and per-account figure. NO POLITICS ("the government", "SEBI", "AMFI", "the Income Tax Department" with
+dates; no minister, chairperson or party; no cause given for market falls). THE DATE RULE: every "today" figure carries its date
+and source ON SCREEN (SRC_AMFI, SRC_TRI + PAST, SRC_REGS, SRC_DVR, SRC_TAX, ILLUS); the VOICE never says "today / now / currently
+/ this year / this month" about a figure or rule (AMFI's January 2027 data lands 9-11 Feb 2027; the Union Budget 2027-28 is due
+about 1 Feb 2027).
