@@ -1806,6 +1806,16 @@
       "spec": "L030_upi",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L042_india_salary",
+      "kind": "long",
+      "pillar": "earn_more",
+      "currency": "inr",
+      "idea": "Average Salary in India: ₹22,699 a Month. Who Earns It?",
+      "spec": "L042_india_salary",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

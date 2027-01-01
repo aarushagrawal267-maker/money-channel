@@ -1,0 +1,639 @@
+{
+ "id": "L042_india_salary",
+ "film": true,
+ "format": "long",
+ "title": "Average Salary in India: ₹22,699 a Month. Who Earns It?",
+ "description": "Average salary in India: the official figure for January-December 2025 is ₹22,699 a month. But who earns it? Using India's official Periodic Labour Force Survey, this explainer shows what Indians really earn and why the average salary you see quoted can mislead: that average covers regular wage and salaried employees, fewer than 1 in 4 workers (23.6%). It walks through the three worlds of work, average vs median income, pay vs prices, what moves earnings (place, job, gender, paperwork), the income-tax mirror, and questions to ask of any salary figure.\n\nNotes on the figures:\n- Three measures, never added or averaged: salaried = average wage/salary for the preceding calendar month (₹22,699); self-employed = average gross earnings in the last 30 days (₹14,861); casual labour = average earnings per day worked (₹453, revised table). PLFS 2025: January-December 2025, released 27 Mar 2026; self-reported; worker shares in usual status.\n- Average vs median: the statistics ministry publishes averages, not medians. The adult median (about ₹1.05 lakh a year) and average (about ₹2.35 lakh) are World Inequality Lab research estimates for 2022-23: income per adult before tax, not salary.\n- Computed here (from the sources): about 62 lakh workers per figure; real pay with MoSPI's consumer price index (2022-2024: +0.2%; 2025: +3.5%, a new survey design that may not be strictly comparable); 2022 pay in 2025 prices (₹21,889); the ratios (job groups about 4x, cities vs villages about 1.5x, women's salaried average about ₹76 per ₹100 of men's, a gap between group averages, not equal work); the ₹12 lakh nil-tax line as about 4.4x the salaried average.\n- Dated: income-tax returns for AY 2021-22 (released Oct 2023); over 2.16 lakh people above ₹1 crore (AY 2023-24, to 31 Dec 2023); the new-regime nil-tax limit under the rules for the tax years 2025-26 and 2026-27. Tax rules change: a Union Budget can change them. Labour Codes in force 21 Nov 2025; floor-wage method in rules of 8 May 2026.\n\nSources (short): MoSPI, PLFS Annual Report 2025 (27 Mar 2026; revised file 29 May 2026) and PIB release; PLFS 2023-24 and 2017-18 reports; MoSPI CPI (2012 = 100); World Inequality Lab WP 2024/09 (Mar 2024) and World Inequality Report 2026; PIB (Finance) on ITR statistics (26 Oct 2023) and Budget 2025-26 (1 Feb 2025); PTI (6 Feb 2024); PIB (Labour), Labour Codes (21 Nov 2025); PRS, Code on Wages Rules 2026; IHD-ILO India Employment Report 2024.\n\nFor education only. Not financial or career advice.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#AverageSalary #SalaryInIndia #PLFS #IndianEconomy #PersonalFinanceIndia",
+ "tags": [
+  "average salary in india",
+  "average salary in india per month",
+  "how much do indians earn",
+  "india average salary 2025",
+  "plfs 2025",
+  "periodic labour force survey",
+  "median income india",
+  "salary in india",
+  "self employed income india",
+  "casual labour wages india",
+  "real wages india",
+  "nominal vs real salary",
+  "income tax returns india",
+  "12 lakh no income tax",
+  "labour codes india",
+  "personal finance india"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Salario medio en India: ₹22.699 al mes. ¿Quién lo gana?",
+   "summary": "Qué ganan de verdad los indios, con datos oficiales (encuesta PLFS 2025): el salario medio de ₹22.699 al mes describe a menos de 1 de cada 4 trabajadores. Tres mundos del trabajo con tres medidas distintas, media frente a mediana, salarios frente a precios y qué mueve los ingresos, con fechas. Solo con fines educativos; no es asesoramiento financiero ni laboral."
+  },
+  "pt": {
+   "title": "Salário médio na Índia: ₹22.699 por mês. Quem ganha isso?",
+   "summary": "Quanto os indianos ganham de fato, com dados oficiais (pesquisa PLFS 2025): o salário médio de ₹22.699 por mês descreve menos de 1 em cada 4 trabalhadores. Três mundos do trabalho com três medidas diferentes, média e mediana, salários e preços, e o que muda a renda, com datas. Apenas educativo; não é aconselhamento financeiro nem de carreira."
+  },
+  "hi": {
+   "title": "भारत में औसत सैलरी: ₹22,699 महीना। इसे कौन कमाता है?",
+   "summary": "भारतीय असल में कितना कमाते हैं, सरकारी आंकड़ों (PLFS 2025) से: ₹22,699 महीने की औसत सैलरी चार में से एक से भी कम कामगारों की है। काम की तीन दुनिया और उनकी तीन अलग इकाइयां, औसत और मीडियन, वेतन और महंगाई, और कमाई पर किसका असर पड़ता है, तारीख़ों के साथ। सिर्फ़ शिक्षा के लिए; यह वित्तीय या करियर सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Gaji Rata-rata di India: ₹22.699 Sebulan. Siapa Dapat?",
+   "summary": "Berapa sebenarnya penghasilan orang India, dengan data resmi (survei PLFS 2025): gaji rata-rata ₹22.699 sebulan hanya menggambarkan kurang dari 1 dari 4 pekerja. Tiga dunia kerja dengan tiga ukuran berbeda, rata-rata dan median, upah dan harga, serta apa yang menggerakkan penghasilan, dengan tanggal. Hanya untuk edukasi; bukan nasihat keuangan atau karier."
+  },
+  "de": {
+   "title": "Durchschnittsgehalt Indien: ₹22.699 im Monat. Für wen?",
+   "summary": "Was Inder wirklich verdienen, mit amtlichen Daten (Erhebung PLFS 2025): Das Durchschnittsgehalt von ₹22.699 im Monat beschreibt weniger als jeden vierten Erwerbstätigen. Drei Arbeitswelten mit drei Maßen, Durchschnitt und Median, Löhne und Preise und was Einkommen bewegt, mit Datum. Nur zur Bildung; keine Finanz- oder Berufsberatung."
+  },
+  "fr": {
+   "title": "Salaire moyen en Inde : 22 699 ₹ par mois. Qui le gagne ?",
+   "summary": "Ce que gagnent vraiment les Indiens, avec les données officielles (enquête PLFS 2025) : le salaire moyen de 22 699 ₹ par mois ne décrit pas même un travailleur sur quatre. Trois mondes du travail et trois mesures, moyenne et médiane, salaires et prix, et ce qui fait varier les revenus, avec les dates. À but éducatif ; pas un conseil financier ni professionnel."
+  }
+ },
+ "thumbnail": {
+  "big": "₹22,699 A MONTH",
+  "line": "Average salary in India: who earns it?",
+  "tag": "PLFS 2025 · FEWER THAN 1 IN 4",
+  "color": "signal yellow",
+  "photo": null,
+  "note": "the real thumbnail is the film's own frame at thumb_t (tools/film_thumb.py, from out/final.mp4): station 1A at 18.0 s with the yellow ₹22,699 / A MONTH block, the 10 x 10 grid with 24 figures lit blue and 23.6% OF WORKERS landed, before the block slides and before the '?' marks appear. Stage 4 compared it at 540 px wide with 2D's MEDIAN ≈ ₹1.05 LAKH vs AVERAGE ≈ ₹2.35 LAKH (155.6 s: small type, WIL's income per adult, not the title's promise) and chose 1A"
+ },
+ "currency": "INR (lakh / crore)",
+ "scenes": [
+  {
+   "say": "India's official average salary: twenty-two thousand, six hundred and ninety-nine rupees a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It comes from the latest annual Periodic Labour Force Survey: January to December twenty twenty-five, released in March twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But picture India's workers as a hundred people.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fewer than one in four of them has a regular wage or salaried job.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That average is theirs alone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what do the other three in four earn, and why can't they share one chart?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even among the salaried, is the average typical?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And pay rose every year. But did it beat prices?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start with the three worlds of work.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On average in twenty twenty-five, about sixty-one point six crore people aged fifteen and over were working: some six hundred and sixteen million.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So each of the hundred stands for about sixty-two lakh people.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The biggest world: fifty-six in a hundred are self-employed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most work on their own account or employ others; about sixteen in a hundred help, unpaid, in a family enterprise.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty in a hundred do casual labour, paid for the days they work.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And twenty-four have a regular wage or salary.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each world measures its money differently.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Salaried workers report the last calendar month's pay: twenty-two thousand, six hundred and ninety-nine rupees, on average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The self-employed report gross earnings for the last thirty days: fourteen thousand, eight hundred and sixty-one rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Casual labourers report earnings per day worked: four hundred and fifty-three rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A month, thirty days of gross earnings, a single day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Days worked vary, so a day's wage is not a month's pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "These three can never be added, averaged, or put on one scale.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Place changes the mix: in cities, about forty-eight workers in a hundred are salaried; in villages, about fourteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the other three in four earn in other ways, by other measures.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Now, inside the salaried world: how typical is its average?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An average adds everyone up and divides, so a few big earners can pull it up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Split the salaried by job, and the group averages run from twelve thousand, two hundred and seventy rupees a month to fifty thousand, four hundred and eight.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Elementary occupations at the bottom, managers at the top: about four times apart.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Five of the nine groups sit below the overall average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For the middle, there is a research estimate: the World Inequality Lab's, for twenty twenty-two to twenty-three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It measures income per adult, before tax: not salary.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The average adult: about two point three five lakh rupees a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The adult exactly in the middle, the median: about one point zero five lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The average is more than twice the median.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the researchers' words, one would have to be at nearly the ninetieth percentile to earn the average income in India.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The top tenth of adults got fifty-seven point seven percent of national income; the bottom half, fifteen percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So no, an average is not the typical earner: a few high figures lift it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And pay rose every year. Did it beat prices?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-two, the salaried average was nineteen thousand, three hundred and sixteen rupees a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By twenty twenty-four, it was twenty-one thousand, four hundred and fifty-five: up eleven point one percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But prices, by the statistics ministry's consumer price index, rose ten point nine percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So two years of raises bought about zero point two percent more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then twenty twenty-five: pay up five point eight percent, prices only two point two percent, with inflation as low as a quarter of one percent in October.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Real pay rose about three point five percent in that one year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the survey's design changed in twenty twenty-five, and the ministry says its results may not be strictly comparable.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-five prices, that first nineteen thousand, three hundred and sixteen is worth twenty-one thousand, eight hundred and eighty-nine rupees: most of the rise was prices.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The older survey agrees, comparing the same three months six years apart.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Casual daily wages rose about twenty-two percent, from a low base.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So did pay beat prices? Barely, until twenty twenty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If the average barely moves, what does move one person's pay?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, place. Salaried workers in cities averaged twenty-six thousand, two hundred and forty-seven rupees a month; in villages, seventeen thousand, eight hundred and forty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About one and a half times as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the job: the group averages spanned about four times.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then gender. Women in salaried jobs averaged eighteen thousand, three hundred and fifty-three rupees; men, twenty-four thousand, two hundred and seventeen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About seventy-six rupees for every hundred: a gap between group averages, across different jobs, places and hours.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So it does not show unequal pay for the same work.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then paperwork. Among salaried employees outside farming in twenty twenty-five, fifty-eight point two percent had no written job contract.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Forty-seven point three percent were not eligible for paid leave, and fifty-one point seven percent for any social security benefit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rules are changing. The four Labour Codes, which took effect on the twenty-first of November, twenty twenty-five, require appointment letters.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The old floor, a hundred and seventy-six rupees a day, was only advisory.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One more mirror: the income-tax returns people file.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Most workers never file an income-tax return.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In one official breakdown, a few years old, individuals filed six point three seven crore returns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That was about ninety percent more than eight years before.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than half, three point four seven crore, declared gross total income of up to five lakh rupees a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the department notes that people below the taxable limit may not be filing at all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The average declared was about seven lakh rupees a year: a figure for filers only.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At the very top, in a later year, over two point one six lakh people declared more than one crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then the tax line, under the rules for the tax years twenty twenty-five to twenty-six and twenty twenty-six to twenty-seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the new regime, no income tax is due up to twelve lakh rupees a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is one lakh rupees a month: more than four times the salaried average.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So tax data mirrors the people who file, not the typical worker.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can one person honestly take from all this?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not advice: five questions to ask of any average salary, and three habits.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, whose average is it? Salaried, self-employed, or casual?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The salaried average covers fewer than one in four workers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Second, which measure? A month's pay, thirty days of gross earnings, or a single day?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Third, an average or a median? For adult incomes, the average was more than twice the median.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fourth, whose numbers? An official survey, a research estimate, or tax returns most workers never file?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifth, which year? And is it before prices, or after?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then three habits. Comparing pay with the same kind of work, in the same place, not with a headline.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Counting the paperwork as part of the pay: a written contract, paid leave, a pension, health cover.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Outside farming, more than half of salaried employees had no written contract.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And once a year, checking pay against the consumer price index.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A raise smaller than the rise in prices is a fall in real terms.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "All of this is for learning only; the survey's numbers are self-reported, sampled, and dated.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty-two thousand, six hundred and ninety-nine rupees a month is a true number, for fewer than one in four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Beside it stand fourteen thousand, eight hundred and sixty-one gross in thirty days, and four hundred and fifty-three a day worked.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A hundred workers, three worlds of work, and one number never described them all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/india_vegetable_market.jpg"
+   }
+  }
+ ]
+}

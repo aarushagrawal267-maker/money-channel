@@ -18,7 +18,7 @@
     0.8,
     1.0
    ],
-   "used": "PLAN (stage 4): 6A (chapter VI, lines 80-82: Q1 WHOSE?) as the self-employed world: engine.Print('P01', ..., pin=False, sfx=False) with a credit line beside it 'PHOTO: SHANKAR S. · CC BY 2.0' / 'A MARKET IN INDIA' (no place claimed). Looked at (1 Jan 2027): a lane of produce stalls; people small or from behind; a shop sign top right; the crop 0.17,0.14,0.80,1.0 cuts the two nearest people and the sign. Not placed in chapter I.",
+   "used": "USED (stage 4): station 6A (chapter VI, lines 80-82: question 1, WHOSE?) as the self-employed world, beside 1C's self-employed lane: engine.Print('P01', x + 530, y + 60, 520, rot=1.2, pin=False, sfx=False) with a terracotta rule under it and its credit line beside it, 'A MARKET IN INDIA' / 'PHOTO: SHANKAR S. · CC BY 2.0' (no place claimed), on screen 378.1-389.9 s; tiny in the whole-station view of the finale. Looked at (1 Jan 2027): a lane of produce stalls; people small or from behind; the crop 0.17,0.14,0.80,1.0 cuts the two nearest people and the shop sign.",
    "label": "A MARKET IN INDIA"
   }
  ],

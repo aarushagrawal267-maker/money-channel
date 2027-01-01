@@ -64,3 +64,15 @@ Stage 3 (1 Jan 2027 UTC; chapters IV-V):
                        asserts id / text / spoken / gap_after of all 95 lines against script_voiced.json; then run make_beats.py
 Stage 4: copy insert_block42_s3.py as insert_block42_s4.py with STAGE-3's facts.py md5 (STATE.md) as the protected base and the
 markers "# >>> STAGE-4 BLOCK BEGIN" / "# <<< STAGE-4 BLOCK END"; heroes42_s3.py as heroes42_s4.py for lines 80-95.
+
+Stage 4 (1 Jan 2027 UTC; chapter VI, the finale, sound and score, the render, the upload files):
+  insert_block42_s4.py facts/stage4_block.py -> facts.py (or argv[1], a scratch copy) between "# >>> STAGE-4 BLOCK BEGIN" /
+                       "# <<< STAGE-4 BLOCK END"; asserts everything outside the block (the STAGE-2 / STAGE-3 blocks included)
+                       equals stage 3's facts.py (md5 46b805789efdd6f29bbed718e555d4ed); writes atomically (tmp + rename)
+  facts/stage4_block.py  the STAGE-4 BLOCK (every new on-screen string of VI and the finale; PAYOFF_OVERRIDE[6]; END_ROWS)
+  heroes42_s4.py       hero / typed of lines 80-95; asserts the voice fields of all 95 lines; optional argv[1] = a film folder
+  camcmp42.py, pixcmp42.py   camera and pixels of two builds before a cut (L039's; scratch paths set to scratchpad/L042/s4)
+  review42.py          review sheets from the final render (24 frames, the stations, VI, the turns, the end window)
+  mix_check35.py, word_mask35.py   Whisper medium.en on the final mix, line by line; per-word voice vs score + effects margin
+The film folder holds stage 4's own scripts: render_final.py (the split render, cut at frame 11,335), make_sfx.py,
+make_score.py, mix_final.py, burn_captions_end.py (see STATE.md "Done (stage 4)").

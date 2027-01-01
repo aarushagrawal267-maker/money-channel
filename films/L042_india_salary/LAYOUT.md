@@ -155,7 +155,7 @@ dates on screen only.
   with the standard deduction (screen only, optional).
 - 5E/5F (78-79) NEXT: VI · QUESTIONS TO ASK; arrow out RIGHT.
 
-**VI · QUESTIONS TO ASK** (lines 80-92, row 6, y 15,000, LEFT) — stage 4. `F.EDUCATION` printed in the world here.
+**VI · QUESTIONS TO ASK** (lines 80-92, row 6, y 15,000, LEFT) — BUILT (stage 4; as built: STATE.md "What chapter 6 contains"; the plan below was stage 1's: 5F's teak rack of five slots stands at the right of 6A-6D and fills one ticket per question, a blue enamel board of three habits at the right of 6E-6F; `F.EDUCATION` printed in the world in 6F on "learning").
 - 6A (80-82) FIVE QUESTIONS, THREE HABITS · NOT ADVICE; Q1 WHOSE? the three lanes return; **P01** (a market in India, CC BY
   2.0, `assets/photos/P01_india_vegetable_market.jpg`, crop 0.17,0.14,0.80,1.0) as the self-employed world with its credit
   line ("PHOTO: SHANKAR S. · CC BY 2.0 · A MARKET IN INDIA").
@@ -168,10 +168,11 @@ dates on screen only.
 - 6F (90-92) once a year, pay against the consumer price index (3C's lines); A RAISE BELOW INFLATION = A FALL IN REAL TERMS;
   THE DATA: SELF-REPORTED · SAMPLED · DATED; the yellow arrow out LEFT; Veil at E(92) + 0.1.
 
-## The finale and the end screen (stage 4: `chapters/finale.py`; scene.py has a placeholder)
+## The finale and the end screen (BUILT in stage 4: `chapters/finale.py`; as built: STATE.md "The finale")
 
 - The turn onto U6 (stage 1's payoff draft) and ONE lift-off to the whole station at `ctx.Z_END`, centred at `ctx.END_AT`
   (6-54 % across, the platforms 22-53 % down); every station's small type fades as it begins (`type_fade`), the veils lift.
+- (as built: the hundred comes back ABOVE the station, 10 x 10, top left, with three rows count · figure · unit beside it and AVERAGES · PLFS 2025 · JAN-DEC 2025 over them; 1A ringed in the world on "true"; 1B's tickets punched; NO SUM · NO SINGLE FIGURE under the station on "never"; the closing rows on four lines at 63-72 %)
 - Lines 93-95: the 100-figure grid comes back (above the station, or 1A ringed in the world), EVERY figure lit in its own
   colour with its own unit: 24 blue ₹22,699 / MONTH (line 93 "true"), 56 terracotta ₹14,861 GROSS / 30 DAYS and 20 green ₹453
   / DAY WORKED (line 94, on their words); line 95 "one number never described them all": no sum, no single figure.

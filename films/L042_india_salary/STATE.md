@@ -1,6 +1,12 @@
 # L042_india_salary: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (WHAT MOVES EARNINGS, lines 55-67) and V (THE TAX MIRROR,
+STATE: FINISHED (stage 4 done, 1 Jan 2027 UTC). Stage 4 built chapter VI (QUESTIONS TO ASK, lines 80-92: `chapters/ch06.py`) and
+the finale (`chapters/finale.py`, lines 93-95, with the film's cue list), the sound (`make_sfx.py`: THE PLATFORMS AT 7:40's effects;
+`make_score.py`: a code-made score; `mix_final.py`), the full 1080p render (`render_final.py`: `out/final.mp4`, 7:41.8) with burned
+captions (`burn_captions_end.py`: `out/final_captions.mp4`, `out/captions.srt`), the review, the thumbnail (`thumb_t` 18.0) and the
+upload files (`tools/film_spec.py`). See "Done (stage 4)". Nothing is uploaded, scheduled, committed or pushed (the owner's job:
+see "Remaining checklist").
+Stage 3 built chapters IV (WHAT MOVES EARNINGS, lines 55-67) and V (THE TAX MIRROR,
 lines 68-79): `chapters/ch04.py`, `chapters/ch05.py`, a STAGE-3 BLOCK in facts.py (with `PAYOFF_OVERRIDE[5]`), new items at the
 end of items.py, hero / typed of lines 55-79, one RECREATION card (R4, the department's caveat), with self-review (contact sheets,
 strips, 1080p stills and landing crops, 720p drafts with frame sheets, checks42 0 findings over 0-380 s, rule442 clean but for
@@ -119,6 +125,211 @@ train-indicator board (U: the payoff slides in as tin plates) at its end. **THE 
 people, COMPUTED); figures painted in their world's colour: **SALARIED blue, SELF-EMPLOYED terracotta (unpaid helpers paler),
 CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig / head), Amiko (cond / condb / label), Karma
 (serif: tickets, RECREATION cards). New for the channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 4, 1 Jan 2027 UTC): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `render_final.py`, `make_sfx.py`, `make_score.py`,
+`mix_final.py`, `burn_captions_end.py` (new; L041's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a`
+(all derived; rebuilt by the commands below; `mix_final.py` writes `audio/duck_key.wav` and deletes it after the mix), `facts.py`
+(a **STAGE-4 BLOCK** above the "later stages" line, written by `insert_block42_s4.py`: everything outside it is byte-identical to
+stage 3's facts.py, md5 46b80578...; **md5 after stage 4: 4370a5044891455d52983f4c5b1b1a5c**; every assert passes), `items.py` (a
+stage-4 section at the END, listed in its docstring: `RackTicket`, `HabitBoard`, `Newspaper`, `TickLine`; nothing above it changed;
+md5 c4dffdb6...), `script.json` (hero / typed of lines 80-95 by `heroes42_s4.py`; id / text / spoken / gap_after of all 95 lines
+asserted unchanged; only hero / typed of 80-95 differ from the copy taken before), `beats.md` (0 warnings), `photos.json` (P01
+marked USED), `credits.md` (rewritten from the film), `meta.json` (the description's first sentence dated: "the official figure for
+January-December 2025 is ₹22,699 a month"; "can mislead" for "misleads"; `thumb_t` 18.0 kept), `LAYOUT.md` (VI and the finale as
+built), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json`
+equal to `tools/long_film/L042/voice_hash.txt`; narration.m4a 0ae5044d...). scene.py (e4ba34db...) and chapters 1-5 untouched.
+Chapter 6 and the finale were built in a scratch copy (`scratchpad/L042/s4/dev/L042_india_salary`; audio / assets / fonts
+symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (`chapters/ch06.py`, VI · QUESTIONS TO ASK, lines 80-92; row 6, y 15,000, LEFT, 6A at x 27,000 ... 6F at 0)
+- **The spine**: 5F's teak rack (five numbered slots, a '?' in each) stands at the right of every question station (6A-6D, x + 830
+  .. x + 1,830) and fills one card ticket at a time (`RackTicket`: its number in a printed box, the question in Karma), sliding in on
+  the question's ordinal word ("First", "Second", "Third", "Fourth", "Fifth"), edged yellow while asked: 1 WHOSE? / 2 WHICH MEASURE?
+  / 3 AVERAGE OR MEDIAN? / 4 WHOSE NUMBERS? / 5 WHICH YEAR?. The habits are a blue enamel board (`HabitBoard`, the platform boards'
+  style) at the right of 6E-6F: 3 HABITS / 1 COMPARING LIKE WITH LIKE / 2 WEIGHING THE PAPERWORK / 3 TRACKING PAY AGAINST PRICES
+  (gerunds: habits, never orders; none is a phrase the voice says), each lit on its word ("Comparing", "Counting", "checking").
+- **6A (80-82) 5 QUESTIONS · 3 HABITS** (lit on "five") with NOT ADVICE (yellow, on "advice"); 1 FIGURE = 1 IN 100 WORKERS; 1C's three
+  lanes come back empty ("??" counts) and fill on their words: 24 blue on "Salaried", 56 terracotta on "self-employed" (the last 16
+  paler, as 1C), 20 green on "casual", each with its share label and count; **P01** (a market in India, CC BY 2.0) beside the
+  self-employed lane as that world, a terracotta rule under it, A MARKET IN INDIA / PHOTO: SHANKAR S. · CC BY 2.0 beside it; line 82:
+  the salaried lane boxed on "salaried", 23.6% OF WORKERS on "four" and THE SALARIED 24 ONLY; `F.C_NOTE` source.
+- **6B (83) EACH WORLD, ITS OWN UNIT**: 1D's month page, 30-day strip and cash tin, day sheet fill in their world's colour on
+  "month's", "thirty", "single", each with its unit (₹ / MONTH, ₹ GROSS / 30 DAYS, ₹ / DAY WORKED) and chapter I's average (₹22,699,
+  ₹14,861, ₹453, lit with its object); "≠" between them; 3 UNITS · NEVER ADDED · NEVER ONE SCALE (yellow); AVERAGE · D_SRC.
+- **6C (84) 2D's queue** (100 ADULTS · LOWEST TO HIGHEST INCOME; two rows of 50 pale adults): no. 90 ringed, THE AVERAGE: ONLY NEAR
+  NO. 90 and the AVERAGE bar with ≈ ₹2.35 LAKH on the first "average"; no. 50 ringed, NO. 50 · THE MEDIAN and the MEDIAN bar with ≈
+  ₹1.05 LAKH on "median" ("?" before); two copies of the median bar along the average bar and **MORE THAN 2×** on "twice" (₹2,34,551 ÷
+  ₹1,05,413 = 2.2× · COMPUTED); `F.WIL_TAG` (RESEARCH ESTIMATE · INCOME PER ADULT · NOT SALARY · 2022-23 · PUBLISHED MAR 2024) lit on
+  "adult"; the axis note and S2D_SRC.
+- **6D (85-86) THREE SOURCES**: three manila labels lit on "official", "research", "tax" (OFFICIAL SURVEY · PLFS 2025 · HOUSEHOLDS /
+  SELF-REPORTED · JAN-DEC 2025; RESEARCH ESTIMATE · WORLD INEQUALITY LAB / INCOME PER ADULT · 2022-23; TAX RETURNS · INCOME TAX DEPT
+  / FILERS ONLY · AY 2021-22), the platform mirror (4F / 5E's) showing a generic return with a glint on "tax"; MOST NEVER FILE on
+  "never"; DIFFERENT PEOPLE, / DIFFERENT MEASURES, / DIFFERENT YEARS as line 85 ends. Line 86: 3B's two lines small (PAY VS PRICES ·
+  INDEX, 2022 = 100; pay blue, prices white, 2025 dashed and hatched), the years lit on "year", AS PAID +11.1% on "before", the 2024
+  point ringed and AFTER PRICES: REAL +0.2% on "after" (2022-24 · COMPUTED · 2025: NEW DESIGN); S3B_SRC.
+- **6E (87-89) SAME JOB · SAME PLACE** (habit 1, the heading lit on "same"): IV's two ratios as small bar pairs (PLACE ≈ 1.5×, JOB ≈
+  4.1×; RATIOS COMPUTED · PLFS 2025 · JAN-DEC 2025); a generic folded newspaper (`Newspaper`, ILLUSTRATION: grey bars, no text)
+  struck yellow on "not", ONE HEADLINE AVERAGE / MIXES BOTH on "headline". Habit 2: PAY = ₹ + PAPERWORK on "paperwork"; SHARE WITHOUT ·
+  NON-FARM SALARIED EMPLOYEES · 2025; 4D's three 100-cell squares named on their words (CONTRACT on "written", PAID LEAVE on "paid",
+  SOCIAL SECURITY on "pension", with PF/PENSION · HEALTH), the last two painting in with their shares (47.3%, 51.7%, as 4D); line
+  89: the contract square boxed and painted in, **58.2%** on its yellow block on "half" ("?" before), NON-FARM SALARIED EMPLOYEES ·
+  2025; NO WRITTEN CONTRACT painted as line 89 ends (the line says it); S4D_SRC.
+- **6F (90-92) PAY VS PRICES, YEARLY** (lit on "once"; the board's habit 3 on "checking"): 3C's three bars (2022 · AS PAID ₹19,316;
+  2022 PAY · AT 2025 PRICES, its price part hatched on "consumer", ₹21,889 on its yellow block on "index"; 2025 · AS PAID ₹22,699, its
+  price part hatched and its real part yellow: PRICES / REAL); line 91: the 2022-pay-at-2025-prices guide drawn down on "raise", A
+  SMALLER RAISE · ILLUSTRATION · NO REAL VALUE as a darker bar that stops short of it, the gap hatched yellow and SHORT OF THIS LINE:
+  REAL PAY FALLS on "fall" (line 91 re-worded); line 92: `F.EDUCATION` painted in the world on "learning", HOW THE SURVEY COUNTS with
+  HOUSEHOLDS' OWN ANSWERS / A SAMPLE, NOT A COUNT / DATED: JAN-DEC 2025 ticked on "self-reported", "sampled", "dated" (line 92
+  re-worded); the yellow arrow out LEFT on "dated"; Veil at E(92) + 0.1.
+
+### The finale (`chapters/finale.py`)
+- U6's payoff is the STAGE-4 override (CLOSED · VI · QUESTIONS TO ASK / WHOSE? WHICH MEASURE? WHICH YEAR? / 5 QUESTIONS · 3 HABITS ·
+  NOT ADVICE: stage 1's accent plate said line 95's words early), slid in early and fast as U1-U5 (from E(92) - 0.20 over 0.40 s; its
+  flash as the camera lands); the camera glides from 6F to U6 (E + 0.45), holds to E + 1.30 (the whole board reads about a second),
+  then **ONE lift-off** (16 keys, log zoom, smoothstep, about a fixed point, 1.25 s) to the whole station at `ctx.Z_END`, centred at
+  `ctx.END_AT` (6.5-53.5 % across; the platforms 22-55 % down). Every station's small type fades from t_go + 0.25 (Txt / Num get a
+  t_out; other items through `items.type_fade`; U6's at t_go + 0.7); the veils lift (the six platforms read evenly); the board's
+  legend card (it sat over U6) is left out. The frame-fixed disclaimer ends at the finale's start (asserted gone before the end screen).
+- **Chapter I's hundred** comes back above the station (10 × 10 at 11.6 px a square, top left, pale), with AVERAGES · PLFS 2025 ·
+  JAN-DEC 2025 (20.6 px caps) and three rows count · figure · unit (23 px caps, each in its world's colour, "?" until its word):
+  line 93: the first 24 fill blue on "Twenty-two" and **24 · ₹22,699** lands, **/ MONTH** on "month"; 1A is ringed in the world on
+  "true" and 1B's three open-question tickets are punched (silent); a yellow bracket beside the 24 on "four". Line 94: the next 56
+  fill terracotta, **56 · ₹14,861** on "fourteen", **GROSS / 30 DAYS** on "gross"; the last 20 fill green, **20 · ₹453** on "four
+  hundred", **/ DAY WORKED** on "day". Line 95: a wave over the hundred on "hundred", the three rows underlined yellow on "three",
+  **NO SUM · NO SINGLE FIGURE** under the station on "never" (no sum and no single figure are shown; not words of the line). From
+  E(93) + 0.2 the closing rows under the station at 63.0 / 66.1 / 69.2 / 72.3 %: FOR EDUCATION ONLY (26 px caps) / NOT FINANCIAL OR
+  CAREER ADVICE / EVERY FIGURE DATED AND SOURCED / TAX RULES CHANGE (24 px caps; `F.END_ROWS`, the first row on two lines).
+  Everything ends left of 54 % (asserted at the landing and the end zoom). A slow 1.2 % push-in to the end; fade-out 0.6 s.
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py` synthesises
+  THE PLATFORMS AT 7:40 and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **155 cues** (188 built, 33 left out
+  below 0.012; the guard turned none down: every word already kept 8 dB): platform 46 (the platform at 7:40 under the whole film from
+  the end of line 1: an open-air bed 60-400 Hz, the overhead wires' faint hum; in some segments a train passing far off, the rails
+  ticking, **only in the pauses between words**; 12 s segments every 10 s), air 38 (camera glides; the lift-off), roller 19 (a paint
+  roller: yellow blocks, painted bars), paper 12 (slips, day sheets, pages), dabs 7 (a stencil brush: figures, lanes, cells), tin 7
+  (the tin plates sliding into the U indicator boards, 4B's mini board), steps 6 (footsteps on the footbridge's steel plate at each
+  turn and from 6F to U6), bell 5 (a small station bell as each J numeral lights), tick 4, thump 4 (rubber stamps), clip 3 (the
+  ticket clipper: answers A, B, C), tap 2, brush 1, **horn 1** (a far train horn, once, soft and low-passed, in line 92's 3 s gap as the
+  camera lifts off over the whole station). The hook (line 1) is the voice alone; restraint as L036-L041 (one of a kind per gap, 0.12 s
+  between hits, no small tick on a line's first word (so chapter VI's ticket slides, on the ordinal words, are silent), the gender
+  lines 58-61 sparser and softer); hits nudged into the gaps between words; no cash register, no siren, no announcement voice, no
+  crowd chatter, no sting.
+- Score (`make_score.py`, made in code): **"a platform in the morning": a soft nylon-string-like figure (Karplus-Strong strings, a
+  soft thumb, a warm body, under 2.5 kHz) in a two-beat rail rhythm (ta-ta on beats 1 and 3, like wheels over the rail joints), a
+  warm sarangi-like bowed line (formants near 650 / 1,300 Hz, a glide into each note, a late vibrato, under 2.2 kHz) for the still
+  moments, a soft muted-piano-like chord on each bar's first beat and a very quiet felt-hammer tick pair on beat 4 like rail joints, in
+  E major at 88 bpm**: I and II bright and curious (E - B/D# - C#m7 - Amaj7; A - E/G# - F#m7 - B7sus4; the full figure, the tick), III
+  thoughtful (C#m7 - Amaj7 - E - B, the figure halved, the sarangi, no tick), **IV turns to C-sharp minor with fewer notes** (C#m - A -
+  F#m7 - G#sus4: the low string on 1 only, a softer piano, no tick; the gender lines 58-61 held LEVEL: the sarangi alone, no new chord,
+  the pre-duck held; `mix_final.py`'s steady duck key), V steady (E - A/E - B/D# - E, the tick back), VI calm and practical (Amaj7 - B -
+  G#m7 - C#m7; the sarangi for the habits from line 87); turns: a muted-piano chord under each payoff and the next chapter's root on
+  the low string as its numeral lights; the finale: Amaj7 under the lift-off (held 8 dB down: no swell), F#m9 on "Twenty-two", B7sus4
+  on "fourteen", Amaj7 on "hundred", **Emaj9 on "all"** (456.03 s, the last word): a slow strum up the chord, a low E and the sarangi's
+  G#, 4 dB lower after the voice, faded with the picture. Low-passed at 3.2 kHz (energy above 4 kHz 1.1e-7 of the total); 8 dB
+  pre-duck, −20 dB above 650 Hz under every word, soft words −12 dB, no new chord in the 0.45 s before a line. Not L025-L041's
+  instruments, keys or tempi (the brief's example followed).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.78, the steady duck key over lines 58-61;
+  `--music audio/score.wav --music-db -6 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4`) ->
+  **−15.0 LUFS integrated, true peak −2.7 dBTP, LRA 2.7**. Per word (`word_mask35.py`, voice vs score + effects in 1-4 kHz, read
+  through ffmpeg): **0 of 1,364 words under 8 dB, 0 under 10 dB** (the closest 18.0 dB, line 27's first word); the ducked score
+  alone: 0 under 10 dB. `tools/noise_scan.py out/final_captions.mp4`: **0 / 1847**.
+- Whisper medium.en (beam 5; soundfile -> numpy) on the final mix, line by line (`mix_check35.py`,
+  `scratchpad/L042/s4/mix_check.json`): mean 0.981 (the scorer counts number formats, "labor" and "core" as misses), 77 of 95 lines
+  at 0.97 or more; **every line hears the same in the mix as in the bare voice except 38 and 55**: 38 "The top 10th of adults" (the
+  bare voice "tenth": a number format, not masking; every word keeps 10+ dB) and 55 (the mix hears it better than the voice). The
+  lines stage 1 asked for, on the final mix: **21** "Days worked very, so a day's wage is not a month's pay" (= the bare voice: the
+  narrator's "vary"; the captions read "vary"), **53** "So did pay beat prices? Barely until 2025" (exact). "core" for crore in 10,
+  69, 74 (= the bare voice: Whisper's blind spot; the captions read "crore"). No word is masked by the effects or the score.
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_six.jpg`, `out/review_turns.jpg`,
+  `out/review_end.jpg`, `out/review_captions.jpg`, `out/strips_ch06.jpg`, `out/contact_ch06.jpg`, `out/contact_ch07.jpg`): the three
+  open questions stay answered the same way (NEW tickets punched in 1F, 2F, 3F; 1B's three punched in the whole-world view); 5F's
+  rack hands over to VI and fills; 1C's lanes return in 6A, 1D's objects in 6B, 2D's queue in 6C, 3B's lines in 6D, IV's ratios in
+  6E, 4D's squares in 6E, 3C's bars in 6F, 4F / 5E's mirror in 6D, 1A's hundred in the finale; every U payoff and J numeral reads
+  (U1-U6 in while the camera rests; J2-J6 lit). Chapters 1-5 needed no change. U2 and U5 keep their overrides, U1 / U3 / U4 stage 1's
+  drafts, U6 the STAGE-4 override.
+- The cut: `camcmp42.py` (camera and focus identical for frames 0-11,334 between the stage-3 placeholder build, rebuilt in
+  `scratchpad/L042/s4/ph/`, and the real one) and `pixcmp42.py` (frames 300, 5,000, 9,000, 11,000, 11,300, 11,334 pixel-identical), so
+  chapters 1-5 were rendered while chapter 6 was built.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 31 chunks of ~420-455 frames, a fixed cut at frame 11,335 (377.83 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 24 chunks in 1,970 s on 3 workers (while chapter 6 was built); c024 and the 6
+  chunks of chapter 6 and the finale in 594 s; joined losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 13,855 frames,
+  461.83 s (7:41.8), 1920x1080, 30 fps, 1.20 GB**.
+- Reviewed on the render: 24 evenly spaced frames, the stations the brief named (1A at frame 0 and with the 24 lit, 1C, 1D, 1E, 2B,
+  2D, 2E, 3B, 3C, 3D, 4A, 4C, 4D, 4E, 5B, 5C, 5D), 6A-6F at two moments each, every turn (U1-U5, J2-J6, U6, the lift-off, the landing),
+  the captions and the end window (12 frames 445.8-461.7 s). **End screen measured** (`endcheck35.py`, the right 40 %, full height,
+  every 0.5 s from 445.828 s on `out/final.mp4`): only the dark: the largest local edge 5.8 luminance levels (grain; type gives 100+),
+  mean luminance 16.0. checks42 over 376-462 s: **0 findings** (and 0 over 0-380 s); rule442 1-95: only the four RECREATION quotes
+  (30, 37, 52, 72); make_beats: 0 warnings.
+- Found and fixed on the render (c030 re-rendered, 109 s): **/ DAY WORKED lit on "days"** of line 94 ("thirty days", 449.29 s) before ₹453 landed (W(94, "day") is a substring match): now `nth=1`, checked on the re-render (449.72 s "?? ₹???" with no unit, 449.88 s 20 · ₹453, 450.84 s / DAY WORKED). Every other W() word of VI and the finale checked against earlier words of its line.
+- Found and fixed during the build (dev probes and 1080p stills, before the render): 6A's photo too small and the lower half empty
+  (lanes lower, the photo larger, the credit under it); 6B's objects small and the lower half empty (larger objects, chapter I's
+  averages under their units); 6C's "NO. 100" under the average tag and MORE THAN 2×'s working under the rack (moved); 6D's chart
+  heading over its lines and the labels crowding the note (the chart re-laid, the note on three lines), the slips' third lines
+  running off the slips (taller slips); 6E's squares' names on the source line and an arrow across two squares (squares smaller and
+  higher; the contract square boxed instead); 6F's labels colliding with the survey lines and SHORT OF THIS LINE crossing the
+  right column (re-laid); the legend card showing at 6F's left edge (left out, as L041); the "?" in a rack slot overlapping its sliding
+  ticket (gone before the ticket arrives); Kanit labels at 19.4 px caps (70); the finale's header under 7 % / 20 px caps (lowered,
+  20.6 px); F.EDUCATION too wide for one closing row at 26 px caps (two rows); U6's accent plate typed line 95's words early (override).
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the station at
+  30 % and kept left of 58 %; a figure never split from its unit; names never split: Periodic Labour Force Survey, International
+  Labour Organization, World Inequality Lab's, consumer price index, Code on Wages, gross total income, Labour Codes, statistics
+  ministry's, 21 November, tax years) -> **`out/final_captions.mp4`** (1.06 GB, 13,855 frames, 653 s on 3 workers, burned again after the c030 fix; the
+  burner's parts in `out/burn` deleted); `out/captions.srt` (275 cues; the text is script.json's: ₹ with lakh / crore (6.37 crore, 61.6 crore), "Labour",
+  "vary" (line 21), "pay beat prices" (line 53), 2025-26 / 2026-27, whatever Whisper hears).
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L042/s4/thumbcmp.jpg`): (a) 1A's hook at **18.0 s** (everything landed and still: the yellow
+  ₹22,699 / A MONTH block, AVERAGE SALARY · REGULAR WAGE/SALARIED EMPLOYEES and its dated source, the 10 × 10 grid with 24 figures lit
+  blue, 23.6% OF WORKERS; before the block slides and before the '?' marks appear) and (b) 2D's MEDIAN ≈ ₹1.05 LAKH vs AVERAGE ≈ ₹2.35
+  LAKH (155.6 s: the figures small at phone size, and WIL's income per adult is not the title's promise). `tools/film_thumb.py` takes a
+  long film's frame as is (time only). **Chosen: (a) at `thumb_t` 18.0 s**: the title's number in big type on the yellow block and the
+  contrast it promises (24 of 100 figures lit: who earns it); no person, no logo.
+- `python3 tools/film_spec.py films/L042_india_salary` -> `pipeline/specs/L042_india_salary.json`, `output/L042_india_salary.mp4`
+  (re-encoded crf 21 from the captioned master: 603 MB, 13,855 frames; noise_scan 0 / 1847), `output/L042_india_salary_thumb.png`
+  (1440 × 810, 1.88 MB < 2 MB; looked at, at 540 px: no "?", nothing mid-move), `output/L042_india_salary_chapters.txt`: **16
+  chapters, the first at 0:00, the shortest 13 s**: 0:00 Average salary in India: ₹22,699 a month · 0:20 Three questions · 0:33 61.6
+  crore workers, three worlds · 1:00 Three units that never add up · 1:30 Cities vs villages · 1:46 Average vs typical: pay by job ·
+  2:11 Median vs average: the middle adult · 2:36 The top 10% and the bottom half · 2:58 Pay vs prices, 2022 to 2025 · 3:43 Six years
+  on: the older survey · 4:12 What moves earnings: place, job, gender · 4:50 Paperwork and the Labour Codes · 5:25 The tax mirror: who
+  files returns · 5:55 The ₹12 lakh nil-tax line · 6:18 Five questions to ask of any average salary · 7:20 Recap: ₹22,699, ₹14,861
+  and ₹453 (the last two re-titled in meta.json to be plain and searchable; stage 1's were "Five questions, three habits" and "One
+  number never described them all").
+- meta.json's description: the first sentence dated ("the official figure for January-December 2025 is ₹22,699 a month") and
+  "misleads" softened to "can mislead"; every other item kept (the three measures, average vs median with WIL as a research
+  estimate, the computed-figures note, the dated figures (PLFS released 27 Mar 2026; WIL 2022-23; ITR AY 2021-22 / AY 2023-24; the
+  nil-tax limit "under the rules for the tax years 2025-26 and 2026-27"; "Tax rules change: a Union Budget can change them"), short
+  sources with dates, "For education only. Not financial or career advice.", the hashtags); no "now", "today", "current" or "this
+  year" (asserted). Measured as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-02-10T18:00:00Z")` builds it (run from `pipeline/`; `scratchpad/L042/s4/description_final.txt`): **3,734 bytes**
+  (under the 4,700 asked; limit 5,000), the photo credit at full level (the spec's photo `assets/photos/india_vegetable_market.jpg` and
+  its `.json` exist in the repo: no gap), the recreations line added by film_spec; the localized ones 4,075-4,485 bytes (hi the longest).
+- Disk: the 720p drafts `out/draft_ch0*.mp4` deleted at the start; the render chunks deleted once `out/final.mp4` and
+  `out/final_captions.mp4` existed and were reviewed (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders all 31 to
+  join again); the burner's parts deleted. Kept: `out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt` and the small review
+  files (`out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/strips_ch06.jpg`, `out/review_*.jpg`, `out/landcheck_ch06.jpg`). No job
+  left running.
+
+### Unsure (stage 4)
+- **The finale's hundred is small** (11.6 px squares at 1080p: the band above the whole station is about 150 px tall); it reads as a
+  waffle of three colours; the three rows carry the figures at 23 px caps. 1A itself is ringed in the world.
+- **6B and 6F show recap figures** (chapter I's three averages; 3C's ₹19,316 / ₹21,889 / ₹22,699) that the lines do not speak: they
+  light with their objects (6B) or stand from arrival (6F) as recaps, with their units, sources and COMPUTED labels; ₹21,889 lands on
+  "index" ("?" before). 6E's 47.3% / 51.7% are 4D's figures, lit as their squares paint in.
+- **"A SMALLER RAISE"** in 6F is an ILLUSTRATION with no real value (a bar that stops short of the 2022-pay-at-2025-prices guide).
+- **"HOUSEHOLDS' OWN ANSWERS · A SAMPLE, NOT A COUNT · DATED: JAN-DEC 2025"** re-words line 92's "self-reported, sampled, and dated"
+  (the survey is a household sample survey; its sampling note is R1).
+- **The true peak is −2.7 dBTP** (the brief: about −1.5 to −2.5): raising the pre-loudnorm limiter (0.72 -> 0.78) did not move it; the
+  loudness is −15.0 LUFS as asked.
+- **The effects are sparse** (155 cues; chapter VI's ticket slides fall on the lines' first words and are silent by the rule).
 
 ## Done (stage 3, 1 Jan 2027 UTC)
 
@@ -705,8 +916,8 @@ CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig /
 | 3 III Nominal vs real | `chapters/ch03.py` | 41-54 | 178.20 | 249.20 | 71.0 s | 217 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV What moves earnings | `chapters/ch04.py` | 55-67 | 252.00 | 322.27 | 70.3 s | 209 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V The tax mirror | `chapters/ch05.py` | 68-79 | 325.07 | 376.11 | 51.0 s | 177 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI Questions to ask | `chapters/ch06.py` | 80-92 | 378.91 | 437.68 | 58.8 s | 178 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 93-95 | 440.68 | 456.46 | 15.8 s + 5.36 s tail (end 461.83) | 54 | U6, then the lift-off to the whole station | placeholder (stage 4) |
+| 6 VI Questions to ask | `chapters/ch06.py` | 80-92 | 378.91 | 437.68 | 58.8 s | 178 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 93-95 | 440.68 | 456.46 | 15.8 s + 5.36 s tail (end 461.83) | 54 | U6, then the lift-off to the whole station | BUILT (stage 4) |
 
 Total 461.828 s (7:41.8), 1364 spoken words (1364 by split()), 95 lines; end screen 445.828-461.828
 lines 1-25: 312 words, 103.3 s
@@ -879,6 +1090,10 @@ Stage 3 wrote (scratchpad and `tools/long_film/L042/`): `insert_block42_s3.py` (
 (hero / typed of lines 55-79).
 Later stages: copy it as `insert_block42_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes42.py` as
 `heroes42_sN.py`.
+Stage 4 wrote (scratchpad and `tools/long_film/L042/`): `insert_block42_s4.py` (used: + `facts/stage4_block.py`), `heroes42_s4.py`
+(hero / typed of lines 80-95), `camcmp42.py` / `pixcmp42.py` (the cut check), `review42.py` (review sheets from the render);
+copied from L041: `mix_check35.py`, `word_mask35.py` (and `landvid41.py`, `endcheck35.py`). The film folder holds stage 4's
+`render_final.py`, `make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`.
 
 ## Known quirks and traps
 
@@ -923,8 +1138,9 @@ Later stages: copy it as `insert_block42_sN.py` with the previous stage's facts.
       make_beats), 720p drafts with frame sheets; facts STAGE-2 BLOCK; answers B (2F) and C (3F); R1-R3 recreations.
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 55-79): built, probed, stripped, checked (checks42, rule442,
       make_beats), 720p drafts with frame sheets; facts STAGE-3 BLOCK (U5 override); R4 recreation.
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 80-92, P01 placed) and the finale (`chapters/finale.py`, 93-95), continuity, sound,
-      the full render, captions, thumbnail, pipeline files (`tools/film_spec.py`).
+- [x] Stage 4: chapter VI (`ch06.py`, lines 80-92, P01 placed) and the finale (`chapters/finale.py`, 93-95), continuity, sound
+      (effects + a code-made score, mixed to -15 LUFS), the full render (`out/final.mp4`), captions (`out/final_captions.mp4`,
+      `out/captions.srt`), review, thumbnail (`thumb_t` 18.0), pipeline files (`tools/film_spec.py`: spec, output mp4, thumb, chapters).
 - [ ] The owner: listen once, commit, upload / schedule (Wed 10 Feb 2027, 23:30 IST = 2027-02-10T18:00:00Z); after the Union Budget
       2027-28 (about 1 Feb 2027) read the Finance Bill for the new-regime nil-tax limit and re-check mospi.gov.in for a newer PLFS annual
       report and the Labour Ministry for a notified floor-wage amount (TIME_SENSITIVE: the screen's dated labels stay true as dated; the

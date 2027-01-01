@@ -69,6 +69,14 @@ Written for L042 (stage 3, chapters IV-V; at the END of this file):
     BookingWindow a teak booking-office window (arched grille, counter slot) with a blue enamel sign
     SlipStack     returns lying edge to edge as a horizontal bar (one scale); part=(length, t, rgb) tints a sub-part
     DatePlate     a small steel plate; its date painted white at lit_t (empty before)
+Written for L042 (stage 4, chapter VI and the finale; at the END of this file):
+    RackTicket    a small card ticket for 5F's teak rack (a numbered box, the question in Karma); slides into its slot; a yellow
+                  edge while its question is asked
+    HabitBoard    a small blue enamel board of three habits (gerunds, one or two lines each), each lit on its word; a yellow
+                  numeral ring while it is the habit being said
+    Newspaper     a generic folded newspaper (ILLUSTRATION: a masthead bar, grey headline bars, a picture box, grey rows; no text);
+                  a yellow strike painted across it at strike_t
+    TickLine      a small yellow tick painted on beside a line lit on its word
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -2937,3 +2945,218 @@ class DatePlate(Item):
         v = ramp(t, self.lit_t, 0.25) if self.lit_t is not None else 1.0
         if v > 0:
             draw_text(c, res, self.text, self.x, self.y + self.size * 0.33, self.size, "head", FINK, a * v, 0.04, "center")
+
+
+# ====================================================================== stage 4 (chapter VI and the finale): new items
+
+
+class RackTicket(Item):
+    """A small card ticket for 5F's teak rack (chapter VI's five questions): its number in a printed box at the left, the
+    question in Karma SemiBold. It slides into its slot from the right at slide_t (slide=False: already in the slot from
+    t_in, e.g. a question asked at an earlier station); while now=(t0, t1) it is the question being asked (a yellow edge).
+    RackTicket(x, y, w, h, t_in, num, text, slide_t=None, now=None, size=66, key='C'). (x, y) = centre."""
+    z = 43
+
+    def __init__(self, x, y, w, h, t_in, num, text, slide_t=None, now=None, size=66, key="A", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.num, self.text = x, y, w, h, num, text
+        self.slide_t, self.now, self.size, self.key = slide_t, now, size, key
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2.2, self.h * 2)
+
+    def cues(self):
+        return [("slide", self.slide_t, 0.3, {})] if self.sfx and self.slide_t is not None else []
+
+    def _u(self, t):
+        return 1.0 if self.slide_t is None else ease_out_cubic(ramp(t, self.slide_t, 0.40))
+
+    def texts_for_check(self, res, t=None):
+        if t is not None and self._u(t) < 1:
+            return []
+        tx = self.x - self.w / 2 + self.h * 0.95
+        wd = kit.text_width(res, self.text, self.size, "serifb", 0.02)
+        return [(self.num, self.h * 0.50, "fig", (self.x - self.w / 2 + self.h * 0.45, self.y + self.h * 0.18)),
+                (self.text, self.size, "serifb", (tx + wd / 2, self.y + self.size * 0.34))]
+
+    def draw(self, c, res, t):
+        u = self._u(t)
+        a = self.fade(t) * ramp(t, self.t_in, 0.3) * (ease_out_cubic(ramp(t, self.slide_t, 0.25)) if self.slide_t is not None else 1.0)
+        if a <= 0 or t < self.t_in:
+            return
+        dx = (1 - u) * self.w * 0.45
+        c.save(); c.translate(self.x + dx, self.y)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        c.save(); c.translate(10, 14); c.drawRRect(skia.RRect.MakeRectXY(R, 14, 14), paint(SH, 0.45 * a, blur=12)); c.restore()
+        c.drawRRect(skia.RRect.MakeRectXY(R, 14, 14), paint(TICKET_RGB.get(self.key, CARD), a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, 14, 14), _vgrad(R.left(), R.top(), R.right(), R.bottom(),
+                                                            [(255, 255, 255, 0.14), (80, 60, 30, 0.10)], None, a))
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeInset(14, 14), 8, 8), paint(INK, 0.5 * a, stroke=4))
+        B = skia.Rect.MakeXYWH(R.left() + 26, R.top() + 24, self.h * 0.72, self.h - 48)
+        c.drawRect(B, paint(INK, 0.85 * a, stroke=5))
+        draw_text(c, res, self.num, B.centerX(), B.centerY() + self.h * 0.18, self.h * 0.50, "fig", INK, a, 0.0, "center")
+        draw_text(c, res, self.text, R.left() + self.h * 0.95, self.size * 0.34, self.size, "serifb", INK, a, 0.02, "left")
+        if self.now is not None:
+            v = ramp(t, self.now[0], 0.25) * (1 - ramp(t, self.now[1], 0.35))
+            if v > 0:
+                c.drawRRect(skia.RRect.MakeRectXY(R.makeOutset(10, 10), 18, 18), paint(ACC, 0.95 * a * v, stroke=14))
+        c.restore()
+
+
+class HabitBoard(Item):
+    """A small blue enamel board (the platform boards' style) listing chapter VI's three habits: a title row, then three rows,
+    each a numeral in a white ring and a habit (a gerund: a habit, never an order; one or two lines, given as a tuple),
+    printed pale on the enamel from t_in and lit white on its word (lit[k]); while now=(t0, t1) a row's numeral ring is
+    yellow. HabitBoard(x, y, w, h, t_in, title, lines, lit, now=None, size=66). (x, y) = centre."""
+    z = 38
+
+    def __init__(self, x, y, w, h, t_in, title, lines, lit, now=None, size=66, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.title = x, y, w, h, title
+        self.lines = [tuple(l_) if isinstance(l_, (tuple, list)) else (l_,) for l_ in lines]
+        self.lit = list(lit)
+        self.now = list(now) if now else [None] * len(self.lines)
+        self.size = size
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("pop", t_, 0.3, {}) for t_ in self.lit if self.sfx and t_ is not None and t_ > self.t_in + 0.2]
+
+    def _layout(self):
+        top = self.y - self.h / 2
+        ty = top + 80 + self.size * 1.06
+        n = len(self.lines)
+        y0, y1 = ty + 70, top + self.h - 60
+        out = []
+        for k, ls in enumerate(self.lines):
+            cy = y0 + (y1 - y0) * (k + 0.5) / n
+            m = len(ls)
+            base = [cy - (m - 1) * self.size * 0.62 + self.size * 0.35 + j * self.size * 1.24 for j in range(m)]
+            out.append((cy, base))
+        return ty, out
+
+    def texts_for_check(self, res, t=None):
+        ty, rows = self._layout()
+        x0 = self.x - self.w / 2 + 80
+        ts = self.size * 1.10
+        out = [(self.title, ts, "head", (x0 + kit.text_width(res, self.title, ts, "head", 0.04) / 2, ty))]
+        for k, (ls, (cy, base)) in enumerate(zip(self.lines, rows)):
+            if t is not None and self.lit[k] is not None and t < self.lit[k]:
+                continue
+            for s, yy in zip(ls, base):
+                wd = kit.text_width(res, s, self.size, "condb", 0.02)
+                out.append((s, self.size, "condb", (x0 + self.size * 1.55 + wd / 2, yy)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeOffset(40 * SH_DX, 40 * SH_DY), 18, 18), paint(SH, 0.5 * a, blur=22))
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeOutset(26, 26), 26, 26), paint((40, 42, 46), a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, 16, 16), paint(ENAMEL, a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, 16, 16), _vgrad(R.left(), R.top(), R.right(), R.bottom(),
+                                                            [(255, 255, 255, 0.16), (0, 0, 0, 0.0), (0, 0, 0, 0.22)], None, a))
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeInset(26, 26), 12, 12), paint(ENAMEL_W, 0.9 * a, stroke=10))
+        ty, rows = self._layout()
+        x0 = R.left() + 80
+        draw_text(c, res, self.title, x0, ty, self.size * 1.10, "head", ENAMEL_W, a, 0.04, "left")
+        c.drawLine(x0, ty + 34, R.right() - 80, ty + 34, paint(ENAMEL_W, 0.45 * a, stroke=5))
+        for k, (ls, (cy, base)) in enumerate(zip(self.lines, rows)):
+            v = ramp(t, self.lit[k], 0.3) if self.lit[k] is not None else 1.0
+            nw = self.now[k]
+            hot = (ramp(t, nw[0], 0.25) * (1 - ramp(t, nw[1], 0.35))) if nw else 0.0
+            cx_, cy_ = x0 + self.size * 0.58, base[0] - self.size * 0.35
+            ring = _mix(_mix(ENAMEL, ENAMEL_W, 0.35 + 0.65 * v), ACC, hot)
+            c.drawCircle(cx_, cy_, self.size * 0.58, paint(ring, a, stroke=7))
+            draw_text(c, res, str(k + 1), cx_, cy_ + self.size * 0.26, self.size * 0.72, "fig", ring, a, 0.0, "center")
+            for s, yy in zip(ls, base):
+                draw_text(c, res, s, x0 + self.size * 1.55, yy, self.size, "condb",
+                          _mix(_mix(ENAMEL, ENAMEL_W, 0.30), ENAMEL_W, v), a, 0.02, "left")
+
+
+class Newspaper(Item):
+    """A folded newspaper from the platform's bundles (an ILLUSTRATION: a generic paper, no masthead words, no real text):
+    off-white paper, a dark masthead bar, a thick headline block of grey bars, a picture box and columns of grey rows; at
+    strike_t a yellow strike is painted across it (not the thing to compare with). Newspaper(x, y, w, h, t_in, rot=0,
+    strike_t=None). (x, y) = centre."""
+    z = 36
+
+    def __init__(self, x, y, w, h, t_in, rot=0.0, strike_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.rot, self.strike_t = x, y, w, h, rot, strike_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("pencil", self.strike_t, 0.3, {})] if self.sfx and self.strike_t is not None else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        w, h = self.w, self.h
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+        c.drawRect(R.makeOffset(24, 30), paint(SH, 0.5 * a, blur=18))
+        c.drawRect(R, paint((236, 232, 220), a))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.10), (120, 100, 60, 0.12)], None, a))
+        c.drawLine(R.left(), 0, R.right(), 0, paint((180, 172, 156), 0.6 * a, stroke=4))          # the fold
+        m = w * 0.06
+        c.drawRect(skia.Rect.MakeLTRB(R.left() + m, R.top() + m, R.right() - m, R.top() + m + h * 0.08), paint((58, 56, 54), 0.9 * a))
+        y0 = R.top() + m + h * 0.13
+        for k in range(2):                                             # the headline: two thick grey bars
+            c.drawRect(skia.Rect.MakeLTRB(R.left() + m, y0 + k * h * 0.075, R.right() - m - (w * 0.18 if k else 0),
+                                          y0 + k * h * 0.075 + h * 0.05), paint((104, 100, 96), 0.9 * a))
+        P = skia.Rect.MakeLTRB(R.left() + m, y0 + h * 0.17, R.left() + w * 0.52, y0 + h * 0.40)
+        c.drawRect(P, paint((150, 146, 138), 0.8 * a))
+        c.drawRect(P, paint((110, 106, 100), 0.8 * a, stroke=4))
+        rng = [0.92, 0.78, 0.88, 0.70, 0.95, 0.84, 0.66, 0.90, 0.80, 0.74, 0.93, 0.86]
+        for col in range(3):
+            cx0 = R.left() + m + col * (w - 2 * m) / 3
+            cw = (w - 2 * m) / 3 - m * 0.6
+            ys = y0 + (h * 0.44 if col < 2 else h * 0.17)
+            k = 0
+            while ys < R.bottom() - m:
+                c.drawRect(skia.Rect.MakeXYWH(cx0, ys, cw * rng[(k + col * 5) % len(rng)], h * 0.016), paint((168, 162, 150), 0.85 * a))
+                ys += h * 0.034; k += 1
+        c.restore()
+        if self.strike_t is not None:
+            u = ease_out_cubic(ramp(t, self.strike_t, 0.35))
+            if u > 0:
+                x0, y0_ = self.x - w * 0.55, self.y + h * 0.45
+                x1, y1 = x0 + w * 1.10 * u, y0_ - h * 0.90 * u
+                for (rgb, wd, al) in ((SH, 46, 0.6), (ACC, 30, 1.0)):
+                    p = paint(rgb, a * al, stroke=wd); p.setStrokeCap(skia.Paint.kRound_Cap)
+                    c.drawLine(x0, y0_, x1, y1, p)
+
+
+class TickLine(Item):
+    """A small yellow tick painted on at t_in (beside a line that is lit on its word). (x, y) = the tick's lower joint."""
+    z = 60
+
+    def __init__(self, x, y, s, t_in, width=14, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.wd = x, y, s, width
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s * 2, self.y - self.s * 2, self.s * 4, self.s * 4)
+
+    def cues(self):
+        return [("pencil", self.t_in, 0.25, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, 0.3)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        s = self.s
+        path = skia.Path(); path.moveTo(self.x - s * 0.5, self.y - s * 0.5); path.lineTo(self.x, self.y); path.lineTo(self.x + s, self.y - s * 1.1)
+        meas = skia.PathMeasure(path, False); L_ = meas.getLength()
+        seg = skia.Path(); meas.getSegment(0, L_ * u, seg, True)
+        p = paint(ACC, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(seg, paint(SH, 0.5 * a, stroke=self.wd * 1.4, blur=4))
+        c.drawPath(seg, p)
