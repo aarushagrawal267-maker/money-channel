@@ -12,7 +12,7 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
    "license_ok": true,
-   "used": "PLAN: 3A (who moves your rate: the RBI, Mumbai) with its credit beside it; no emblem dominates (checked)"
+   "used": "3A (chapter III, line 39-40: THE RBI SETS THE REPO RATE): engine.Print w 1480, rot -0.8, pin=False; credit line beside it 'PHOTO: DESIBOY101 · CC BY 4.0 · SEP 2024' / 'THE RBI, MUMBAI' (checked at 1080p: the building, no emblem dominates, no person as subject)"
   },
   {
    "id": "P02",
@@ -25,10 +25,21 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Housing_unit_construction.jpg",
    "license_ok": true,
-   "used": "PLAN: 2D (the RBI's loan-to-value cap: a home's value) with its credit line beside it; a later stage decides"
+   "used": "2E (chapter II, lines 36-37: the home behind a ₹50 lakh loan): engine.Print w 1300, rot -0.8, pin=False; credit line beside it 'PHOTO: SINDUGAB · CC0 1.0 · 2024' / 'HOUSING UNDER CONSTRUCTION, INDIA' (generic housing blocks; no person, no branding)"
   }
  ],
- "recreations": [],
+ "recreations": [
+  {
+   "id": "R3",
+   "where": "3B (chapter III, lines 41-43)",
+   "kind": "typed RECREATION card (items.RecCard, Tiro Devanagari), no emblem, no letterhead",
+   "header": "RBI · CIRCULAR · 4 SEP 2019",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "The interest rate under external benchmark shall be reset at least once in three months.",
+   "source": "[RBI-EBLR-2019] RBI circular RBI/2019-20/53, 'External Benchmark Based Lending', 4 Sep 2019 (the same sentence is para 38 of the 28 Nov 2025 Interest Rates on Advances Directions); facts.py S3B_CARD asserts each line word for word against the research docstring",
+   "marked": "'be reset at least once' on 'reset', 'in three months.' on 'three'"
+  }
+ ],
  "photo_leads_not_fetched": {
   "why": "31 Dec 2026: two Commons files downloaded (Special:FilePath); the Commons API answered for one licence check, then refused (empty answer). Only P02 was verified and kept.",
   "leads": [

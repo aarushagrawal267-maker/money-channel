@@ -96,7 +96,7 @@ columns; three tied files A B C) · 1C one EMI (the blank tread, the rule, 12 mo
 one (a flight of 12, the 80% line) · 1F the whole loan (20 flights, EMI 143, EMI 166, 10 years walked = under a third; answer
 A; 30 YEARS?; NEXT: II).
 
-**II · THE TENURE TRADE** (lines 27-38, row 2, y 3,000, LEFT, stations from x = 27,000) — stage 2.
+**II · THE TENURE TRADE** (lines 27-38, row 2, y 3,000, LEFT, stations from x = 27,000) — BUILT in stage 2 (what was built, with its changes to this plan: STATE.md "What chapter 2 contains"); the plan as written:
 - 2A (27-28) THREE STAIRS side by side on the same tread unit: 20 / 25 / 30 flights (`Stair` at a small pitch, or one flight
   per 5 years); the three EMIs land as tread WIDTHS (₹43,391 / ₹40,261 / ₹38,446: the treads get narrower, true to scale).
 - 2B (29-31) the interest as tall bars on ONE scale (₹54.1 / ₹70.8 / ₹88.4 lakh; `InlayBar` kind 'int'); ₹4,945 A MONTH LESS
@@ -110,7 +110,7 @@ A; 30 YEARS?; NEXT: II).
   credit line.
 - 2E/2F (38) a tread that wobbles (floating); NEXT: III · WHO MOVES YOUR RATE; arrow out LEFT.
 
-**III · WHO MOVES YOUR RATE** (lines 39-51, row 3, y 6,000, RIGHT) — stage 2.
+**III · WHO MOVES YOUR RATE** (lines 39-51, row 3, y 6,000, RIGHT) — BUILT in stage 2 (STATE.md "What chapter 3 contains"; the repo line shows 4.00% to 4 May 2022, its READ step to 4.40% and 6.50% from 8 Feb 2023, with NO line in between); the plan as written:
 - 3A (39-40) THE RBI: P01 (the RBI building, CC BY 4.0, credit beside it) or a drawn repo dial; EXTERNAL BENCHMARK RULE ·
   RBI · 4 SEP 2019 · NEW FLOATING-RATE RETAIL LOANS OF BANKS FROM 1 OCT 2019 (commercial banks; HFCs / NBFCs use their own
   benchmarks: say so small).

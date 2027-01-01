@@ -36,3 +36,11 @@ Stage 1 (31 Dec 2026):
 Later stages: copy L040's insert_block40_s2.py pattern (insert_block41_sN.py with the previous stage's facts.py as the protected
 base: its md5 is in STATE.md; markers "# >>> STAGE-N BLOCK BEGIN" / "# <<< STAGE-N BLOCK END" above the "later stages" line) and
 heroes41.py (heroes41_sN.py for your lines, asserting the voice fields against script_voiced.json).
+
+Stage 2 (1 Jan 2027 UTC; chapters II-III):
+  insert_block41_s2.py facts/stage2_block.py -> facts.py between "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2 BLOCK END"
+                       above the "later stages" line; asserts everything outside the block equals stage 1's facts.py
+                       (md5 2fb8a8973b032eacdceade6b2658128d); re-running replaces the block in place
+  heroes41_s2.py       hero / typed of lines 27-51 (typed built from facts.py); asserts id / text / spoken / gap_after of all
+                       94 lines against script_voiced.json; then make_beats.py (0 warnings)
+  facts/stage2_block.py  the source of the STAGE-2 BLOCK

@@ -221,96 +221,96 @@
      "id": 27,
      "text": "Same ₹50 lakh, same 8.5%, over 20, 25 or 30 years.",
      "spoken": "Same fifty lakh, same eight point five percent, over twenty, twenty-five or thirty years.",
-     "hero": "PLAN 2A: three stairs side by side, 20 / 25 / 30 flights (one tread = one EMI)",
-     "typed": "",
+     "hero": "2A: three rows: the unit tread (width = the EMI, to scale, '?' on it) and a stair laid as a row of flights in 30 empty slots; the stairs are set on 'twenty' / 'twenty-five' / 'thirty' (240 / 300 / 360 EMIs, two-tone)",
+     "typed": "ONE LOAN · THREE TENURES · ILLUSTRATION · ₹50 LAKH · 8.5% · RATE UNCHANGED · COMPUTED · 20 YEARS · 25 YEARS · 30 YEARS · 240 EMIs · 300 EMIs · 360 EMIs · 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR · TREAD WIDTH = THE EMI, TO SCALE",
      "gap_after": 0.45
     },
     {
      "id": 28,
      "text": "The EMI falls: ₹43,391, then ₹40,261, then ₹38,446.",
      "spoken": "The E M I falls: forty-three thousand, three hundred and ninety-one; forty thousand, two hundred and sixty-one; then thirty-eight thousand, four hundred and forty-six.",
-     "hero": "PLAN 2A: the three EMIs land as tread widths / short bars on one ₹ scale",
-     "typed": "",
+     "hero": "2A: the EMIs land on the treads on their words; the 25- and 30-year treads NARROW to scale (a dashed sliver each)",
+     "typed": "₹43,391 · ₹40,261 · ₹38,446",
      "gap_after": 0.5
     },
     {
      "id": 29,
      "text": "But the interest climbs: ₹54.1 lakh, ₹70.8 lakh, then ₹88.4 lakh.",
      "spoken": "But the interest climbs: fifty-four point one lakh, seventy point eight lakh, then eighty-eight point four lakh rupees.",
-     "hero": "PLAN 2B: the three interest blocks rise as tall bars on the same scale",
-     "typed": "",
+     "hero": "2B: three red-oxide columns rise on ONE rupee scale (1 lakh = 11 px) as the interest lands on each word",
+     "typed": "INTEREST OVER THE WHOLE LOAN · ILLUSTRATION · ₹50 LAKH · 8.5% · COMPUTED · ONE SCALE · ₹ LAKH · ₹54.1 LAKH · ₹70.8 LAKH · ₹88.4 LAKH",
      "gap_after": 0.5
     },
     {
      "id": 30,
      "text": "Thirty years saves ₹4,945 a month, and costs ₹34.3 lakh more in interest.",
      "spoken": "Thirty years saves four thousand, nine hundred and forty-five rupees a month, and costs thirty-four point three lakh more in interest.",
-     "hero": "PLAN 2B: ₹4,945 a month less vs ₹34.3 lakh more interest",
-     "typed": "",
+     "hero": "2B: push in on the EMI treads (20 vs 30 years): a sliver of tread lifts out (₹4,945 a month); pull back as the 30-year column's block above the 20-year line is bracketed (₹34.3 lakh more)",
+     "typed": "THE EMI · 30 VS 20 YEARS · ₹4,945 · A MONTH LESS · +₹34.3 LAKH · MORE INTEREST · 30 VS 20 YEARS",
      "gap_after": 0.6
     },
     {
      "id": 31,
      "text": "The rate matters too. At 8%, the 20-year EMI is ₹41,822.",
      "spoken": "The rate matters too. At eight percent, the twenty-year E M I is forty-one thousand, eight hundred and twenty-two rupees.",
-     "hero": "PLAN 2C: the rate grid: 8% / 8.5% / 9% at 20 years (EMI)",
-     "typed": "",
+     "hero": "2C: three treads at 8% / 8.5% / 9% (widths to scale); the 8% tread narrows on 'forty-one' as ₹41,822 lands",
+     "typed": "20 YEARS · THREE RATES · ILLUSTRATION · ₹50 LAKH · 20 YEARS · TREAD WIDTH = THE EMI, TO SCALE · 8% · ₹41,822 · 8.5% · ₹43,391",
      "gap_after": 0.4
     },
     {
      "id": 32,
      "text": "At 9%, it is ₹44,986.",
      "spoken": "At nine percent, it is forty-four thousand, nine hundred and eighty-six.",
-     "hero": "PLAN 2C: 9% lands",
-     "typed": "",
+     "hero": "2C: the 9% tread widens on 'forty-four' as ₹44,986 lands",
+     "typed": "9% · ₹44,986",
      "gap_after": 0.45
     },
     {
      "id": 33,
      "text": "Even at 8%, twenty years costs just over ₹1 crore in all.",
      "spoken": "Even at eight percent, twenty years costs just over one crore rupees in all.",
-     "hero": "PLAN 2C: even at 8%: just over ₹1 crore (COMPUTED)",
-     "typed": "",
+     "hero": "2C: the 8% row edged green; the total at 8% lands on 'one crore' (COMPUTED; never 'nearly')",
+     "typed": "240 EMIs × ₹41,822 = ₹1.004 CRORE · MORE THAN ₹1 CRORE · AT 8% · COMPUTED",
      "gap_after": 0.6
     },
     {
      "id": 34,
      "text": "The RBI also caps a bank's home loan at a share of the home's value.",
      "spoken": "The R B I also caps a bank's home loan at a share of the home's value.",
-     "hero": "PLAN 2D: the LTV block: a home's value as a floor area of tiles",
-     "typed": "",
+     "hero": "2D: three floors of 20 terrazzo tiles laid out grey (a home's value); the heading lights on 'caps'",
+     "typed": "THE RBI'S CAP · LOAN-TO-VALUE · MAX LOAN = HOME VALUE × CAP · 1 TILE = 5% OF ITS VALUE · WHITE = THE LOAN · GREY = OWN MONEY",
      "gap_after": 0.4
     },
     {
      "id": 35,
      "text": "For loans above ₹30 lakh, up to ₹75 lakh, the cap is 80%.",
      "spoken": "For loans above thirty lakh, up to seventy-five lakh rupees, the cap is eighty percent.",
-     "hero": "PLAN 2D: the band ABOVE ₹30 LAKH UP TO ₹75 LAKH: 80% (RBI · CREDIT FACILITIES DIRECTIONS)",
-     "typed": "",
+     "hero": "2D: the bands fill on their words ('thirty' 90%, 'seventy-five' 75%, 'eighty' 80% framed green); the dated source",
+     "typed": "UP TO ₹30 LAKH · OVER ₹30 LAKH · AND ≤ ₹75 LAKH · ABOVE ₹75 LAKH · 90% · 80% · 75% · RBI · CREDIT FACILITIES DIRECTIONS · UPDATED 1 OCT 2026 · INDIVIDUAL HOUSING LOANS · COMMERCIAL BANKS",
      "gap_after": 0.45
     },
     {
      "id": 36,
      "text": "So a ₹50 lakh loan needs a home of at least ₹62.5 lakh.",
      "spoken": "So a fifty lakh loan needs a home of at least sixty-two point five lakh.",
-     "hero": "PLAN 2E: home ≥ ₹62.5 LAKH = ₹50 LAKH loan + ₹12.5 LAKH own",
-     "typed": "",
+     "hero": "2E: P02 (housing under construction, CC0) with its credit; 16 tiles turn white on 'fifty' (LOAN · 80%), the frame lights as HOME ≥ ₹62.5 LAKH lands on 'sixty-two'",
+     "typed": "PHOTO: SINDUGAB · CC0 1.0 · 2024 · HOUSING UNDER CONSTRUCTION, INDIA · HOME ≥ ₹62.5 LAKH · LOAN · 80% · ₹50 LAKH · ₹50 LAKH ÷ 80% = ₹62.5 LAKH · COMPUTED · RBI · CREDIT FACILITIES DIRECTIONS · UPDATED 1 OCT 2026",
      "gap_after": 0.4
     },
     {
      "id": 37,
      "text": "At least ₹12.5 lakh of the buyer's own money, with stamp duty and registration on top.",
      "spoken": "At least twelve point five lakh of the buyer's own money, with stamp duty and registration on top.",
-     "hero": "PLAN 2E: own money ₹12.5 LAKH + stamp duty and registration on top (not counted by the bank)",
-     "typed": "",
+     "hero": "2E: the bottom row edged green on 'twelve' (OWN MONEY · 20%); two dashed tiles outside the frame on 'stamp'",
+     "typed": "OWN MONEY · 20% · ≥ ₹12.5 LAKH · STAMP DUTY + REGISTRATION · PAID ON TOP · NOT IN THE HOME'S COST (RBI)",
      "gap_after": 0.6
     },
     {
      "id": 38,
      "text": "And on a floating-rate loan, the rate doesn't stay put. So who moves it?",
      "spoken": "And on a floating-rate loan, the rate does not stay put. So who moves it?",
-     "hero": "PLAN 2F: a floating tread wobbles; NEXT: III; arrow out LEFT",
-     "typed": "",
+     "hero": "2F: the unit tread starts to rock on 'stay'; green arrows up and down; NEXT on 'who' and the green arrow out LEFT; then the turn: U2, down the flight to J3",
+     "typed": "FLOATING RATE · 8.5% · ILLUSTRATION · UP · OR DOWN · 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR · ₹50 LAKH · 20 YEARS · 8.5% FLOATING · NEXT: III · WHO MOVES YOUR RATE · (U2) CLOSED · II · THE TENURE TRADE / A SMALLER EMI BUYS A LONGER LOAN / 30 YRS: ₹34.3 LAKH MORE INTEREST",
      "gap_after": 2.8
     }
    ]
@@ -322,104 +322,104 @@
      "id": 39,
      "text": "It starts at the Reserve Bank of India, with its policy repo rate.",
      "spoken": "It starts at the Reserve Bank of India, with its policy repo rate.",
-     "hero": "PLAN 3A: the RBI building photo (CC BY 4.0) or a drawn repo dial",
-     "typed": "",
+     "hero": "3A: P01 (the RBI building, CC BY 4.0) with its credit; the heading lights on 'repo'; the rule's slip laid out pale",
+     "typed": "THE RBI SETS THE REPO RATE · PHOTO: DESIBOY101 · CC BY 4.0 · SEP 2024 · THE RBI, MUMBAI · THE EXTERNAL BENCHMARK RULE",
      "gap_after": 0.45
     },
     {
      "id": 40,
      "text": "Since 1 October 2019, banks must link new floating-rate home loans to an external benchmark.",
      "spoken": "Since the first of October, twenty nineteen, banks must link new floating-rate home loans to an external benchmark.",
-     "hero": "PLAN 3A: EXTERNAL BENCHMARK · 1 OCT 2019 · NEW FLOATING-RATE RETAIL LOANS · BANKS",
-     "typed": "",
+     "hero": "3A: FROM 1 OCT 2019 on 'first'; the rule's slip lights on 'banks'; a green link from the building on 'link'; its limits",
+     "typed": "FROM 1 OCT 2019 · COMMERCIAL BANKS · FLOATING-RATE RETAIL LOANS · (HOUSING, AUTO …) · NEW LOANS FROM THAT DATE · RBI · CIRCULAR · 4 SEP 2019 · OLDER MCLR / BASE-RATE LOANS: TILL REPAID OR RENEWED · HFCs AND NBFCs USE THEIR OWN BENCHMARKS",
      "gap_after": 0.4
     },
     {
      "id": 41,
      "text": "The repo rate itself is one of the benchmarks allowed.",
      "spoken": "The repo rate itself is one of the benchmarks allowed.",
-     "hero": "PLAN 3B: the allowed benchmarks (repo; 3- and 6-month T-bill yields; other FBIL)",
-     "typed": "",
+     "hero": "3B: four benchmark slips: REPO RATE lit and marked on 'repo', the rest on 'benchmarks'",
+     "typed": "THE RULE'S BENCHMARKS · REPO RATE · RBI · 3-MONTH T-BILL YIELD · FBIL · 6-MONTH T-BILL YIELD · FBIL · ANY OTHER FBIL BENCHMARK",
      "gap_after": 0.4
     },
     {
      "id": 42,
      "text": "The bank adds its own spread on top, set when the loan is sanctioned.",
      "spoken": "The bank adds its own spread on top, set when the loan is sanctioned.",
-     "hero": "PLAN 3B: repo + spread = your rate",
-     "typed": "",
+     "hero": "3B: a SPREAD piece drops onto the BENCHMARK tread on 'spread', bracketed YOUR RATE; SET AT SANCTION on 'sanctioned'",
+     "typed": "YOUR RATE = BENCHMARK + SPREAD · BENCHMARK · SPREAD · YOUR RATE · SPREAD: SET AT SANCTION · RBI RULES LIMIT CHANGES",
      "gap_after": 0.4
     },
     {
      "id": 43,
      "text": "And the rate must be reset at least once in three months.",
      "spoken": "And the rate must be reset at least once in three months.",
-     "hero": "PLAN 3B: RECREATION card: 'reset at least once in three months' (RBI, 4 Sep 2019)",
-     "typed": "",
+     "hero": "3B: the RBI's reset sentence on a RECREATION card, marked on 'reset' and 'three'; 1C's month ring lights 3 of 12",
+     "typed": "RBI · CIRCULAR · 4 SEP 2019 · [the RBI's reset sentence, 4 Sep 2019] · RECREATION · REAL WORDS · RESET: 3 MONTHS AT MOST",
      "gap_after": 0.6
     },
     {
      "id": 44,
      "text": "From May 2022 to February 2023, the repo rose from 4% to 6.5%.",
      "spoken": "From May twenty twenty-two to February twenty twenty-three, the repo rose from four percent to six point five percent.",
-     "hero": "PLAN 3C: the repo step line from 0: 4.00 to 6.50 (May 2022 - Feb 2023)",
-     "typed": "",
+     "hero": "3C: arrives pushed in on the repo at 4% (from 0); the dated 4.40% step of 4 May 2022; pulls back as 6.5% lands; NO line between 4 May 2022 and 8 Feb 2023 (a labelled gap: the research holds no other steps)",
+     "typed": "THE REPO AND SBI'S EBLR, 2022–23 · % A YEAR · FROM 0 · REPO 4.00% · BEFORE 4 MAY 2022 · 4.40% · 4 MAY 2022 · RISES IN BETWEEN NOT SHOWN · REPO 6.50% · FROM 8 FEB 2023 · REPO: RBI MPC RESOLUTIONS · SBI'S EBLR: SBI · EBLR HISTORY · MAR 2022 · JAN 2023 · MAR 2023",
      "gap_after": 0.4
     },
     {
      "id": 45,
      "text": "That's 2.5 points in nine months.",
      "spoken": "That is two point five points in nine months.",
-     "hero": "PLAN 3C: +2.5 POINTS IN 9 MONTHS",
-     "typed": "",
+     "hero": "3C: a brace at the right edge between the 4.00 and 6.50 levels on 'two' (+2.5 POINTS); the 4 May 2022 - 8 Feb 2023 span as a bracket under the axis on 'nine' (9 MONTHS): measures, not a rate path",
+     "typed": "+2.5 POINTS · 4.00% TO 6.50% · 9 MONTHS",
      "gap_after": 0.4
     },
     {
      "id": 46,
      "text": "SBI's EBLR, the benchmark for its home loans, rose by the same 2.5 points.",
      "spoken": "S B I's E B L R, the benchmark for its home loans, rose by the same two point five points.",
-     "hero": "PLAN 3C: SBI's EBLR line 2.65 above, also +2.5 (SBI · EBLR HISTORY)",
-     "typed": "",
+     "hero": "3C: SBI's EBLR climbs in its dated jumps (SBI · EBLR HISTORY); +2.5 · THE SAME RISE on 'same'; 2.65 above (COMPUTED)",
+     "typed": "SBI'S EBLR 6.65% · SINCE 1 JUL 2020 · 9.15% · 15 FEB 2023 · +2.5 · THE SAME RISE · 2.65 ABOVE THE REPO · COMPUTED",
      "gap_after": 0.6
     },
     {
      "id": 47,
      "text": "What does one step do to our loan?",
      "spoken": "What does one step do to our loan?",
-     "hero": "PLAN 3D: one step on the example",
-     "typed": "",
+     "hero": "3D: the unit tread (₹43,391, to scale) and 1F's stair (240 treads); the heading lights on 'step'",
+     "typed": "ONE STEP · ON THE EXAMPLE · ILLUSTRATION · ₹50 LAKH · 20 YEARS · 8.5% · THE STEP FROM EMI 1 · COMPUTED · LEVER 1 · A WIDER TREAD (THE EMI) · LEVER 2 · MORE TREADS (THE TENURE) · 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR",
      "gap_after": 0.35
     },
     {
      "id": 48,
      "text": "25 basis points more: about ₹800 a month, or about a year longer.",
      "spoken": "Twenty-five basis points more: about eight hundred rupees a month, or about a year longer.",
-     "hero": "PLAN 3D: +25 BP: +₹794 A MONTH OR +12.4 MONTHS (ILLUSTRATION)",
-     "typed": "",
+     "hero": "3D: +25 BP on 'Twenty-five'; the tread widens by a green sliver on 'eight' (+₹794); OR 12.4 treads are added on 'year'",
+     "typed": "+25 BP · +₹794 · A MONTH · OR · +12.4 MONTHS",
      "gap_after": 0.45
     },
     {
      "id": 49,
      "text": "50 basis points: about ₹1,600 more, or over two years longer.",
      "spoken": "Fifty basis points: about one thousand, six hundred rupees more, or over two years longer.",
-     "hero": "PLAN 3D: +50 BP: +₹1,595 OR +27.2 MONTHS",
-     "typed": "",
+     "hero": "3E: +50 BP: the tread widens on 'one thousand' (+₹1,595), or the stair grows on 'two' (+27.2 months)",
+     "typed": "A BIGGER STEP · AND A CUT · ILLUSTRATION · FROM EMI 1 · COMPUTED · TREAD WIDTH = THE EMI, TO SCALE · +50 BP · +₹1,595 · +27.2 MONTHS",
      "gap_after": 0.45
     },
     {
      "id": 50,
      "text": "Rates fall too. 50 basis points down: ₹1,569 less a month, or 20 months sooner.",
      "spoken": "Rates fall too. Fifty basis points down: one thousand, five hundred and sixty-nine rupees less a month, or twenty months sooner.",
-     "hero": "PLAN 3D: −50 BP: −₹1,569 OR −20 MONTHS",
-     "typed": "",
+     "hero": "3E: the other way: a cut; −50 BP on 'down': the tread narrows (a dashed sliver) and 20 treads lift out of the stair",
+     "typed": "THE OTHER WAY: A CUT · −50 BP · −₹1,569 · −20 MONTHS",
      "gap_after": 0.6
     },
     {
      "id": 51,
      "text": "A bigger EMI, or a longer loan. When the rate rises, who decides which?",
      "spoken": "A bigger E M I, or a longer loan. When the rate rises, who decides which?",
-     "hero": "PLAN 3E: two levers: EMI vs tenure; who decides?; NEXT: IV",
-     "typed": "",
+     "hero": "3F: a wider tread and a longer stair; WHO CHOOSES? on 'who'; a NEW tied file C (still tied); NEXT on 'decides' and the green arrow out RIGHT; then the turn: U3, down the flight to J4",
+     "typed": "WHICH LEVER MOVES? · WIDER TREAD = BIGGER EMI · MORE TREADS = LONGER LOAN · WHO CHOOSES? · ONE CHOICE · OVER 3× THE COST? · OPENED IN VI · NEXT: IV · THE TENURE-CREEP TRAP · (U3) CLOSED · III · WHO MOVES YOUR RATE / YOUR RATE = BENCHMARK + SPREAD / RESET AT LEAST EVERY 3 MONTHS",
      "gap_after": 2.8
     }
    ]

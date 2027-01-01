@@ -1,11 +1,17 @@
 # L041_home_loan: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (31 Dec 2026 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
+STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (THE TENURE TRADE, lines 27-38) and III (WHO MOVES YOUR RATE,
+lines 39-51) to chapter I's standard: `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK at the end of facts.py (every
+assert passes), new items at the END of items.py, hero / typed of lines 27-51 (make_beats 0 warnings), P01 and P02 placed with
+their credit lines, R3 (the RBI's reset sentence) on a RECREATION card; probed, stripped, checked (checks41 0 findings over 0-226.5
+s; rule441 1-51 only the RECREATION quote), 720p drafts with the voice. Chapters IV-VI and the finale are still placeholders. Nothing
+is uploaded, scheduled, committed or pushed. See "Done (stage 2)" and "What stage 3 must know (from stage 2)".
+
+STAGE 1 (31 Dec 2026 UTC) built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
 script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en, lines 59, 84, 85, 94 re-voiced, FROZEN), meta.json,
-the photos (P01 the RBI building, CC BY 4.0; P02 housing under construction, CC0 1.0; neither placed yet), the look and
+the photos (P01 the RBI building, CC BY 4.0; P02 housing under construction, CC0 1.0), the look and
 LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I (with the hook) to the full standard, with self-review
-(probe sheets, strips, a 720p draft, checks). Chapters II-VI and the finale are placeholders (the film builds and probes end
-to end). Nothing is uploaded, scheduled, committed or pushed.
+(probe sheets, strips, a 720p draft, checks).
 
 Long cinematic film, 1920x1080, **7:38.0 (457.973 s)**, 94 lines, **1,357 spoken words** (spelled-out acronyms
 such as "E M I" counted as one word; 1,415 by `split()` of `spoken`), 6 takes (= the 6 chapters; lines 93-94, the
@@ -107,6 +113,170 @@ Each tread's inlay is two-tone and true to scale: **red-oxide = interest, white 
 ONE scale (chapter I: 1 lakh = 11 world px). **ONE accent: SOCIETY GREEN** (122, 228, 180). Type: Poppins (fig / head), Sarala
 (cond / condb / label), Tiro Devanagari Hindi (serif, RECREATION cards): Latin + Devanagari families. New for the channel
 (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 2, 1 Jan 2027 UTC)
+
+- `chapters/ch02.py` and `chapters/ch03.py` (below); hero / typed of lines 27-51 (`heroes41_s2.py`, the typed strings built from
+  facts.py; make_beats **0 warnings**; id / text / spoken / gap_after of all 94 lines asserted unchanged against
+  `script_voiced.json`; fact_notes untouched; the frozen voice files' md5s re-checked OK against `tools/long_film/L041/voice_hash.txt`).
+- **facts.py: a STAGE-2 BLOCK** (`insert_block41_s2.py` + `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<<
+  STAGE-2 BLOCK END`, above the "later stages" line; the MODEL and FILM BLOCKS untouched: the script asserts everything outside the
+  block equals stage 1's md5 2fb8a897...). **md5 of facts.py after stage 2: b131cadb269feacdd4b06b1c4388877c** (= stage 3's
+  protected base). The block holds every on-screen string of II-III, computed and asserted: `PCT` (8.5%), `LTV_LIMITS` (30, 75 read
+  from LTV_CAPS), `UNIT_SHORT`, `TO_SCALE`, `_q` (a RECREATION line must stand word for word in the research docstring), `_sgn`
+  (+₹794 / −₹1,569, U+2212); II: `TENURES`, `TEN_EMI`, `TEN_SHARES` (each tenure's per-EMI interest shares from `schedule()`),
+  `S2A_*` (ONE LOAN · THREE TENURES; 240 / 300 / 360 EMIs), `S2B_*` (the interest columns; ₹4,945 A MONTH LESS; +₹34.3 LAKH / MORE
+  INTEREST), `RATES_2C`, `S2C_*` (8% / 8.5% / 9%; 240 EMIs × ₹41,822 = ₹1.004 CRORE; MORE THAN ₹1 CRORE; `S2C_CARD` = SBI · HOME
+  LOAN (TL) CARD RATES · 15 DEC 2026 / 8.00%–9.30%), `TILES` / `TILE_PCT` (20 tiles, 5% each), `S2D_*` (the three bands 90 / 80 / 75%
+  = 18 / 16 / 15 tiles; RBI · CREDIT FACILITIES DIRECTIONS · UPDATED 1 OCT 2026), `S2E_*` (HOME ≥ ₹62.5 LAKH; LOAN · 80% ₹50 LAKH;
+  OWN MONEY · 20% ≥ ₹12.5 LAKH; STAMP DUTY + REGISTRATION / PAID ON TOP · NOT IN THE HOME'S COST (RBI); ₹50 LAKH ÷ 80% = ₹62.5 LAKH ·
+  COMPUTED; P02's credit), `S2F_*`; III: `S3A_*` (FROM 1 OCT 2019; THE EXTERNAL BENCHMARK RULE; its limits; P01's credit), `S3B_*`
+  (the four benchmarks; YOUR RATE = BENCHMARK + SPREAD; the card's four lines = `EBLR_RULE["reset_quote"]`; RESET: 3 MONTHS AT MOST),
+  `REPO_A` / `REPO_B` / `D_REPO_A` / `D_REPO_B`, `EBLR_2022` (SBI's EBLR levels 1 Jul 2020 .. 15 Feb 2023), `CHART_3C`, `S3C_*`
+  (labels, ticks from 0, +2.5 POINTS, 9 MONTHS, 2.65 ABOVE THE REPO · COMPUTED; asserts SBI's first 2022 move came 28 days after the
+  repo's), `REPO_MAY22` / `S3C_REPO_STEP` (4.40% · 4 MAY 2022), `S3C_NOT_SHOWN` (RISES IN BETWEEN NOT SHOWN; asserts no READ repo
+  date between 4 May 2022 and 8 Feb 2023), `S3C_RISE_SUB` (4.00% TO 6.50%), `S3D_*` / `S3E_*` (the one-step figures from `STEPS`), `S3F_*`, and **`PAYOFF_OVERRIDE`** = {3: (CLOSED · III · WHO MOVES
+  YOUR RATE / YOUR RATE = BENCHMARK + SPREAD / RESET AT LEAST EVERY 3 MONTHS)} (U2 keeps stage 1's draft). No number typed by hand in
+  the chapters (axis ticks and dates come from the block too).
+- `items.py`: new items at the END (the docstring lists them): `KeyTread` (a tread whose width is an EMI to scale, keys; `ref=` shows
+  the reference width: a dashed sliver when it narrows, a green added part when it widens), `TreadPiece` (a sliver that lifts out and
+  slides; `label=`), `FlightRow` (a stair as a row of flights with empty slots from arrival, treads that narrow, `add=` treads at
+  the end with a partial last one, `cut=` treads lifted out), `TileGrid` (a home's value as terrazzo tiles; `fills`, `frame_t`,
+  `own_t`, `extra` dashed tiles beside or below the frame), `StepLine` (a rate as steps: each level appears at its time, the jump is
+  drawn at once, never a slope; `join=False` leaves a gap), `MonthRingN` (1C's ring with n segments lit in turn), `WobbleTread` (the
+  unit tread rocking), `SlipPale` (a Slip whose subs are laid out pale and light on the word). Stage-1 items unchanged.
+- `photos.json`: P01 and P02 marked used (where, size, credit line); `recreations`: R3. `credits.md`: P01, P02, R3 updated.
+- Helper scripts: `insert_block41_s2.py`, `heroes41_s2.py`, `facts/stage2_block.py` (scratchpad and `tools/long_film/L041/`, README
+  updated).
+
+### What chapter 2 contains (`chapters/ch02.py`, II · THE TENURE TRADE, row 2, y 3,000, running LEFT, 2A at x 27,000 ... 2F at 0)
+
+- **2A (27-28) ONE LOAN · THREE TENURES** (ghost until "Same"; ILLUSTRATION · ₹50 LAKH · 8.5% · RATE UNCHANGED · COMPUTED lit on
+  "percent"): three rows, each the unit tread (blank, WIDTH = the EMI at ₹43,391 = 1,100 px, "₹??,???" on it; "?? YEARS" above) and a
+  stair laid as a row of flights in 30 empty flight slots (recesses with their tread joints: the station arrives laid out); the
+  stairs (two-tone at each tenure's true shares, `TEN_SHARES`) are set on "twenty" / "twenty-five" / "thirty" with 240 / 300 / 360 EMIs
+  and the year labels; line 28: ₹43,391 on "forty-three"; on "forty" (nth 1) the 25-year tread NARROWS to scale as ₹40,261 lands (a
+  dashed sliver = what it no longer pays), on "thirty-eight" the 30-year tread as ₹38,446 lands (each edged green for 1.6 s; the
+  stairs' treads narrow with them); 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR · TREAD WIDTH = THE EMI, TO SCALE.
+- **2B (29-30) INTEREST OVER THE WHOLE LOAN** (ILLUSTRATION · ₹50 LAKH · 8.5% · COMPUTED; ONE SCALE · ₹ LAKH): three red-oxide
+  columns on chapter I's scale (1 lakh = 11 px) rise just before their words and ₹54.1 / ₹70.8 / ₹88.4 LAKH land on "fifty-four",
+  "seventy", "eighty-eight"; right: THE EMI · 30 VS 20 YEARS, two treads at ₹1 = 0.03 px ("?" note ₹?,???). **Line 30 = chapter II's
+  revealing move**: the camera pushes in (zoom 1.6) on the treads; the 30-year tread narrows on "saves", ₹4,945 lands on "four" and
+  the sliver lifts out and slides down beside A MONTH LESS; on "costs" the camera pulls back to the station: a dashed brass line at
+  the 20-year column's top, the 30-year column's block above it bracketed green and +₹34.3 LAKH / MORE INTEREST · 30 VS 20 YEARS on
+  "thirty-four" (a sliver a month vs a tall block: two labelled scales, ₹ a month on treads, ₹ lakh on columns).
+- **2C (31-33) 20 YEARS · THREE RATES** (ILLUSTRATION · ₹50 LAKH · 20 YEARS · TREAD WIDTH = THE EMI, TO SCALE): three treads at ₹1 =
+  0.06 px; 8.5% / ₹43,391 from arrival (both said before); 8% on "eight", its tread narrows on "forty-one" as ₹41,822 lands; 9% on
+  "nine", its tread widens (green part) on "forty-four" as ₹44,986 lands; a dashed brass line at the 8.5% width; the slip SBI ·
+  HOME LOAN (TL) CARD RATES · 15 DEC 2026 / 8.00%–9.30% · ALL THREE RATES HERE ARE WITHIN IT (dated data only); line 33: the 8% tread
+  edged green on "eight", 240 EMIs × ₹41,822 = ₹1.004 CRORE and MORE THAN ₹1 CRORE · AT 8% · COMPUTED on "one" (crore) (never
+  "nearly"; the caption says "just over").
+- **2D (34-35) THE RBI'S CAP · LOAN-TO-VALUE** (ghost until "caps"; MAX LOAN = HOME VALUE × CAP lit on "value"): three floors of 20
+  grey terrazzo tiles (1 TILE = 5% OF ITS VALUE · WHITE = THE LOAN · GREY = OWN MONEY); the bands fill on their words: UP TO ₹30 LAKH
+  90% (18 white) on "thirty", ABOVE ₹75 LAKH 75% (15) on "seventy-five", OVER ₹30 LAKH / AND ≤ ₹75 LAKH 80% (16, green) on "eighty",
+  framed green with a ping; RBI · CREDIT FACILITIES DIRECTIONS · UPDATED 1 OCT 2026 / INDIVIDUAL HOUSING LOANS · COMMERCIAL BANKS.
+- **2E (36-37) the home behind a ₹50 lakh loan**: P02 (PHOTO: SINDUGAB · CC0 1.0 · 2024 / HOUSING UNDER CONSTRUCTION, INDIA beside
+  it); a floor of 20 tiles (4 × 5): 16 white on "fifty" (LOAN · 80% / ₹50 LAKH, bracketed), HOME ≥ ₹62.5 LAKH on "sixty-two" ("?"
+  before) and the frame lights green, the bottom row edged green on "twelve" (OWN MONEY · 20% / ≥ ₹12.5 LAKH); on "stamp" two dashed
+  tiles below the frame: STAMP DUTY + REGISTRATION / PAID ON TOP · NOT IN THE HOME'S COST (RBI); ₹50 LAKH ÷ 80% = ₹62.5 LAKH · COMPUTED
+  and the dated source.
+- **2F (38) FLOATING RATE** (ghost until "floating"): the unit tread (two-tone, EMI 1, edged green) starts to rock on "stay" (it does
+  not stay put) and keeps rocking; green arrows up and down, UP · OR DOWN; 8.5% · ILLUSTRATION, the unit and F.ASSUME_A; NEXT: III ·
+  WHO MOVES YOUR RATE on "who" and the green arrow out LEFT; Veil at E(38) + 0.1. Then scene.py's turn (U2: stage 1's draft; J3).
+
+### What chapter 3 contains (`chapters/ch03.py`, III · WHO MOVES YOUR RATE, row 3, y 6,000, running RIGHT, 3A at x 0 ... 3F at 27,000)
+
+- **3A (39-40) THE RBI SETS THE REPO RATE** (ghost until "repo"): P01 large on the left (PHOTO: DESIBOY101 · CC BY 4.0 · SEP 2024 /
+  THE RBI, MUMBAI beside it; no emblem dominates); FROM 1 OCT 2019 on "first"; the slip THE EXTERNAL BENCHMARK RULE laid out pale
+  (`SlipPale`: no blank card) lights on "banks": COMMERCIAL BANKS · FLOATING-RATE RETAIL LOANS / (HOUSING, AUTO …) · NEW LOANS FROM
+  THAT DATE / RBI · CIRCULAR · 4 SEP 2019; a green link arrow from the building to the rule on "link"; its limits small (ghost until
+  "external"): OLDER MCLR / BASE-RATE LOANS: TILL REPAID OR RENEWED / HFCs AND NBFCs USE THEIR OWN BENCHMARKS.
+- **3B (41-43) THE RULE'S BENCHMARKS**: four slips (REPO RATE · RBI lit and marked green on "repo"; 3-MONTH / 6-MONTH T-BILL YIELD ·
+  FBIL and ANY OTHER FBIL BENCHMARK on "benchmarks"); YOUR RATE = BENCHMARK + SPREAD (ghost until "adds"); a BENCHMARK tread and a
+  SPREAD piece that drops onto it on "spread", bracketed YOUR RATE; SPREAD: SET AT SANCTION · RBI RULES LIMIT CHANGES on
+  "sanctioned"; **R3** on a RECREATION card (RBI · CIRCULAR · 4 SEP 2019; laid out from arrival; no emblem, no letterhead), marked on
+  "reset" and "three"; 1C's month ring returns (`MonthRingN`) and lights 3 of 12 segments on "three": RESET: 3 MONTHS AT MOST.
+- **3C (44-46) THE REPO AND SBI'S EBLR, 2022–23** (chapter III's revealing move): a % axis FROM 0 (0-10%, dashed grid), MAR 2022 ..
+  MAR 2023; the camera arrives pushed in (zoom 1.5) on the repo's 4% line (REPO ?.??% / BEFORE 4 MAY 2022; the heading, the date ticks,
+  the sources and the gap note appear as the camera pulls back); REPO 4.00% on "four", 0.3 s later the dated step to 4.40% on 4 May
+  2022 (a jump and a dot: 4.40% · 4 MAY 2022; a label only, not a spoken figure); on "six" the 6.50% level appears (a dot and REPO
+  6.50% / FROM 8 FEB 2023) and the camera pulls back to the whole chart: **no line is drawn between 4 May 2022 and 8 Feb 2023**, a gap
+  labelled RISES IN BETWEEN NOT SHOWN (the research READ no repo step in between; nothing is inferred from SBI's EBLR); line 45: the
+  two measures are drawn apart from the rate path: a brace at the right edge between the 4.00 and 6.50 levels (+2.5 POINTS / 4.00%
+  TO 6.50%) on "two", and the 4 May 2022 - 8 Feb 2023 span as a bracket UNDER the axis (9 MONTHS) on "nine"; line 46: SBI's EBLR (brass) climbs in its seven dated levels 6.65 -> 7.05 (1 Jun 2022) -> 7.55 ->
+  8.05 -> 8.55 -> 8.90 -> 9.15 (15 Feb 2023) from "S B I" to "rose" (each jump drawn at once); SBI'S EBLR 6.65% (SINCE 1 JUL 2020 above it),
+  9.15% · 15 FEB 2023, +2.5 · THE SAME RISE on "same", the 2.65 gap between 4.00 and 6.65 bracketed at the left (2.65 ABOVE THE REPO
+  · COMPUTED); REPO: RBI MPC
+  RESOLUTIONS · SBI'S EBLR: SBI · EBLR HISTORY. No "within days" claim anywhere.
+- **3D (47-48) ONE STEP · ON THE EXAMPLE** (ILLUSTRATION · ₹50 LAKH · 20 YEARS · 8.5% · THE STEP FROM EMI 1 · COMPUTED): +25 BP
+  on "Twenty-five"; LEVER 1 · A WIDER TREAD (THE EMI): the unit tread ₹43,391 at ₹1 = 0.07 px widens by a green sliver on "eight"
+  (+₹794 / A MONTH; the voice says "about ₹800"); OR (on "or") LEVER 2 · MORE TREADS (THE TENURE): 1F's stair (240 two-tone treads, 20
+  flights) gets 12.4 more treads on "year" (a flight + a partial tread, green): +12.4 MONTHS.
+- **3E (49-50) A BIGGER STEP · AND A CUT** (TREAD WIDTH = THE EMI, TO SCALE, ₹1 = 0.034 px): +50 BP on "Fifty": the tread widens on
+  "one" (+₹1,595 A MONTH), OR the stair grows by 27.2 treads on "two" (+27.2 MONTHS); THE OTHER WAY: A CUT (lit on "Rates"): −50 BP on
+  "down", the tread narrows on "one" (−₹1,569, a dashed sliver), OR 20 treads lift out of the stair on "twenty" (dashed outlines
+  stay): −20 MONTHS ("rates fall too" is part of the honest picture).
+- **3F (51) WHICH LEVER MOVES?**: a wider tread (WIDER TREAD = BIGGER EMI, on "bigger") and a stair with two more flights (MORE
+  TREADS = LONGER LOAN, on "longer"; ILLUSTRATION); WHO CHOOSES? on "who" (no answer: loop C); a NEW `TiedFile` C, still tied (its
+  question ONE CHOICE / OVER 3× THE COST? / OPENED IN VI clipped on at "rises"); NEXT: IV · THE TENURE-CREEP TRAP on "decides" and the
+  green arrow out RIGHT; Veil at E(51) + 0.1. Then scene.py's turn (U3: the override, chalked; J4 -> chapter 4's placeholder).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` and `out/contact_ch03.jpg` (a still per line plus extras at the 2A arrival, the 2B push-in / pull-back, the
+  3C push-in / pull-back and both turns); `out/strips_ch02.jpg` (1F -> U1 -> flight -> J2 -> 2A, every station move, the 2B push,
+  2F -> U2 -> J3 -> 3A) and `out/strips_ch03.jpg` (every move, the 3C arrival and pull-back, 3F -> U3 -> J4 -> 4A placeholder): the
+  joins are clean; mid-whip frames show the bucket, the tulsi pot, the shoe rack or the doormats. 1080p sheets at doubtful moments
+  (scratchpad/L041/hd_ch02*.jpg, hd_ch03*.jpg) and `out/landcheck_ch02_03.jpg` (before / at / after ₹40,261, +₹34.3 LAKH, HOME ≥
+  ₹62.5 LAKH, 9.15% · 15 FEB 2023, −₹1,569): "?" (or nothing) before the word, the figure at once, no in-between value, no date beside
+  a wrong figure; every ILLUSTRATION / COMPUTED / source / date label present where its figure shows; both photos read (the RBI
+  building; housing blocks), credits beside them. The 720p drafts with the voice **`out/draft_ch02.mp4`** (101.3-166.9 s, 234 s on 3
+  workers) and **`out/draft_ch03.mp4`** (166.0-226.6 s, 211 s), frames pulled at 44 hit words (`out/draft_ch02_frames.jpg`,
+  `out/draft_ch03_frames.jpg`): every figure lands on its word.
+- `checks41.py films/L041_home_loan 0 226.5 0.25`: **0 findings** (chapter I unchanged too). `rule441.py films/L041_home_loan 1 51`:
+  only line 43's quote on its RECREATION card (the accepted exception). `make_beats.py`: **0 warnings**. After the review fixes:
+  checks41 100-227 s **0 findings**, rule441 1-51 the same, contact sheets re-made, 1080p stills of 3C at lines 44-46 and of U2 / U3.
+  The 720p drafts and their frame sheets PREDATE the review fixes (3C's repo gap, the boards' timing); the probe sheets show the final
+  code. `facts.py`: every assert
+  passes. Voice md5s OK. `scene.py`, `chapters/ch01.py` unchanged (md5 as stage 1).
+- Fixed after the passes: 2A arrived half-empty (the stair slots were invisible dark dashes: now recesses with tread joints); 2B's
+  "?" figures floated over empty columns (removed; the columns now top out ~0.1 s after their words); the 2B push-in would have cut
+  the ₹34.3 label (it lands as the camera pulls back); 2C's lower half was empty for 10 s (the dated SBI card slip) and MORE THAN ₹1
+  CRORE collided with its sub; 2D's grids were small (tile 160); 2E's grid enlarged; 2F's lower half spread; 3A's rule slip showed a
+  blank card before "banks" (`SlipPale`) and its limits note ran past the margin (shortened); 3B's SPREAD label was 19.5 px (68);
+  the 3C push-in frame was empty and its axis note sat in the top 7 % (zoom 1.5 on the 4% line, ticks shown from arrival, the rest
+  after the pull-back); 3C's EBLR labels crowded the 2.65 note (moved); 3E's OR touched the tread; 3F's labels crossed the stair.
+  Rule 5 / wording: "MAX LOAN = THE HOME'S VALUE × THE CAP" -> MAX LOAN = HOME VALUE × CAP (line 34 says "the home's value"), "₹34.3
+  LAKH MORE" -> +₹34.3 LAKH / MORE INTEREST, "TO ₹75 LAKH" -> AND ≤ ₹75 LAKH (make_beats: caption substrings), STAMP DUTY AND ... ON TOP
+  -> STAMP DUTY + REGISTRATION / PAID ON TOP, "JUST OVER ₹1 CRORE" never typed (MORE THAN ₹1 CRORE), "NEW FLOATING-RATE ..." ->
+  FLOATING-RATE RETAIL LOANS ... NEW LOANS, "POLICY REPO RATE" -> THE RBI SETS THE REPO RATE, "RATES FALL TOO" -> THE OTHER WAY: A CUT.
+
+### Unsure (stage 2)
+
+- **3C's repo line has a gap** (coordinator's review, 1 Jan 2027): the research READ only 4 May 2022 (4.40%) and 8 Feb 2023 (6.50%)
+  for 2022-23 (the "4.00" before is COMPUTED). The screen draws 4.00% up to 4 May 2022, the dated step to 4.40% (a dot), NO line
+  until 8 Feb 2023 (RISES IN BETWEEN NOT SHOWN), then 6.50%; +2.5 POINTS is a brace at the right edge and 9 MONTHS a bracket under
+  the axis, so neither reads as a rate path. SBI's EBLR line shows all its READ steps. Deriving the repo's middle steps from SBI's
+  EBLR − 2.65 would be new (unread) figures: not done.
+- **The U boards at the turns** (coordinator's review): scene.py chalks a payoff at E + 0.30 over 0.55 s a line, so its last line ends
+  at E + 1.15, after the camera starts to leave the board (E + 1.10): in a still the chalk looked cut. ch02 / ch03 retime their own
+  boards at the end of build(): `ctx.marks[n].t_in = E(last) - 0.20`, `.dur = 0.40`, `.tack.t_in = E(last) + 0.55`, so U2 and U3 are
+  fully written as the camera lands and read about a second (checked at 1080p: 164.65-165.6 s, 224.65-225.35 s; text 24-76 % across).
+  Stages 3-4 should do the same for U4-U6; U1 (chapter I, stage 1) still chalks late (its last line ends as the camera leaves):
+  stage 4 may retime it (or move the timing into scene.py for all six). The chalk's pencil cue now starts 0.2 s before line 38 / 51
+  ends: stage 4's mix may want to shift it.
+- **Tread scales differ by station** (2A ₹1 = 0.0254 px, 2B 0.03, 2C 0.06, 3D 0.07, 3E / 3F 0.034): each station compares on its own
+  labelled scale (TREAD WIDTH = THE EMI, TO SCALE); 2B's two scales (₹ a month on the treads, ₹ lakh on the columns) are labelled
+  separately. 2A's stairs narrow with their EMIs too but the change (64 -> 56.7 px) is small; the big treads carry it.
+- **2B's push-in** lands ₹4,945 about 0.15 s before the camera settles, and +₹34.3 LAKH lands during the pull-back (0.3 s before it
+  settles): both are fully on screen once the camera rests.
+- **"+₹794 A MONTH" vs the voice's "about ₹800"** (and +₹1,595 vs "about ₹1,600"; +12.4 months vs "about a year"; +27.2 vs "over two
+  years"): the screen shows the exact COMPUTED figures from `STEPS` (the FILM BLOCK asserts the roundings the voice uses).
+- **2F's wobble** is a picture of "floating", not a rate path. 3F's extra two flights and its wider tread are an ILLUSTRATION (labelled)
+  of the two levers, not figures.
+- **U2 keeps stage 1's PAYOFF draft** ("30 YRS: ₹34.3 LAKH MORE INTEREST"); U3 is overridden (above). Stage 4 may reword either.
+- `out/contact_custom.jpg` (stage 1's scratch probe) was removed by stage 2's cleanup; `probe_ch.py 0 --times ...` rebuilds it.
+- `meta.json` was not touched (no timing change); its chapter list already names II and III.
 
 ## Done (stage 1, 31 Dec 2026)
 
@@ -311,8 +481,8 @@ ONE scale (chapter I: 1 lakh = 11 world px). **ONE accent: SOCIETY GREEN** (122,
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I How an EMI is built (with the hook) | `chapters/ch01.py` | 1-26 | 0.40 | 101.53 | 101.1 s | 327 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The tenure trade | `chapters/ch02.py` | 27-38 | 104.33 | 164.14 | 59.8 s | 196 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III Who moves your rate | `chapters/ch03.py` | 39-51 | 166.94 | 223.81 | 56.9 s | 184 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II The tenure trade | `chapters/ch02.py` | 27-38 | 104.33 | 164.14 | 59.8 s | 196 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III Who moves your rate | `chapters/ch03.py` | 39-51 | 166.94 | 223.81 | 56.9 s | 184 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV The tenure-creep trap | `chapters/ch04.py` | 52-65 | 226.61 | 294.68 | 68.1 s | 206 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V Paying early | `chapters/ch05.py` | 66-75 | 297.48 | 348.76 | 51.3 s | 147 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI One rise, two prices · tax · habits | `chapters/ch06.py` | 76-92 | 351.56 | 439.37 | 87.8 s | 275 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -322,6 +492,34 @@ Total 457.973 s (7:38.0), 1,357 spoken words (spelled acronyms counted once; 1,4
 441.973-457.973. Word balance per stage: stage 1 (lines 1-26) 327 words / 101.1 s; stage 2 (27-51) 380 / 119.5 s; stage 3 (52-75)
 353 / 122.2 s; stage 4 (76-94) 297 / 97.9 s + the sound, render and pipeline work (the brief's guide: about 300 / 380 / 380 / 300).
 Pauses between chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+
+## What stage 3 must know (from stage 2)
+
+- **facts.py**: stage 2's protected base md5 is **b131cadb269feacdd4b06b1c4388877c**. Add a STAGE-3 BLOCK the same way
+  (`insert_block41_s3.py`: copy `insert_block41_s2.py`, set that md5, rename the markers to STAGE-3; the protected text is everything
+  outside the STAGE-3 markers, the STAGE-2 block included, so leave it alone). Names already bound by stage 2 (scan before adding):
+  `_q`, `_sgn`, `PCT`, `LTV_LIMITS`, `_lo`, `_hi`, `UNIT_SHORT`, `TO_SCALE`, `TENURES`, `TEN_EMI`, `TEN_SHARES`, `RATES_2C`, `TILES`,
+  `TILE_PCT`, `REPO_A`, `REPO_B`, `D_REPO_A`, `D_REPO_B`, `EBLR_2022`, `CHART_3C`, `S2A_*` ... `S2F_*`, `S3A_*` ... `S3F_*` (e.g.
+  `S3E_A_MONTH`, `S3E_CUT`, `S3C_SAME`, `S3C_XTICKS`, `S3C_YTICKS`) and **`PAYOFF_OVERRIDE`** (= {3: ...}): to override U4 / U5 keep
+  U3's entry, e.g. `PAYOFF_OVERRIDE = dict(PAYOFF_OVERRIDE, **{4: (...)})`.
+- **Callbacks state**: A answered (1F). **B is for IV** (4C: a NEW `TiedFile(x, y, w, h, t_in, "B", [], open_t=...)` after 4B's
+  50-year stair; 1B's three stay tied). **C**: 3F shows a NEW tied file C, still tied (question lit, OPENED IN VI) as the hand-off
+  into IV: C is still answered in VI (6B). 1F's stair returned in 3D / 3E as `FlightRow(..., F.SHARES, ...)` with `add=` (treads
+  added at the end, a partial last one) and `cut=` (treads lifted out): IV's 599-tread stair and V's 36 lifted treads can use the same
+  item (it draws flat treads when small; `end_x(n)` gives the right edge of the flight holding tread n). 1C's month ring returned in
+  3B (`MonthRingN`).
+- **Items to reuse**: `KeyTread` (EMI widths to scale; `ref=` for the dashed / green difference: VI's "raise it ₹2,321"), `TreadPiece`,
+  `FlightRow` (`slots=` so a stair arrives laid out), `TileGrid`, `StepLine` (VI's 2025-2026 repo path and SBI's EBLR: from 0, levels
+  at their dates), `WobbleTread`, `SlipPale`, `MonthRingN`. ch02 / ch03's local helpers (`land()` with `q_from=` for "?", `vbracket()`,
+  `hold()`) are worth copying.
+- **Rows**: row 4 (y 9,000) travels LEFT from x 27,000; J4 shows IV · THE TENURE-CREEP TRAP · 2022–23 · THE RBI'S 2023 RULES; 3F
+  hands off with NEXT: IV · THE TENURE-CREEP TRAP and the green arrow out RIGHT. 3C already showed the 2022-23 repo rise (4.00% ->
+  6.50%, +2.5 points in 9 months) and SBI's EBLR +2.5 (6.65 -> 9.15): IV's illustration (6.75% -> 9.25%, `F.ASSUME_SHOCK`) can point
+  back to it rather than re-draw it.
+- **Patterns kept in stage 2**: no station arrives half-empty (slots, pale slips, ghost headings, "?" on figures); a label with a
+  spoken figure is hidden or shows "?" until its word; push-ins keep every visible text inside the margins and above their own 74 %
+  line (texts that would be cut appear after the pull-back; checks41 skips moving frames, so check the pushed-in hold yourself);
+  notes on the terrazzo in a brighter cream (226, 220, 206) at 64-70 px, not FMUTE.
 
 ## What stages 2-4 must know
 
@@ -453,6 +651,8 @@ upload.py builds it), `set_tail41.py`, `chtable41.py`, `make_est41.py` (+ `make_
 t [crop]`), `strips.py`, `frames.py`; generic copies from L035-L040: `line_retest35.py`, `merge_vc.py`, `word_mask35.py`, `landcheck35.py`,
 `times35.py`, `endcheck35.py`. Later stages: copy L040's `insert_block40_s2.py` as `insert_block41_sN.py` with the previous stage's
 facts.py md5 as the protected base (stage 1: **2fb8a8973b032eacdceade6b2658128d**), and `heroes41.py` as `heroes41_sN.py`.
+Stage 2 wrote (scratchpad and `tools/long_film/L041/`): `insert_block41_s2.py` (+ `facts/stage2_block.py`), `heroes41_s2.py`.
+Stage 3: copy them as `insert_block41_s3.py` (protected base **b131cadb269feacdd4b06b1c4388877c**) and `heroes41_s3.py`.
 
 ## Known quirks and traps
 
@@ -481,6 +681,11 @@ facts.py md5 as the protected base (stage 1: **2fb8a8973b032eacdceade6b2658128d*
   `KEEP_TAKES=1 tools/film_build.sh films/L041_home_loan voice`); `splice41.py` and `medium_check41.py` carry the same fix.
 - Wikimedia's Special:FilePath answered on 31 Dec 2026 (two files downloaded); the Commons API answered once, then not.
 
+- (stage 2) kit `Num`'s "?" placeholders breathe between the mute colour and the ACCENT (green): that is the kit's design (chapter I
+  shows the same); at 320-px thumbnails "?.??" can look like "7.77": judge at 1080p.
+- (stage 2) `W(i, "forty")` finds "forty" inside "forty-three" first: use `nth=`; `W(48, "or", 1)` (the first "or" is in "more").
+- (stage 2) A render worker re-loads the chapters, items.py and facts.py per chunk: no edits in the film folder while a draft renders.
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice (built,
@@ -489,7 +694,8 @@ facts.py md5 as the protected base (stage 1: **2fb8a8973b032eacdceade6b2658128d*
       stripped, 720p draft with its frames sheet; helper scripts in `tools/long_film/L041/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 27-51).
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 27-51): built, probed, stripped, checked (checks41, rule441,
+      make_beats), 720p drafts with frame sheets; facts STAGE-2 BLOCK; P01, P02, R3 placed.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-75); B answered in IV.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 76-92; C answered in 6B) and the finale (`chapters/finale.py`, 93-94), continuity,
       sound, the full render, captions, thumbnail, pipeline files.
