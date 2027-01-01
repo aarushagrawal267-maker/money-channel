@@ -1,0 +1,50 @@
+Durable copy of the L044_nirma stage helper scripts (from scratchpad/L044/tools and scratchpad/L044/facts).
+Paths inside point at /tmp/claude-0/s/304593061043/scratchpad/L044/; if the scratchpad is gone, copy this folder back there
+(*.py / *.sh -> scratchpad/L044/tools, facts/ -> scratchpad/L044/facts, names.txt / script_voiced.json / script_frozen.json /
+voice_hash.txt -> scratchpad/L044/). Most are adapted from tools/long_film/L043/ (same usage; "43" -> "44" in the names).
+
+Stage 1 (1 Jan 2027 UTC):
+  make_script44.py     wrote script.json's text / spoken / gap_after (do NOT re-run: the voice is frozen); prints words per take
+                       and per stage; flags digits and banned words (today, now, currently, this year, latest, we, our, legend,
+                       visionary, rags, self-made, took on, daughter, Dr) in spoken. KB_SP = "Kursunbhai", LAB_SP = "L-A-B" (the
+                       pronunciation test's choices).
+  heroes44.py          hero / typed of every line (1-22 built, 23-94 PLAN) and the fact_notes; asserts id / text / spoken / gap
+                       unchanged against script_voiced.json; then run make_beats.py (0 warnings)
+  assemble_facts44.py  built facts.py = header + research docstring + MODEL BLOCK (research lines 272-814, verbatim) +
+                       facts/film_block.py (do NOT re-run once a later stage appends a block to facts.py)
+  make_meta44.py       writes meta.json (title, description, tags, localizations, sources, chapters, end screen) and measures
+                       the description as pipeline/upload.py builds it (re-run after any timing change; keeps lead / tail /
+                       thumb_t); asserts no undated word and no share talk in the description, chapters >= 11 s
+  set_tail44.py        sets meta.json tail so the end screen is the last 16 s from L(92) - 0.4 (finale lines 92-94)
+  make_est44.py        a scratch copy with an ESTIMATED timing (probe it with L044_PROJECT=scratchpad/L044/est)
+  name_test44.py       the pronunciation test (names.txt; tts-venv python; Whisper small.en + medium.en with word times)
+  chatterbox44.py      a copy of tools/chatterbox_film.py whose norm() reads "L-A-B" as the acronym Whisper writes. Run:
+                       nohup setsid /home/user/tts-venv/bin/python chatterbox44.py films/L044_nirma > films/L044_nirma/audio/
+                       chatterbox.log 2>&1 &   then KEEP_TAKES=1 tools/film_build.sh films/L044_nirma voice
+  medium_check44.py    Whisper medium.en, beam 5, on line clips (audio/voice_check_medium.json; ids to merge)
+  splice44.py          re-voice ONE line and splice it into its take (tts-venv python; ALWAYS REQUIRE=<word>, alternatives
+                       "a|b"; CHOOSE=medium prefers medium's score), then KEEP_TAKES=1 voice + word_times.py. Re-split
+                       (split_takes.py) between two splices in the SAME take.
+  splice_chain44.sh    stage 1's chain: lines 26, 60, 75, 79 (one per take), then the re-split and word times (line 2 was spliced
+                       first on its own with REQUIRE="half|3.5" CHOOSE=medium)
+  freeze44.sh          voice_hash.txt + the frozen script copies
+  checks44.py + checks_lib.py   layout checks at every hold (EDGE 5 % / 7 %, LOW under 74 %, SMALL under 20 px caps at 1080p
+                       with L044's cap heights: Jaldi 0.607, Cambay 0.688, Sahitya 0.637, Biryani 0.758; OVER overlaps):
+                       python3 checks44.py PROJECT T0 T1 [step]
+  clear44.py           clearance between separate groups (L043's clear43 with Trough counted as a bar): text vs text (24 px side
+                       by side / diagonal, 12 px stacked, 8 px on one baseline), text vs bars / troughs (12 px), text vs long
+                       solid chart lines (axes): python3 clear44.py PROJECT T0 T1 [step] [px]
+  rule444.py           show a phrase one way: texts on screen repeating 3+ consecutive spoken words of the line (RecCard quotes
+                       are reported as "QUOTE (RECREATION, accepted)")
+  words44.py           every spoken word of lines A..B with its heard time (pick W() words; spot "two" inside "twenty-two")
+  tw44.py              text widths in world px with the film's fonts: python3 tw44.py 'TEXT|size|font' ...
+  still44.py, hdsheet44.py, strips.py, frames.py, chtable44.py   1080p stills and sheets, camera-move strips, frames from a
+                       video, the chapter table for STATE.md
+  insert_block44_s2.py a TEMPLATE for stage 2 (from L043's): set STAGE1_MD5 to facts.py's md5 after stage 1 (STATE.md), write
+                       facts/stage2_block.py, then run it (markers "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2 BLOCK END" above
+                       the "later stages" line)
+  facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
+  names.txt, names_test.log, script_voiced.json, script_frozen.json, voice_hash.txt   the name test, the voiced / frozen
+                       script, md5s of the frozen voice files
+L043's other helpers (line_retest35.py, merge_vc.py, landcheck35.py, endcheck35.py, pixcmp43.py, camcmp43.py, rechunk43.py,
+desc_measure43.py, word_mask35.py, mix_check35.py) are in tools/long_film/L043/: adapt "43" -> "44" and the paths before use.

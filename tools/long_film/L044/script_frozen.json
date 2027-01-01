@@ -1,0 +1,788 @@
+{
+ "title": "Nirma Success Story: From a Bicycle to Soda Ash and Cement",
+ "takes": [
+  {
+   "take": "T1_hook_market",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1969, a washing powder made at home was sold door to door in Ahmedabad for about ₹3 a kilo.",
+     "spoken": "In nineteen sixty-nine, a washing powder made at home was sold door to door in Ahmedabad for about three rupees a kilo.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "Some accounts say ₹3.50.",
+     "spoken": "Some accounts say three and a half rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 3,
+     "text": "The cheapest brand on the market cost ₹13.",
+     "spoken": "The cheapest brand on the market cost thirteen rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Roughly a quarter of the price.",
+     "spoken": "Roughly a quarter of the price.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "How do you sell that cheap, and stay in business?",
+     "spoken": "How do you sell that cheap, and stay in business?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 6,
+     "text": "Adjusted with the World Bank's consumer price index for India, that kilo comes to about ₹160 to ₹186 in 2025 rupees.",
+     "spoken": "Adjusted with the World Bank's consumer price index for India, that kilo comes to about one hundred and sixty to one hundred and eighty-six rupees, in the rupees of twenty twenty-five.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "In November 2026, a kilo of mass-market powder was reported at ₹93.",
+     "spoken": "In November twenty twenty-six, a kilo of mass-market powder was reported at ninety-three rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "So in real terms, the cheap kilo of 1969 cost nearly twice as much.",
+     "spoken": "So in real terms, the cheap kilo of nineteen sixty-nine cost nearly twice as much.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 9,
+     "text": "Different products, and fifty-seven years apart.",
+     "spoken": "Different products, and fifty-seven years apart.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "The price was not the trick. The cost was.",
+     "spoken": "The price was not the trick. The cost was.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "The giant it faced had every advantage. Its answer came from the challenger's own playbook.",
+     "spoken": "The giant it faced had every advantage. Its answer came from the challenger's own playbook.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "Then a washing-powder maker ended up with a soda ash works in a California desert. Why?",
+     "spoken": "Then a washing-powder maker ended up with a soda ash works in a California desert. Why?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 13,
+     "text": "And did cheap win in the end?",
+     "spoken": "And did cheap win in the end?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 14,
+     "text": "First, the market it walked into.",
+     "spoken": "First, the market it walked into.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 15,
+     "text": "Hindustan Lever, Unilever's Indian arm, launched Surf in 1959.",
+     "spoken": "Hindustan Lever, Unilever's Indian arm, launched Surf in nineteen fifty-nine.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 16,
+     "text": "Nirma's own history says that in the 1960s and 70s, the market had only a premium segment.",
+     "spoken": "Nirma's own history says that in the nineteen sixties and seventies, the market had only a premium segment.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 17,
+     "text": "Very few players, it says, and dominated by multinationals.",
+     "spoken": "Very few players, it says, and dominated by multinationals.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 18,
+     "text": "India's first standard for detergent powder, in 1968, covered mainly spray-dried powder from large-scale makers.",
+     "spoken": "India's first standard for detergent powder, in nineteen sixty-eight, covered mainly spray-dried powder from large-scale makers.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 19,
+     "text": "That meant big plants, with tall spray towers.",
+     "spoken": "That meant big plants, with tall spray towers.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 20,
+     "text": "From 1968 to 1974, Hindustan Lever's own chronology records an informal price control on soap.",
+     "spoken": "From nineteen sixty-eight to nineteen seventy-four, Hindustan Lever's own chronology records an informal price control on soap.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 21,
+     "text": "A Darden School case series from 2004 calls the buyers Nirma went on to reach a previously ignored market segment.",
+     "spoken": "A Darden School case series from two thousand four calls the buyers Nirma went on to reach a previously ignored market segment.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 22,
+     "text": "In 1969, a chemistry graduate in a Gujarat government job began mixing his own.",
+     "spoken": "In nineteen sixty-nine, a chemistry graduate in a Gujarat government job began mixing his own.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T2_cheap_by_design",
+   "lines": [
+    {
+     "id": 23,
+     "text": "His name was Karsanbhai Patel. He worked in the state's Department of Mining and Geology.",
+     "spoken": "His name was Kursunbhai Patel. He worked in the state's Department of Mining and Geology.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 24,
+     "text": "As Business Today tells it, he sold 15 to 20 packets a day from his bicycle, on the way to work.",
+     "spoken": "As Business Today tells it, he sold fifteen to twenty packets a day from his bicycle, on the way to work.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 25,
+     "text": "Each packet, The Better India reports, came with a money-back guarantee.",
+     "spoken": "Each packet, The Better India reports, came with a money-back guarantee.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 26,
+     "text": "How was it so cheap? Nirma's own answer: an indigenous process, packaging and low-profiled marketing.",
+     "spoken": "How was it so cheap? Nirma's own answer: an indigenous process, packaging and low-profiled marketing.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 27,
+     "text": "Two business writers, Prahalad and Hart, credited a new formulation and a low-cost manufacturing process.",
+     "spoken": "Two business writers, Prahalad and Hart, credited a new formulation and a low-cost manufacturing process.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 28,
+     "text": "The pack: plain plastic pouches, as Outlook magazine described them.",
+     "spoken": "The pack: plain plastic pouches, as Outlook magazine described them.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 29,
+     "text": "The selling: an ad agency gave it a jingle, first aired in the late 1970s: Washing powder Nirma.",
+     "spoken": "The selling: an ad agency gave it a jingle, first aired in the late nineteen seventies: Washing powder Nirma.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 30,
+     "text": "The process: in 1978, India's standard added a separate grade for dry-mixed powder, beside spray-dried.",
+     "spoken": "The process: in nineteen seventy-eight, India's standard added a separate grade for dry-mixed powder, beside spray-dried.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 31,
+     "text": "And in 1981, the Gujarat High Court accepted that powder made without powered machinery was exempt from excise duty.",
+     "spoken": "And in nineteen eighty-one, the Gujarat High Court accepted that powder made without powered machinery was exempt from excise duty.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 32,
+     "text": "The case was brought by Nirma Chemical Works and others: a legal exemption, upheld in court, under the rules of the day.",
+     "spoken": "The case was brought by Nirma Chemical Works and others: a legal exemption, upheld in court, under the rules of the day.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "Many hands built it: the workers who mixed and packed, and the shopkeepers who stocked a plain pouch.",
+     "spoken": "Many hands built it: the workers who mixed and packed, and the shopkeepers who stocked a plain pouch.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 34,
+     "text": "By the 1980s, the giant had noticed.",
+     "spoken": "By the nineteen eighties, the giant had noticed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T3_giants_answer",
+   "lines": [
+    {
+     "id": 35,
+     "text": "A business-school case study says Nirma overtook the long-time market leader, Hindustan Lever.",
+     "spoken": "A business-school case study says Nirma overtook the long-time market leader, Hindustan Lever.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 36,
+     "text": "In Prahalad and Hart's account, Lever, in typical multinational fashion, initially dismissed Nirma's strategy.",
+     "spoken": "In Prahalad and Hart's account, Lever, in typical multinational fashion, initially dismissed Nirma's strategy.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 37,
+     "text": "A Darden School case series tells of a Lever project code-named STING.",
+     "spoken": "A Darden School case series tells of a Lever project code-named sting.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 38,
+     "text": "Then, in the 1980s, by its own account, Hindustan Lever launched Wheel.",
+     "spoken": "Then, in the nineteen eighties, by its own account, Hindustan Lever launched Wheel.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 39,
+     "text": "Wheel was made for washing in rivers and public water, with less oil to water in the mix.",
+     "spoken": "Wheel was made for washing in rivers and public water, with less oil to water in the mix.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 40,
+     "text": "Its production and distribution were decentralised.",
+     "spoken": "Its production and distribution were decentralised.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 41,
+     "text": "And Lever's teams changed the cost structure of the detergent business to reach a low price.",
+     "spoken": "And Lever's teams changed the cost structure of the detergent business to reach a low price.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 42,
+     "text": "The giant did not just cut a price. It rebuilt its costs.",
+     "spoken": "The giant did not just cut a price. It rebuilt its costs.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 43,
+     "text": "By the late 1990s, Outlook put Nirma at 40 percent of detergents and washing powder.",
+     "spoken": "By the late nineteen nineties, Outlook put Nirma at forty percent of detergents and washing powder.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 44,
+     "text": "A few years later, Prahalad and Hart cited 38 percent each.",
+     "spoken": "A few years later, Prahalad and Hart cited thirty-eight percent each.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 45,
+     "text": "Different measures, and only two dated snapshots. But the gap had closed.",
+     "spoken": "Different measures, and only two dated snapshots. But the gap had closed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 46,
+     "text": "Wheel lasted: Hindustan Unilever's website says it is trusted by over 167 million Indian households.",
+     "spoken": "Wheel lasted: Hindustan Unilever's website says it is trusted by over one hundred and sixty-seven million Indian households.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 47,
+     "text": "Nirma's answer to the answer was to make its own ingredients.",
+     "spoken": "Nirma's answer to the answer was to make its own ingredients.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T4_ingredients",
+   "lines": [
+    {
+     "id": 48,
+     "text": "First the range grew: a detergent cake in 1987, and bathing soap by 1990, Nirma's timeline says.",
+     "spoken": "First the range grew: a detergent cake in nineteen eighty-seven, and bathing soap by nineteen ninety, Nirma's timeline says.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 49,
+     "text": "In April 1994, Nirma's shares were listed on the stock exchange.",
+     "spoken": "In April nineteen ninety-four, Nirma's shares were listed on the stock exchange.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "By 1997, Outlook reported, it sold over seven lakh tonnes of detergent a year.",
+     "spoken": "By nineteen ninety-seven, Outlook reported, it sold over seven lakh tonnes of detergent a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 51,
+     "text": "That year, Karsanbhai Patel told the magazine: I had backward integration in mind from day one.",
+     "spoken": "That year, Kursunbhai Patel told the magazine: I had backward integration in mind from day one.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 52,
+     "text": "Backward integration means making your own raw materials.",
+     "spoken": "Backward integration means making your own raw materials.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 53,
+     "text": "Two of them were LAB, linear alkyl benzene, and soda ash, or sodium carbonate.",
+     "spoken": "Two of them were L-A-B, linear alkyl benzene, and soda ash, or sodium carbonate.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 54,
+     "text": "In 1997, its engineers set up an LAB plant at Alindra in eighteen months.",
+     "spoken": "In nineteen ninety-seven, its engineers set up an L-A-B plant at Alindra in eighteen months.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 55,
+     "text": "And at Kalatalav, a soda ash works with its own salt pans.",
+     "spoken": "And at Kalatalav, a soda ash works with its own salt pans.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 56,
+     "text": "Soda ash is made from salt and limestone.",
+     "spoken": "Soda ash is made from salt and limestone.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 57,
+     "text": "In 2005, it bought a soda ash maker at Porbandar.",
+     "spoken": "In two thousand five, it bought a soda ash maker at Porbandar.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 58,
+     "text": "At first, Nirma says, the plants supplied its own powder. Later they sold to others, including its competitors.",
+     "spoken": "At first, Nirma says, the plants supplied its own powder. Later they sold to others, including its competitors.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 59,
+     "text": "The company's website gives its soda ash capacity as 4,000 tonnes a day.",
+     "spoken": "The company's website gives its soda ash capacity as four thousand tonnes a day.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 60,
+     "text": "Then it went looking for soda ash abroad, and for something bigger than soap.",
+     "spoken": "Then it went looking for soda ash abroad, and for something bigger than soap.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T5_two_countries",
+   "lines": [
+    {
+     "id": 61,
+     "text": "In December 2007, it bought Searles Valley Minerals, in California.",
+     "spoken": "In December two thousand seven, it bought Searles Valley Minerals, in California.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 62,
+     "text": "Natural soda ash and boron, three plants and a thirty-mile railway. The price was not disclosed.",
+     "spoken": "Natural soda ash and boron, three plants and a thirty-mile railway. The price was not disclosed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 63,
+     "text": "In March 2012, Nirma's shares were delisted. It was a private company again.",
+     "spoken": "In March twenty twelve, Nirma's shares were delisted. It was a private company again.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 64,
+     "text": "In 2014 came its first cement plant, at Nimbol: 2.3 million tonnes a year.",
+     "spoken": "In twenty fourteen came its first cement plant, at Nimbol: two point three million tonnes a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "In 2016, it agreed to buy Lafarge's Indian cement business, about 11 million tonnes a year.",
+     "spoken": "In twenty sixteen, it agreed to buy Lafarge's Indian cement business, about eleven million tonnes a year.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 66,
+     "text": "The enterprise value was about $1.4 billion: roughly ₹9,400 crore at that year's average rate.",
+     "spoken": "The enterprise value was about one point four billion dollars: roughly nine thousand four hundred crore rupees at that year's average rate.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 67,
+     "text": "Renamed Nuvoco Vistas and held by the founder's own company, it was listed in August 2021.",
+     "spoken": "Renamed Nuvoco Vistas and held by the founder's own company, it was listed in August twenty twenty-one.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 68,
+     "text": "In 2024, Nirma also bought control of a maker of pharmaceutical ingredients.",
+     "spoken": "In twenty twenty-four, Nirma also bought control of a maker of pharmaceutical ingredients.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 69,
+     "text": "Nuvoco reported 27 million tonnes a year of cement capacity in the year to March 2026.",
+     "spoken": "Nuvoco reported twenty-seven million tonnes a year of cement capacity in the year to March twenty twenty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 70,
+     "text": "Then came Nirma's annual report of 28 May 2026.",
+     "spoken": "Then came Nirma's annual report of the twenty-eighth of May, twenty twenty-six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 71,
+     "text": "In the year to March 2026, the whole group's revenue was ₹12,005 crore.",
+     "spoken": "In the year to March twenty twenty-six, the whole group's revenue was twelve thousand and five crore rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 72,
+     "text": "The Indian company on its own made ₹7,091 crore.",
+     "spoken": "The Indian company on its own made seven thousand and ninety-one crore rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 73,
+     "text": "Soda ash brought in ₹2,520 crore. Soaps and detergents: ₹1,846 crore.",
+     "spoken": "Soda ash brought in two thousand five hundred and twenty crore rupees. Soaps and detergents: one thousand, eight hundred and forty-six crore rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 74,
+     "text": "The ingredient had overtaken the powder.",
+     "spoken": "The ingredient had overtaken the powder.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 75,
+     "text": "So did cheap win?",
+     "spoken": "So did cheap win?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T6_what_cheap_costs",
+   "lines": [
+    {
+     "id": 76,
+     "text": "Not simply. The giant copied the model and caught up.",
+     "spoken": "Not simply. The giant copied the model and caught up.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 77,
+     "text": "Nirma's annual report of May 2026 says its economy focus exposes it to competition from unorganised players.",
+     "spoken": "Nirma's annual report of May twenty twenty-six says its economy focus exposes it to competition from unorganised players.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 78,
+     "text": "Cheap has cheaper rivals.",
+     "spoken": "Cheap has cheaper rivals.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "The American bet: in the year to March 2026, Nirma wrote down ₹533 crore on its US investment.",
+     "spoken": "The American bet: in the year to March twenty twenty-six, Nirma wrote down five hundred and thirty-three crore rupees on its US investment.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 80,
+     "text": "That year, the US business turned over ₹2,371 crore, with a loss of ₹211 crore.",
+     "spoken": "That year, the US business turned over two thousand, three hundred and seventy-one crore rupees, with a loss of two hundred and eleven crore.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 81,
+     "text": "In July to September 2026, it set aside ₹346 crore more, against a guarantee for its US subsidiary's loan.",
+     "spoken": "In July to September twenty twenty-six, it set aside three hundred and forty-six crore rupees more, against a guarantee for its US subsidiary's loan.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "The company's reasons: an earthquake, COVID, California's regulations, and trade uncertainty.",
+     "spoken": "The company's reasons: an earthquake, COVID, California's regulations, and trade uncertainty.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 83,
+     "text": "That is the picture as of the November 2026 results.",
+     "spoken": "That is the picture as of the November twenty twenty-six results.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 84,
+     "text": "Cheap powder has other costs: the Indian Institute of Science has urged cutting the phosphates that detergents add to lakes.",
+     "spoken": "Cheap powder has other costs: the Indian Institute of Science has urged cutting the phosphates that detergents add to lakes.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 85,
+     "text": "In April 2026, Nirma's board proposed a demerger. In August 2026, it withdrew it.",
+     "spoken": "In April twenty twenty-six, Nirma's board proposed a demerger. In August twenty twenty-six, it withdrew it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 86,
+     "text": "Its reason, in its own words: a change in business priorities.",
+     "spoken": "Its reason, in its own words: a change in business priorities.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 87,
+     "text": "So what can be taken from it? Not advice: four observations.",
+     "spoken": "So what can be taken from it? Not advice: four observations.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 88,
+     "text": "A low price lasts only while the cost is low: the process, the pack, the route to the buyer.",
+     "spoken": "A low price lasts only while the cost is low: the process, the pack, the route to the buyer.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 89,
+     "text": "A big rival can copy a price. Nirma's second defence was owning its raw materials.",
+     "spoken": "A big rival can copy a price. Nirma's second defence was owning its raw materials.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 90,
+     "text": "The same integration that protects a company at home can lose money abroad.",
+     "spoken": "The same integration that protects a company at home can lose money abroad.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 91,
+     "text": "And every famous number needs its source and its date, like the price of that first kilo.",
+     "spoken": "And every famous number needs its source and its date, like the price of that first kilo.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 3.0
+    },
+    {
+     "id": 92,
+     "text": "Fifty-seven years after that first kilo, a mass-market kilo was reported at ₹93.",
+     "spoken": "Fifty-seven years after that first kilo, a mass-market kilo was reported at ninety-three rupees.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 93,
+     "text": "And soda ash, the powder's own ingredient, outsold the powder.",
+     "spoken": "And soda ash, the powder's own ingredient, outsold the powder.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 94,
+     "text": "Cheap was never only a price. It was a cost, kept low.",
+     "spoken": "Cheap was never only a price. It was a cost, kept low.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": []
+}

@@ -1,0 +1,46 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [
+  {
+   "id": "R1",
+   "where": "1D (chapter I, lines 16-17)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · OUR HISTORY (WEBSITE)",
+   "footer": "RECREATION · REAL WORDS · NIRMA.CO.IN · READ 31 DEC 2026",
+   "words": "It was way back in ‘60s and ‘70s, where the domestic detergent market had only premium segment, with very few players and was dominated by MNCs.",
+   "source": "[NIRMA-WEB] Nirma Ltd website, home page 'About Nirma', nirma.co.in, read 31 Dec 2026 (the research file quotes it exactly); facts.py asserts D_REC word for word against the research docstring",
+   "marked": "'only premium segment' on 'premium' (line 16); 'very few players ... MNCs' on 'multinationals' (line 17)"
+  },
+  {
+   "id": "R2",
+   "where": "1E (chapter I, line 18)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "BUREAU OF INDIAN STANDARDS · IS 4955 · FOREWORD",
+   "footer": "RECREATION · IS 4955:2001 · DEC 2001",
+   "words": "This Indian Standard was originally published in 1968 and it covered primarily the spray dried powders produced by large scale sector",
+   "source": "[BIS-IS4955-2001] Bureau of Indian Standards, IS 4955:2001 (Fourth Revision), Dec 2001, foreword (law.resource.org/pub/in/bis/S02/is.4955.2001.pdf); the research file's QUOTES['is4955'] (asserted)",
+   "marked": "'spray dried powders produced by large scale sector' on 'spray' (line 18)"
+  },
+  {
+   "id": "R3",
+   "where": "1F (chapter I, line 21)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "DARDEN · HLL AND PROJECT STING · 3 SEP 2004",
+   "footer": "RECREATION · CASE ABSTRACT, READ 31 DEC 2026",
+   "words": "“… primarily because Nirma is being distributed and sold to this previously ignored market segment.”",
+   "source": "[DARDEN-2004] Werhane, Gorman, Ahmad, Mead, 'Hindustan Lever Limited (HLL) and Project STING (A)', Darden School, 3 Sep 2004 (case abstract, store.darden.virginia.edu); the run is asserted word for word against the research docstring; the sentence's start is cut and marked with an ellipsis",
+   "marked": "'previously ignored market segment' on 'ignored' (line 21)"
+  }
+ ],
+ "not_used": [
+  {
+   "id": "P01 (lead only)",
+   "file": "Searles_mineral_facility_Trona.jpg",
+   "author": "Mds08011",
+   "licence": "CC BY 4.0",
+   "where": "a lead for chapter V",
+   "note": "not fetched on 1 Jan 2027: the Commons API answered 'too many requests' and Openverse did not answer; the film is drawn. A later stage may fetch it, LOOK at it, and add it with its credit json."
+  }
+ ]
+}

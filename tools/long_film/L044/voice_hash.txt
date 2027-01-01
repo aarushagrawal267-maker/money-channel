@@ -1,0 +1,9 @@
+727d48b0c06b49acdddc0c1fb6b2ab1d  audio/takes/T1_hook_market.wav
+7025bdc6dd0e0ff317729e9708c24666  audio/takes/T2_cheap_by_design.wav
+1b44ccdb1e691c7fc485c28976bb9f5b  audio/takes/T3_giants_answer.wav
+0985d2182bbaca12d1140e9bbc2f88db  audio/takes/T4_ingredients.wav
+2e594628b743776ce59895ddd1707283  audio/takes/T5_two_countries.wav
+7f2ebd11750c68e1ea2a063cd70acfb0  audio/takes/T6_what_cheap_costs.wav
+64239551baac39aab7d23f7fdf1e43c9  audio/narration.m4a
+f583e9cffc5e3fc4f9a855a25d66b893  audio/timing.json
+5006ac593c44f2a3746fe4e81cdd49ce  audio/words.json

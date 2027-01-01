@@ -1,0 +1,18 @@
+L044_nirma fonts (all from the google/fonts repository, fetched 1 Jan 2027 UTC, static files as published there). All SIL
+Open Font License 1.1 (the OFL texts are in the same google/fonts folders: ofl/cambay/OFL.txt, ofl/jaldi/OFL.txt,
+ofl/sahitya/OFL.txt, ofl/biryani/OFL.txt). None of these families was used by an earlier film (checked against
+films/*/fonts/LICENSES.txt on 1 Jan 2027).
+fig.ttf:     Cambay Bold, Copyright (c) 2014 Pooja Saxena, https://raw.githubusercontent.com/google/fonts/main/ofl/cambay/Cambay-Bold.ttf
+             (hero figures painted on the salt and on tin boards; caps 0.688 em; has ₹ × · – ÷ ≈ ½; NO →: draw items.Arrow)
+head.ttf:    Cambay Bold (as fig): headings, board titles
+cond.ttf:    Jaldi Regular, Copyright (c) 2012-2015 Omnibus-Type, https://raw.githubusercontent.com/google/fonts/main/ofl/jaldi/Jaldi-Regular.ttf
+             (notes; caps 0.607 em; has ₹ × · – → ÷ ≈ ½)
+condb.ttf:   Jaldi Bold, same family and licence, .../ofl/jaldi/Jaldi-Bold.ttf (labels, source lines, typed price tags)
+label.ttf:   Jaldi Bold (as condb)
+labelm.ttf:  Jaldi Regular (as cond)
+hand.ttf:    Jaldi Bold (as condb; the engine's fallback role)
+serif.ttf:   Sahitya Regular, Copyright (c) 2015 Juan Pablo del Peral, https://raw.githubusercontent.com/google/fonts/main/ofl/sahitya/Sahitya-Regular.ttf
+             (RECREATION cards; caps 0.637 em; has ₹ × · – ÷ ≈ ½; NO →)
+serifb.ttf:  Sahitya Bold, same family and licence, .../ofl/sahitya/Sahitya-Bold.ttf
+display.ttf: Biryani Black, Copyright (c) 2015 Dan Reynolds, Mathieu Réguer, https://raw.githubusercontent.com/google/fonts/main/ofl/biryani/Biryani-Black.ttf
+             (the board numerals and the big painted stencils; caps 0.758 em; has ₹ · – ÷ ≈ ½; NO × and NO →)

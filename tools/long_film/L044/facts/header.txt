@@ -1,0 +1,27 @@
+L044_nirma facts: NIRMA SUCCESS STORY: FROM A BICYCLE TO SODA ASH AND CEMENT (16:9 long film, 1920x1080; airs Mon 15 Feb 2027,
+23:30 IST). Pillar: case_study. Currency INR (lakh / crore). India audience first; global viewers welcome.
+
+THIS FILE = (1) the research file's docstring VERBATIM (every source tag: [NIRMA-WEB], [NIRMA-JOURNEY], [NIRMA-AR-2026],
+[NIRMA-H1-FY27], [NUVOCO-DRHP-2021], [BIS-IS4955-2001], [SC-1991], [WB-API], [HUL-CHRON], [HUL-WHEEL], [HUL-FY26],
+[OUTLOOK-1997], [SB-2002], [INSEAD-2002], [DARDEN-2004], [BT-2023], [TBI-2019], [AFAQS-2025], [HOLCIM-2016], [FPJ-2026],
+[JAGRAN-2026], [BWRW-2026], [IISC-2017] ...), then (2) THE MODEL BLOCK: pipeline/specs/L044_nirma_research.py lines 272-814
+copied VERBATIM (every constant, the derived values, TRUE_SCALE, every assert, SHORT_163_USED, TITLE_IDEA / TITLE_ALTERNATES,
+TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS). LATER STAGES NEVER CHANGE IT. Then (3) the stage-1 FILM BLOCK: every on-screen
+string of chapter I, the dated labels, the boards, and an assert for every figure and rounding the VOICE says in all lines,
+computed from the MODEL BLOCK (no new research). Later stages add their own blocks at the END (above the "later stages" line)
+with insert_block44_sN.py, and never re-run assemble_facts44.py.
+`python3 films/L044_nirma/facts.py` re-runs every assert.
+
+CARE (short form; the full text is the MODEL BLOCK's CARE / LEFT_OUT): the family tragedy and the brand name's origin are OUT
+entirely; the jingle: only the title phrase "Washing powder Nirma", as a dated fact (late 1970s). NO LOGO, PACK OR MASCOT AS
+ARTWORK: drawn packs are plain kraft / white / clear pouches, bags and cartons with a typed price tag only; no yellow-blue-white
+livery, no girl, no swirl, no wheel device; brand names only as plain typed words. NO HERO WORSHIP (many hands; roles and dates;
+Karsanbhai Patel's 1997 Outlook quote is his only quote; never drawn; no "Dr.", "legend", "visionary", "rags to riches"). THE
+PRICE IS BY SOURCE (₹3: Nirma's site, Outlook 2017; ₹3.50: Outlook 1997, Business Today; ₹13 = "the cheapest brand"). PROCESS
+WORDING: the 1978 BIS dry-mix grade and the 1981 court case (made without powered machinery) side by side; the excise case is a
+court-upheld exemption. WHEEL: "in the 1980s" (HUL). CAUSATION ATTRIBUTED. HONEST LIMITS in chapter VI, factual tone. NO
+POLITICS. NO INVESTMENT ANGLE (listing / delisting as dates only). COMPUTED labels on every real-terms price, share, ratio and
+conversion. THE DATE RULE: every "today" figure carries its date and source ON SCREEN (SRC_AR26, SRC_H1, SRC_NUVOCO, SRC_HUL,
+SRC_WHEEL, SRC_WEB, SRC_CPI, SRC_FX), CONSOLIDATED or STANDALONE every time; the VOICE dates every results figure and never says
+"today / now / currently / this year / latest" about a figure, price, capacity or rule (Nirma's Oct-Dec 2026 results may land
+about 11 Feb 2027, days before airing).

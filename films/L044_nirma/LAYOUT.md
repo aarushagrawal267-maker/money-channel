@@ -1,0 +1,152 @@
+# L044_nirma: LAYOUT (the world, the geometry, the stations, the turns, the finale)
+
+Read STATE.md first (the rules, the CARE list, the DATE RULE, the voice). This file is the design: stage 1 built chapter I;
+chapters II-VI and the finale are PLANS (later stages refine them, keeping the geometry, the units, the accent and the rules).
+
+## The world: THE SALT WORKS AT NOON
+
+A Gujarat salt works and soda-ash yard seen from STRAIGHT ABOVE at hot noon. New for the channel: every earlier world was night,
+dusk, charcoal, paper, concrete or a hall (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt` on 1 Jan 2027:
+no salt pan, brine or soda-ash world before; Short 163 was a sunny Ahmedabad rooftop with cloth lines and coins: nothing of it is
+echoed here: no rooftop, no cloth, no coins). It is the story's own ground: Nirma's soda ash works at Kalatalav came "with Soda
+Ash and Industrial Salt (Salt Works)" (Nirma's timeline, 1997), and soda ash is made from salt and limestone.
+
+- **Six pan rows** (one per chapter; rows go DOWN; odd rows run left -> right, even rows right -> left): long drained crystalliser
+  pans of **white salt crust** (`salt_tex`: the crust cracked into a net of polygon plates, raised white ridges with a soft shade on
+  their far side, faint beige mottling, crystal glints), a thin raked clay lip along both long sides.
+- **Brine canals** between the rows (`_canal`): a raked clay bund, grey-green brine with wind ripples, another bund. The canal is the
+  bottom of the frame at the station zoom, under the burned captions (the caption mask redraws it).
+- **Footbridges** at each row's end: teak planks across the canal beside a **diesel brine pump** on a brick plinth with its pipe into
+  the brine: the turn between two chapters crosses it.
+- **Props** between the stations (`SaltWorksBoard._prop`): conical white salt heaps with short noon shadows, a wooden salt rake and a
+  bamboo basket, a heap under a dull-green tarpaulin with rope, two plain steel drums (no label), a wheelbarrow of salt, woven bamboo
+  baskets. No people, no vehicles, no signage.
+- **`NoonLight`**: a faint warm wash and slow bands of heat shimmer drifting across the view (the world moves from frame 0). The
+  spotlight dims the rest with a warm grey-brown (LOOK `dim` (112, 98, 84)), never black (a LIGHT look: `fade_out` 0, `Veil` not
+  `Shade`).
+- **J boards** (chapter titles): white enamel tin boards (a rolled dark edge, four bolts) at each row's START: the numeral painted
+  grey (Biryani Black), turned ROSE by `NumeralLit` as the chapter starts; title and sub painted. **U boards** (payoffs): the same tin
+  boards at each row's END; the chapter's payoff (`F.PAYOFF` / `F.PAYOFF_OVERRIDE`) is painted on line by line (`PayoffBoard`) as the
+  chapter closes.
+- **THE UNITS**: **1 POUCH = 1 KILO** (every price in the film is for one kilo; painted in 1A from frame 0: `F.A_UNIT`) and, from
+  stage 2/3, **1 PAN = ₹100 CRORE OF SALES A YEAR** (`F.UNIT_PAN`, `F.PAN_CR`: a grid of small square pans filled white for soda ash,
+  kraft for soaps and detergents ...; FY2025-26 standalone = 71 pans; say the unit on screen where it is first used, as 1A does).
+  Prices are **teak troughs** lying on the salt, filled with white powder (`Trough`) on ONE linear axis per chart (the hook ₹0-14,
+  real terms ₹0-700). Packs are **generic** (`Pack`: a plain clear plastic pouch, a plain white carton, a plain white pouch, a plain
+  kraft bag) with a typed manila tag only: no livery (no yellow-blue-white), no logo, no girl, no swirl, no wheel device.
+- **ONE accent: BRINE ROSE** (196, 38, 96): the key figure, the mark, the lit numeral, the painted question, underlines, the first
+  quarter. Dark bitumen ink `INK` for type, `MUTE` for notes, `GHOST` for unlit labels; `ACC_LT` a rose fill; nothing else is
+  coloured for meaning (white powder = the product / the price; teak = the containers).
+- **Type**: Cambay Bold (`fig` / `head`: figures, headings; NO →), Jaldi (`cond` / `condb` / `label` / `labelm` / `hand`: notes,
+  typed tags; has ₹ × →), Sahitya (`serif`: RECREATION cards; NO →), Biryani Black (`display`: board numerals, the painted question;
+  NO × and NO →). See fonts/LICENSES.txt.
+- People are never drawn as likenesses (chapter II's "many hands" may use simple generic figures, never a portrait).
+
+## Geometry (world px; a 16:9 frame at zoom z shows 3840/z x 2160/z) — the same grid as L041-L043
+
+- Row r = chapter r at y = (r - 1) x 3,000 (rows go DOWN). Odd chapters travel RIGHT (station A at x = 0), even chapters LEFT
+  (station A at x = 27,000). Stations c = 0..5 at x = c x 5,400 (`ctx.st(ch, k)` in visiting order).
+- A station's content box: x ± 1,830, y - 800 .. y + 780 (3,660 x 1,580). The salt floor runs y - 1,150 .. y + 960; the canal
+  y + 960 .. y + 1,850 (under the captions). At the hold zoom **0.9105** (`ctx.frame`, centre 42 % down) the frame shows x ± 2,109,
+  y - 996 .. y + 1,376; **nothing readable below y + 759** (the 74 % line), nothing within 7 % of the top (y - 830), 5 % of a side.
+- Props at the half-way points (x = (c + 0.5) x 5,400, y - 60).
+- End bays: J boards / U boards at x = -5,400 (left) and 32,400 (right), y = row y (the board is 3,600 x 1,500, centred 80 px up).
+- The final composition (`ctx.Z_END`, `ctx.CAM_END`, `ctx.END_AT`): the whole salt works 6-54 % across, above the captions.
+
+## Sizes that read (1 world px = 0.455 px at 1080p at the hold zoom 0.9105; 20 px caps minimum)
+
+Jaldi (caps 0.607) **>= 74** (notes use 74-80); Cambay (caps 0.688) >= 66 (headings 104, labels 80-96, figures 120-150);
+Sahitya (caps 0.637) >= 70 (cards 76-84); Biryani (caps 0.758) >= 60. At a wider zoom scale up. `checks44.py` measures it.
+TinPlate shrinks a row to fit its width: watch the SMALL flag (widen the plate or split the row). Packs' tags size to their text.
+
+## The turns (scene.py owns them; chapters never add keys in the 2.8 s pause)
+
+In the pause after chapter n: the payoff is painted onto U(n) from E(last) - 0.20, the camera glides to it (E + 0.55), holds to
+E + 1.10 (the flash at E + 1.00), glides over the canal (the footbridge and the pump, zoom 0.46) to J(n+1) (L(next) - 0.45),
+whose numeral turns rose at L(next) - 0.30; the chapter's first key is due at L(first) + 0.35 .. 0.55 on station A.
+
+## The open loops (set up in 1C; four tin plates A-D, `ctx.loops`)
+
+- **A** PRICE OR COST? -> answered in **II** (loop line 10: "The price was not the trick. The cost was.").
+- **B** THE GIANT'S REPLY? -> answered in **III** (Wheel; costs rebuilt).
+- **C** SODA ASH IN CALIFORNIA? -> answered in **IV-V** (own raw materials; Searles Valley, Dec 2007).
+- **D** CHEAP: DID IT LAST? -> answered in **VI** (the limits; four observations).
+Answer each with a NEW small tin plate (or a copy of 1C's) ticked in rose on the answering line; 1C's four may be ticked in the
+finale's whole-world view.
+
+## Chapter I · A PREMIUM-ONLY MARKET (BUILT, stage 1; lines 1-22; row 1, y 0, RIGHT)
+
+| Station | x | Lines | What it shows |
+|---|---|---|---|
+| 1A | 0 | 1-5 | THE HOOK (frame 0 moving): ONE KILO · 1969 and 1 POUCH = 1 KILO · EVERY PRICE HERE IS FOR ONE KILO; two teak troughs on ONE linear axis ₹0-14 (830 px, base y + 330, axis x - 1,340, troughs at x - 950 and x + 250, 300 wide); "₹?" beside both from frame 0; a plain clear pouch (HOME-MADE) pours from before frame 0: ₹3 lands on "three" (NIRMA'S OWN SITE · OUTLOOK, 2017), the fill tops up to ₹3.50 on "half" (rose; OUTLOOK, 1997 · BUSINESS TODAY; the ₹3 tick stays); a plain white carton (BRANDED) pours the right trough to ₹13 on "thirteen" (CHEAPEST BRAND · 1969 · NIRMA'S SITE · OUTLOOK, 1997); line 4: the ₹13 column ruled into quarters, the first lit rose, a rose dash at ₹3.25 on the short trough: ≈ ¼ · ₹3–₹3.50 = 23–27% OF ₹13 · COMPUTED; line 5: CHEAP — AND STILL IN BUSINESS? painted in rose. The camera starts at zoom 0.93 on the troughs (x - 450) and pushes in, then widens to the whole station (0.9105) as the quarters come. `ctx.hook` holds the troughs. |
+| 1B | 5,400 | 6-9 | THE SAME KILOS · AT 2025 PRICES: ONE linear axis ₹0-700; troughs at x - 1,100 (the 1969 pouch: ₹160 on "sixty", ₹186 on "eighty-six"), x - 250 (the 1969 carton: ≈ ₹690 on "adjusted"), x + 650 (a plain white pouch, NOV 2026: ₹93 on "ninety-three", rose; A MASS-MARKET KILO · WHEEL 1 KG MRP · AS REPORTED 10 NOV 2026); line 8: two dashed copies of the ₹93 column stack up along the ₹186 column (they match): ≈ 2× · REAL TERMS · COMPUTED; the tin plate: PRICES × 53.3 SINCE 1969 · WORLD BANK CPI, INDIA · 1969 → 2025 · COMPUTED (on "adjusted"), ₹186 ÷ ₹93 = 2.0 · ₹160 ÷ ₹93 = 1.7 (on "twice"), NOT THE SAME PRODUCT · OR PACK · CPI TO 2025 (on "different"). |
+| 1C | 10,800 | 10-14 | FOUR OPEN QUESTIONS: four tin plates A-D (pale until their lines, a rose letter each); line 14: NEXT: THE MARKET, 1959 – 1969 + arrow. The frame-fixed FOR EDUCATION ONLY · NOT FINANCIAL ADVICE starts at L(14). |
+| 1D | 16,200 | 15-17 | THE MARKET BEFORE 1969: a painted year line 1959-1969 (ticks a year, labels 1959 / 1964 / 1969); 1959 marked rose on "fifty-nine" (SURF LAUNCHED · HUL CHRONOLOGY); a rose band along the decade and PREMIUM BRANDS ONLY on "premium"; Nirma's own words on a RECREATION card (R1) marked on "premium" and "multinationals"; a plain white carton (PREMIUM), generic. |
+| 1E | 21,600 | 18-20 | THE FIRST STANDARD · 1968: the BIS foreword on a RECREATION card (R2), marked on "spray"; a GENERIC spray tower painted on a tin sheet draws itself on "spray" (line 19): HOT SLURRY IN, HOT AIR, POWDER OUT; SPRAY TOWER · GENERIC DIAGRAM; LARGE-SCALE PLANTS on "plants"; the tin plate SOAP PRICES · CONTROLLED INFORMALLY / 1968 – 1974 / HUL CHRONOLOGY lit on "sixty-eight" ("?" before). |
+| 1F | 27,000 | 21-22 | A SEGMENT LEFT OUT: the Darden case abstract on a RECREATION card (R3; the second run of the sentence, with an ellipsis), marked on "ignored"; a GENERIC steel mixing pan: the paddle turns and the powder heaps on "mixing" (line 22), a stack of empty plain pouches; 1969 · AHMEDABAD · A MIXING PAN · GENERIC; NEXT: II · CHEAP BY DESIGN + arrow; the station sinks back (Veil 0.30) at E(22) + 0.1. |
+
+## Chapters II-VI and the finale (PLANS)
+
+**II · CHEAP BY DESIGN** (lines 23-34; row 2, y 3,000, LEFT: 2A at x 27,000 ... 2F at 0). Answers loop A. 2A (23-25): a plain
+file tag (no emblem) KARSANBHAI PATEL · CHEMISTRY GRADUATE · GUJARAT GOVT, MINING AND GEOLOGY (no likeness, no age); a bicycle path
+painted across the salt and 15-20 plain pouches dropping into a carrier basket one by one (AS BUSINESS TODAY TELLS IT); MONEY BACK
+slips (THE BETTER INDIA, 4 FEB 2019). 2B (26-27): Nirma's words (RECREATION: "indigenous process, packaging and low-profiled
+marketing") and Prahalad & Hart's (RECREATION, 10 Jan 2002) side by side: the "cheaper because" sources, attributed. 2C (28-29):
+THE PACK: 1A's plain pouch beside the carton, OUTLOOK, 18 OCT 1997 ("plastic pouches"); THE SELLING: a tin plate JINGLE · FIRST
+AIRED LATE 1970s · AN AD AGENCY (POORNIMA ADVERTISING, AFAQS 15 DEC 2025; the title phrase only, as a dated fact: no lyric, no ad,
+no melody). 2D (30-32): THE PROCESS and THE RULES, side by side: 1E's spray tower beside a dry-mix pan with IS 4955 · A DRY-MIXED
+GRADE ADDED 1978 · BIS; the 1981 case as a RECREATION citation card (NIRMA CHEMICAL WORKS & ORS. v. UNION OF INDIA · GUJARAT HIGH
+COURT · 1981 E.L.T. 617 · "no process ... ordinarily carried on with the aid of power" (the exemption's words, via the Supreme Court,
+17 Sep 1991)) · A COURT-UPHELD EXEMPTION (never "evasion"; no duty figure). 2E (33): MANY HANDS: simple generic figures mixing and
+packing, a shop counter with plain pouches; NIRMA PRIVATE LIMITED · INCORPORATED 25 FEB 1980 · TRIKAMPURA (screen only: the voice
+skips it for the chronology). 2F (34): a tick on loop A; NEXT: III.
+
+**III · THE GIANT'S ANSWER** (35-47; row 3, y 6,000, RIGHT). Answers loop B. 3A (35-36): the INSEAD abstract (RECREATION, 18 Dec
+2002: "overtakes the long-time market leader") and Prahalad & Hart ("initially dismissed"). 3B (37-38): PROJECT STING · DARDEN CASE
+SERIES, 2004 (the name only; the acronym's expansion is SECOND: never); WHEEL · LAUNCHED "IN THE 1980s" · HUL (no year; a plain
+white pouch with the typed word WHEEL on its tag, no pack design). 3C (39-42): the giant rebuilds its costs: a river-wash diagram
+(LESS OIL TO WATER · FOR RIVERS AND PUBLIC WATER), one big plant splitting into many small ones along the pans (decentralised), a
+stack of cost blocks re-stacked lower (no invented figures: labelled, not measured); COSTS REBUILT. 3D (43-45): the scoreboard as
+TWO dated cards, never a line: 40% · DETERGENTS AND WASHING POWDER · OUTLOOK, 18 OCT 1997 and 38% EACH · NIRMA AND HLL · c.2001 ·
+PRAHALAD & HART (CITING INDIAINFOLINE); DIFFERENT MEASURES. 3E (46): HUL'S CLAIM · OVER 167 MILLION HOUSEHOLDS · UNDATED PAGE, READ 31
+DEC 2026 (and, if wanted, HUL · FY2025-26 · 30 APR 2026 ₹63,763 crore vs Nirma consolidated ₹12,005 crore as pans: WHOLE COMPANIES,
+NOT JUST DETERGENTS; screen only). 3F (47): a tick on loop B; NEXT: IV.
+
+**IV · MAKING THE INGREDIENTS** (48-60; row 4, y 9,000, LEFT). Answers loop C (part 1). 4A (48-50): Nirma's timeline: 1987
+DETERGENT CAKE · 1990 BATHING SOAP; LISTED · BSE 4 APR 1994 (a date only); two separate panels, never one axis: 15-20 PACKETS A DAY
+(1969, AS BUSINESS TODAY TELLS IT) and OVER 7 LAKH TONNES A YEAR (OUTLOOK, 1997). 4B (51-52): Karsanbhai Patel's only quote
+(RECREATION, OUTLOOK, 18 OCT 1997); BACKWARD INTEGRATION = MAKING YOUR OWN RAW MATERIALS. 4C (53-54): the supply chain laid on the
+salt: SALT + LIMESTONE → SODA ASH, LAB → POWDER (generic diagram); ALINDRA · LAB PLANT · 1997 · 18 MONTHS on a Gujarat map inset
+(plants: Kalatalav, Porbandar, Alindra, Mandali, Moraiya). 4D (55-57): KALATALAV · SODA ASH + SALT WORKS · 1997 (this world's own
+pans light up); PORBANDAR · 2005 · SAURASHTRA CHEMICALS. 4E (58-59): Nirma's words "including its competitors" (RECREATION); SODA
+ASH 4,000 TONNES A DAY · THE COMPANY SAYS · NIRMA.CO.IN · READ 31 DEC 2026 (LAB 125,000 TONNES A YEAR if wanted; separate panels).
+4F (60): NEXT: V.
+
+**V · TWO COUNTRIES AND CEMENT** (61-75; row 5, y 12,000, RIGHT). Answers loop C (part 2); the payoff. 5A (61-62): a map
+Gujarat + Trona, California; SEARLES VALLEY MINERALS · 27 DEC 2007 · 3 PLANTS · A 30-MILE RAILWAY · TERMS NOT DISCLOSED; P01 (the
+Searles mineral facility photo, Mds08011, CC BY 4.0) IF a later stage can fetch it with its licence (Commons / Openverse refused or
+throttled on 1 Jan 2027; the film works without it). 5B (63): DELISTED · BSE / NSE 28 MAR 2012 (a date only). 5C (64-67, 69):
+cement capacity as separate labelled panels (never one axis with other units): NIMBOL 2014 · 2.3 MMTPA; LAFARGE INDIA · 2016 · ≈ 11
+MTPA · EV ≈ $1.4 BN ≈ ₹9,400 CRORE · COMPUTED · 2016 AVERAGE RATE; NUVOCO VISTAS · LISTED 23 AUG 2021 (a date only); 27 MMTPA ·
+NUVOCO · FY2025-26 (REPORTED 12 OCT 2026). 5D (68): PHARMA INGREDIENTS · 6 MAR 2024 · 74.87% (Alivus; never said aloud). 5E
+(70-74): NIRMA LTD · FY2025-26 · ANNUAL REPORT, 28 MAY 2026; ₹12,005 CRORE · CONSOLIDATED (the group, incl. US and pharma); ₹7,091
+CRORE · STANDALONE as a grid of 71 pans (1 PAN = ₹100 CRORE OF SALES A YEAR, stencilled), the pans fill by business: SODA ASH ₹2,520
+CR (36%) white, SOAPS AND DETERGENTS ₹1,846 CR (26%) kraft, LAB 16%, CAUSTIC SODA 10%, SALT 7%, OTHER ≈ 6% (COMPUTED; TRUE_SCALE's
+100% stacked bar); the soda ash heap outgrows the powder heap on "overtaken". 5F (75): a tick on loop C; NEXT: VI.
+
+**VI · WHAT CHEAP COSTS** (76-91; row 6, y 15,000, LEFT). Answers loop D; honest limits in a factual tone (no "fall" or
+"scandal"). 6A (76-78): the two dated share cards again (38% EACH, c.2001); the 2026 report line on a RECREATION card ("... exposes
+it to competition from unorganized players", 28 May 2026). 6B (79-83): the US bill as pans drained: ₹533 CR WRITTEN DOWN · FY2025-26;
+TURNOVER ₹2,371 CR · LOSS ₹211 CR · FY2025-26 (AOC-1); + ₹346 CR PROVIDED · JUL-SEP 2026 · RESULTS OF 5 NOV 2026 (≈ ₹879 CR IN TWO
+PERIODS · COMPUTED); the company's words (RECREATION: earthquake 2019, COVID, California regulation, trade uncertainty); AS OF THE
+NOVEMBER 2026 RESULTS. 6C (84-86): IISc · MARCH 2017 · PHOSPHATE BUILDERS AND LAKES · GENERAL, NOT ABOUT NIRMA'S FORMULA; DEMERGER ·
+APPROVED 15 APR 2026 · WITHDRAWN 25 AUG 2026 · "CHANGE IN BUSINESS PRIORITIES". 6D (87-91): NOT ADVICE · FOUR OBSERVATIONS: four tin
+plates lit one per line (PROCESS · PACK · ROUTE / OWNING THE RAW MATERIALS / THE SAME INTEGRATION, ABROAD / SOURCE AND DATE); a tick
+on loop D. `F.EDUCATION` in the world for the end screen.
+
+**FINALE** (92-94, the last 16 s = the end screen): U6's payoff, then ONE lift-off to an end composition LEFT of 54 %: 1A's two
+kilos return BIG (₹3 / ₹3.50 by source, ₹13) on their true-scale axis, joined by the ₹93 kilo (WHEEL 1 KG MRP · AS REPORTED 10 NOV
+2026) and a soda ash heap beside the powder heap (SODA ASH ₹2,520 CR > SOAPS AND DETERGENTS ₹1,846 CR · STANDALONE · FY2025-26):
+key values about **56 px cap height** at 1080p (L043's 30 px finale was sent back); the whole salt works small behind; FOR EDUCATION
+ONLY · NOT FINANCIAL ADVICE in the world. **The end screen**: nothing fixed in the right 40 % for the last 16 s; closing text left of
+about 54 %.
