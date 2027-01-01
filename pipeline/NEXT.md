@@ -412,3 +412,10 @@
 - 1 Jan 2027 (UTC): L044_nirma stage 1 started (brief scratchpad/briefL044_1.txt; Mon 15 Feb 23:30 IST). Q3 FY27 results may land ~11 Feb: the voice is dated to FY2025-26 / Apr-Sep 2026.
 - 1 Jan 2027 (UTC): L044_nirma stage 1 APPROVED: title "Nirma Success Story: From a Bicycle to Soda Ash and Cement" (58); look THE SALT WORKS AT NOON (salt-crust pans, brine canals, footbridges, tin boards; accent brine rose; 1 POUCH = 1 KILO); 94 lines, 7:32.6, 1,332 words (289/362/398/283); no photos (Commons 429); voice frozen (small 0.977 / medium 0.964; 5 lines spliced; Nirma heard right 15/19). Checks ch1: clear44 / checks44 0, rule 5 only RECREATION quotes. facts md5 0b9488d3 = stage 2 base. Stage 2 next.
 - 1 Jan 2027 (UTC): L044_nirma stage 2 APPROVED (II cheap by design, III the giant's answer; answers A and B ticked). clear44 / checks44 over 93-220 s: 0; rule 5 only RECREATION quotes; ch I pixel-identical; Prahalad & Hart's exact 'MNC' quote on its card; Wheel pouch plain; share cards dated, DIFFERENT MEASURES. facts md5 6f2cd8112f09c491118b399e4c12f729 = stage 3 base. Stage 3 next.
+
+- 1 Jan 2027 UTC: L044_nirma stage 3 APPROVED (commit 7250cf9). Chapters IV (LAB + soda ash, Alindra / Kalatalav / Porbandar, salt + limestone
+  vs natural soda ash) and V (Searles Valley 2007 with P01 Trona photo CC BY 4.0, delisting as a date, cement panels, EV ≈ ₹9,400 crore
+  COMPUTED, 74.87% stake, 27 MMTPA, 71-pan FY2025-26 grid, the ingredient outsells the powder). Review fixes: map-label halos, stamp
+  clearance, legend swatches. Stage 4 protected base = facts.py md5 4612a10a4470b556ac3fb92d0063c58c. Stage 4 brief: scratchpad
+  briefL044_4.txt (VI, finale with ₹93 never on the nominal ₹0-14 axis, continuity fixes for U-slate payoffs and 2A/3D typed figures,
+  sound, render, thumbnail, chapter 79 retitle). Before airing: Nirma Q3 FY27 results (~11 Feb) and the Wheel ₹93 MRP report.
