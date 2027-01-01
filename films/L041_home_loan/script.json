@@ -431,112 +431,112 @@
      "id": 52,
      "text": "Another illustration: ₹50 lakh over 20 years at 6.75%, an EMI of ₹38,018.",
      "spoken": "Another illustration: fifty lakh over twenty years at six point seven five percent, an E M I of thirty-eight thousand and eighteen rupees.",
-     "hero": "PLAN 4A: the 2022-23 ILLUSTRATION: 6.75%, EMI ₹38,018 (ASSUME_SHOCK on screen)",
-     "typed": "",
+     "hero": "4A: the 2022-23 ILLUSTRATION (ASSUME_SHOCK on screen): the rate as steps from 0, 6.75% for EMIs 1-12 on 'six'; two treads at the same width (the EMI, kept): ₹38,018 on 'thirty-eight', EMI 1 fills two-tone",
+     "typed": "THE 2022–23 RISE, ON ONE LOAN · ILLUSTRATION · ARITHMETIC ONLY · LENDERS CAP TENURE BY POLICY · ₹50 LAKH · 20 YEARS · RATE · % A YEAR · FROM 0 · 6.75% · ₹38,018 · THE EMI · EMI 1 · 6.75% · ₹28,125 · ₹9,893 · 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR · TREAD WIDTH = THE EMI, TO SCALE",
      "gap_after": 0.4
     },
     {
      "id": 53,
      "text": "After a year, the rate jumps by that same 2.5 points, to 9.25%.",
      "spoken": "After a year, the rate jumps by that same two point five points, to nine point two five percent.",
-     "hero": "PLAN 4A: +2.5 to 9.25%",
-     "typed": "",
+     "hero": "4A: +2.5 POINTS bracketed on 'two' (the same rise as III's repo and SBI's EBLR); the jump to 9.25% from EMI 13 on 'nine'",
+     "typed": "+2.5 POINTS · 9.25% · FROM EMI 13 · EMI 13 · 9.25% · THE SAME RISE AS THE REPO AND · SBI'S EBLR, 2022–23 (CHAPTER III)",
      "gap_after": 0.45
     },
     {
      "id": 54,
      "text": "Then ₹37,598 of the next EMI is interest.",
      "spoken": "Then thirty-seven thousand, five hundred and ninety-eight rupees of the next E M I is interest.",
-     "hero": "PLAN 4A: EMI 13: ₹37,598 interest of ₹38,018",
-     "typed": "",
+     "hero": "4A: EMI 13's tread fills almost all red-oxide on 'thirty-seven' (₹37,598 of ₹38,018; ₹420 off the loan)",
+     "typed": "₹37,598 · ₹420 OFF THE LOAN · 98.9% INTEREST · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 55,
      "text": "Keep the EMI unchanged, and the loan runs 599 months: about 50 years.",
      "spoken": "Keep the E M I unchanged, and the loan runs five hundred and ninety-nine months: about fifty years.",
-     "hero": "PLAN 4B: the stair keeps going down: 599 treads, about 50 years",
-     "typed": "",
+     "hero": "4B (the reveal): pushed in on the first 20 years of flights (the planned end marked); pulls back as 30 more years are laid row by row, each darker (down the well): 599 EMIs on 'ninety-nine', 49 years 11 months on 'fifty'",
+     "typed": "SAME EMI · THE STAIR KEEPS GOING · ILLUSTRATION · ARITHMETIC ONLY · LENDERS CAP TENURE BY POLICY · Y1–10 · Y11–20 · Y21–30 · Y31–40 · Y41–50 · YEAR 20 · THE PLANNED END · 599 EMIs · 49 YEARS 11 MONTHS · TO KEEP THE 20-YEAR END DATE: · EMI ₹45,498 (+20%) · COMPUTED",
      "gap_after": 0.45
     },
     {
      "id": 56,
      "text": "Interest: about ₹1.78 crore, instead of ₹41.2 lakh.",
      "spoken": "Interest: about one point seven eight crore rupees, instead of forty-one point two lakh.",
-     "hero": "PLAN 4B: ₹1.78 CRORE vs ₹41.2 LAKH",
-     "typed": "",
+     "hero": "4B: two red-oxide columns on one scale rise: ₹1.78 CRORE on 'one', ₹41.2 LAKH on 'forty-one'",
+     "typed": "INTEREST · ONE SCALE · ₹ LAKH · ₹41.2 LAKH · ₹1.78 CRORE · IF 6.75% STAYED · 9.25% · EMI KEPT",
      "gap_after": 0.45
     },
     {
      "id": 57,
      "text": "Above 9.35%, that EMI would not even cover the interest.",
      "spoken": "Above nine point three five percent, that E M I would not even cover the interest.",
-     "hero": "PLAN 4B: 9.35%: the EMI no longer covers the interest (never ends)",
-     "typed": "",
+     "hero": "4B: ABOVE 9.35% on 'nine'; a tread fills ALL red-oxide and its interest spills past its end on 'cover' (never ends; negative amortisation, which the RBI's 2023 rules forbid)",
+     "typed": "ABOVE 9.35% · INTEREST > EMI · IT NEVER ENDS · NEGATIVE AMORTISATION: · THE RBI'S 2023 RULES FORBID IT",
      "gap_after": 0.5
     },
     {
      "id": 58,
      "text": "It's arithmetic only: lenders cap tenures by their own policy.",
      "spoken": "It is arithmetic only: lenders cap tenures by their own policy.",
-     "hero": "PLAN 4B: ILLUSTRATION · ARITHMETIC ONLY · LENDERS CAP TENURE BY POLICY",
-     "typed": "",
+     "hero": "4B: the 30 extra years turn to pale dashed outlines on 'arithmetic' (arithmetic only); the ILLUSTRATION label bracketed",
+     "typed": "ILLUSTRATION · ARITHMETIC ONLY · LENDERS CAP TENURE BY POLICY",
      "gap_after": 0.6
     },
     {
      "id": 59,
      "text": "But in August 2023, the RBI said its reviews had revealed several instances of unreasonable elongation of tenor.",
      "spoken": "But in August twenty twenty-three, the R B I said its reviews had revealed several instances of unreasonable elongation of tenor.",
-     "hero": "PLAN 4C: RECREATION card: the RBI, 10 Aug 2023",
-     "typed": "",
+     "hero": "4C: the RBI's 10 Aug 2023 sentence on a RECREATION card (no emblem, no letterhead, no official named), marked on 'several' and 'elongation'; a NEW tied file B with 1B's question",
+     "typed": "WHAT THE RBI FOUND · THE RBI · 10 AUG 2023 · [the RBI's sentence, 10 Aug 2023] · RECREATION · REAL WORDS · STATEMENT ON DEVELOPMENTAL AND REGULATORY POLICIES · ITEM 3 · THE STRETCH · 20 YEARS INTO 50? · OPENED IN IV",
      "gap_after": 0.35
     },
     {
      "id": 60,
      "text": "Without proper consent and communication to the borrowers.",
      "spoken": "Without proper consent and communication to the borrowers.",
-     "hero": "PLAN 4C: the card's last words marked; answer B (a NEW tied file B opened)",
-     "typed": "",
+     "hero": "4C: the card's last words marked on 'Without' and 'consent'; answer B: file B is untied on 'consent' and ringed",
+     "typed": "B · ANSWERED · THE EMI WAS KEPT, · SO THE TENURE STRETCHED",
      "gap_after": 0.6
     },
     {
      "id": 61,
      "text": "Its rules, for all loans by the end of 2023: tell borrowers at sanction, and at every increase.",
      "spoken": "Its rules, for all loans by the end of twenty twenty-three: tell borrowers at sanction, and at every increase.",
-     "hero": "PLAN 4D: the 2023 rules: told at sanction and at every increase (18 AUG 2023 · ALL LOANS BY 31 DEC 2023)",
-     "typed": "",
+     "hero": "4D: the 2023 rules (dated); slips lit one by one: AT SANCTION on 'sanction', ANY INCREASE on 'increase'",
+     "typed": "THE RBI'S 2023 RESET RULES · CIRCULAR 18 AUG 2023 · EXISTING AND NEW LOANS BY 31 DEC 2023 · EMI-BASED FLOATING-RATE LOANS · BANKS, CO-OP BANKS, NBFCs, HFCs · AT SANCTION · HOW A RATE CHANGE CAN MOVE · THE EMI, THE TENURE, OR BOTH · ANY INCREASE · TOLD TO THE BORROWER · IMMEDIATELY",
      "gap_after": 0.4
     },
     {
      "id": 62,
      "text": "Borrowers choose a higher EMI, a longer tenure, or a mix, and may prepay at any time.",
      "spoken": "Borrowers choose a higher E M I, a longer tenure, or a mix, and may prepay at any time.",
-     "hero": "PLAN 4D: choices: higher EMI · longer tenure · a mix · prepay any time",
-     "typed": "",
+     "hero": "4D: AT A RESET, THE BORROWER CHOOSES: four tread pictures lit on their words (a wider tread, more treads, some of each, treads lifted out)",
+     "typed": "AT A RESET, THE BORROWER CHOOSES · A BIGGER EMI · MORE EMIs · SOME OF EACH · PREPAY, PART OR FULL, ANY TIME",
      "gap_after": 0.4
     },
     {
      "id": 63,
      "text": "No negative amortisation. A quarterly statement with the EMIs left.",
      "spoken": "No negative amortisation. A quarterly statement with the instalments left.",
-     "hero": "PLAN 4D: no negative amortisation · quarterly statement with EMIs left",
-     "typed": "",
+     "hero": "4E: the all-red tread returns; a green stop bar cuts its overflow on 'negative'; a generic quarterly statement with NUMBER OF EMIs LEFT marked on 'instalments'",
+     "typed": "INTEREST > EMI · NEVER A GROWING BALANCE · A LONGER LOAN MAY NOT LEAVE · THE EMI BELOW THE INTEREST · EVERY QUARTER, IN WRITING · PRINCIPAL AND INTEREST RECOVERED TILL DATE · EMI AMOUNT · NUMBER OF EMIs LEFT · ANNUALIZED RATE OF INTEREST / ANNUAL PERCENTAGE RATE (APR) · WHAT IT MUST SHOW · RBI · 18 AUG 2023 · ILLUSTRATION · A GENERIC FORM, NO REAL LOAN",
      "gap_after": 0.4
     },
     {
      "id": 64,
      "text": "A switch to a fixed rate? Since October 2025, only where the lender offers it.",
      "spoken": "A switch to a fixed rate? Since October twenty twenty-five, only where the lender offers it.",
-     "hero": "PLAN 4D: fixed-rate switch: lender's option since 1 OCT 2025",
-     "typed": "",
+     "hero": "4E: FIXED-RATE SWITCH? the RBI's wording before and after 1 Oct 2025 on a RECREATION card (the old one struck on 'Since', the new one marked on 'only')",
+     "typed": "FIXED-RATE SWITCH? · RBI · FROM 1 OCT 2025 · [the RBI's old and new wording] · RECREATION · REAL WORDS · SINCE 1 OCT 2025: · AT THE LENDER'S OPTION",
      "gap_after": 0.6
     },
     {
      "id": 65,
      "text": "So can the race run the other way?",
      "spoken": "So can the race run the other way?",
-     "hero": "PLAN 4E: NEXT: V; arrow out LEFT",
-     "typed": "",
+     "hero": "4F: the example's 240 treads; the last 36 rise out as a question; NEXT on 'other' and the green arrow out LEFT; then the turn: U4, down the flight to J5",
+     "typed": "THE EXAMPLE · 240 TREADS · 8.5% · FEWER TREADS? · 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR · NEXT: V · PAYING EARLY · (U4) CLOSED · IV · THE TENURE-CREEP TRAP / A KEPT EMI CAN STRETCH THE LOAN / SINCE 2023: BE TOLD, AND CHOOSE",
      "gap_after": 2.8
     }
    ]
@@ -548,80 +548,80 @@
      "id": 66,
      "text": "For years, RBI rules have barred banks from charging for prepaying a floating-rate home loan.",
      "spoken": "For years, R B I rules have barred banks from charging for prepaying a floating-rate home loan.",
-     "hero": "PLAN 5A: no pre-payment charge (5 JUN 2012 · BANKS · FLOATING-RATE HOME LOANS)",
-     "typed": "",
+     "hero": "5A: a brass rail of three dated slips (5 JUN 2012 lit on 'barred'); the 7 May 2014 sentence on a RECREATION card; a small stair whose last treads lift out on 'prepaying'",
+     "typed": "PRE-PAYMENT CHARGES · THE RULES, DATED · 5 JUN 2012 · BANKS · NO PRE-PAYMENT PENALTY · ON HOME LOANS AT A · FLOATING INTEREST RATE · RBI · CIRCULAR · 7 MAY 2014 · [the RBI's sentence, 7 May 2014] · RECREATION · REAL WORDS · FLOATING RATE, · PAID EARLY: · NO PENALTY",
      "gap_after": 0.4
     },
     {
      "id": 67,
      "text": "That later covered every floating-rate loan to individuals, other than for business.",
      "spoken": "That later covered every floating-rate loan to individuals, other than for business.",
-     "hero": "PLAN 5A: 7 MAY 2014: ALL FLOATING-RATE TERM LOANS TO INDIVIDUALS (NON-BUSINESS, 2 AUG 2019)",
-     "typed": "",
+     "hero": "5A: 7 MAY 2014 lit on 'later' (the card marked on 'every', 'individuals'); 2 AUG 2019 lit on 'business'",
+     "typed": "7 MAY 2014 · BANKS · ALL FLOATING-RATE · TERM LOANS TO · INDIVIDUAL BORROWERS · 2 AUG 2019 · CLARIFIED · PURPOSES OTHER · THAN BUSINESS, WITH OR · WITHOUT CO-OBLIGANTS",
      "gap_after": 0.4
     },
     {
      "id": 68,
      "text": "Newer Directions put banks, co-operative banks, NBFCs and housing finance companies under one rule, for new loans.",
      "spoken": "Newer Directions put banks, co-operative banks, N B F Cs and housing finance companies under one rule, for new loans.",
-     "hero": "PLAN 5B: DIRECTIONS 2 JUL 2025 · LOANS FROM 1 JAN 2026: BANKS, CO-OP BANKS, NBFCs INCL. HFCs",
-     "typed": "",
+     "hero": "5B: the 2 Jul 2025 Directions: four doorways' nameplates lit on their words, joined by one brass strip on 'one'; the rule on 'rule'; loans sanctioned or renewed from 1 Jan 2026 on 'loans'",
+     "typed": "2 JUL 2025 · THE RBI'S PRE-PAYMENT DIRECTIONS · LOANS SANCTIONED OR RENEWED FROM 1 JAN 2026 · NOT PAYMENTS BANKS · NBFCs INCL. HFCs · COMMERCIAL BANKS · CO-OP BANKS · NBFCs · HFCs · THE SAME RULE · ALL FOUR · FLOATING RATE · INDIVIDUALS · NON-BUSINESS · NO PRE-PAYMENT CHARGE",
      "gap_after": 0.4
     },
     {
      "id": 69,
      "text": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
      "spoken": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
-     "hero": "PLAN 5B: any source, no lock-in; fixed-rate: the lender's policy",
-     "typed": "",
+     "hero": "5B: whatever the source of funds on 'source', no minimum lock-in on 'lock'; fixed rate: the lender's approved policy",
+     "typed": "WHATEVER THE SOURCE OF FUNDS · NO MINIMUM LOCK-IN · FIXED RATE: · AS PER THE LENDER'S APPROVED POLICY",
      "gap_after": 0.6
     },
     {
      "id": 70,
      "text": "One illustration: ₹5 lakh paid in after the 60th EMI, when ₹44.06 lakh is still owed.",
      "spoken": "One illustration: five lakh rupees paid in after the sixtieth E M I, when forty-four point zero six lakh is still owed.",
-     "hero": "PLAN 5C: ₹5 lakh after EMI 60 (₹44.06 lakh owed): a run of treads lifted out",
-     "typed": "",
+     "hero": "5C (the reveal): 1F's stair returns, pushed in on EMI 60 (walked green on 'sixtieth'; ₹44.06 lakh owed on 'forty-four'); a ₹5 lakh block of white chips slides in on 'paid' and every later tread turns less red",
+     "typed": "THE RACE IN REVERSE · ILLUSTRATION · ₹50 LAKH · 20 YEARS · 8.5% FLOATING · COMPUTED · AFTER EMI 60 · ₹44.06 LAKH OWED · ₹5 LAKH · EXTRA · IN ONE PAYMENT",
      "gap_after": 0.4
     },
     {
      "id": 71,
      "text": "Keep the EMI, and the loan ends 36 instalments early: three years sooner.",
      "spoken": "Keep the E M I, and the loan ends thirty-six instalments early: three years sooner.",
-     "hero": "PLAN 5C: keep the EMI: 204 treads, 36 fewer",
-     "typed": "",
+     "hero": "5C: the camera pulls back as the last 36 treads (three flights) rise out on 'thirty-six'; the new end on 'three'",
+     "typed": "SAME EMI · ₹43,391 · −36 EMIs · LAST EMI: NO. 204 · IN YEAR 17",
      "gap_after": 0.4
     },
     {
      "id": 72,
      "text": "That's about ₹10.7 lakh less interest.",
      "spoken": "That is about ten point seven lakh less interest.",
-     "hero": "PLAN 5C: ₹10.7 LAKH less interest",
-     "typed": "",
+     "hero": "5C: chapter I's interest column (one scale) shrinks on 'ten'",
+     "typed": "₹54.1 LAKH · WITHOUT IT · −₹10.7 LAKH · OF INTEREST · COMPUTED · TOTAL INTEREST · ONE SCALE · ₹ LAKH",
      "gap_after": 0.45
     },
     {
      "id": 73,
      "text": "Or keep the end date: the EMI drops by ₹4,924, and about ₹3.9 lakh is saved.",
      "spoken": "Or keep the end date: the E M I drops by four thousand, nine hundred and twenty-four rupees, and about three point nine lakh is saved.",
-     "hero": "PLAN 5D: keep the end date: EMI −₹4,924, ₹3.9 LAKH saved; two balance curves",
-     "typed": "",
+     "hero": "5D: every tread after EMI 60 narrows on 'drops'; the unit tread narrows (−₹4,924 on 'four'); three balance curves from 0 (same end date drawn on 'end'); −₹3.9 lakh on 'three'",
+     "typed": "SAME END DATE · A SMALLER EMI · ILLUSTRATION · ₹50 LAKH · 20 YEARS · 8.5% FLOATING · COMPUTED · ₹5 LAKH PAID IN AFTER EMI 60 · THE EMI · −₹4,924 · ₹43,391 TO ₹38,467 · FROM EMI 61 · OWED · ₹ LAKH · FROM 0 · ORIGINAL · SAME EMI · −₹10.7 LAKH · SAME END DATE · −₹3.9 LAKH · OF INTEREST · COMPUTED",
      "gap_after": 0.5
     },
     {
      "id": 74,
      "text": "Spare money has other jobs too: an emergency fund, a costlier debt.",
      "spoken": "Spare money has other jobs too: an emergency fund, a costlier debt.",
-     "hero": "PLAN 5D: a trade-off: emergency fund, costlier debt (not advice)",
-     "typed": "",
+     "hero": "5E: the same ₹5 lakh block and three places it could go (the loan, a steel dabba, a block of red-oxide), each lit on its word",
+     "typed": "A TRADE-OFF · NOT ADVICE · ILLUSTRATION · THE SAME ₹5 LAKH · ₹5 LAKH · PAY DOWN THE LOAN? · EMERGENCY FUND? · COSTLIER DEBT?",
      "gap_after": 0.6
     },
     {
      "id": 75,
      "text": "Paying early is one choice. Another comes every time the rate moves.",
      "spoken": "Paying early is one choice. Another comes every time the rate moves.",
-     "hero": "PLAN 5E: NEXT: VI; arrow out RIGHT",
-     "typed": "",
+     "hero": "5F: CHOICE 1 · PAY EARLY; CHOICE 2: the unit tread rocks on 'moves' (II's floating tread), wider or more treads; NEXT on 'moves' and the green arrow out RIGHT; then the turn: U5, down the flight to J6",
+     "typed": "THE NEXT CHOICE · CHOICE 1 · PAY EARLY · CHOICE 2 · AT EVERY RATE MOVE · WIDER TREAD? · MORE TREADS? · 1 TREAD = 1 EMI · 12 TREADS = 1 YEAR · NEXT: VI · ONE RISE, TWO PRICES · (U5) CLOSED · V · PAYING EARLY / NO CHARGE: FLOATING-RATE, INDIVIDUAL, NON-BUSINESS / A SHORTER LOAN, OR A SMALLER EMI",
      "gap_after": 2.8
     }
    ]

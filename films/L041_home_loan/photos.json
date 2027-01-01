@@ -38,6 +38,36 @@
    "words": "The interest rate under external benchmark shall be reset at least once in three months.",
    "source": "[RBI-EBLR-2019] RBI circular RBI/2019-20/53, 'External Benchmark Based Lending', 4 Sep 2019 (the same sentence is para 38 of the 28 Nov 2025 Interest Rates on Advances Directions); facts.py S3B_CARD asserts each line word for word against the research docstring",
    "marked": "'be reset at least once' on 'reset', 'in three months.' on 'three'"
+  },
+  {
+   "id": "R4",
+   "where": "4C (chapter IV, lines 59-60)",
+   "kind": "typed RECREATION card (items.RecCard, Tiro Devanagari), no emblem, no letterhead, no official named",
+   "header": "THE RBI · 10 AUG 2023",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "The supervisory reviews undertaken by the Reserve Bank and the feedback and references from members of public have revealed several instances of unreasonable elongation of tenor of floating rate loans by lenders without proper consent and communication to the borrowers.",
+   "source": "[RBI-SDRP-2023-08] RBI, 'Statement on Developmental and Regulatory Policies', 10 Aug 2023, item 3; facts.py S4C_CARD asserts each line word for word against the research docstring (joined = RBI_QUOTES['2023 statement'])",
+   "marked": "'several instances of unreasonable' on 'several', 'elongation of tenor of floating rate loans' on 'elongation', 'by lenders without proper consent and' on 'Without', 'communication to the borrowers.' on 'consent'"
+  },
+  {
+   "id": "R4B",
+   "where": "4E (chapter IV, line 64)",
+   "kind": "typed RECREATION card (items.RecCard), no emblem, no letterhead",
+   "header": "RBI · FROM 1 OCT 2025",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "“shall provide the option” / “may, at its option, provide a choice”",
+   "source": "[RBI-IRA-AMEND-2025] (in force 1 Oct 2025) and [RBI-RESET-2023]: in the 2023 reset circular 'shall provide the option' became 'may, at its option, provide a choice' (the fixed-rate switch); facts.py S4E_SW_OLD / S4E_SW_NEW2 are _q()-checked against the research docstring",
+   "marked": "the old wording struck through on 'Since'; the new wording marked on 'only'"
+  },
+  {
+   "id": "R5",
+   "where": "5A (chapter V, lines 66-67)",
+   "kind": "typed RECREATION card (items.RecCard), no emblem, no letterhead",
+   "header": "RBI · CIRCULAR · 7 MAY 2014",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "banks will not be permitted to charge foreclosure charges/ pre-payment penalties on all floating rate term loans sanctioned to individual borrowers, with immediate effect.",
+   "source": "[RBI-PREPAY-2014] RBI/2013-14/582, DBOD.Dir.BC.No.110/13.03.00/2013-14, 7 May 2014; facts.py S5A_CARD asserts each line against the research docstring (joined = RBI_QUOTES['prepay 2014'])",
+   "marked": "'charges/ pre-payment penalties on all floating' on 'every', 'rate term loans sanctioned to individual' on 'individuals'"
   }
  ],
  "photo_leads_not_fetched": {

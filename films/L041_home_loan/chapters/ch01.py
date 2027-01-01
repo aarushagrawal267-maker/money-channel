@@ -269,3 +269,8 @@ def build(film, doc, ctx):
     ctx.frame(L(25) + 0.3, x + 30, y + 10, zoom=Z + 0.010, light=(x - 800, y + 200))
     ctx.frame(E(26) - 0.15, x + 36, y + 12, zoom=Z + 0.012, light=(x + 600, y + 300))
     add(Veil(ctx.board, x - 2000, y - 900, x + 2000, y + 840, E(26) + 0.1, strength=0.30))
+    # (stage 3) the U board: scene.py chalks the payoff at E + 0.30 over 0.55 s a line (the last line ends at E + 1.15, after the
+    # camera has begun to leave at E + 1.10). Chalk it earlier and faster, as ch02-ch05 do, so the whole board is written as the
+    # camera lands (E + 0.50) and reads for about a second; its flash strikes as the camera arrives. Nothing else in chapter I changes.
+    ctx.marks[1].t_in, ctx.marks[1].dur = E(26) - 0.20, 0.40
+    ctx.marks[1].tack.t_in = E(26) + 0.55
