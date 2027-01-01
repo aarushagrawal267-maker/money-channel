@@ -98,7 +98,8 @@ start at 30 / 35 / 40, all stop at 60: ₹2.28 crore / ₹1.34 crore / ₹76.6 l
 3E (51-52): 8% and 12% as faint ghost marks only (never a hero number for 12%'s ₹99.9 lakh: too close to 177's headline); AMFI's
 disclaimer on a RECREATION card. 3F (53): NEXT: IV.
 
-**IV · REAL HISTORY** (54-66; row 4, y 9,000, LEFT). Every real-window frame: `F.PAST` + `F.SRC_TRI`. 4A (54-56): all 211
+**IV · REAL HISTORY** (54-66; row 4, y 9,000, LEFT). BUILT in stage 3 (as built: STATE.md "What chapter 4 contains"; P01 not
+placed; the revealing move is 4C's glide into 2009). The plan was: Every real-window frame: `F.PAST` + `F.SRC_TRI`. 4A (54-56): all 211
 ten-year windows as a histogram of small grain tokens in 1-point bins (`HIST10`, 4% .. 23%, true scale), NONE LOST, the median
 13.5% marked, the 5 under 8% lit vermilion (4 of them end Mar-Jun 2020). 4B (57): the best (Oct 2000 - Sep 2010, 23.2%) lit;
 its monthly index path (`TRI_FIRST` / `TRI_LAST` only: no invented points; a labelled gap if a value is missing). 4C (58-59):
@@ -108,7 +109,8 @@ ending in the crash (14 Jan -> 23 Mar 2020, -38%); 4.6% vs CPI ≈ 5.9% a year (
 (ANSWER A). 4E (64): twelve more instalments -> ₹27.8 lakh for ₹13.2 lakh (12.9%). 4F (65-66): five-year windows: one lost
 (Apr 2015 - Mar 2020, -2.8% a year); NEXT: V.
 
-**V · COSTS AND TAX** (67-77; row 5, y 12,000, RIGHT). 5A (67-69): the BER staircase, 2026 slabs beside the 2018 ones
+**V · COSTS AND TAX** (67-77; row 5, y 12,000, RIGHT). BUILT in stage 3 (as built: STATE.md "What chapter 5 contains"; the
+revealing move is 5C's push-in onto the real path; 5E is the staircase sawn down). The plan was: 5A (67-69): the BER staircase, 2026 slabs beside the 2018 ones
 (`BER_EQUITY_2026`, `TER_EQUITY_2018`), labelled MAXIMUMS; brokerage (up to 0.06% of trade value), transaction costs and levies
 ON TOP; exit load at most 3% of NAV; `F.SRC_REGS`. 5B (70-71): direct vs regular, SEBI's FY 2021-22 table (8 fund-size bands,
 `DIRECT_VS_REGULAR_FY22`), ≈ 0.9-1.1 POINTS; `F.SRC_DVR`; no judgement of distributors. 5C (72-73): the one-point gap: 10% vs 9%

@@ -1,11 +1,17 @@
 # L043_sip_explained: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (AVERAGING, HONESTLY, lines 25-40) and III (THE MATHS OF TIME,
+STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (REAL HISTORY, lines 54-66) and V (COSTS AND TAX, lines
+67-77) to the standard of I-III: `chapters/ch04.py`, `chapters/ch05.py`, a STAGE-3 BLOCK in facts.py (md5 after stage 3: see
+"Checked (stage 3)" = stage 4's protected base), new items at the END of items.py (chapters I-III pixel-identical), hero / typed of
+lines 54-77, answer A (4D) and answer C (5C), contact sheets, strips, 720p drafts, checks. P01 is NOT placed (4A has no room: see
+"Unsure (stage 3)"). See "Done (stage 3)" and "What stage 4 must know (from stage 3)". Nothing is uploaded, scheduled, committed
+or pushed.
+
+STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (AVERAGING, HONESTLY, lines 25-40) and III (THE MATHS OF TIME,
 lines 41-53) to chapter I's standard: `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK in facts.py (md5 after stage 2:
 f956ce2e3c23d9861b8bfa6b5c6c2164 = stage 3's protected base), new items at the end of items.py (chapter I pixel-identical), hero /
 typed of lines 25-53, R2 (FINRA) and R3 (AMFI's calculator disclaimer) in photos.json / credits.md, answer B (2C), probe sheets,
-strips, 720p drafts, checks. See "Done (stage 2)" and "What stage 3 must know (from stage 2)". Nothing is uploaded, scheduled,
-committed or pushed.
+strips, 720p drafts, checks. See "Done (stage 2)" and "What stage 3 must know (from stage 2)".
 
 STAGE 1 DONE (1 Jan 2027 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
 script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en; see "The voice"; FROZEN), meta.json,
@@ -122,6 +128,174 @@ the units it buys**; money PUT IN is jute (one band a year in a bin), the GAIN i
 48): red chalk / stencil red. Type: Kadwa Bold (fig / head), Yantramanav (cond / condm / condb / label), Vesper Libre (serif:
 RECREATION cards), Dekko (hand: chalked prices). New for the channel (checked against `films/*/STATE.md` and
 `pipeline/briefs/looks_used.txt`: no godown, mandi, grain or sack world before; 163's jute sack was one prop).
+
+## Done (stage 3, 1 Jan 2027 UTC)
+
+- `chapters/ch04.py` and `chapters/ch05.py` (below); hero / typed of lines 54-77 (`heroes43_s3.py`, the typed strings built from
+  facts.py; make_beats **0 warnings**; id / text / spoken / gap_after of all 96 lines asserted unchanged against
+  `script_voiced.json`; fact_notes untouched; the frozen voice files' md5s re-checked OK against `tools/long_film/L043/voice_hash.txt`).
+- **facts.py: a STAGE-3 BLOCK** (`insert_block43_s3.py` + `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<<
+  STAGE-3 BLOCK END`, above the "later stages" line; everything outside it asserted byte-identical to stage 2's facts.py, md5
+  f956ce2e...). It holds every on-screen string of IV-V, computed and asserted: `PAST_A` / `PAST_B` (F.PAST in two lines), `MINUS`,
+  `_split2`, `_lvl`, `_pct_s`, `_band`; IV: `S4A_*` (the 211 tokens = HIST10 window by window, the dates of the 5 under 8%, the best
+  window), `S4B_*` (the month-end closes Jan 2000 - Sep 2010, the 9 pale points before the window, the two end labels), `S4C_*`
+  (S2008_PATH, the index's −59.5% with its dates, ₹1 LAKH PUT IN / ≈ ₹62,000, +31% / ₹2.4 LAKH IN → ₹3.15 LAKH, TEN YEARS · XIRR
+  12.7%), `S4D_*` (the month-end closes Apr 2010 - Mar 2020 plus the two crash days, −38%, **`S4D_W119` = sip_window(2010, 4, 119)**:
+  the worst window's saver valued on 28 Feb 2020 = ₹19.7 LAKH · XIRR 9.8% (COMPUTED, screen only), CPI ≈ 5.9% with SRC_CPI, the
+  answer-A slate), `S4E_*` (S2020_PLUS12), `S4F_*` (the 271 five-year XIRRs in start order, the one below 0%); V: `S5A_*` (the
+  2026 BER slabs beside the 2018 TER slabs, the "next ₹40,000 crore" ramp computed from the rule (−0.05 per ₹5,000 crore, asserted to
+  meet the balance caps 0.95 / 1.05), MAXIMUMS, the extras on top, the exit-load cap), `S5B_*` (the 8 fund-size bands of SEBI's FY
+  2021-22 table, the gaps = gaps_total, ≈ 0.9–1.1 POINTS A YEAR, SEBI's note, the distributor line), `S5C_*` (cost_hi / cost_lo,
+  REAL20_DRAG1 / 2, LATEST20, ₹9.7 LAKH, ≈ 12% OF THE POT, the answer-C slate), `S5D_*` (the tax slate, SRC_TAX in two lines, A UNION
+  BUDGET CAN CHANGE THE TAX, the ₹3 lakh ILLUSTRATION), `S5E_*` (the old / new caps, CAPS CUT · 1 APR 2026, the struck / chalked notes
+  with the 18 May 2023 paper date), `S5F_*`. No figure typed by hand in the chapters. PAYOFF_OVERRIDE still empty (U4 / U5 use stage
+  1's drafts: they read well in the turns).
+- `items.py`: new items at the END only (docstring lists them): `GrainTokens`, `ChalkPath`, `MonthBins`, `StripBars`, `CapSteps`,
+  `PairBars`, `Leak`, `Dot`, `CutSteps`, `FlatBar`. **Chapters I-III draw exactly as before**: frames at 0, 8, 18, 57, 85, 100, 124,
+  150, 175, 206, 240, 246 s rendered with stage 2's items.py + ch01-03 (a scratch copy) and with stage 3's are pixel-identical (max
+  difference 0; `pixcmp43.py`; the check is sensitive: 260 s differs by 197).
+- P01 NOT placed (see "Unsure (stage 3)"); photos.json "used" and credits.md updated to say so. No new recreation.
+
+### What chapter 4 contains (`chapters/ch04.py`, IV · REAL HISTORY, row 4, y 9,000, running LEFT, 4A at x 27,000 ... 4F at 0)
+
+PAST (two lines, the first vermilion) and NIFTY 50 TRI · NSE INDICES · TO 31 DEC 2026 on every frame (top right; top left in 4C,
+under the heading in 4E). No cause is given for any fall.
+- **4A (54-56) ALL TEN-YEAR WINDOWS**: 211 wheat grains drop into a unit histogram in start order from L(54) + 0.4 (1-point bins of
+  XIRR on an axis from 0% to 24%, 140 px per bin, three grains a row, one grain = one window: the tokens ARE HIST10); **211** on
+  "eleven" ("???" before); line 55: a vermilion chalk line at 0%, NONE LOST / NO WINDOW BELOW 0% on "lost"; a dashed line at
+  13.5% (the middle of the 13% bin), **MEDIAN 13.5%** on "thirteen"; line 56: the 5 grains under 8% turn vermilion on "five", a
+  dashed vermilion 8% line and **5 UNDER 8%** on "eight"; a slate (laid out with "?" digits): 4 OF THE 5 END MAR–JUN 2020 and the
+  four windows on "percent" .. "dates", THE 5TH: MAR 2006 – FEB 2016 on "which" (the dates decided, shown, not typed); the best grain
+  (23.2%, 1A's first saver) ringed as the camera leaves.
+- **4B (57) THE BEST OF 211**: the index's month-end closes Jan 2000 - Sep 2010 on a linear axis from 0 (x by date): the 9 points
+  before the window pale (BEFORE IT: A FALL on "after"), the window chalked point by point (a dot per point) from "October" (its first
+  point is the first instalment, 3 OCT 2000: 1,374, TRI_FIRST) to "boom" (30 SEP 2010: 7,555), a faint lit band; a slate: OCT 2000 –
+  SEP 2010 / **XIRR 23.2% A YEAR** on "twenty-three" / ₹12 LAKH IN / ₹40.8 LAKH (1A's callback).
+- **4C (58-59) STARTED JAN 2008 · 24 MONTH-ENDS** (S2008_PATH; ₹ axis from ₹0, 700 px = ₹3.4 lakh): 24 narrow bins (`MonthBins`:
+  jute = put in, hatched = the part lost, wheat = above it; each trough grows with its fill) fill Jan-Oct 2008 from "January" to
+  "sixty-two", Nov 2008 - Dec 2009 from "ten" to "years"; THE INDEX, 8 JAN → 27 OCT 2008 / −59.5% PEAK TO LOW · COMPUTED on "peak";
+  ₹1 LAKH PUT IN on "one", **≈ ₹62,000** on "sixty-two" (the Oct 2008 bin ringed), AFTER 10 INSTALMENTS · 31 OCT 2008 on "ten";
+  **chapter IV's revealing move**: the camera arrives shifted 620 px LEFT onto 2008 (2009 is empty troughs at the frame's right) and
+  glides into the station on "After two years" while 2009 fills; **+31%** on "thirty-one" (the Dec 2009 bin ringed; 31 DEC 2009 · 24
+  INSTALMENTS / ₹2.4 LAKH IN → ₹3.15 LAKH); TEN YEARS · JAN 2008 – DEC 2017 / **XIRR 12.7% A YEAR** on "twelve".
+- **4D (60-63) THE WORST OF 211** (APR 2010 – MAR 2020 on "April"): the index's month-end closes Apr 2010 - Dec 2019 chalked from
+  "April" to "crash"; the crash chalked vermilion from "fourteenth" (31 Dec 2019 → 14 Jan → 31 Jan → 28 Feb → 23 Mar → 31 Mar 2020:
+  month-ends plus the two TRI_DAYS); 14 JAN 2020 / 17,349 above the peak, 23 MAR 2020 / 10,710 below the low, **−38%** on
+  "thirty-eight" with a down arrow; THE SAVER'S POT (a bin, 34 px per lakh, jute ₹11.9 → 12 lakh, the red chalk line PUT IN: ₹12 LAKH)
+  fills as the path is chalked to its **28 FEB 2020 · 119 SACKS: ₹19.7 LAKH · XIRR 9.8%** (COMPUTED: VALUE = UNITS × THAT DAY'S
+  CLOSE) and collapses on "fell" .. "thirty-eight" to **31 MAR 2020 · 120 SACKS: ₹15.2 LAKH · XIRR 4.6%** (a dashed mark stays where
+  it was); line 62: two bars on one scale from 0: THE SAVER / NOMINAL: XIRR 4.6% A YEAR on "four", PRICES / ALL-INDIA: CPI ≈ 5.9% A
+  YEAR on "five", MOSPI CPI (2012 = 100) · APR 2011 – MAR 2020 / COMPUTED; they give way at L(63) to **ANSWER A**: a NEW slate (A ·
+  ANSWERED / THE LATER START: A MISTAKE? / NO: SAME ₹10,000 · SAME INDEX with a vermilion tick on "nothing" / MARCH 2020: ₹19.7 →
+  ₹15.2 LAKH on "last" / THE DATES DECIDED), a flash.
+- **4E (64) 12 MORE SACKS** (APR 2010 – MAR 2021 · 132 MONTHS; APR 2020 – MAR 2021): twelve sacks drop into their slots APR .. MAR
+  on "Twelve", an arrow to the pot (same 34 px per lakh); the pot starts at 31 MAR 2020: ₹15.2 LAKH (dashed mark), jute to ₹13.2
+  lakh as the sacks go in, the red chalk line and PUT IN: ₹13.2 LAKH on "thirteen", wheat to **₹27.8 LAKH** on "twenty-seven" (31 MAR
+  2021, XIRR 12.9% A YEAR).
+- **4F (65-66) ALL FIVE-YEAR WINDOWS** (271 OF THEM · ONE BAR PER START MONTH · JUL 1999 – JAN 2022): 271 thin wheat bars (each a
+  WIN[5] XIRR, 16.6 px per point, the zero line in vermilion chalk) roll up in a sweep from L(65) - 0.2; the one below 0% lit
+  vermilion and **1 OF 271 BELOW 0%** on "one", ringed on "lose"; APR 2015 – MAR 2020 · −2.8% A YEAR on "ending"; ₹6 LAKH IN → ₹5.58
+  LAKH on "money"; line 66: BEFORE COSTS AND TAX (the PAST line) underlined vermilion on "costs"; NEXT: V · COSTS AND TAX on "index",
+  the arrow out LEFT; Veil at E(66) + 0.1. Then scene.py's turn (U4 = stage 1's draft: 211 WINDOWS · NONE LOST · 5 UNDER 8% / THE
+  DATES DECIDED; J5).
+
+### What chapter 5 contains (`chapters/ch05.py`, V · COSTS AND TAX, row 5, y 12,000, running RIGHT, 5A at x 0 ... 5F at 27,000)
+
+- **5A (67-69) THE COST CAPS · EQUITY FUNDS / THESE ARE MAXIMUMS** (lit on "caps"); SEBI (MUTUAL FUNDS) REGULATIONS, 2026 / IN FORCE
+  1 APR 2026 top right; BER = BASE EXPENSE RATIO / % OF DAILY NET ASSETS A YEAR from L(68) (never while line 67 says it); a staircase
+  (`CapSteps`, 380 px per 1% from 0): timber blocks to the 2026 caps rise one by one from "charge" to "ratio", the 2018 caps as dashed
+  outlines (DASHED: THE 2018 CAPS (TER) / NOT QUITE THE SAME MEASURE / TIMBER: THE 2026 CAPS (BER)); **2.10%** on "two", FIRST ₹500 on
+  "first", the middle caps and slabs on "steps", **0.95%** on "zero", ABOVE ₹50,000 on "fifty"; the ramp (8 sub-steps, computed
+  from the rule) under a bracket: NEXT ₹40,000: / −0.05 PER ₹5,000 / 1.35% → 1.00%; SLABS IN ₹ CRORE OF A SCHEME'S ASSETS · WIDTHS NOT
+  TO SCALE; line 69: vermilion '+' marks on every block on "top" (costs on top: not a quantity) and a slate lit on the words: ON TOP
+  OF THE CAP: / + BROKERAGE, UP TO 0.06% / OF TRADE VALUE / + TRANSACTION COSTS / + STATUTORY LEVIES; EXIT LOAD: / **AT MOST 3% OF
+  NAV** on "three".
+- **5B (70-71) DIRECT VS REGULAR** (OPEN-ENDED EQUITY SCHEMES · TOTAL TER / WEIGHTED AVERAGES BY FUND SIZE; SEBI DATA · FY 2021-22 ·
+  PUBLISHED MAY 2023): SEBI's table as 8 pairs of chalk bars (280 px per 1% from 0; FUND SIZE IN ₹ CRORE); the direct (left) bars roll
+  up on "Direct" (DIRECT PLANS: lit, NO COMMISSION on "distributor"), the regular (right) bars on "regular"; on "about" the part of
+  each regular bar above its direct bar turns vermilion and its gap (+0.96 .. +0.87) appears; **≈ 0.9–1.1 / POINTS A YEAR** on "one";
+  SEBI: THE BASE-COST GAP / = DISTRIBUTION COMMISSION (SEBI's own note); A DISTRIBUTOR'S SERVICE / HAS VALUE TO SOME (the research's
+  CARE); no judgement, no advice.
+- **5C (72-73) THE ONE-POINT GAP** (ILLUSTRATION · ASSUMED 10% AND 9% A YEAR / NOT A FORECAST · AMFI CALCULATOR METHOD / 20 YEARS OF
+  ₹10,000 A MONTH): two bins (8.5 px per lakh, one scale for all four): jute to ₹24 lakh on "twenty", **₹76.6 LAKH** on
+  "seventy-six", **₹67.3 LAKH** on "sixty-seven", ₹9.3 LAKH APART · COMPUTED; the real pair laid out empty; **chapter V's revealing
+  move**: on "real" the illustration fades and the camera pushes in (zoom 0.98, centre x + 495) onto the REAL INDEX PATH · JAN 2007 –
+  DEC 2026 (PAST + SRC_TRI appear with it): two bins pour to UNTOUCHED: ₹89.5 LAKH (a dashed line stays) and LEAK (`Leak`: a thin
+  vermilion stream, COST TAKEN EACH YEAR) down to **₹78.3 LAKH** (1% A YEAR) and **₹68.6 LAKH** (2% A YEAR); a dashed line at ₹78.3
+  lakh and a vermilion bracket in the 2% bin's emptied space; **ANSWER C**: a NEW slate (C · ANSWERED / A COST THAT COMPOUNDS / 1 POINT
+  A YEAR, 20 YEARS with a vermilion tick on "cost" / **≈ ₹9.7 LAKH** on "nine" / LESS, REAL INDEX PATH / ≈ 12% OF THE POT), a flash.
+- **5D (74-75) THE TAX SLATE**: a big slate chalked line by line: TAX ON GAINS · EQUITY-ORIENTED FUNDS / 65%+ IN LISTED INDIAN SHARES /
+  RATES SINCE 23 JUL 2024 on "twenty-third" / THE LAW AS IT STOOD IN DEC 2026 on "December" / **≤ 12 MONTHS: 20%** on "twenty" /
+  **LONGER: 12.5%** on "twelve" (2nd) / ABOVE ₹1.25 LAKH OF GAINS A YEAR on "above" / **A UNION BUDGET CAN CHANGE THE TAX** (from
+  "December" + 0.5: on screen through line 75, where the voice does not say it); SRC_TAX in two lines under it from E(74) (never while
+  line 74 says "the tax law in force"); an ILLUSTRATION slate: ₹3 LAKH LONG-TERM GAIN / IN ONE YEAR / ABOVE ₹1.25 LAKH: / ₹1.75 LAKH ×
+  12.5% / **= ₹21,875** / BEFORE SURCHARGE AND CESS (lit from "Held" / "one").
+- **5E (76) RULES CHANGE**: the staircase again (`CutSteps`): blocks at the 2018 caps (their values above them) are sawn down on "cut"
+  (a vermilion cut line; the top pieces slide off; the old values struck), the 2026 values chalked on "April"; **CAPS CUT · 1 APR
+  2026** on "April"; NEXT ₹40,000 CR: −0.05 STEPS, AS BEFORE / STRUCK: THE 2018 TER CAPS, AS LISTED BY SEBI, 18 MAY 2023 / CHALKED: THE
+  2026 BER CAPS · IN FORCE 1 APR 2026; a slate THE TAX, DATED (≤ 12 MONTHS: 20% / LONGER: 12.5% / ABOVE ₹1.25 LAKH OF GAINS A YEAR /
+  ANY UNION BUDGET MAY REWRITE IT on "Union") with SRC_TAX in three lines under it.
+- **5F (77) COUNTED SO FAR**: the camera arrives early (L + 0.05); a slate: THE MATHS / THE COSTS / THE TAX ticked vermilion on
+  "maths" / "costs" / "out"; AND THE SAVER? on "investor"; a sack drops on "hardest" and a vermilion "?" is chalked on it on
+  "investor" (1 SACK = ONE MONTH'S ₹10,000 under it); NEXT: VI · STAYING POWER and the arrow out RIGHT; Veil at E(77) + 0.1. Then
+  scene.py's turn (U5 = stage 1's draft: ONE POINT ≈ ₹9.7 LAKH IN 20 YEARS / CAPS CUT · TAX CAN CHANGE; J6 and the VI placeholder).
+
+### Checked (stage 3; final code, final timing, words.json)
+
+- `out/contact_ch04.jpg` and `out/contact_ch05.jpg` (a still per line + extras: the grains dropping, the path chalking, the glide,
+  the ramp, the push-in); `out/strips_ch04.jpg` (III → U3 → J4 → 4A, every station move, the 4C glide, 4F → U4 → J5 → 5A) and
+  `out/strips_ch05.jpg` (the staircase rising, every move, the 5C push-in and leak, 5F → U5 → J6 → 6A placeholder): the joins are
+  clean; whips show the props. 1080p sheets at doubtful moments (`scratchpad/L043/hd_v1.jpg`, `hd_v2.jpg`: 5A, 5B, 5C, 5D, 5E, 5F):
+  type sharp, the blocks read as timber, the grains as grains, the hatched bands as empty.
+- The 720p drafts with the voice **`out/draft_ch04.mp4`** (246.5-317.0 s, 2,115 frames, 327 s on 3 workers) and
+  **`out/draft_ch05.mp4`** (314.5-385.0 s, 2,115 frames, about 5 min), frames pulled before / after 13 + 16 landing words (`out/draft_ch04_frames.jpg`,
+  `out/draft_ch05_frames.jpg`): "?" (or nothing) before each word, the figure at once, never an in-between value; PAST / SRC_TRI /
+  ILLUSTRATION / COMPUTED / MAXIMUMS / SRC_REGS / SRC_DVR / SRC_TAX present where their figures show.
+- Every plotted point is a research value: 4A's grains = HIST10 (asserted bin by bin); 4B / 4D = TRI_LAST month-end closes (+
+  TRI_FIRST 3 Oct 2000; + TRI_DAYS 14 Jan / 23 Mar 2020), date-ordered (asserted), a dot on each; 4C = S2008_PATH; 4F = WIN[5];
+  5B = DIRECT_VS_REGULAR_FY22 totals; the bins from GRID / cost_hi / cost_lo / LATEST20 / REAL20_DRAG1/2 / S4D_W119 / S2020_PLUS12.
+  Every bar and bin on one linear scale from 0 (4A's x axis from 0%; 5A's step widths are categorical, labelled WIDTHS NOT TO SCALE).
+- `checks43.py films/L043_sip_explained 247 384 0.25`: **0 findings**. `rule443.py films/L043_sip_explained 1 77`: clean but for the
+  accepted RECREATION quotes (R1 in 12-13; R3 in 52). `make_beats.py`: **0 warnings**. `facts.py`: every assert passes. Voice md5s
+  OK. `scene.py`, `chapters/ch01.py`-`ch03.py` unchanged; chapters I-III pixel-identical (above).
+- md5 after stage 3: **facts.py 796fa0fe558768346d32253505a72fe7** (stage 4's protected base), items.py
+  08d0ed6e4a6ef9f6db533d4bc0af4c84, chapters/ch04.py c2aa2fff0bda7592bc3e301ff3934ce7, chapters/ch05.py
+  bba1e2da802ca6e6f02865d4d2577eea, script.json 4f02d89b3d22b87d910a361e013b113a (hero / typed of 54-77 only); scene.py 89c4476d...,
+  ch01 b9f97f97..., ch02 ffd1a3d9..., ch03 dcac3b9d... (unchanged); narration.m4a a3eae4e78ed413e344c456e0940da02b (unchanged).
+- Fixed after the passes: 4C's bins had full-height frames (labels sat on dark stripes: the troughs now grow with their fill); 4C's →
+  was a box in Yantramanav (Kadwa now); the 10-year slate shrank its line (now chalk on the floor); 4D's peak label touched the source
+  line (moved left of the peak), the CPI labels showed for 10 s without bars (now from line 62), the pot's head sat on the CPI value;
+  4E's pot top collided with the source lines (PAST moved left); typed "23.2% A YEAR" / "12.7% A YEAR" / "4.6% A YEAR" repeated the
+  captions (make_beats): now XIRR … as in 1A; 5B's legend did not say which bar is which (LEFT BAR / RIGHT BAR); 5B's panel was too
+  narrow for SEBI's note; SEBI's note said "the gap" but is about BASE expense (now THE BASE-COST GAP); 5C's labels ran into each other,
+  the glide left half the frame empty (now a push-in, the illustration fades), "LESS ON THE REAL PATH" repeated line 73 (rule443);
+  answer C's lines shrank under 20 px (reworded, wider slate); the leak label sat in the 5 % margin (two lines); 5E's source ran into the
+  ramp note (three lines under the slate); 5A's ramp label floated (a bracket); the steps' widths now say NOT TO SCALE; **the draft
+  showed ≈ 0.9–1.1 POINTS A YEAR landing 3.5 s early**: W(71, "one") matched "one" inside "twenty-one" (now `nth=1`, 342.64 s; the
+  draft re-rendered and re-checked); W(75, "Held") matched "held up to" (now `nth=1`); 4C's arrow crossed the date line (removed:
+  the line ends right above the ringed bin; 4C's draft re-rendered).
+
+### Unsure (stage 3)
+
+- **P01 is not placed.** 4A is full (the histogram spans the station; the count, NONE LOST and 5 UNDER 8% on the left; the median label
+  in the middle; the end-date slate right; PAST top right); the only gap cannot hold a legible print plus its 72-px credit line
+  (about 1,750 px wide). Stage 4 may place it (e.g. VI or the finale's whole-world view) with its credit line, never as the source of
+  the Nifty 50, or drop it from photos.json / credits.md.
+- **Rule 5 vs the brief's "A UNION BUDGET CAN CHANGE THE TAX" in 5E**: line 76 says those exact words while 5E is on screen, so the
+  sentence stands on 5D's tax slate (visible through line 75, where it is not spoken) and 5E carries ANY UNION BUDGET MAY REWRITE IT.
+  Likewise SRC_TAX ("TAX LAW IN FORCE …") appears from the END of line 74 (line 74 says "the tax law in force"); during line 74 the slate
+  dates the rules as RATES SINCE 23 JUL 2024 / THE LAW AS IT STOOD IN DEC 2026. The voice says the rest.
+- **S4D_W119 (₹19.7 lakh, XIRR 9.8% on 28 Feb 2020)** is a new screen-only figure: the worst window's saver valued one month before
+  the end with the model's own `sip_window(2010, 4, 119)` (119 instalments, ₹11.9 lakh in), labelled COMPUTED. It shows "the last
+  month did it" in one picture (the pot collapses ₹19.7 → ₹15.2 lakh). The index path's Feb → Mar 2020 drop says the same.
+- **4B's path** uses month-end closes plus the window's first instalment (3 Oct 2000, TRI_FIRST): the axis note says MONTH-END
+  CLOSES · A POINT A MONTH; the start point is labelled with its own date. **4D's path** adds the two crash days (labelled).
+- **5A's ramp** (the "next ₹40,000 crore" slab) is drawn as 8 sub-steps computed from SEBI's rule (0.05 lower per ₹5,000 crore or
+  part), asserted to meet the balance caps (0.95 / 1.05); only its first and last values are printed (1.35% → 1.00%). Old TER vs new
+  BER are not the same measure: labelled (NOT QUITE THE SAME MEASURE); the voice says "the cost caps were cut", never "costs fell".
+- **U4 / U5** keep stage 1's PAYOFF drafts; stage 4 may reword.
+- The 4C glide starts with the camera 620 px left of the station (the frame's left edge shows the floor and a prop, not type): it
+  reads as a reveal in the strips; stage 4 may judge it on the full render.
 
 ## Done (stage 2, 1 Jan 2027 UTC)
 
@@ -509,8 +683,8 @@ px per ₹1 lakh); jute = money put in (a band = one year's ₹1.2 lakh), wheat 
 | 1 I The machine (with the hook) | `chapters/ch01.py` | 1-24 | 0.40 | 109.71 | 109.3 s | 336 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II Averaging, honestly | `chapters/ch02.py` | 25-40 | 112.51 | 187.82 | 75.3 s | 243 | row 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III The maths of time | `chapters/ch03.py` | 41-53 | 190.62 | 247.44 | 56.8 s | 187 | row 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV Real history | `chapters/ch04.py` | 54-66 | 250.24 | 314.82 | 64.6 s | 217 | row 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V Costs and tax | `chapters/ch05.py` | 67-77 | 317.62 | 381.25 | 63.6 s | 211 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV Real history | `chapters/ch04.py` | 54-66 | 250.24 | 314.82 | 64.6 s | 217 | row 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V Costs and tax | `chapters/ch05.py` | 67-77 | 317.62 | 381.25 | 63.6 s | 211 | row 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI Staying power | `chapters/ch06.py` | 78-93 | 384.05 | 454.99 | 70.9 s | 226 | row 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 94-96 | 457.99 | 469.08 | 11.1 s + 4.51 s tail (end 473.59) | 39 | U6, then the lift-off to the whole station | placeholder (stage 4) |
 
@@ -613,6 +787,31 @@ chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
 - **Chapter IV starts at L(54) = 250.24** on 4A (x 27,000, y 9,000, travelling LEFT); III's last key is E(53) - 0.15 = 247.29 on 3F
   (x 27,000, y 6,000); scene.py's turn (U3 -> J4) is unchanged.
 
+## What stage 4 must know (from stage 3)
+
+- **Protected base**: facts.py md5 after stage 3 = **796fa0fe558768346d32253505a72fe7** (the STAGE-3 BLOCK counts as part of it). Copy
+  `insert_block43_s3.py` as `insert_block43_s4.py` with `BASE_MD5` -> that md5 and markers `# >>> STAGE-4 BLOCK BEGIN` / `# <<< STAGE-4
+  BLOCK END` (it strips only its own block). Names already bound by stage 3 (scan before adding): `PAST_A`, `PAST_B`, `MINUS`, `_split2`,
+  `_lvl`, `_pct_s`, `_band`, `_low10`, `_low20`, `_ramp_new`, `_ramp_old`, every `S4A_*` .. `S4F_*`, `S5A_*` .. `S5F_*` (incl. `S4D_W119`,
+  `S5C_LEAK`, `S5E_TAX_HEAD`). No `S6*` yet. `PAYOFF_OVERRIDE` is still empty.
+- `heroes43_s3.py` is the pattern for `heroes43_s4.py` (lines 78-96); run make_beats after it (0 warnings now).
+- **Items for VI and the finale** (all at the END of items.py, opt-in): `GrainTokens` (the finale's 211-window histogram behind 1A's
+  bins: reuse `F.S4A_TOKENS`, lit / ring as needed), `StripBars` (a row of values from a zero line: VI's yearly SIP money or the
+  new vs discontinued pairs), `ChalkPath` (any dated path from embedded values), `MonthBins` (value vs put in per month), `FlatBar`
+  (a rate bar), `Leak`, `Dot`, `CapSteps` / `CutSteps`, `PairBars` (VI's new vs discontinued-or-completed pairs, Apr-Nov 2026).
+- **Callbacks left for stage 4**: 1B's three slates are answered (B in 2C, A in 4D, C in 5C, each on a NEW slate with a vermilion
+  tick); stage 4 may tick 1B's three in the whole-world view. 4A's grain histogram (x 27,000, y 9,000) is in the world for the
+  finale's pull-back. 5F ends on a sack marked "?" (the saver): VI can pick it up (sacks stop arriving, the stack stays).
+- **Turn into VI**: 5F's last key is E(77) - 0.15 = 381.10 on 5F (x 27,000, y 12,000); scene.py's turn (U5 -> J6) is unchanged; J6's
+  numeral lights at L(78) - 0.30; chapter VI starts at L(78) = 384.05 on 6A (x 27,000, y 15,000, travelling LEFT).
+- **Layout / timing lessons from IV-V**: a chart's frames or bins drawn at full height make every label over them sit on dark stripes
+  (grow them with the data); a camera shift that hides part of a station works when the hidden side holds only pictures and its type
+  appears after the move (4C), and a push-in works when the type it would cut fades first (5C); a label a voice line says word for word
+  can stand on a neighbouring line's station (5D's budget sentence); `Slate(qmark=True)` turns every digit into "?" (dates too) until
+  lit; Kadwa (head / fig) has → but Yantramanav (condb) does not; make_beats flags a typed "23.2% A YEAR" when the caption says "23.2%
+  a year" (prefix XIRR, as 1A does).
+- **Drafts**: `out/draft_ch04.mp4` (246.5-317.0 s), `out/draft_ch05.mp4` (314.5-385.0 s); earlier drafts of I-III are kept.
+
 ## How a chapter is written
 
 Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the chapter
@@ -696,6 +895,10 @@ heights), `rule443.py` (RecCard quotes reported as accepted), `words43.py`, `tw4
 Stage 2 added: `insert_block43_s2.py` (STAGE1_MD5 = f13bb4c7..., inserts `facts/stage2_block.py`), `heroes43_s2.py` (hero / typed of
 lines 25-53; asserts the voice fields), `hdsheet43.py` (1080p frames downsized on one sheet: `python3 hdsheet43.py PROJECT OUT.jpg
 t1,t2,... [cols]`), `facts/stage2_block.py`.
+Stage 3 added: `insert_block43_s3.py` (BASE_MD5 = f956ce2e..., inserts `facts/stage3_block.py`), `heroes43_s3.py` (hero / typed of
+lines 54-77; asserts the voice fields), `pixcmp43.py` (chapters I-III pixel check: `python3 pixcmp43.py REF_PROJECT NEW_PROJECT
+t1,t2,...`; REF = a scratch copy with the previous items.py and ch01-03, symlinked audio / fonts / assets / script.json, a `_kit` symlink
+beside it), `facts/stage3_block.py`.
 Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes43.py` as
 `heroes43_sN.py`.
 
@@ -739,7 +942,9 @@ Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.
 - [ ] `pipeline/briefs/looks_used.txt`: add THE GODOWN AT DUSK (L043) (pipeline is read-only for film stages: the owner's job).
 - [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 25-53); answer B (2C); STAGE-2 BLOCK; items; heroes 25-53; R2, R3;
       probe sheets, strips, 720p drafts with frame sheets; checks43 0-252 s 0 findings; rule443 1-53 clean (quotes accepted).
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 54-77); answers A (IV) and C (5C); P01 at 4A if used.
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 54-77); answers A (4D) and C (5C); STAGE-3 BLOCK; items; heroes 54-77;
+      contact sheets, strips, 720p drafts with frame sheets; checks43 247-384 s 0 findings; rule443 1-77 clean (quotes accepted);
+      P01 NOT placed (no room at 4A; stage 4 may place it or drop its credit entry).
 - [ ] Stage 4 (note from stage 2): **every YouTube chapter must be at least 11 s**; "What an SIP is" (line 12 -> line 14) is only
       about 10 s (0:44-0:54): merge it with the NAV chapter (e.g. "What an SIP is: units and NAV") in `make_meta43.py`, re-run it and
       re-check the chapter list in meta.json.

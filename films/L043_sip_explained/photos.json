@@ -18,7 +18,7 @@
     1.0,
     0.96
    ],
-   "used": "NOT PLACED (stage 1). PLAN: chapter IV (REAL HISTORY), station 4A, as a small print lying on a slate beside the 211-window histogram ('India's markets'), label 'DALAL STREET, MUMBAI' and the credit line 'PHOTO: NIYANTHA · CC BY 2.0'; never captioned as the source of the Nifty 50 (the data is NSE Indices'). Looked at (1 Jan 2027): a street of stone office buildings, a few distant pedestrians seen from behind, parked cars; a bank's blue sign at the top left edge: the crop 0.24,0.04,1.0,0.96 cuts the sign and the nearest walkers. Already credited in the repo as assets/photos/dalal_street_mumbai.{jpg,json} (the spec name).",
+   "used": "NOT PLACED (stage 3, 1 Jan 2027): left out at 4A, where it was planned. 4A is full (the 211-grain histogram across the station, the 211 count, NONE LOST and 5 UNDER 8% on the left, the median label in the middle, the end-date slate on the right, PAST and the source at the top right); the only gap (top middle, about 1,200 x 230 world px) cannot hold a legible print plus its 72-px credit line (about 1,750 px, or two lines) without crowding the median label. The film stays drawn. Stage 4 may place it elsewhere with its credit line (never as the source of the Nifty 50) or drop this entry and the credits.md line. (Stage 1's notes: looked at 1 Jan 2027: a street of stone office buildings, a few distant pedestrians seen from behind, parked cars; a bank's blue sign at the top left edge: the crop 0.24,0.04,1.0,0.96 cuts the sign and the nearest walkers. Already credited in the repo as assets/photos/dalal_street_mumbai.{jpg,json} (the spec name).)",
    "label": "DALAL STREET, MUMBAI"
   }
  ],

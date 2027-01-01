@@ -49,3 +49,15 @@ Stage 2 (1 Jan 2027 UTC):
   heroes43_s2.py       hero / typed of lines 25-53 (asserts id / text / spoken / gap_after against script_voiced.json); then
                        make_beats.py
   hdsheet43.py         1080p frames (downsized to 960x540) on one sheet: python3 hdsheet43.py PROJECT OUT.jpg t1,t2,... [cols]
+
+Stage 3 (1 Jan 2027 UTC):
+  insert_block43_s3.py BASE_MD5 = f956ce2e3c23d9861b8bfa6b5c6c2164 (stage 2's facts.py); puts facts/stage3_block.py between
+                       "# >>> STAGE-3 BLOCK BEGIN" / "# <<< STAGE-3 BLOCK END" above the "later stages" line (re-running replaces it;
+                       it strips only its own block). facts.py md5 after stage 3: see STATE.md "What stage 4 must know (from stage 3)"
+                       (stage 4's protected base: copy this script as insert_block43_s4.py)
+  facts/stage3_block.py  the STAGE-3 BLOCK (every on-screen string of chapters IV-V, S4D_W119, the BER ramp, asserts)
+  heroes43_s3.py       hero / typed of lines 54-77 (asserts id / text / spoken / gap_after against script_voiced.json); then
+                       make_beats.py
+  pixcmp43.py          chapters I-III pixel check: python3 pixcmp43.py REF_PROJECT NEW_PROJECT t1,t2,...  (REF = a scratch copy of
+                       the film with the previous items.py and ch01-03 only, symlinked audio / fonts / assets / script.json / meta.json /
+                       photos.json, and a _kit symlink beside its folder); prints the max pixel difference per time

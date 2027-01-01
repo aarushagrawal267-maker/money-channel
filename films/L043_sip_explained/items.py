@@ -55,6 +55,19 @@ Stage 2 (chapters II-III, 1 Jan 2027 UTC; chapter I draws exactly as before: che
     TickMark      a vermilion chalk tick drawn on (an open question answered)
     SizedSacks    sacks of different sizes dropping in one by one (3D: one a year, the area true to that year's monthly sum)
     Plate         a soft dark scrap of slate under a note that lies on a busy surface (the sacks of a stack bay)
+Stage 3 (chapters IV-V, 1 Jan 2027 UTC; new items only, appended at the end: chapters I-III draw exactly as before):
+    GrainTokens   a unit histogram of wheat grains dropping into 1-point bins, one grain per window (IV's 211 windows); lit
+                  grains turn vermilion; one may be ringed
+    ChalkPath     a chart line chalked point by point through research values only (a dot at every point); a pale lead-in and
+                  a faint lit band for the window
+    MonthBins     a row of narrow bins, one per month-end: jute = put in, hatched = the part lost, wheat = above it (the 2008 ride)
+    StripBars     one thin bar per window in date order from a zero line, rolled up in a sweep; one lit vermilion (5-year windows)
+    CapSteps      V's staircase of cost caps: timber blocks to the 2026 caps, the 2018 caps as dashed outlines, '+' marks on top
+    PairBars      V's direct vs regular pairs of chalk bars; the gap turns vermilion
+    Leak          a thin vermilion stream leaking from a bin (a cost taken year after year) and its puddle
+    Dot           a filled dot that pops in (a marked data point)
+    CutSteps      the staircase again, its timber steps sawn down from the 2018 caps to the 2026 caps (a vermilion cut line)
+    FlatBar       a flat horizontal bar rolled out (a rate a year on one linear scale from 0: 4.6% vs CPI ≈ 5.9%)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -2324,3 +2337,462 @@ class Plate(Item):
             return
         R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
         c.drawRRect(skia.RRect.MakeRectXY(R, 24, 24), paint((20, 22, 24), self.alpha * a, blur=14))
+
+
+# ====================================================================== stage 3 (chapters IV-V, 1 Jan 2027 UTC)
+
+def _grain(c, x, y, d, a, rot, lit=0.0):
+    """one wheat grain from above (a kernel: an oval with a crease); lit (0..1) turns it vermilion"""
+    if a <= 0:
+        return
+    w, h = d * 0.74, d
+    c.save(); c.translate(x, y); c.rotate(rot)
+    R = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h)
+    c.drawOval(R.makeOffset(d * 0.08, d * 0.10), paint(SH, 0.40 * a, blur=max(2.0, d * 0.08)))
+    col = _mix(GRAIN, ACC, lit)
+    lt = _mix(GRAIN_LT, ACC_LT, lit)
+    dk = _mix(GRAIN_DK, ACC_DK, lit)
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(skia.GradientShader.MakeRadial(skia.Point(-w * 0.18, -h * 0.22), max(1.0, h * 0.75),
+                                               [color(lt, a), color(col, a), color(dk, a)], [0.0, 0.55, 1.0]))
+    c.drawOval(R, p)
+    c.drawLine(0, -h * 0.34, 0, h * 0.34, paint(dk, 0.75 * a, stroke=max(1.5, d * 0.07)))
+    c.restore()
+
+
+class GrainTokens(Item):
+    """(stage 3) a unit histogram of grains: one grain per window, dropped into its bin in the order given (IV's 211 ten-year
+    windows). tokens = [(bin, t_drop, lit)]: bin b's column is centred at x0 + (b + 0.5) * pitch; per_row grains side by side,
+    rows stack up from base_y; lit grains turn vermilion at lit_t; ring = (index, t) rings that grain in chalk."""
+    z = 33
+
+    def __init__(self, x0, base_y, pitch, per_row, d, tokens, t_in, lit_t=None, ring=None, drop=320.0, t_out=None, z=None,
+                 sfx=True, ring_rgb=FINK):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.base, self.pitch, self.per_row, self.d = x0, base_y, pitch, per_row, d
+        self.tokens, self.lit_t, self.ring, self.dropd, self.ring_rgb = list(tokens), lit_t, ring, drop, ring_rgb
+        self.slots = []
+        filled = {}
+        for (b, _t, _l) in self.tokens:
+            k = filled.get(b, 0); filled[b] = k + 1
+            row, col = divmod(k, per_row)
+            self.slots.append((x0 + (b + 0.5) * pitch + (col - (per_row - 1) / 2) * d * 1.02, base_y - d * 0.56 - row * d * 1.0))
+        self.heights = filled
+
+    def xy(self, i):
+        return self.slots[i]
+
+    def col_top(self, b):
+        n = self.heights.get(b, 0)
+        return self.base - d_rows(n, self.per_row) * self.d
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 200, self.base - 40 * self.d, self.x0 + 30 * self.pitch, self.base + 200)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        ts = sorted(t for (_b, t, _l) in self.tokens if t > 0.1)
+        return [("pour", ts[0], 0.3, {"dur": ts[-1] - ts[0]})] if ts else []
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a0 <= 0:
+            return
+        lv = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        for i, ((b, td, lit), (x, y)) in enumerate(zip(self.tokens, self.slots)):
+            u = ramp(t, td, 0.26)
+            if u <= 0:
+                continue
+            fall = (1 - u) ** 2 * self.dropd
+            _grain(c, x, y - fall, self.d, a0 * clamp(u * 3), (_hash(i * 2.3) - 0.5) * 50, lv if lit else 0.0)
+        if self.ring and t >= self.ring[1]:
+            x, y = self.slots[self.ring[0]]
+            uu = ease_out_cubic(ramp(t, self.ring[1], 0.35))
+            path = skia.Path(); path.addArc(skia.Rect.MakeXYWH(x - self.d, y - self.d, 2 * self.d, 2 * self.d), -90, 359.9 * uu)
+            c.drawPath(path, paint(self.ring_rgb, a0, stroke=9))
+
+
+def d_rows(n, per_row):
+    return int(math.ceil(n / per_row))
+
+
+class ChalkPath(Item):
+    """(stage 3) a chart line chalked point by point: pts = [(x, y)] in date order, every one a research value (a dot marks
+    each point as the chalk reaches it). The first `pre` points (and the segment into the next) are drawn pale from t_in;
+    the rest draw on between draw = (t0, t1). band = (x0, x1, t) lays a faint lit band behind the drawn part (the window)."""
+    z = 44
+
+    def __init__(self, pts, t_in, draw, pre=0, width=10.0, rgb=FINK, pale=(128, 128, 124), dot=6.0, band=None, t_out=None,
+                 z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pts, self.drw, self.pre, self.wd, self.rgb, self.pale, self.dot, self.band = list(pts), draw, pre, width, rgb, pale, dot, band
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.pts]; ys = [p[1] for p in self.pts]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + 200, max(ys) + 200)
+
+    def cues(self):
+        return [("chalk", self.drw[0], 0.35, {})] if self.sfx else []
+
+    def tip(self, t):
+        """the index of the last point reached at t (pre - 1 before the draw starts)"""
+        n = len(self.pts) - self.pre
+        u = clamp((t - self.drw[0]) / max(1e-6, self.drw[1] - self.drw[0]))
+        return self.pre - 1 + u * n
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        if self.band and t >= self.band[2]:
+            ub = ramp(t, self.band[2], 0.4)
+            ys = [p[1] for p in self.pts]
+            c.drawRect(skia.Rect.MakeLTRB(self.band[0], min(ys) - 60, self.band[1], max(ys) + 40),
+                       paint((255, 236, 200), 0.07 * a * ub))
+        pp = paint(self.pale, 0.85 * a, stroke=self.wd * 0.8); pp.setStrokeCap(skia.Paint.kRound_Cap)
+        pp.setStrokeJoin(skia.Paint.kRound_Join)
+        if self.pre > 0:
+            path = skia.Path(); path.moveTo(*self.pts[0])
+            for p in self.pts[1:self.pre + 1]:
+                path.lineTo(*p)
+            c.drawPath(path, pp)
+            for p in self.pts[:self.pre]:
+                c.drawCircle(p[0], p[1], self.dot * 0.8, paint(self.pale, 0.85 * a))
+        f = self.tip(t)
+        if f < self.pre:
+            return
+        k = int(math.floor(f))
+        lp = paint(self.rgb, a, stroke=self.wd); lp.setStrokeCap(skia.Paint.kRound_Cap); lp.setStrokeJoin(skia.Paint.kRound_Join)
+        path = skia.Path(); path.moveTo(*self.pts[self.pre])
+        for p in self.pts[self.pre + 1:k + 1]:
+            path.lineTo(*p)
+        if k + 1 < len(self.pts):
+            (x0, y0), (x1, y1) = self.pts[k], self.pts[k + 1]
+            r = f - k
+            path.lineTo(x0 + (x1 - x0) * r, y0 + (y1 - y0) * r)
+        c.drawPath(path, lp)
+        if self.dot:
+            dp = paint(self.rgb, a)
+            for p in self.pts[self.pre:k + 1]:
+                c.drawCircle(p[0], p[1], self.dot, dp)
+
+
+class MonthBins(Item):
+    """(stage 3) a row of narrow wooden bins, one per month-end (IV's 2008 ride): jute = money put in, a hatched empty band =
+    the part of it the value has lost, wheat = the value above it. bins = [(put, value, t_fill)] (₹); bin i is centred at
+    x0 + i * pitch; each fills from empty at t_fill (0.35 s) and its trough grows with the fill (an empty trough on the floor
+    before). All on ONE linear ₹ scale from ₹0 (ppv world px per ₹1)."""
+    z = 30
+
+    def __init__(self, x0, base_y, pitch, w, ppv, top, bins, t_in, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.base, self.pitch, self.w, self.ppv, self.top, self.bins = x0, base_y, pitch, w, ppv, top, list(bins)
+
+    def xc(self, i):
+        return self.x0 + i * self.pitch
+
+    def top_y(self, v):
+        return self.base - v * self.ppv
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.pitch, self.top_y(self.top) - 100, self.xc(len(self.bins)) + self.pitch, self.base + 100)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        ts = sorted(b[2] for b in self.bins if b[2] > 0.1)
+        return [("pour", t, 0.2, {"dur": 0.3}) for t in ts[::3]]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        for i, (put, val, tf) in enumerate(self.bins):
+            x = self.xc(i)
+            x0, x1 = x - self.w / 2, x + self.w / 2
+            u = ease_out_cubic(ramp(t, tf, 0.35))
+            ytop = min(self.base - 36, self.top_y(max(put, val) * u) - 22)     # the trough grows with its fill
+            O = skia.Rect.MakeLTRB(x0 - 12, ytop - 12, x1 + 12, self.base + 12)
+            drop(c, O, 0.4 * a, 26, 14)
+            c.drawRect(O, paint(WOOD_DK, a))
+            c.drawRect(skia.Rect.MakeLTRB(x0, ytop, x1, self.base), paint((22, 20, 18), a))
+            if u > 0:
+                p_, v_ = put * u, val * u
+                jt = min(p_, v_)
+                yj = self.top_y(jt)
+                J = skia.Rect.MakeLTRB(x0 + 4, yj, x1 - 4, self.base - 4)
+                if k > 0.05:
+                    _fill_tex(c, J, jute_tex(), 120.0, a, off=(x0, self.base))
+                else:
+                    c.drawRect(J, paint(JUTE, a))
+                c.drawLine(x0 + 4, yj, x1 - 4, yj, paint(JUTE_LT, 0.9 * a, stroke=4))
+                if v_ < p_ - 1e-6:
+                    Lr = skia.Rect.MakeLTRB(x0 + 4, self.top_y(p_), x1 - 4, yj)
+                    c.drawRect(Lr, paint((30, 27, 24), 0.9 * a))
+                    c.save(); c.clipRect(Lr, skia.ClipOp.kIntersect, True)
+                    hp = paint(JUTE_DK, 0.8 * a, stroke=5)
+                    xx = x0 - Lr.height()
+                    while xx < x1:
+                        c.drawLine(xx, Lr.bottom(), xx + Lr.height(), Lr.top(), hp)
+                        xx += 26.0
+                    c.restore()
+                    op = paint(JUTE_LT, 0.9 * a, stroke=4); op.setPathEffect(skia.DashPathEffect.Make([16.0, 12.0], 0))
+                    c.drawRect(Lr.makeInset(2, 2), op)
+                elif v_ > p_ + 1e-6:
+                    G = skia.Rect.MakeLTRB(x0 + 4, self.top_y(v_), x1 - 4, self.top_y(p_))
+                    if k > 0.05:
+                        _fill_tex(c, G, grain_tex(), 260.0, a, off=(x0, 0.0))
+                    else:
+                        c.drawRect(G, paint(GRAIN, a))
+                    c.drawRect(skia.Rect.MakeLTRB(x0 + 4, G.top() - 8, x1 - 4, G.top() + 8), paint(GRAIN_LT, 0.9 * a))
+            c.drawRect(O, paint((150, 116, 76), 0.55 * a, stroke=5))
+
+
+class StripBars(Item):
+    """(stage 3) one thin bar per window in date order from a zero line (IV's 271 five-year windows): values are fractions
+    (XIRR), ppv world px per 1.0; positive bars wheat gold, up; negative ones down. They roll up in a sweep left to right
+    (sweep = (t0, t1)); lit = (index, t) turns one bar vermilion."""
+    z = 32
+
+    def __init__(self, x0, zero_y, pitch, w, ppv, values, t_in, sweep, lit=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.zero, self.pitch, self.w, self.ppv, self.values, self.sweep, self.lit = x0, zero_y, pitch, w, ppv, list(values), sweep, lit
+
+    def xc(self, i):
+        return self.x0 + i * self.pitch
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.zero - max(self.values) * self.ppv - 100, self.xc(len(self.values)) + 100,
+                                  self.zero - min(self.values) * self.ppv + 100)
+
+    def cues(self):
+        return [("tick", self.sweep[0] + (self.sweep[1] - self.sweep[0]) * k / 5, 0.1, {}) for k in range(6)] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        n = len(self.values)
+        gp = paint(GRAIN, 0.92 * a)
+        for i, v in enumerate(self.values):
+            ts = self.sweep[0] + (self.sweep[1] - self.sweep[0]) * i / max(1, n - 1)
+            u = ease_out_cubic(ramp(t, ts, 0.25))
+            if u <= 0:
+                continue
+            lit = self.lit is not None and i == self.lit[0] and t >= self.lit[1]
+            x = self.xc(i)
+            y1 = self.zero - v * self.ppv * u
+            R = skia.Rect.MakeLTRB(x - self.w / 2, min(self.zero, y1), x + self.w / 2, max(self.zero, y1))
+            c.drawRect(R, paint(ACC, a) if lit else gp)
+
+
+class CapSteps(Item):
+    """(stage 3) V's staircase of cost caps: steps = [(x0, x1, new, old, t_build)] on ONE linear % scale from 0 (ppv world px
+    per 1%): each step a timber block rising to the NEW cap at t_build; the OLD cap a dashed chalk outline from t_in (laid
+    out, no figure). plus_t: small vermilion '+' marks on every block's top (costs that come ON TOP: not a quantity)."""
+    z = 31
+
+    def __init__(self, base_y, ppv, steps, t_in, plus_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.base, self.ppv, self.steps, self.plus_t = base_y, ppv, list(steps), plus_t
+
+    def top_y(self, v):
+        return self.base - v * self.ppv
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.steps[0][0] - 200, self.top_y(3.0), self.steps[-1][1] + 200, self.base + 200)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        ts = sorted(set(round(s[4], 2) for s in self.steps if s[4] > 0.1))
+        return [("thud", ts[0], 0.25, {})] + [("tick", t, 0.15, {}) for t in ts[1:]] if ts else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        for (x0, x1, new, old, tb) in self.steps:
+            ins = min(16.0, (x1 - x0) * 0.08)
+            op = paint((150, 150, 146), 0.9 * a, stroke=7); op.setPathEffect(skia.DashPathEffect.Make([22.0, 16.0], 0))
+            yo = self.top_y(old)
+            path = skia.Path(); path.moveTo(x0 + 6, self.base); path.lineTo(x0 + 6, yo); path.lineTo(x1 - 6, yo); path.lineTo(x1 - 6, self.base)
+            c.drawPath(path, op)
+            u = ease_out_cubic(ramp(t, tb, 0.35))
+            if u <= 0:
+                continue
+            yn = self.top_y(new * u)
+            B = skia.Rect.MakeLTRB(x0 + ins, yn, x1 - ins, self.base)
+            drop(c, B, 0.45 * a, 30, 16)
+            if k > 0.05:
+                p_ = skia.Paint(AntiAlias=True); p_.setAlphaf(a)
+                _tile(c, wood_tex(), B, 420.0, p_, off=(x0, self.base))
+            else:
+                c.drawRect(B, paint(WOOD, a))
+            c.drawRect(B, _vgrad(B.left(), 0, B.right(), 0, [(255, 230, 190, 0.16), (0, 0, 0, 0.0), (0, 0, 0, 0.30)], None, a))
+            c.drawLine(B.left(), yn, B.right(), yn, paint(FINK, a, stroke=8))
+            if self.plus_t is not None and t >= self.plus_t:
+                v = ramp(t, self.plus_t, 0.3)
+                cx, cy, s = (x0 + x1) / 2, yn - 46, 22
+                pp = paint(ACC, a * v, stroke=9); pp.setStrokeCap(skia.Paint.kRound_Cap)
+                c.drawLine(cx - s, cy, cx + s, cy, pp); c.drawLine(cx, cy - s, cx, cy + s, pp)
+
+
+class PairBars(Item):
+    """(stage 3) V's direct-vs-regular table as pairs of chalk bars on ONE linear % scale from 0: pairs = [(x, direct,
+    regular)]; the direct bar rolls up at t_d[i], the regular at t_r[i]; from gap_t the part of the regular bar above the
+    direct level turns vermilion (the gap)."""
+    z = 32
+
+    def __init__(self, base_y, ppv, bw, pairs, t_in, t_d, t_r, gap_t, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.base, self.ppv, self.bw, self.pairs, self.t_d, self.t_r, self.gap_t = base_y, ppv, bw, list(pairs), list(t_d), list(t_r), gap_t
+
+    def top_y(self, v):
+        return self.base - v * self.ppv
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.pairs[0][0] - 400, self.top_y(3.2), self.pairs[-1][0] + 400, self.base + 100)
+
+    def cues(self):
+        return [("tick", self.t_d[0], 0.15, {}), ("tick", self.t_r[0], 0.15, {}), ("chalk", self.gap_t, 0.3, {})] if self.sfx else []
+
+    def _bar(self, c, x0, x1, y0, y1, a, rgb, al):
+        R = skia.Rect.MakeLTRB(x0, y0, x1, y1)
+        c.drawRect(R, paint(rgb, al * a))
+        c.drawRect(R, paint(rgb, a, stroke=5))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        g = ramp(t, self.gap_t, 0.35)
+        for i, (x, d, r) in enumerate(self.pairs):
+            ud = ease_out_cubic(ramp(t, self.t_d[i], 0.3))
+            ur = ease_out_cubic(ramp(t, self.t_r[i], 0.3))
+            xl0, xl1 = x - self.bw - 6, x - 6
+            xr0, xr1 = x + 6, x + self.bw + 6
+            if ud > 0:
+                self._bar(c, xl0, xl1, self.top_y(d * ud), self.base, a, FMUTE, 0.55)
+            if ur > 0:
+                rv = r * ur
+                yd = self.top_y(min(d, rv))
+                self._bar(c, xr0, xr1, yd, self.base, a, FMUTE, 0.55)
+                if rv > d:
+                    col = _mix(FMUTE, ACC, g)
+                    self._bar(c, xr0, xr1, self.top_y(rv), yd, a, col, 0.55 + 0.35 * g)
+
+
+class Leak(Item):
+    """(stage 3) a thin vermilion stream leaking from a point (a bin's side) down to the floor between t0 and t1 (the cost
+    taken year after year), with a small puddle that grows; the stream stops at t1, the puddle stays."""
+    z = 58
+
+    def __init__(self, x, y, y_floor, t0, t1, dx=90.0, width=10.0, t_out=None, z=None, sfx=True):
+        super().__init__(t0, t_out, z, sfx)
+        self.x, self.y, self.yf, self.t0, self.t1, self.dx, self.wd = x, y, y_floor, t0, t1, dx, width
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 300, self.y - 100, self.x + 400, self.yf + 200)
+
+    def cues(self):
+        return [("pour", self.t0, 0.2, {"dur": self.t1 - self.t0})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0 or t < self.t0:
+            return
+        u = clamp((t - self.t0) / max(1e-6, self.t1 - self.t0))
+        path = skia.Path(); path.moveTo(self.x, self.y)
+        path.cubicTo(self.x + self.dx, self.y, self.x + self.dx * 1.1, self.y + 40, self.x + self.dx * 1.15, self.yf)
+        if t < self.t1 + 0.2:
+            sp = paint(ACC, a * (1 - ramp(t, self.t1, 0.2)), stroke=self.wd); sp.setStrokeCap(skia.Paint.kRound_Cap)
+            sp.setPathEffect(skia.DashPathEffect.Make([26.0, 16.0], -(t * 700.0) % 42.0))
+            c.drawPath(path, sp)
+        r = 20 + 60 * u
+        c.drawOval(skia.Rect.MakeXYWH(self.x + self.dx * 1.15 - r * 1.3, self.yf - r * 0.35, r * 2.6, r * 0.7), paint(ACC_DK, 0.75 * a))
+
+
+class Dot(Item):
+    """(stage 3) a filled chalk dot that pops in at t_in (a marked data point)"""
+    z = 46
+
+    def __init__(self, x, y, r, t_in, rgb=ACC, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.r, self.rgb = x, y, r, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 3, self.y - self.r * 3, self.r * 6, self.r * 6)
+
+    def draw(self, c, res, t):
+        u = ramp(t, self.t_in, 0.25); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        s = 1 + 0.5 * (1 - ease_out_cubic(u))
+        c.drawCircle(self.x, self.y, self.r * s, paint(self.rgb, a * u))
+
+
+class FlatBar(Item):
+    """(stage 3) a flat horizontal bar rolled out from x0 to x0 + length at t_in (a rate on one linear scale from 0)"""
+    z = 40
+
+    def __init__(self, x0, y, length, h, t_in, rgb=GRAIN, dur=0.4, t_out=None, z=None, outline=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x0, self.y, self.length, self.h, self.rgb, self.dur, self.outline = x0, y, length, h, rgb, dur, outline
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - 100, self.y - self.h, self.x0 + self.length + 100, self.y + self.h)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        R = skia.Rect.MakeLTRB(self.x0, self.y - self.h / 2, self.x0 + self.length * u, self.y + self.h / 2)
+        drop(c, R, 0.35 * a, 18, 10)
+        c.drawRect(R, paint(self.rgb, a))
+        if self.outline:
+            c.drawRect(R, paint(self.outline, a, stroke=5))
+
+
+class CutSteps(CapSteps):
+    """(stage 3) the staircase again, its steps CUT DOWN (V's 5E): steps = [(x0, x1, new, old, _)]; the timber blocks stand at
+    the OLD caps from t_in; at t_cut a vermilion saw line marks each NEW cap and the top piece above it slides off and fades;
+    the old top stays as a pale dashed outline."""
+
+    def __init__(self, base_y, ppv, steps, t_in, t_cut, t_out=None, z=None, sfx=True):
+        super().__init__(base_y, ppv, steps, t_in, None, t_out, z, sfx)
+        self.t_cut = t_cut
+
+    def cues(self):
+        return [("snap", self.t_cut, 0.4, {})] if self.sfx else []
+
+    def _block(self, c, B, a, k, x0):
+        drop(c, B, 0.45 * a, 30, 16)
+        if k > 0.05:
+            p_ = skia.Paint(AntiAlias=True); p_.setAlphaf(a)
+            _tile(c, wood_tex(), B, 420.0, p_, off=(x0, self.base))
+        else:
+            c.drawRect(B, paint(WOOD, a))
+        c.drawRect(B, _vgrad(B.left(), 0, B.right(), 0, [(255, 230, 190, 0.16), (0, 0, 0, 0.0), (0, 0, 0, 0.30)], None, a))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        u = ramp(t, self.t_cut, 0.6)
+        for (x0, x1, new, old, _tb) in self.steps:
+            ins = min(16.0, (x1 - x0) * 0.08)
+            yo, yn = self.top_y(old), self.top_y(new)
+            if u > 0:
+                op = paint((150, 150, 146), 0.9 * a * clamp(u * 2), stroke=7); op.setPathEffect(skia.DashPathEffect.Make([22.0, 16.0], 0))
+                c.drawLine(x0 + ins, yo, x1 - ins, yo, op)
+            self._block(c, skia.Rect.MakeLTRB(x0 + ins, yn, x1 - ins, self.base), a, k, x0)
+            if u < 1:                                      # the top piece (old cap -> new cap): in place, then it slides off
+                e = ease_in_out(u)
+                P = skia.Rect.MakeLTRB(x0 + ins, yo, x1 - ins, yn).makeOffset(60 * e, 90 * e)
+                self._block(c, P, a * (1 - u), k, x0)
+            c.drawLine(x0 + ins, yn if u > 0 else yo, x1 - ins, yn if u > 0 else yo, paint(FINK if u <= 0 else ACC, a, stroke=9))
