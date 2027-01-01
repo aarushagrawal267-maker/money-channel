@@ -41,3 +41,16 @@ Stage 1 (1 Jan 2027 UTC):
 Later stages: copy L041's insert_block41_s2.py pattern (insert_block42_sN.py with the previous stage's facts.py as the protected
 base: its md5 is in STATE.md; markers "# >>> STAGE-N BLOCK BEGIN" / "# <<< STAGE-N BLOCK END" above the "later stages" line) and
 heroes42.py (heroes42_sN.py for your lines, asserting the voice fields against script_voiced.json).
+
+Stage 2 (1 Jan 2027 UTC; chapters II-III):
+  insert_block42_s2.py facts/stage2_block.py -> facts.py between "# >>> STAGE-2 BLOCK BEGIN" / "# <<< STAGE-2 BLOCK END", above
+                       the "later stages" line; asserts everything outside the block equals stage 1's facts.py (md5
+                       b2a71f91f3f0ab5a50c795572decc122); re-running replaces the block in place
+  facts/stage2_block.py  the STAGE-2 BLOCK (every on-screen string of II-III, computed and asserted; PAYOFF_OVERRIDE[2])
+  heroes42_s2.py       hero / typed of lines 26-54 (typed built from facts.py); asserts id / text / spoken / gap_after of all 95
+                       lines against script_voiced.json; then run make_beats.py (0 warnings)
+  words42.py           every spoken word of lines A..B with its heard time (pick W() words; spot "two" inside "twenty-two")
+                       python3 words42.py PROJECT A B
+  tw42.py              text widths in world px with the film's fonts: python3 tw42.py 'TEXT|size|font' ...
+Stage 3: copy insert_block42_s2.py as insert_block42_s3.py with STAGE-2's facts.py md5 (STATE.md) as the protected base and the
+markers "# >>> STAGE-3 BLOCK BEGIN" / "# <<< STAGE-3 BLOCK END"; heroes42_s2.py as heroes42_s3.py for lines 55-79.

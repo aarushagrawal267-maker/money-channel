@@ -96,7 +96,8 @@ drafts (a later stage may override one with `PAYOFF_OVERRIDE` in its own facts b
 objects, three units (month page ₹22,699, 30-day strip + cash tin ₹14,861 gross, day sheet ₹453) · 1E three dials, never one
 scale (₹453 × ? DAYS = NOT KNOWN; the "+" struck) · 1F cities 48 / villages 14 in 100; ticket A punched (answer A); NEXT: II.
 
-**II · AVERAGE VS TYPICAL** (lines 26-40, row 2, y 3,000, LEFT, stations from x = 27,000) — stage 2. Pays OPEN QUESTION B.
+**II · AVERAGE VS TYPICAL** (lines 26-40, row 2, y 3,000, LEFT, stations from x = 27,000) — BUILT (stage 2; as built: STATE.md
+"What chapter 2 contains"; the plan below was stage 1's). Pays OPEN QUESTION B.
 - 2A (26) how an average works: an ILLUSTRATION (labelled, no rupee values): ten painted figures with bars, one very tall bar;
   the dashed yellow average line rises as the tall bar grows.
 - 2B (27-30) the nine job groups (Table 51) as horizontal painted bars on ONE scale, the dashed yellow line at ₹22,699 (the
@@ -114,7 +115,8 @@ scale (₹453 × ? DAYS = NOT KNOWN; the "+" struck) · 1F cities 48 / villages 
 - 2F (39-40) **answer B**: a NEW `Ticket(..., "B", LOOPS["B"][:2], punch_t=...)` punched (B · ANSWERED / AVERAGE ≠ TYPICAL);
   NEXT: III · NOMINAL VS REAL; arrow out LEFT. (1B's three tickets stay unpunched; stage 4 may punch them in the whole view.)
 
-**III · NOMINAL VS REAL** (lines 41-54, row 3, y 6,000, RIGHT) — stage 2. Pays OPEN QUESTION C.
+**III · NOMINAL VS REAL** (lines 41-54, row 3, y 6,000, RIGHT) — BUILT (stage 2; as built: STATE.md "What chapter 3
+contains"; the plan below was stage 1's). Pays OPEN QUESTION C.
 - 3A (41-42) the salaried average as a line from 2022 = 100: ₹19,316 (2022) -> ₹21,455 (2024), +11.1%; (the 2023 point ₹20,408
   is real data: show it, no rolling label).
 - 3B (43-44) prices (MoSPI CPI, calendar averages, `F.SRC_CPI`): 100 -> 110.9 (2024); the two lines lie on top of each other;
@@ -175,5 +177,5 @@ dates on screen only.
   / DAY WORKED (line 94, on their words); line 95 "one number never described them all": no sum, no single figure.
 - Closing rows under the station, left of 54 % (FOR EDUCATION ONLY · NOT FINANCIAL OR CAREER ADVICE / EVERY FIGURE DATED AND
   SOURCED / TAX RULES CHANGE).
-- **End screen**: `meta.json` `end_screen` = the last 16 s from L(93) - 0.4: nothing fixed in the right 40 % (assert in
+- **End screen**: `meta.json` `end_screen` = the last 16 s, from L(94) - 0.4 = 445.828 to 461.828: nothing fixed in the right 40 % (assert in
   finale.py; measure on the render with endcheck35.py); `ctx.disclaimer` is off from `ctx.t_final`.

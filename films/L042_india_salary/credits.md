@@ -8,11 +8,16 @@
   Credit pair in the repo: `assets/photos/india_vegetable_market.{jpg,json}` (the spec name); a copy beside the film's photo.
 
 ## Recreations (drawn in code, marked RECREATION · REAL WORDS; real words only; no emblem, letterhead or logo)
-- None in chapter I. Planned (stages 2-3): MoSPI's note under PLFS Table 51 ("Estimates may be subject to high sampling
-  fluctuations."); the World Inequality Lab's sentence ("one would have to be at nearly the 90th percentile to earn the average
-  income in India", WP 2024/09, Mar 2024); the IHD-ILO India Employment Report 2024 sentence ("real wages of regular workers either
-  remained stagnant or declined", on 2012-22); the Income Tax Department's caveat ("This range of income includes individuals having
-  income below taxable limit who may not be filing returns.", PIB, 26 Oct 2023).
+- R1 (2B, chapter II, lines 27-30): MoSPI's note under PLFS Annual Report 2025, Table 51: "Estimates may be subject to high
+  sampling fluctuations." (header PLFS 2025 · TABLE 51; stamped SELF-REPORTED).
+- R2 (2E, lines 37-38): World Inequality Lab, "Income and Wealth Inequality in India, 1922-2023", working paper 2024/09 (Mar 2024):
+  "To get a sense of just how skewed the distribution is, one would have to be at nearly the 90th percentile to earn the average
+  income in India." (header WORLD INEQUALITY LAB · WORKING PAPER · MAR 2024).
+- R3 (3E, chapter III, line 52): IHD and ILO, India Employment Report 2024, executive summary (Mar 2024): "While wages of casual
+  labourers maintained a modest upward trend during 2012-22, real wages of regular workers either remained stagnant or declined."
+  (header IHD AND ILO · INDIA EMPLOYMENT REPORT 2024 · MAR 2024).
+- Planned (stage 3): the Income Tax Department's caveat ("This range of income includes individuals having income below taxable
+  limit who may not be filing returns.", PIB, 26 Oct 2023).
 
 ## Drawn (generic objects; no railway logo, no station name, no brand)
 Everything else is drawn in code (skia): the suburban railway station from above (cement-tile platforms, coping, white edge lines,
@@ -21,6 +26,8 @@ fire buckets, canopy pillars), the blue enamel platform boards and the black tra
 railway branding), the painted figure pictograms (1 figure = 1 in 100 workers, about 62 lakh people: 61.6 crore ÷ 100, COMPUTED), the
 queue lanes, the yellow painted figure blocks, the card tickets (open questions; generic, no railway name), the teak ticket rack, the
 calendar month page, the 30-day strip, the day sheet, the steel cash tin (coins as plain discs, no currency art) and the scale dials.
+Chapters II-III add painted bars and columns, a small black indicator board, a magnifying loupe, 100-cell bars and a rail of
+years (all drawn; the two illustrations in 2A and 2C are labelled ILLUSTRATION and carry no real values).
 No rupee notes, no company, college, app, job portal or platform is shown or named.
 
 ## Data (every figure is dated and sourced on screen; see meta.json `sources` for the links)

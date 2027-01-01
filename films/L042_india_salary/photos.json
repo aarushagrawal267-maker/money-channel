@@ -22,7 +22,38 @@
    "label": "A MARKET IN INDIA"
   }
  ],
- "recreations": [],
+ "recreations": [
+  {
+   "id": "R1",
+   "where": "2B (chapter II, lines 27-30)",
+   "kind": "typed RECREATION card (items.RecCard, Karma), no emblem, no letterhead",
+   "header": "PLFS 2025 · TABLE 51",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "Estimates may be subject to high sampling fluctuations.",
+   "source": "[PLFS-AR-2025] MoSPI, Annual Report PLFS 2025 (Jan-Dec 2025), the note under Table 51; facts.py S2B_CARD asserts the lines word for word against the research docstring",
+   "marked": "'to high sampling' on 'high', 'fluctuations.' on 'fluctuations'; stamped SELF-REPORTED on 'self-reported'"
+  },
+  {
+   "id": "R2",
+   "where": "2E (chapter II, lines 37-38)",
+   "kind": "typed RECREATION card (items.RecCard, Karma), no logo",
+   "header": "WORLD INEQUALITY LAB · WORKING PAPER · MAR 2024",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "To get a sense of just how skewed the distribution is, one would have to be at nearly the 90th percentile to earn the average income in India.",
+   "source": "[WIL-2024] World Inequality Lab WP 2024/09, 'Income and Wealth Inequality in India, 1922-2023' (Mar 2024); facts.py S2E_CARD asserts the lines word for word",
+   "marked": "the second line on 'nearly'"
+  },
+  {
+   "id": "R3",
+   "where": "3E (chapter III, line 52)",
+   "kind": "typed RECREATION card (items.RecCard, Karma), no logo",
+   "header": "IHD AND ILO · INDIA EMPLOYMENT REPORT 2024 · MAR 2024",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "While wages of casual labourers maintained a modest upward trend during 2012-22, real wages of regular workers either remained stagnant or declined.",
+   "source": "[ILO-IER-2024] IHD and ILO, India Employment Report 2024, executive summary (Mar 2024); facts.py S3E_CARD asserts the lines word for word",
+   "marked": "the second line on 'real'"
+  }
+ ],
  "photo_leads_not_fetched": [
   "Commons leads in the research's PHOTOS (Science City Kolkata 1994 workers, CC BY 3.0; Construction_workers_(2018), CC BY-SA 4.0; Manufacturing_of_Corrugated_Paper, CC BY-SA 4.0; Chandni Chowk 2015, CC BY 2.0): not fetched in stage 1 (Wikimedia / Openverse throttle this machine; the film is drawn). A later stage may fetch one with tools/fetch_photo.py (CC BY / CC0 / PD only) and LOOK at it first (no identifiable private person as the subject, no child at work, no logo).",
   "Not to be presented as India: assets/photos/office_workers_desks.jpg (Vilnius), construction_worker_welding.jpg (not shown to be in India); avoid infosys_pyramid_bangalore.jpg (implies an employer)."

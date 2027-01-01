@@ -1,6 +1,11 @@
 # L042_india_salary: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (1 Jan 2027 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
+STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (AVERAGE VS TYPICAL, lines 26-40) and III (NOMINAL VS REAL,
+lines 41-54): `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK in facts.py, new items at the end of items.py, hero /
+typed of lines 26-54, three RECREATION cards (R1-R3), answers B (2F) and C (3F), with self-review (probe sheets, strips, 720p
+drafts with frame sheets, checks42 0 findings over 0-252 s, rule442 clean but for the three quotes). See "Done (stage 2)" and
+"What stage 3 must know (from stage 2)".
+Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
 script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en, lines 21, 27, 43, 50, 53, 54 re-voiced, FROZEN), meta.json,
 the photo (P01 a market in India, CC BY 2.0; planned for VI), the look and LAYOUT.md, the scaffold (scene.py, items.py,
 probe_ch.py) and chapter I (with the hook) to the full standard, with self-review (probe sheet, strips, a 720p draft, checks).
@@ -110,6 +115,165 @@ people, COMPUTED); figures painted in their world's colour: **SALARIED blue, SEL
 CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig / head), Amiko (cond / condb / label), Karma
 (serif: tickets, RECREATION cards). New for the channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
 
+## Done (stage 2, 1 Jan 2027 UTC)
+
+- `chapters/ch02.py` and `chapters/ch03.py` (below); hero / typed of lines 26-54 (`heroes42_s2.py`, the typed strings built from
+  facts.py; make_beats **0 warnings**; id / text / spoken / gap_after of all 95 lines asserted unchanged against
+  `script_voiced.json`; fact_notes untouched; the frozen voice files' md5s re-checked OK against `tools/long_film/L042/voice_hash.txt`).
+- **facts.py: a STAGE-2 BLOCK** (`insert_block42_s2.py` + `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<<
+  STAGE-2 BLOCK END`, above the "later stages" line; the MODEL and FILM BLOCKS untouched: the script asserts everything outside the
+  block equals stage 1's md5 b2a71f91...). **md5 of facts.py after stage 2: 1b722ab80abd88ccde8396a7f49f82e6** (= stage 3's protected base). The block
+  holds every on-screen string of II-III, computed and asserted: helpers `_q` / `_card` (a RECREATION card's lines, joined, stand
+  word for word in the research docstring), `_sgn` (+1.7% / −4.1%, U+2212), `_idx`; `OCC`, `WIL_TAG` (RESEARCH ESTIMATE · INCOME PER
+  ADULT · NOT SALARY · 2022-23 · PUBLISHED MAR 2024: on every frame a WIL figure shows); II: `S2A_*` (the ILLUSTRATION's made-up bar
+  heights `S2A_BARS` / `S2A_GROW`, asserted: 8 OF 10 NOW UNDER IT), `S2B_*` (`S2B_ROWS` short NCO names + Table 51 values sorted,
+  `S2B_LINE`, `S2B_TICKS`, `S2B_RATIO` ≈ 4.1× + its inputs · COMPUTED, `S2B_TILES` 4, `S2B_BELOW` 5 OF 9, `S2B_CARD` = MoSPI's note,
+  `S2B_STAMP`), `S2C_*` (the board's plates, the made-up nine `S2C_BARS`, `S2C_SLIP` = RESEARCH + 2022-23 · PUBLISHED MAR 2024,
+  `S2C_LAB`, `S2C_YEAR` PER ADULT (20+) · PRE-TAX / NATIONAL INCOME, `S2C_STAMP` NOT SALARY), `S2D_*` (the queue's labels, median at
+  no. 50, average ONLY NEAR NO. 90, `S2D_BARS` ≈ ₹1.05 / ≈ ₹2.35 LAKH, `S2D_TICKS`, MORE THAN 2× + ₹2,34,551 ÷ ₹1,05,413 = 2.2× ·
+  COMPUTED), `S2E_*` (the WIL sentence as two card lines, the three groups 50 / 40 / 10 with 15% / 27.3% / 57.7%, `S2E_WIR`,
+  `S2E_PER_HEAD` 19× (not placed)), `S2F_*`, `ANSWER_B`; III: `YEARS`, `PAY`, `PAY_IDX`, `CPI_IDX` (the index points, asserted
+  100 / 105.7 / 111.1 / 117.5 and 100 / 105.7 / 110.9 / 113.3), `SRC_PAY`, `S3A_*`, `S3B_*` (ticks 100-120, the 2022-24 and 2025
+  changes, REAL +0.2% / REAL +3.5% IN 2025 with their inputs · COMPUTED, the loupe, `S3B_OCT` (Oct 2025 vs Oct 2024 = 0.25%,
+  re-computed from CPI_COMBINED and asserted), `S3B_NOTCOMP` NOT STRICTLY COMPARABLE), `S3C_*` (₹19,316 / ₹21,889 / ₹22,699, the CPI
+  calculation · COMPUTED), `S3D_*` (`S3D_PANELS`: each world's rural / urban real change with its 2017 / 2023 nominal inputs, the
+  verdicts, `S3D_CPI`), `S3E_*` (the IHD-ILO sentence as two card lines, the years 2012-2025, the three spans), `S3F_*`, `ANSWER_C`;
+  and **`PAYOFF_OVERRIDE`** = {2: (CLOSED · II · AVERAGE VS TYPICAL / AVERAGE ≠ TYPICAL / THE TOP LIFTS THE AVERAGE)} (stage 1's
+  accent plate repeated line 39 word for word). U3 keeps stage 1's draft. No number typed by hand in the chapters.
+- `items.py`: new items at the END (listed in the module docstring under "Written for L042 (stage 2)"): `AvgDemo`
+  (2A: painted earners with bars and a dashed average line computed from the bars' current heights), `PBar` (a painted bar or
+  column rolled on: horizontal / vertical, up or down; a hatched `ext` part; an `inner` label lit on its word; a `lane` laid out on
+  arrival, `lane_out` fades it; `pulse`, `tint`), `TileMarks` (a ratio as copies of the shorter bar laid along the longer), `BoxMark`,
+  `VBracket`, `Dot`, `Hatch` (a hatched zone; `pulse_t` flares it), `MiniBoard` (a small indicator board: plates slide in; an EMPTY
+  slot marked), `CellBar` (100 cells, fractional groups), `FanBand` (who holds what), `Loupe` (a magnifier that re-draws segments
+  magnified, widths kept), `LitTxt2` (ghost -> white -> yellow). The stage-1 items are unchanged.
+- `photos.json` `recreations`: R1 (MoSPI's Table 51 note), R2 (WIL's sentence), R3 (the IHD-ILO sentence); `credits.md` updated.
+- Helper scripts: `insert_block42_s2.py`, `facts/stage2_block.py`, `heroes42_s2.py`, `words42.py`, `tw42.py` (scratchpad and
+  `tools/long_film/L042/`, README updated).
+
+### What chapter 2 contains (`chapters/ch02.py`, II · AVERAGE VS TYPICAL, row 2, y 3,000, running LEFT, 2A at x 27,000 ... 2F at 0)
+
+- **2A (26) HOW AN AVERAGE WORKS** (ILLUSTRATION · 10 MADE-UP EARNERS · NO REAL VALUES): ten blue painted earners, a cream bar above
+  each. **Chapter II's revealing move**: the camera arrives CLOSE (zoom 1.15) on the first eight; the bars brighten in turn on "adds";
+  the dashed yellow THE AVERAGE line draws on "divides" at the mean of the bars; on "big" the two right bars grow tall (out of the
+  close frame) and the line rises with them (computed from their heights as they grow) while the camera pulls back to the station and
+  reveals them; TOTAL ÷ 10; 8 OF 10 NOW UNDER IT on "pull".
+- **2B (27-30) AVERAGE PAY BY JOB GROUP** (₹ / MONTH · GROUP AVERAGES, NOT HEAD COUNTS; ONE SCALE FROM ₹0; PLFS 2025 · TABLE 51 ·
+  REGULAR WAGE/SALARIED · JAN-DEC 2025 · RELEASED 27 MAR 2026): nine blue bars (managers at the top), empty lanes laid out on arrival
+  (they fade once all are drawn), the yellow dashed AVERAGE, ALL SALARIED · ₹22,699 line from arrival; the bars roll on from
+  "twelve" (₹12,270, elementary occupations) up to "fifty" (₹50,408, managers), the values inside the bars (outside where they would
+  cross the line). Line 28: ELEMENTARY OCCUPATIONS / MANAGERS turn yellow and are boxed on their words; four yellow copies of the
+  lowest bar laid along the highest (+ a dashed remainder) and ≈ 4.1× lands on its yellow block on "four" (₹50,408 ÷ ₹12,270 ·
+  COMPUTED; "≈ ?.?×" before). Line 29: the five bars under the line pulse, a bracket, 5 OF 9 on "Five", UNDER THE LINE on "below".
+  R1 (MoSPI's note, PLFS 2025 · TABLE 51, RECREATION · REAL WORDS) sits on the right from arrival; line 30: SELF-REPORTED stamped
+  on it on "self-reported"; its lines marked on "high" and "fluctuations".
+- **2C (31-33) AVERAGE OR MEDIAN?**: a small black indicator board (PLFS 2025 · THE SURVEY'S EARNINGS TABLES): the AVERAGE plate
+  slides in (PUBLISHED, yellow) on "averages"; the MEDIAN slot stays empty (NOT PUBLISHED), its outline flashes yellow on "medians";
+  nine made-up earners in order, the middle one ringed on "middle" (MEDIAN = MIDDLE OF THE LINE · ILLUSTRATION); THE SURVEY REPORTS
+  AVERAGES ONLY: NO MEDIAN. Right: a manila slip RESEARCH ESTIMATE (from arrival) whose subs NOT AN OFFICIAL STATISTIC / 2022-23 ·
+  PUBLISHED MAR 2024 light on "research"; WORLD INEQUALITY LAB painted as line 32 ends (the voice says the name: rule 5). Line 33:
+  1D's month page (SALARY · ₹ / MONTH) ≠ a grey dial with its own unit (1 YEAR; needle swings on "income"; PER ADULT (20+) · PRE-TAX
+  / NATIONAL INCOME: line 33's words are not typed) and NOT SALARY stamped across the dial on "not".
+- **2D (34-36) 100 ADULTS · LOWEST TO HIGHEST INCOME** (WIL_TAG under the heading; WORLD INEQUALITY LAB · 2022-23 · PUBLISHED MAR
+  2024 · TABLE 2 at the foot): two rows of 50 painted adults (pale paint: not a world), NO. 1 / NO. 51 / NO. 100; no. 90 ringed and
+  THE AVERAGE: ONLY NEAR NO. 90 on "average" (the WIL sentence); bars on one scale from ₹0 (₹ A YEAR, PER ADULT): the AVERAGE bar and
+  ≈ ₹2.35 LAKH on "two point"; no. 50 ringed (NO. 50 · THE MEDIAN) on "middle", the MEDIAN bar and ≈ ₹1.05 LAKH on "one point"
+  ("?" on both yellow blocks before); line 36: two yellow copies of the median bar along the average bar and MORE THAN 2× on
+  "twice" (₹2,34,551 ÷ ₹1,05,413 = 2.2× · COMPUTED).
+- **2E (37-38)**: R2 (WIL · WORKING PAPER · MAR 2024; the whole sentence; the second line marked on "nearly"); two 100-cell bars
+  ADULTS / NATIONAL INCOME (1 CELL = 1% · 2022-23 · WIR 2026 · TOP 10%: 58% IN 2024; WIL_TAG): the top 10 cells light yellow on
+  "top", 57.7 income cells fill yellow and 57.7% lands on "fifty-seven", a yellow band joins them; the middle 40 / 27.3 (grey) on
+  "national"; the bottom 50 / 15 (pale) on "bottom", 15% on "fifteen".
+- **2F (39-40) ANSWER B**: 2B's nine bars small (5 OF 9 UNDER THE ₹22,699 AVERAGE · PLFS 2025 · TABLE 51), the five under the line
+  re-tint and pulse on "typical", the four above pulse and a yellow arrow rises on the line on "lift"; a NEW ticket B (THE SALARIED /
+  TYPICAL, OR LIFTED?) punched on "not", B · ANSWERED / AVERAGE ≠ TYPICAL; ticket C printed pale, lit on "prices" (the hand-off);
+  NEXT: III · NOMINAL VS REAL and the yellow arrow out LEFT; Veil at E(40) + 0.1. Then scene.py's turn (U2: the override; J3).
+
+### What chapter 3 contains (`chapters/ch03.py`, III · NOMINAL VS REAL, row 3, y 6,000, running RIGHT, 3A at x 0 ... 3F at 27,000)
+
+- **3A (41-42) REGULAR WAGE/SALARIED · AVERAGE ₹ / MONTH**: 1D's month page (PRECEDING CALENDAR MONTH); three blue columns on one
+  scale from ₹0 (ticks ₹0 / ₹10,000 / ₹20,000), laid out as lanes with "?" yellow blocks; 2022 rises and ₹19,316 lands on
+  "nineteen"; 2023 (₹20,408, not spoken) rises as line 42 starts; 2024 and ₹21,455 on "twenty-one"; = 100 / 105.7 / 111.1 under the
+  years (INDEX, 2022 = 100 · COMPUTED); on "eleven" a dashed line at 2022's height, a bracket and +11.1% (2022 TO 2024 · COMPUTED);
+  2022-2024: SAME SURVEY DESIGN; PLFS ANNUAL REPORT 2025 · STATEMENT 11 · RELEASED 27 MAR 2026.
+- **3B (43-47) PAY VS PRICES · INDEX, 2022 = 100, COMPUTED** (heading centred; PAY: PLFS 2025 · STATEMENT 11 · PRICES: MOSPI CPI ·
+  2012 = 100 · CALENDAR-YEAR AVERAGES): straight segments between the yearly points ONLY, a dot at each; pay blue (wide), prices
+  white (thin, on top): PAY +11.1% from arrival; the price line draws over "consumer price index", PRICES +10.9% / CPI, YEAR
+  AVERAGE on "ten". **Chapter III's revealing move**: line 44 the camera pushes in on 2024 (zoom 1.45; nothing cut at the edges) and a
+  steel loupe (× 6 MAGNIFIED) shows the hair's gap between 111.1 and 110.9; REAL +0.2% on "zero" (PAY +11.1% VS PRICES +10.9% /
+  2022-24 · COMPUTED). Line 45: the camera pulls back; the 2025 column hatched (2025 · NEW SURVEY DESIGN) from "twenty twenty-five";
+  the 2025 segments draw DASHED: +5.8% on "five point", +2.2% on "two point" (PAY 117.5 / PRICES 113.3 at their ends); the manila slip
+  OCT 2025 / PRICES +0.25% ON OCT 2024 / THE LOWEST IN THIS PERIOD on "quarter". Line 46: REAL +3.5% IN 2025 on a yellow block in the
+  2025 column on "three" (+5.8% PAY VS +2.2% PRICES · COMPUTED). Line 47: the hatch flares on "design"; NOT STRICTLY COMPARABLE
+  stamped (yellow) on "comparable" (MoSPI's "may not be strictly comparable" is not typed during line 47: rule 5).
+- **3C (48) 2022'S PAY AT 2025 PRICES** (₹ / MONTH · ONE SCALE FROM ₹0 · MOSPI CPI ...): three bars: 2022 · AS PAID ₹19,316; 2022 PAY
+  · AT 2025 PRICES: the same bar, its price part hatched on "worth", ₹21,889 on its yellow block on "twenty-one" ("?" before) with
+  ₹19,316 × 195.08 ÷ 172.15 (CPI 2025 ÷ CPI 2022) · COMPUTED; 2025 · AS PAID ₹22,699 (2025: NEW DESIGN · NOT STRICTLY COMPARABLE);
+  dashed guides at 19,316 and 21,889; on "most" the 2025 bar's price part is hatched (PRICES) and its real part lit yellow (REAL).
+- **3D (49-51) SIX YEARS ON · AFTER PRICES** (JUL-SEP 2017 VS JUL-SEP 2023 · RURAL AND URBAN SEPARATELY · OLD DESIGN; PLFS 2017-18 AND
+  2023-24 · JUL-SEP QUARTERS · OLD DESIGN · REAL CHANGE COMPUTED; EACH PAIR DEFLATED BY MOSPI CPI (2012 = 100), RURAL OR URBAN, JUL-SEP
+  AVERAGES): three panels with their own measures (₹ / MONTH, ₹ GROSS / 30 DAYS, ₹ / DAY WORKED), the same % scale, "?" values
+  laid out; salaried bars (+0.4% rural, +1.7% urban: slivers) on "salaried", ROUGHLY FLAT on "roughly"; self-employed bars fall
+  (−1.7%, −4.1%) on "self", SLIGHTLY DOWN on "slipped"; casual bars rise (+22.4%, +21.7%) on "twenty-two", UP ≈ 22% · LOW BASE and the
+  low base (2017 ₹232 / 2023 ₹387, 2017 ₹294 / 2023 ₹497) boxed on "low". Each bar's 2017 / 2023 nominal pair under it.
+- **3E (52)**: R3 (IHD AND ILO · INDIA EMPLOYMENT REPORT 2024 · MAR 2024; the whole sentence, the second line marked on "real");
+  THREE LOOKS AT THE YEARS: a rail 2012-2025 with the report's 2012-22 (yellow, on "report"), the older survey's two quarters (dots)
+  and the PLFS calendar years 2022-2025 (2025: new design).
+- **3F (53-54) ANSWER C**: 3B's chart small (2025 hatched, dashed): the 2024 near-touch ringed on "Barely", the 2025 parting on
+  "twenty-five"; a NEW ticket C (YEARLY RAISES / REAL, AFTER PRICES?) punched on "Barely", C · ANSWERED, 2022-24: REAL +0.2% · 2025:
+  +3.5% on "until" (COMPUTED · 2025: NEW DESIGN under the chart); NEXT: IV · WHAT MOVES EARNINGS and the yellow arrow out RIGHT;
+  Veil at E(54) + 0.1. Then scene.py's turn (U3: stage 1's draft; J4 -> chapter 4's placeholder).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` / `out/contact_ch03.jpg` (a still per line plus extras at the 2A arrival and reveal, 2B's tiles, the 3B
+  push-in, loupe and pull-back, 3B's 2025, both turns); `out/strips_ch02.jpg` (1F -> U1 -> footbridge -> J2 -> 2A, the 2A reveal, every
+  station move, 2F -> U2 -> J3 -> 3A) and `out/strips_ch03.jpg` (every move, the 3B push and pull, 3F -> U3 -> J4 -> 4A placeholder):
+  the joins are clean; mid-move frames show the bench, the handcart, the water cooler or the newspaper bundles. 1080p stills of 2B,
+  2C, 2D, 2E at their fullest and close-ups of 2C's measures and 2D's queue were looked at (scratch files, deleted). The 720p drafts with the voice
+  **`out/draft_ch02.mp4`** (103.0-178.6 s, 234 s on 3 workers, re-made on the final code) and **`out/draft_ch03.mp4`**
+  (175.0-252.6 s, 249 s; the final ch03 code), with frames pulled at the hit words
+  (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`): every figure is "?" (or absent) before its word and whole on it, never an
+  in-between value; bars and columns grow as pictures; every chart point is a research value (the index points and the CPI are the
+  research's, asserted); no line is drawn between years (straight segments between yearly points only; 2025 dashed and hatched);
+  every COMPUTED / ILLUSTRATION / RESEARCH ESTIMATE / source / date label is present where its figure shows.
+- `checks42.py films/L042_india_salary 0 252 0.25`: **0 findings** (chapter I unchanged too). `rule442.py films/L042_india_salary 1
+  54`: only the three RECREATION quotes (lines 30, 37, 52: the accepted exception). `make_beats.py`: **0 warnings**. `facts.py`:
+  every assert passes. Voice md5s OK. `scene.py` and `chapters/ch01.py` unchanged (md5 as stage 1).
+  md5 after stage 2: facts.py 1b722ab80abd88ccde8396a7f49f82e6, items.py 5fed2d4c1d35b6bc4e4c30b4511adf2a, chapters/ch02.py
+  aa6aebe563d5bd6d02c3b1ce6d8c2e76, chapters/ch03.py 4885e4e081d457973a7acb0c603acb54 (scene.py e4ba34db..., ch01.py 8788424b...).
+- Fixed after the passes: every Inlay in the first draft was centred (kit Txt's default), cutting the headings at the left edge
+  (the chapters' `inlay()` now defaults to align left); 2B's values crossed the ₹22,699 line (outside the bars for technicians and
+  clerical; the managers' value outside so the tiles can lie along its bar), the lanes cluttered 5 OF 9 (they fade once drawn), the
+  card's header ran past the card (shorter header, wider card), the right column was empty for 12 s (R1 on arrival), the two named
+  ends were drawn twice (one `LitTxt2`: ghost -> white -> yellow); 2C's two bottom lines overlapped; 2D's adults were too small to
+  read as people (painted larger, no squares, a queue line at their feet) and its sub ran past the right margin; 3A's caption hit the
+  ticks; 3B's REAL label and the loupe's label collided and the push-in cut the sub at the left (REAL moved left, the push centred
+  further right), the OCT slip overlapped REAL (moved under it), the connector crossed the lines (removed), the violet stamp did not
+  read on cement (yellow); 3C's rows crowded; 3D's panel titles were ghosts during line 49 (lit on arrival) and its area labels were
+  19.4 px caps (70); 3E's last span label ran off the right (right-aligned); 3F's chart was small (larger) and its NEXT label crossed
+  the right margin. Rule 5: UP ≈ 22% · A LOW BASE -> UP ≈ 22% · LOW BASE ("from a low base"); WORLD INEQUALITY LAB painted after line 32;
+  line 33's "income per adult, before tax" not typed there; U2's accent plate overridden.
+
+### Unsure (stage 2)
+
+- **The 2A and 2C illustrations** use made-up heights (in facts.py, labelled ILLUSTRATION on screen, no rupee values). 2C's nine
+  earners are "a line" for what a median is; 2D is the real (WIL) queue.
+- **2D's queue**: the 100 adults carry no individual incomes (the research has only the median, the p90 threshold, the group
+  averages): only no. 50 (the median) and "near no. 90" (WIL's own sentence) are marked; nothing else about the queue is a value.
+- **2B's short names**: TECHNICIANS, ASSOCIATE PROF. (Technicians and associate professionals), PLANT, MACHINE OPERATORS, SKILLED
+  FARM, FOREST, FISHERY (Skilled agricultural, forestry, fishery), SERVICE AND SALES, CLERICAL SUPPORT: shortened to fit the label
+  column at 70 px (`S2B_SHORT`).
+- **3B's push-in** lands REAL +0.2% while the camera rests at zoom 1.45; the chart's year labels and sources are out of frame then
+  (by design: nothing is cut at the edges; checks42 clean). The loupe is a picture of the 0.19-point gap (× 6), labelled.
+- **The 2025 pay and price segments** are dashed and the column hatched from their first frame (line 45), before line 47 says why;
+  NOT STRICTLY COMPARABLE is stamped on line 47 (the words MAY NOT BE are not typed while line 47 is spoken).
+- **3D's % bars share one scale across the three panels** (real % change is unitless); the rupee measures stay in their own panels
+  and are never on one axis.
+- **U2** is overridden (above); **U3** keeps stage 1's draft (2022–24: PAY +11.1% · PRICES +10.9% / REAL GAIN ABOUT 0.2% · COMPUTED).
+- `S2E_PER_HEAD` (19×, COMPUTED) is defined but not placed (2E had no room for a fourth note line).
+- The drafts' sound is the voice only (stage 4 builds the effects; the new items cue "tick" / "slide" / "pencil" / "pop" / "stamp").
+
 ## Done (stage 1, 1 Jan 2027 UTC)
 
 - `facts.py`: a header (layout, CARE short form), the research file's docstring VERBATIM (every source tag), then **lines
@@ -183,8 +347,8 @@ CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig /
   (16), localizations es / pt / hi / id / de / fr (titles 52-57 characters; Hindi in Devanagari), `sources` (16, with URLs),
   `disclaimer`, `care`, a thumbnail block (the real thumbnail is the hook frame: `thumb_t` 18.0 s = 1A with 24 figures lit and
   23.6% OF WORKERS landed; stage 4 decides on the render and LOOKS at the png), `pillar` **earn_more**, `currency`, `airs`, YouTube
-  chapters as `{"title", "line"}` (16, the first at line 1, the shortest 13 s), `end_screen` {start 444.301, end 460.301,
-  after line 93}, `lead` 0.4, `tail` 5.364 (set by `set_tail42.py`: the finale's three lines last 15.8 s, so the end screen is the
+  chapters as `{"title", "line"}` (16, the first at line 1, the shortest 13 s), `end_screen` {start 445.828, end 461.828,
+  after_line 93} (stage 2 corrected this text to meta.json's values), `lead` 0.4, `tail` 5.364 (set by `set_tail42.py`: the finale's three lines last 15.8 s, so the end screen is the
   last 16 s from L(94) - 0.4; the whole station is parked from L(93) - 0.45). Generator: `make_meta42.py` (re-run after any timing
   change).
 - `photos.json` + `assets/`: **P01** `P01_india_vegetable_market.jpg` (shankar s., CC BY 2.0, Flickr via Openverse; already credited
@@ -356,8 +520,8 @@ CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig /
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I Three worlds of work (with the hook) | `chapters/ch01.py` | 1-25 | 0.40 | 103.69 | 103.3 s | 312 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II Average vs typical | `chapters/ch02.py` | 26-40 | 106.49 | 175.40 | 68.9 s | 217 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III Nominal vs real | `chapters/ch03.py` | 41-54 | 178.20 | 249.20 | 71.0 s | 217 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II Average vs typical | `chapters/ch02.py` | 26-40 | 106.49 | 175.40 | 68.9 s | 217 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III Nominal vs real | `chapters/ch03.py` | 41-54 | 178.20 | 249.20 | 71.0 s | 217 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV What moves earnings | `chapters/ch04.py` | 55-67 | 252.00 | 322.27 | 70.3 s | 209 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V The tax mirror | `chapters/ch05.py` | 68-79 | 325.07 | 376.11 | 51.0 s | 177 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI Questions to ask | `chapters/ch06.py` | 80-92 | 378.91 | 437.68 | 58.8 s | 178 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -373,6 +537,31 @@ Total **461.828 s (7:41.8)**, **1,364 spoken words**, 95 lines; end screen 445.8
 balance per stage: stage 1 (lines 1-25) 312 words / 103.3 s; stage 2 (26-54) 434 / 142.7 s; stage 3 (55-79) 386 / 124.1 s; stage 4
 (80-95) 232 / 77.6 s + the sound, render and pipeline work (the brief's guide: about 300 / 380 / 380 / 300). Pauses between chapters:
 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
+
+## What stage 3 must know (from stage 2)
+
+- **facts.py**: stage 2's protected base md5 is **1b722ab80abd88ccde8396a7f49f82e6**. Add a STAGE-3 BLOCK the same way (`insert_block42_s3.py`, a copy of
+  `insert_block42_s2.py` with that md5 and the STAGE-3 markers; it must assert everything outside its own markers, the STAGE-2 block
+  included, is unchanged). Names already bound by stage 2 (scan before adding): `_q`, `_card`, `_sgn`, `_idx`, `OCC`, `WIL_TAG`,
+  `YEARS`, `PAY`, `PAY_IDX`, `CPI_IDX`, `SRC_PAY`, every `S2A_*` .. `S2F_*` and `S3A_*` .. `S3F_*`, `ANSWER_B`, `ANSWER_C`,
+  `PAYOFF_OVERRIDE` (extend it with `PAYOFF_OVERRIDE.update({4: ...})` in your block rather than rebinding it, or rebind it with key 2
+  kept).
+- **Callbacks stage 3 can use**: 4A's place station may echo 1F's grids (stage 1) and use `PBar` for URBAN ₹26,247 vs RURAL ₹17,841
+  on one scale; 4B ("the group averages spanned about four times") may bring back 2B's bars small (2F already draws them small:
+  copy its loop, `SF`, rows from `F.S2B_ROWS`) with `TileMarks` for the ≈ 4×; 4D's three 100-cell squares can be `CellBar`s (or
+  10 x 10 grids); `Hatch` + F.NOT_COMPARABLE for the 2024 ghost outlines (2024 -> 2025 is not like-for-like); `MiniBoard` for a
+  small board of plates; `Dot` / `Rule` for any yearly line (straight segments between known points only).
+- **Patterns kept in stage 2**: the chapters' `inlay()` helper defaults to align LEFT (kit Txt's default is centre: that was the
+  first draft's biggest bug); no station arrives half-empty (lanes, "?" blocks, ghost labels, pale slips, cards on arrival); a
+  label with a figure is hidden until its word; `land()` for every figure; yellow blocks laid out with "?" before the word; a
+  RECREATION card is laid out from arrival and marked on the words (`hi=`); rule 5 is checked with `rule442.py` AND make_beats (a
+  typed phrase of 3+ words split at "+ · , ;" must not be a substring of the line's caption); a name the voice says (e.g. "World
+  Inequality Lab's") is painted only after that line ends.
+- **Camera**: chapter II's reveal is the 2A pull-back, chapter III's the 3B push-in (zoom 1.45) with the loupe. A push-in must frame a
+  region where no text crosses the frame edges (centre the heading, keep sources out of frame) and nothing readable sits below 74 %:
+  checks42 measures it.
+- **Sizes**: Kanit labels need 70 (68 gives 19.9 px caps at zoom 0.9105); Amiko notes 64; Karma cards 70-84; notes on the cement in
+  NOTE (222, 220, 210), a little brighter than FMUTE. Stamps on cement read in yellow (violet only on cream cards / dials).
 
 ## What stages 2-4 must know
 
@@ -420,7 +609,8 @@ balance per stage: stage 1 (lines 1-25) 312 words / 103.3 s; stage 2 (26-54) 434
   `StrikeMark` / `Bracket` "pencil", `IndicatorPlates` "slide", `Flash` "stamp", `NumeralLit` "pop"). Good fits for this world: a
   platform at 7:40 (a far train horn once, rails ticking, a station bell, a ticket clipper's clack, footsteps on the footbridge's steel
   plate, a tin plate sliding into the indicator board); no cash register, no siren, no announcement voice with words.
-- **The end screen**: `meta.json` `end_screen` {start = L(94) - 0.4 = 444.301, end = start + 16.0 = 460.301}; the placeholder finale
+- **The end screen**: `meta.json` `end_screen` {start = L(94) - 0.4 = **445.828**, end = start + 16.0 = **461.828** (the film's last
+  16 s; L(94) = 446.228); corrected by stage 2 from a stale 444.301-460.301}; the placeholder finale
   parks the whole station 6-54 % across from L(93) - 0.45 (the right 40 % is the dark beyond). Keep any frame-fixed overlay
   (`ctx.disclaimer`, off from `ctx.t_final`) and every closing text left of about 54 % then.
 
@@ -501,6 +691,9 @@ as upload.py builds it), `set_tail42.py`, `chtable42.py`, `make_est42.py`, `name
 `splice42.py` (re-voice ONE line; ALWAYS pass `REQUIRE=<word>`), `medium_check42.py`, `sheet42.py`, `still42.py`, `hdsheet42.py`,
 `strips.py`, `frames.py`, `times42.py`; generic copies: `line_retest35.py`, `merge_vc.py`, `landcheck35.py`, `endcheck35.py`;
 `insert_block42_s2.py` (a TEMPLATE for stage 2: set `STAGE1_MD5` to facts.py's stage-1 md5 above, write `facts/stage2_block.py`).
+Stage 2 wrote (scratchpad and `tools/long_film/L042/`): `insert_block42_s2.py` (used: + `facts/stage2_block.py`), `heroes42_s2.py`
+(hero / typed of lines 26-54), `words42.py` (every spoken word of lines A..B with its heard time: pick W() words),
+`tw42.py` (text widths with the film's fonts).
 Later stages: copy it as `insert_block42_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes42.py` as
 `heroes42_sN.py`.
 
@@ -543,7 +736,8 @@ Later stages: copy it as `insert_block42_sN.py` with the previous stage's facts.
       draft with its frames sheet; helper scripts in `tools/long_film/L042/`.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 26-54); answers B (2F) and C (3F).
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 26-54): built, probed, stripped, checked (checks42, rule442,
+      make_beats), 720p drafts with frame sheets; facts STAGE-2 BLOCK; answers B (2F) and C (3F); R1-R3 recreations.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 55-79).
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 80-92, P01 placed) and the finale (`chapters/finale.py`, 93-95), continuity, sound,
       the full render, captions, thumbnail, pipeline files (`tools/film_spec.py`).

@@ -213,120 +213,120 @@
      "id": 26,
      "text": "An average adds everyone up and divides, so a few big earners can pull it up.",
      "spoken": "An average adds everyone up and divides, so a few big earners can pull it up.",
-     "hero": "PLAN 2A: an ILLUSTRATION of how an average works: ten figures with bars, one tall bar lifts the dashed average line",
-     "typed": "",
+     "hero": "2A (ILLUSTRATION): ten painted earners with bars; the camera arrives close; the bars brighten on 'adds', the dashed average line draws on 'divides'; two bars grow on 'big earners', the line rises with them and the camera pulls back",
+     "typed": "HOW AN AVERAGE WORKS · ILLUSTRATION · 10 MADE-UP EARNERS · NO REAL VALUES · TOTAL ÷ 10 · THE AVERAGE · 8 OF 10 NOW UNDER IT",
      "gap_after": 0.4
     },
     {
      "id": 27,
      "text": "Split the salaried by job, and the group averages run from ₹12,270 a month to ₹50,408.",
      "spoken": "Split the salaried by job, and the group averages run from twelve thousand, two hundred and seventy rupees a month to fifty thousand, four hundred and eight.",
-     "hero": "PLAN 2B: nine job-group bars on one scale (Table 51), ₹12,270 to ₹50,408; the dashed yellow line at ₹22,699",
-     "typed": "",
+     "hero": "2B: nine job-group bars on ONE scale from ₹0 (Table 51) roll on from 'twelve' (the bottom) to 'fifty' (the top); the dashed yellow line at ₹22,699 (all salaried)",
+     "typed": "AVERAGE PAY BY JOB GROUP · ₹ / MONTH · GROUP AVERAGES, NOT HEAD COUNTS · AVERAGE, ALL SALARIED · ₹22,699 · MANAGERS ₹50,408 · PROFESSIONALS ₹38,466 · TECHNICIANS, ASSOCIATE PROF. ₹26,175 · CLERICAL SUPPORT ₹24,289 · PLANT, MACHINE OPERATORS ₹17,301 · CRAFT AND RELATED TRADES ₹16,773 · SERVICE AND SALES ₹15,541 · SKILLED FARM, FOREST, FISHERY ₹13,377 · ELEMENTARY OCCUPATIONS ₹12,270 · ONE SCALE FROM ₹0 · PLFS 2025 · TABLE 51 · REGULAR WAGE/SALARIED · JAN-DEC 2025 · RELEASED 27 MAR 2026",
      "gap_after": 0.4
     },
     {
      "id": 28,
      "text": "Elementary occupations at the bottom, managers at the top: about four times apart.",
      "spoken": "Elementary occupations at the bottom, managers at the top: about four times apart.",
-     "hero": "PLAN 2B: elementary occupations at the bottom, managers at the top: ≈ 4.1× bracket (COMPUTED)",
-     "typed": "",
+     "hero": "2B: the two ends turn yellow; four copies of the lowest bar laid along the highest; ≈ 4.1× on 'four' (COMPUTED)",
+     "typed": "≈ 4.1× · ₹50,408 ÷ ₹12,270 · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 29,
      "text": "Five of the nine groups sit below the overall average.",
      "spoken": "Five of the nine groups sit below the overall average.",
-     "hero": "PLAN 2B: the 5 groups below the line ringed: 5 OF 9",
-     "typed": "",
+     "hero": "2B: the five bars under the line pulse; a bracket; 5 OF 9 on 'Five'",
+     "typed": "5 OF 9 · UNDER THE LINE",
      "gap_after": 0.4
     },
     {
      "id": 30,
      "text": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
      "spoken": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
-     "hero": "PLAN 2B: RecCard: 'Estimates may be subject to high sampling fluctuations.' (RECREATION) + SELF-REPORTED",
-     "typed": "",
+     "hero": "2B: MoSPI's note under Table 51 on a RECREATION card (its own words), stamped on 'self-reported', marked on 'high'",
+     "typed": "PLFS 2025 · TABLE 51 · [MoSPI's sampling note] · RECREATION · REAL WORDS · SELF-REPORTED",
      "gap_after": 0.45
     },
     {
      "id": 31,
      "text": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
      "spoken": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
-     "hero": "PLAN 2C: NO MEDIAN PUBLISHED (the statistics ministry publishes averages)",
-     "typed": "",
+     "hero": "2C: a small indicator board: the AVERAGE plate slides in on 'averages', the MEDIAN slot stays empty (marked on 'medians'); nine made-up earners, the middle one ringed on 'middle'",
+     "typed": "AVERAGE OR MEDIAN? · AVERAGE · PUBLISHED · MEDIAN · NOT PUBLISHED · PLFS 2025 · THE SURVEY'S EARNINGS TABLES · MEDIAN = MIDDLE OF THE LINE · ILLUSTRATION · THE SURVEY REPORTS AVERAGES ONLY: NO MEDIAN",
      "gap_after": 0.5
     },
     {
      "id": 32,
      "text": "For the middle, there is a research estimate: the World Inequality Lab's, for 2022-23.",
      "spoken": "For the middle, there is a research estimate: the World Inequality Lab's, for twenty twenty-two to twenty-three.",
-     "hero": "PLAN 2C: WORLD INEQUALITY LAB · 2022-23 · PUBLISHED MAR 2024 · RESEARCH ESTIMATE",
-     "typed": "",
+     "hero": "2C: the manila slip of the research estimate (laid out from arrival) lights on 'research'",
+     "typed": "RESEARCH ESTIMATE · NOT AN OFFICIAL STATISTIC · 2022-23 · PUBLISHED MAR 2024",
      "gap_after": 0.4
     },
     {
      "id": 33,
      "text": "It measures income per adult, before tax: not salary.",
      "spoken": "It measures income per adult, before tax: not salary.",
-     "hero": "PLAN 2C: INCOME PER ADULT, BEFORE TAX · NOT SALARY",
-     "typed": "",
+     "hero": "2C: the lab's name painted (as line 32 ends); 1D's month page (salary) ≠ a dial with its own unit (1 YEAR); the needle swings on 'income'; NOT SALARY stamped",
+     "typed": "WORLD INEQUALITY LAB · SALARY · ₹ / MONTH · 1 YEAR · PER ADULT (20+) · PRE-TAX · NATIONAL INCOME · NOT SALARY",
      "gap_after": 0.4
     },
     {
      "id": 34,
      "text": "The average adult: about ₹2.35 lakh a year.",
      "spoken": "The average adult: about two point three five lakh rupees a year.",
-     "hero": "PLAN 2D: the queue of 100 adults sorted by income; the AVERAGE ≈ ₹2.35 LAKH A YEAR",
-     "typed": "",
+     "hero": "2D: 100 painted adults in two rows of 50 (WIL 2022-23); the average ringed near no. 90; the AVERAGE bar on one scale from ₹0, ≈ ₹2.35 lakh lands on 'two point three five'",
+     "typed": "100 ADULTS · LOWEST TO HIGHEST INCOME · RESEARCH ESTIMATE · INCOME PER ADULT · NOT SALARY · 2022-23 · PUBLISHED MAR 2024 · NO. 1 · NO. 50 · NO. 51 · NO. 100 · THE AVERAGE: ONLY NEAR NO. 90 · AVERAGE · ≈ ₹2.35 LAKH · ₹ A YEAR, PER ADULT · ONE SCALE FROM ₹0 · WORLD INEQUALITY LAB · 2022-23 · PUBLISHED MAR 2024 · TABLE 2",
      "gap_after": 0.4
     },
     {
      "id": 35,
      "text": "The adult exactly in the middle, the median: about ₹1.05 lakh.",
      "spoken": "The adult exactly in the middle, the median: about one point zero five lakh.",
-     "hero": "PLAN 2D: the marker at no. 50: THE MEDIAN ≈ ₹1.05 LAKH",
-     "typed": "",
+     "hero": "2D: no. 50 ringed on 'middle'; the MEDIAN bar, ≈ ₹1.05 lakh lands on 'one point zero five'",
+     "typed": "NO. 50 · THE MEDIAN · MEDIAN · ≈ ₹1.05 LAKH",
      "gap_after": 0.4
     },
     {
      "id": 36,
      "text": "The average is more than twice the median.",
      "spoken": "The average is more than twice the median.",
-     "hero": "PLAN 2D: bars on one axis: MORE THAN 2× (COMPUTED 2.2)",
-     "typed": "",
+     "hero": "2D: two copies of the median bar laid along the average bar; MORE THAN 2× on 'twice' (2.2×, COMPUTED)",
+     "typed": "MORE THAN 2× · ₹2,34,551 ÷ ₹1,05,413 = 2.2× · COMPUTED",
      "gap_after": 0.45
     },
     {
      "id": 37,
      "text": "In the researchers' words, one would have to be at nearly the 90th percentile to earn the average income in India.",
      "spoken": "In the researchers' words, one would have to be at nearly the ninetieth percentile to earn the average income in India.",
-     "hero": "PLAN 2E: RecCard: 'one would have to be at nearly the 90th percentile to earn the average income in India' (WIL, MAR 2024)",
-     "typed": "",
+     "hero": "2E: WIL's sentence on a RECREATION card (exact words, Mar 2024), marked on 'nearly'; two 100-cell bars laid out",
+     "typed": "WORLD INEQUALITY LAB · WORKING PAPER · MAR 2024 · [WIL's 90th-percentile sentence] · RECREATION · REAL WORDS · ADULTS · NATIONAL INCOME",
      "gap_after": 0.5
     },
     {
      "id": 38,
      "text": "The top tenth of adults got 57.7% of national income; the bottom half, 15%.",
      "spoken": "The top tenth of adults got fifty-seven point seven percent of national income; the bottom half, fifteen percent.",
-     "hero": "PLAN 2E: 100-cell bar 15 / 27.3 / 57.7 (bottom 50 / middle 40 / top 10); WIR 2026: 58% in 2024",
-     "typed": "",
+     "hero": "2E: the top 10 cells light on 'top'; 57.7 income cells fill yellow and 57.7% lands on 'fifty-seven'; the middle; the bottom 50 / 15% on 'bottom' / 'fifteen'; bands join who to what",
+     "typed": "BOTTOM 50% · MIDDLE 40% · TOP 10% · 15% · 27.3% · 57.7% · 1 CELL = 1% · 2022-23 · WORLD INEQUALITY REPORT 2026 · TOP 10%: 58% IN 2024 · RESEARCH ESTIMATE · INCOME PER ADULT · NOT SALARY · 2022-23 · PUBLISHED MAR 2024",
      "gap_after": 0.5
     },
     {
      "id": 39,
      "text": "So no, an average is not the typical earner: a few high figures lift it.",
      "spoken": "So no, an average is not the typical earner: a few high figures lift it.",
-     "hero": "PLAN 2F: answer B: a NEW ticket B punched (B · ANSWERED · AVERAGE ≠ TYPICAL)",
-     "typed": "",
+     "hero": "2F: 2B's bars small; a NEW ticket B punched on 'not'; the four bars above the line pulse on 'lift'",
+     "typed": "SALARIED JOB GROUPS · 5 OF 9 UNDER THE ₹22,699 AVERAGE · PLFS 2025 · TABLE 51 · THE SALARIED · TYPICAL, OR LIFTED? · B · ANSWERED · AVERAGE ≠ TYPICAL",
      "gap_after": 0.45
     },
     {
      "id": 40,
      "text": "And pay rose every year. Did it beat prices?",
      "spoken": "And pay rose every year. Did it beat prices?",
-     "hero": "PLAN 2F: NEXT: III · NOMINAL VS REAL; arrow out LEFT",
-     "typed": "",
+     "hero": "2F: ticket C printed pale, lit on 'prices'; NEXT and the yellow arrow out LEFT; then the turn: U2, over the footbridge to J3",
+     "typed": "YEARLY RAISES · REAL, AFTER PRICES? · NEXT: III · NOMINAL VS REAL · (U2) CLOSED · II · AVERAGE VS TYPICAL / AVERAGE ≠ TYPICAL / THE TOP LIFTS THE AVERAGE",
      "gap_after": 2.8
     }
    ]
@@ -338,112 +338,112 @@
      "id": 41,
      "text": "In 2022, the salaried average was ₹19,316 a month.",
      "spoken": "In twenty twenty-two, the salaried average was nineteen thousand, three hundred and sixteen rupees a month.",
-     "hero": "PLAN 3A: the salaried-average line from 2022 = 100: ₹19,316 (2022)",
-     "typed": "",
+     "hero": "3A: 1D's month page; three columns on one scale from ₹0 laid out as slots; 2022 rises, ₹19,316 lands on 'nineteen'",
+     "typed": "REGULAR WAGE/SALARIED · AVERAGE ₹ / MONTH · PRECEDING CALENDAR MONTH · 2022 · ₹19,316 · = 100 · INDEX, 2022 = 100 · COMPUTED · PLFS ANNUAL REPORT 2025 · STATEMENT 11 · RELEASED 27 MAR 2026",
      "gap_after": 0.4
     },
     {
      "id": 42,
      "text": "By 2024, it was ₹21,455: up 11.1%.",
      "spoken": "By twenty twenty-four, it was twenty-one thousand, four hundred and fifty-five: up eleven point one percent.",
-     "hero": "PLAN 3A: ₹21,455 (2024): +11.1%",
-     "typed": "",
+     "hero": "3A: 2023 and 2024 rise; ₹21,455 lands on 'twenty-one'; a bracket and +11.1% on 'eleven' (COMPUTED)",
+     "typed": "₹20,408 · ₹21,455 · 105.7 · 111.1 · +11.1% · 2022 TO 2024 · COMPUTED · 2022-2024: · SAME SURVEY DESIGN",
      "gap_after": 0.4
     },
     {
      "id": 43,
      "text": "But prices, by the statistics ministry's consumer price index, rose 10.9%.",
      "spoken": "But prices, by the statistics ministry's consumer price index, rose ten point nine percent.",
-     "hero": "PLAN 3B: the CPI line (calendar averages): +10.9% (MOSPI CPI · 2012 = 100)",
-     "typed": "",
+     "hero": "3B: the index chart; the pay line (straight segments between yearly points); the price line draws on over 'consumer price index', +10.9% on 'ten': the two lie on top of each other",
+     "typed": "PAY VS PRICES · INDEX, 2022 = 100, COMPUTED · PAY +11.1% · PRICES +10.9% · CPI, YEAR AVERAGE · PAY: PLFS 2025 · STATEMENT 11 · PRICES: MOSPI CPI · 2012 = 100 · CALENDAR-YEAR AVERAGES",
      "gap_after": 0.4
     },
     {
      "id": 44,
      "text": "So two years of raises bought about 0.2% more.",
      "spoken": "So two years of raises bought about zero point two percent more.",
-     "hero": "PLAN 3B: the lines lie on top of each other: REAL +0.2% (COMPUTED)",
-     "typed": "",
+     "hero": "3B: the camera pushes in on 2024; a loupe (× 6) shows the hair's gap; REAL +0.2% on 'zero' (COMPUTED)",
+     "typed": "× 6 MAGNIFIED · REAL +0.2% · PAY +11.1% VS PRICES +10.9% · 2022-24 · COMPUTED",
      "gap_after": 0.55
     },
     {
      "id": 45,
      "text": "Then 2025: pay up 5.8%, prices only 2.2%, with inflation as low as a quarter of one percent in October.",
      "spoken": "Then twenty twenty-five: pay up five point eight percent, prices only two point two percent, with inflation as low as a quarter of one percent in October.",
-     "hero": "PLAN 3C: 2025: pay +5.8%, prices +2.2%; OCT 2025: 0.25%",
-     "typed": "",
+     "hero": "3B: pull back; the 2025 column hatched; the 2025 segments draw dashed: +5.8% on 'five point', +2.2% on 'two point'; the OCT 2025 slip on 'quarter'",
+     "typed": "2025 · NEW SURVEY DESIGN · +5.8% · +2.2% · PAY 117.5 · PRICES 113.3 · OCT 2025 · PRICES +0.25% ON OCT 2024 · THE LOWEST IN THIS PERIOD",
      "gap_after": 0.4
     },
     {
      "id": 46,
      "text": "Real pay rose about 3.5% in that one year.",
      "spoken": "Real pay rose about three point five percent in that one year.",
-     "hero": "PLAN 3C: REAL +3.5% in 2025 (COMPUTED)",
-     "typed": "",
+     "hero": "3B: REAL +3.5% IN 2025 on 'three' (COMPUTED) on a yellow block in the 2025 column",
+     "typed": "REAL +3.5% IN 2025 · +5.8% PAY VS +2.2% PRICES · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 47,
      "text": "But the survey's design changed in 2025, and the ministry says its results may not be strictly comparable.",
      "spoken": "But the survey's design changed in twenty twenty-five, and the ministry says its results may not be strictly comparable.",
-     "hero": "PLAN 3C: the 2025 segment marked: NEW SURVEY DESIGN · MAY NOT BE STRICTLY COMPARABLE",
-     "typed": "",
+     "hero": "3B: the hatch flares on 'design'; NOT STRICTLY COMPARABLE stamped on 'comparable'",
+     "typed": "NOT STRICTLY COMPARABLE",
      "gap_after": 0.5
     },
     {
      "id": 48,
      "text": "In 2025 prices, that first ₹19,316 is worth ₹21,889: most of the rise was prices.",
      "spoken": "In twenty twenty-five prices, that first nineteen thousand, three hundred and sixteen is worth twenty-one thousand, eight hundred and eighty-nine rupees: most of the rise was prices.",
-     "hero": "PLAN 3D: ₹19,316 in 2025 prices = ₹21,889 (COMPUTED) vs ₹22,699: three bars, the price part shaded",
-     "typed": "",
+     "hero": "3C: three bars on one scale from ₹0: 2022 as paid; the same pay at 2025 prices (the price part hatched), ₹21,889 on 'twenty-one' (COMPUTED); 2025 as paid; on 'most' its price part hatched, its real part yellow",
+     "typed": "2022'S PAY AT 2025 PRICES · 2022 · AS PAID · ₹19,316 · 2022 PAY · AT 2025 PRICES · ₹21,889 · 2025 · AS PAID · ₹22,699 · ₹19,316 × 195.08 ÷ 172.15 (CPI 2025 ÷ CPI 2022) · COMPUTED · 2025: NEW DESIGN · NOT STRICTLY COMPARABLE · PRICES · REAL · ₹ / MONTH · ONE SCALE FROM ₹0 · MOSPI CPI · 2012 = 100 · CALENDAR-YEAR AVERAGES",
      "gap_after": 0.5
     },
     {
      "id": 49,
      "text": "The older survey agrees, comparing the same three months six years apart.",
      "spoken": "The older survey agrees, comparing the same three months six years apart.",
-     "hero": "PLAN 3E: six years on: JUL-SEP 2017 vs JUL-SEP 2023 (old design; rural and urban separately)",
-     "typed": "",
+     "hero": "3D: three panels, three measures (never one rupee scale), rural and urban bars laid out with '?'",
+     "typed": "SIX YEARS ON · AFTER PRICES · JUL-SEP 2017 VS JUL-SEP 2023 · RURAL AND URBAN SEPARATELY · OLD DESIGN · REGULAR WAGE/SALARIED ₹ / MONTH · SELF-EMPLOYED ₹ GROSS / 30 DAYS · CASUAL LABOUR ₹ / DAY WORKED · PLFS 2017-18 AND 2023-24 · JUL-SEP QUARTERS · OLD DESIGN · REAL CHANGE COMPUTED · EACH PAIR DEFLATED BY MOSPI CPI (2012 = 100), RURAL OR URBAN, JUL-SEP AVERAGES",
      "gap_after": 0.4
     },
     {
      "id": 50,
      "text": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
      "spoken": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
-     "hero": "PLAN 3E: salaried urban +1.7% / rural +0.4% (roughly flat); self-employed −4.1% / −1.7% (COMPUTED, own CPI)",
-     "typed": "",
+     "hero": "3D: salaried bars on 'salaried' (ROUGHLY FLAT on 'roughly'); self-employed bars fall on 'self' (SLIGHTLY DOWN)",
+     "typed": "RURAL +0.4% 2017 ₹11,878 2023 ₹16,261 · URBAN +1.7% 2017 ₹16,538 2023 ₹23,361 · RURAL −1.7% 2017 ₹8,111 2023 ₹10,865 · URBAN −4.1% 2017 ₹14,824 2023 ₹19,744 · ROUGHLY FLAT · SLIGHTLY DOWN",
      "gap_after": 0.4
     },
     {
      "id": 51,
      "text": "Casual daily wages rose about 22%, from a low base.",
      "spoken": "Casual daily wages rose about twenty-two percent, from a low base.",
-     "hero": "PLAN 3E: casual +21.7% / +22.4% (₹294 → ₹497, ₹232 → ₹387 a day)",
-     "typed": "",
+     "hero": "3D: casual bars rise, +22.4% / +21.7% on 'twenty-two'; the low base boxed on 'low'",
+     "typed": "RURAL +22.4% 2017 ₹232 2023 ₹387 · URBAN +21.7% 2017 ₹294 2023 ₹497 · UP ≈ 22% · LOW BASE",
      "gap_after": 0.45
     },
     {
      "id": 52,
      "text": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
      "spoken": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
-     "hero": "PLAN 3E: RecCard: IHD-ILO India Employment Report 2024 on 2012-22 (RECREATION)",
-     "typed": "",
+     "hero": "3E: the IHD-ILO sentence on a RECREATION card (exact words, Mar 2024), marked on 'real'; a rail of years 2012-2025 with three spans (the report's 2012-22 lit on 'report')",
+     "typed": "IHD AND ILO · INDIA EMPLOYMENT REPORT 2024 · MAR 2024 · [the IHD-ILO sentence on 2012-22] · RECREATION · REAL WORDS · THREE LOOKS AT THE YEARS · IHD-ILO REPORT · 2012-22 · OLDER SURVEY · JUL-SEP 2017 AND JUL-SEP 2023 · PLFS CALENDAR YEARS · 2022-2025 · 2025: NEW DESIGN",
      "gap_after": 0.45
     },
     {
      "id": 53,
      "text": "So did pay beat prices? Barely, until 2025.",
      "spoken": "So did pay beat prices? Barely, until twenty twenty-five.",
-     "hero": "PLAN 3F: answer C: a NEW ticket C punched (C · ANSWERED · BARELY, UNTIL 2025)",
-     "typed": "",
+     "hero": "3F: 3B's chart small (the near-touch ringed on 'Barely', the 2025 parting on 'twenty-five'); a NEW ticket C punched",
+     "typed": "PAY VS PRICES · 2022 = 100 · COMPUTED · 2025: NEW DESIGN · YEARLY RAISES · REAL, AFTER PRICES? · C · ANSWERED · 2022-24: REAL +0.2% · 2025: +3.5%",
      "gap_after": 0.45
     },
     {
      "id": 54,
      "text": "If the average barely moves, what does move one person's pay?",
      "spoken": "If the average barely moves, what does move one person's pay?",
-     "hero": "PLAN 3F: NEXT: IV · WHAT MOVES EARNINGS; arrow out RIGHT",
-     "typed": "",
+     "hero": "3F: NEXT and the yellow arrow out RIGHT; then the turn: U3, over the footbridge to J4",
+     "typed": "NEXT: IV · WHAT MOVES EARNINGS · (U3) CLOSED · III · NOMINAL VS REAL / 2022–24: PAY +11.1% · PRICES +10.9% / REAL GAIN ABOUT 0.2% · COMPUTED",
      "gap_after": 2.8
     }
    ]
