@@ -7,7 +7,7 @@ FACTS = ROOT / "films/L043_sip_explained/facts.py"
 BLOCK = pathlib.Path(__file__).resolve().parent.parent / "facts" / "stage2_block.py"
 if not BLOCK.exists():
     BLOCK = pathlib.Path(__file__).resolve().parent / "facts" / "stage2_block.py"
-STAGE1_MD5 = "SET-ME (STATE.md: md5 of facts.py after stage 1)"
+STAGE1_MD5 = "f13bb4c793823b2672b11ab9b9b5129d"
 B0, B1 = "# >>> STAGE-2 BLOCK BEGIN (insert_block43_s2.py)\n", "# <<< STAGE-2 BLOCK END\n"
 LATER = "# ======================================================================== (later stages: add your blocks ABOVE this line)\n"
 s = FACTS.read_text()

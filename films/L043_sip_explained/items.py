@@ -42,6 +42,19 @@ Written for L043 (stage 1):
     NumeralLit    the J board's numeral lights vermilion as its chapter starts
 Copied from L042 (recoloured / restyled): Slip (a manila sack tag), Inlay (chalk), LitTxt, RecCard, Rule, Arrow, Bracket, Ring,
     Ping, wrap_words, BoardBand, Veil, Flash, type_fade, Disclaimer.
+Stage 2 (chapters II-III, 1 Jan 2027 UTC; chapter I draws exactly as before: checked pixel for pixel):
+    GrainBin(below=True)   the value may fall BELOW the money put in: the jute stops at the value and the gone part of the money
+                  put in shows as an empty, hatched band up to it (II's ₹34,000 for ₹50,000)
+    GrainHeap(spot=r) / PriceColumn(spot=r)   a chalked pour spot (dashed circle, the same for every heap) until the heap grows
+    Slate(qmark=True)   a pale (unlit) line shows "?" for each digit: no figure is readable before its word
+    Turned        draws another item rotated about a point (3C's bins lie along the aisle: GrainBin rotated 90°)
+    PriceColumn   one month of the averaging illustration: a price slate ("₹?" until lit), a sack that drops and pours, a heap
+                  with its AREA true to the units, the count ("?" until its word); xs=[(t, x)] moves it (reform=True: the heap
+                  drains, the slate glides along an arc, the heap re-forms at the new place)
+    TallyGrid     a calendar of chalk tally marks (a row per start year, a column per start month) lit by a sweep in date order
+    TickMark      a vermilion chalk tick drawn on (an open question answered)
+    SizedSacks    sacks of different sizes dropping in one by one (3D: one a year, the area true to that year's monthly sum)
+    Plate         a soft dark scrap of slate under a note that lies on a busy surface (the sacks of a stack bay)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -805,10 +818,12 @@ class GrainBin(Item):
     z = 30
 
     def __init__(self, x, base_y, w, ppu, top_units, t_in, put=(), total=(), bands=None, t_out=None, z=None, sfx=True,
-                 pour=True):
+                 pour=True, below=False):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.base, self.w, self.ppu, self.top_units = x, base_y, w, ppu, top_units
         self.put, self.total, self.bands, self.pour = list(put), list(total), bands, pour
+        self.below = below                 # (stage 2) the value may fall BELOW the money put in: the jute then stops at the
+                                           # value and the part of the money put in that is gone shows as a hatched, empty band
 
     def top_y(self, units):
         return self.base - units * self.ppu
@@ -846,10 +861,15 @@ class GrainBin(Item):
         c.drawRect(I, paint((22, 20, 18), a))
         c.drawRect(I, _vgrad(x0, 0, x1, 0, [(0, 0, 0, 0.5), (0, 0, 0, 0.0), (0, 0, 0, 0.35)], None, a))
         put = max(0.0, _keyed(self.put, t))
-        tot = max(put, _keyed(self.total, t))
-        yp = self.top_y(put)
+        if self.below:                                     # (stage 2) the value may sit below the money put in
+            tot = max(0.0, _keyed(self.total, t))
+            jt = min(put, tot)
+        else:
+            tot = max(put, _keyed(self.total, t))
+            jt = put
+        yp = self.top_y(jt)
         yt = self.top_y(tot)
-        if put > 0:
+        if jt > 0:
             P = skia.Rect.MakeLTRB(x0 + 8, yp, x1 - 8, self.base - 8)
             if k > 0.05:
                 _fill_tex(c, P, jute_tex(), 160.0, a, off=(x0, self.base))
@@ -857,7 +877,7 @@ class GrainBin(Item):
                 c.drawRect(P, paint(JUTE, a))
             c.drawRect(P, _vgrad(x0, 0, x1, 0, [(0, 0, 0, 0.25), (255, 240, 210, 0.10), (0, 0, 0, 0.30)], None, a))
             if self.bands and k > 0.04:
-                n = int(put / self.bands + 1e-6)
+                n = int(jt / self.bands + 1e-6)
                 for j in range(1, n + 1):
                     yb = self.top_y(j * self.bands)
                     if yb < yp + 2:
@@ -869,6 +889,20 @@ class GrainBin(Item):
                 sp_ = paint(JUTE_LT, 0.85 * a, stroke=self.w * 0.10)
                 sp_.setPathEffect(skia.DashPathEffect.Make([60.0, 40.0], -(t * 900.0) % 100.0))
                 c.drawLine(self.x, ytop + 10, self.x, yp - 10, sp_)
+        if self.below and tot < put - 1e-6:                # the part of the money put in that is gone: an empty, hatched band
+            yP = self.top_y(put)
+            Lr = skia.Rect.MakeLTRB(x0 + 8, yP, x1 - 8, yt)
+            c.drawRect(Lr, paint((30, 27, 24), 0.85 * a))
+            c.save(); c.clipRect(Lr, skia.ClipOp.kIntersect, True)
+            hp = paint(JUTE_DK, 0.75 * a, stroke=7)
+            step = 46.0
+            xx = x0 - (yt - yP)
+            while xx < x1:
+                c.drawLine(xx, yt, xx + (yt - yP), yP, hp)
+                xx += step
+            c.restore()
+            op = paint(JUTE_LT, 0.9 * a, stroke=7); op.setPathEffect(skia.DashPathEffect.Make([30.0, 20.0], 0))
+            c.drawRect(Lr.makeInset(4, 4), op)
         if tot > put + 1e-6:
             G = skia.Rect.MakeLTRB(x0 + 8, yt, x1 - 8, yp)
             if k > 0.05:
@@ -927,8 +961,9 @@ class Slate(Item):
     z = 38
 
     def __init__(self, x, y, w, h, t_in, lines, align="left", pad=90.0, gap=1.34, marks=(), t_out=None, z=None, sfx=True,
-                 frame=True, pale=True, top=None, rot=0.0):
+                 frame=True, pale=True, top=None, rot=0.0, qmark=False):
         super().__init__(t_in, t_out, z, sfx)
+        self.qmark = qmark                 # (stage 2) a pale (unlit) line shows "?" for each digit: no figure before its word
         self.x, self.y, self.w, self.h, self.lines = x, y, w, h, list(lines)
         self.align, self.pad, self.gap, self.marks, self.frame, self.pale = align, pad, gap, list(marks), frame, pale
         self.top, self.rot = top, rot
@@ -1000,6 +1035,8 @@ class Slate(Item):
                 continue
             col = _mix((96, 100, 100), rgb, v) if self.pale else rgb
             aa = a if self.pale else a * v
+            if self.qmark and self.pale and v <= 0:
+                s = "".join("?" if ch.isdigit() else ch for ch in s)
             draw_text(c, res, s, tx, y, size, font, col, aa, 0.03, al)
             for (mi, mt) in self.marks:
                 if mi == idx:
@@ -1055,9 +1092,10 @@ class GrainHeap(Item):
     GrainHeap(x, y, r, t_in, grow_t=None, dur=0.6, start_r=0.0, label=None)"""
     z = 32
 
-    def __init__(self, x, y, r, t_in, grow_t=None, dur=0.6, start_r=0.0, t_out=None, z=None, sfx=True):
+    def __init__(self, x, y, r, t_in, grow_t=None, dur=0.6, start_r=0.0, t_out=None, z=None, sfx=True, spot=None):
         super().__init__(t_in, t_out, z, sfx)
         self.x, self.y, self.r, self.grow_t, self.dur, self.start_r = x, y, r, grow_t if grow_t is not None else t_in, dur, start_r
+        self.spot = spot                   # (stage 2) a chalked pour spot of this radius until the heap grows (no figure)
 
     def bounds(self, res):
         return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.2, self.r * 3.2)
@@ -1071,6 +1109,10 @@ class GrainHeap(Item):
     def draw(self, c, res, t):
         a = self.fade(t) * ramp(t, self.t_in, 0.2)
         rr = self.radius(t)
+        if self.spot and a > 0 and rr < self.spot * 0.9:
+            sp_ = paint(FINK, 0.30 * a * (1 - clamp(rr / self.spot)), stroke=7)
+            sp_.setPathEffect(skia.DashPathEffect.Make([26.0, 20.0], 0))
+            c.drawCircle(self.x, self.y, self.spot, sp_)
         if a <= 0 or rr <= 2:
             return
         k = abs(c.getTotalMatrix().getScaleX())
@@ -1934,3 +1976,351 @@ class Disclaimer(Item):
         c.drawRRect(skia.RRect.MakeRectXY(R, fs * 0.3, fs * 0.3), paint((8, 8, 8), 0.45 * a, blur=fs * 0.15))
         draw_text(c, res, self.text, W * self.rf, y, fs, "condb", FMUTE, 0.92 * a, 0.05, "right")
         c.restore()
+
+
+# ====================================================================== stage 2 (chapters II-III, 1 Jan 2027 UTC)
+
+class Turned(Item):
+    """(stage 2) Draws another item rotated by deg around (px, py): 3C's bins lie along the aisle (deg=90: a GrainBin's 'up'
+    points right). The child keeps its own timing; add the Turned, not the child."""
+
+    def __init__(self, child, px, py, deg):
+        super().__init__(child.t_in, child.t_out, child.z, child.sfx)
+        self.child, self.px, self.py, self.deg = child, px, py, deg
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def cues(self):
+        return self.child.cues()
+
+    def bounds(self, res):
+        b = self.child.bounds(res)
+        if b is None:
+            return None
+        return skia.Matrix.RotateDeg(self.deg, skia.Point(self.px, self.py)).mapRect(b)
+
+    def draw(self, c, res, t):
+        c.save(); c.rotate(self.deg, self.px, self.py)
+        self.child.draw(c, res, t)
+        c.restore()
+
+
+class PriceColumn(Item):
+    """(stage 2) One month of II's averaging ILLUSTRATION, a column on the floor: a small price slate (the made-up NAV in hand
+    chalk, '₹?' until lit_t), a SAME ₹10,000 sack that drops in at drop_t and pours at pour_t (a falling grain stream) into a
+    heap whose AREA is true to the units it buys (radius r), and the unit count under the heap (lands at count_t; '?' digits
+    from q_from). xs=[(t, x)] moves the whole column (eased), lifted along an arc of `arc` px (2B's prices run backwards).
+    (x, y) = the heap's centre. heap_full=True: the heap is there from t_in (no sack)."""
+    z = 36
+
+    def __init__(self, x, y, t_in, price, r, count, lit_t=None, drop_t=None, pour_t=None, pour_dur=0.6, count_t=None,
+                 q_from=None, slate_dy=-560.0, sack_dy=-290.0, count_dy=300.0, xs=None, arc=0.0, sack=True, heap_full=False,
+                 slate_w=330.0, slate_h=230.0, price_size=130.0, count_size=96.0, unit_word="UNITS", t_out=None, z=None,
+                 sfx=True, sack_w=170.0, sack_h=200.0, seed=0.0, spot=None, reform=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.price, self.r, self.count = x, y, price, r, count
+        self.lit_t, self.drop_t, self.pour_t, self.pour_dur = lit_t, drop_t, pour_t, pour_dur
+        self.count_t, self.q_from = count_t, q_from
+        self.sdy, self.kdy, self.cdy = slate_dy, sack_dy, count_dy
+        self.xs, self.arc, self.sack, self.heap_full = list(xs) if xs else None, arc, sack, heap_full
+        self.sw, self.sh, self.ps, self.cs, self.unit_word = slate_w, slate_h, price_size, count_size, unit_word
+        self.kw, self.kh, self.seed = sack_w, sack_h, seed
+        self.spot = spot                   # a chalked pour spot of this radius (the same for every column) until the heap grows
+        self.reform = reform               # with xs: the heap drains, the slate glides along an arc (arc px DOWN), the heap
+                                           # re-forms at the new place (2B: the same heaps re-forming in reverse)
+
+    def _moving(self, t):
+        """0 at rest, up to 1 mid-move (the column's type dims while it crosses the others)"""
+        if not self.xs:
+            return 0.0
+        for (t0, x0_), (t1, x1_) in zip(self.xs, self.xs[1:]):
+            if t0 <= t < t1 and abs(x1_ - x0_) > 1:
+                return math.sin(math.pi * clamp((t - t0) / max(1e-6, t1 - t0)))
+        return 0.0
+
+    def _move_u(self, t):
+        """(u, x0, x1) of the move under way at t, else None"""
+        if not self.xs:
+            return None
+        for (t0, x0_), (t1, x1_) in zip(self.xs, self.xs[1:]):
+            if t0 <= t < t1 and abs(x1_ - x0_) > 1:
+                return clamp((t - t0) / max(1e-6, t1 - t0)), x0_, x1_
+        return None
+
+    def _slate_xy(self, t):
+        if not self.reform:
+            return self._xy(t)
+        m = self._move_u(t)
+        if m is None:
+            return self._xy(t)
+        u, x0_, x1_ = m
+        e = ease_in_out(u)
+        return x0_ + (x1_ - x0_) * e, self.y + self.arc * math.sin(math.pi * u)
+
+    def _heap_xy_k(self, t):
+        """the heap's centre and size factor (reform: it drains at the old place and re-forms at the new one)"""
+        if not self.reform or not self.xs:
+            x, y = self._xy(t)
+            return x, y, 1.0
+        m = self._move_u(t)
+        if m is None:
+            return _keyed(self.xs, t), self.y, 1.0
+        u, x0_, x1_ = m
+        if u < 0.5:
+            return x0_, self.y, 1.0 - ease_in_out(clamp(u / 0.38))
+        return x1_, self.y, ease_out_cubic(clamp((u - 0.62) / 0.38))
+
+    def _xy(self, t):
+        if not self.xs:
+            return self.x, self.y
+        x = _keyed(self.xs, t)
+        lift = 0.0
+        for (t0, x0_), (t1, x1_) in zip(self.xs, self.xs[1:]):
+            if t0 <= t < t1 and abs(x1_ - x0_) > 1:
+                lift = -self.arc * math.sin(math.pi * clamp((t - t0) / max(1e-6, t1 - t0)))
+        return x, self.y + lift
+
+    def bounds(self, res):
+        xs = [self.x] + ([x_ for _t, x_ in self.xs] if self.xs else [])
+        return skia.Rect.MakeLTRB(min(xs) - 420, self.y + self.sdy - self.sh - abs(self.arc) - 200, max(xs) + 420,
+                                  self.y + self.cdy + 260 + abs(self.arc))
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            if self.drop_t is not None and self.drop_t > 0.1:
+                out.append(("thud", self.drop_t, 0.2, {}))
+            if self.pour_t is not None and self.pour_t > 0.1:
+                out.append(("pour", self.pour_t, 0.3, {"dur": self.pour_dur}))
+            if self.lit_t is not None and self.lit_t > 0.1:
+                out.append(("chalk", self.lit_t, 0.2, {}))
+        return out
+
+    def _count_txt(self, t):
+        if self.count_t is None or t >= self.count_t:
+            return self.count, FINK
+        if self.q_from is not None and t >= self.q_from:
+            return "".join("?" if ch.isdigit() else ch for ch in self.count), (150, 150, 146)
+        return None, None
+
+    def texts_for_check(self, res, t=None):
+        tt = t if t is not None else 1e9
+        x, y = self._xy(tt)
+        out = []
+        if self._moving(tt) > 0.3 or (self.reform and self._move_u(tt) is not None):   # type dims / hides while moving
+            return out
+        if self.reform and self.xs:
+            x, y = _keyed(self.xs, tt), self.y
+        if self.price:
+            lit = self.lit_t is None or tt >= self.lit_t
+            out.append((self.price if lit else "₹?", self.ps, "hand", (x, y + self.sdy + self.ps * 0.28)))
+        s, _rgb = self._count_txt(tt)
+        if s:
+            out.append((s, self.cs, "fig", (x, y + self.cdy)))
+            if self.unit_word:
+                out.append((self.unit_word, 72, "condb", (x, y + self.cdy + 80)))
+        return out
+
+    def heap_r(self, t):
+        if self.heap_full or self.pour_t is None:
+            return self.r
+        return self.r * math.sqrt(ease_out_cubic(ramp(t, self.pour_t + 0.08, self.pour_dur)))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        x, y = self._xy(t)
+        ta = a * (1.0 - 0.85 * self._moving(t))            # the type dims while the column moves
+        if self.reform:
+            mv = self._move_u(t)
+            ta = a if mv is None else a * (1.0 - clamp(min(mv[0], 1.0 - mv[0]) / 0.12))
+            x, y = self._slate_xy(t)
+        # the price slate
+        R = skia.Rect.MakeXYWH(x - self.sw / 2, y + self.sdy - self.sh / 2, self.sw, self.sh)
+        drop(c, R.makeOutset(20, 20), 0.5 * a, 34, 16)
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeOutset(24, 24), 14, 14), paint(TEAK, a))
+        if k > 0.05:
+            _fill_tex(c, R, slate_tex(), 1024.0, a, off=(R.left() + 57 + self.seed * 91, R.top()))
+        else:
+            c.drawRect(R, paint(SLATE, a))
+        if self.price:
+            lit = self.lit_t is None or t >= self.lit_t
+            if lit:
+                v = 1.0 if self.lit_t is None else ramp(t, self.lit_t, 0.2)
+                pa = a if self.reform else ta              # (reform: the price rides on its slate)
+                draw_text(c, res, self.price, x, y + self.sdy + self.ps * 0.28, self.ps, "hand", FINK, pa * max(0.35, v), 0.02,
+                          "center")
+            else:
+                draw_text(c, res, "₹?", x, y + self.sdy + self.ps * 0.28, self.ps, "hand", (120, 124, 124), a * 0.8, 0.02, "center")
+        # the heap (area true to the units); before it, a chalked pour spot (the same size for every column: no figure)
+        rr = self.heap_r(t)
+        if self.reform:
+            x, y, kf = self._heap_xy_k(t)
+            rr *= kf
+        if self.spot and rr < self.spot * 0.9:
+            sp_ = paint(FINK, 0.30 * a * (1 - clamp(rr / max(1.0, self.spot))), stroke=8)
+            sp_.setPathEffect(skia.DashPathEffect.Make([34.0, 24.0], 0))
+            c.drawCircle(x, y, self.spot, sp_)
+        if rr > 2:
+            c.drawOval(skia.Rect.MakeXYWH(x - rr * 1.08 + rr * 0.12, y - rr * 0.98 + rr * 0.14, rr * 2.16, rr * 1.96),
+                       paint(SH, 0.45 * a, blur=rr * 0.12))
+            path = skia.Path.Circle(x, y, rr)
+            c.drawPath(path, paint(GRAIN, a))
+            if k > 0.05:
+                c.save(); c.clipPath(path, skia.ClipOp.kIntersect, True)
+                _fill_tex(c, skia.Rect.MakeXYWH(x - rr, y - rr, 2 * rr, 2 * rr), grain_tex(), 360.0, a, off=(x, y))
+                c.restore()
+            c.drawPath(path, _rgrad(x - rr * 0.35, y - rr * 0.35, rr * 1.3, [(255, 246, 214, 0.34 * a), (255, 240, 200, 0.0),
+                                                                              (60, 30, 0, 0.42 * a)], [0.0, 0.45, 1.0]))
+            c.drawCircle(x, y, rr * 0.08, paint(GRAIN_LT, 0.8 * a))
+        # the sack: drops in, pours (tilts, a grain stream), then lies empty and flat
+        if self.sack and not self.heap_full and self.drop_t is not None and t >= self.drop_t:
+            u = ramp(t, self.drop_t, 0.30)
+            sy = y + self.kdy + (1 - ease_out_back(u)) * -self.kh * 0.35
+            if self.pour_t is None or t < self.pour_t:
+                draw_sack(c, x, sy, self.kw, self.kh, a * clamp(u * 2), 1.0, (self.seed - 0.5) * 8, self.seed, 0.0, k)
+            else:
+                p = ramp(t, self.pour_t, self.pour_dur)
+                tilt = 24.0 * math.sin(math.pi * min(1.0, p * 1.2)) * (1 if self.seed < 0.5 else -1)
+                fill = 1.0 - 0.8 * ease_out_cubic(p)
+                hh = self.kh * (1.0 - 0.38 * ease_out_cubic(p))
+                draw_sack(c, x, sy - (self.kh - hh) * 0.5, self.kw, hh, a, fill, (self.seed - 0.5) * 8 + tilt, self.seed, 0.0, k)
+                if p < 1.0:
+                    y0s, y1s = sy + hh * 0.35, y - rr
+                    if y1s > y0s:
+                        gp = paint(GRAIN_LT, 0.9 * a, stroke=self.kw * 0.16)
+                        gp.setPathEffect(skia.DashPathEffect.Make([22.0, 26.0], -(t * 1400.0) % 48.0))
+                        c.drawLine(x, y0s, x, y1s, gp)
+        # the unit count
+        s, rgb = self._count_txt(t)
+        if s:
+            va = 1.0 if (self.count_t is None or t < self.count_t) else ramp(t, self.count_t, 0.15)
+            draw_text(c, res, s, x, y + self.cdy, self.cs, "fig", rgb, ta * max(0.4, va), 0.02, "center")
+            if self.unit_word:
+                draw_text(c, res, self.unit_word, x, y + self.cdy + 80, 72, "condb", FMUTE, ta, 0.04, "center")
+
+
+class TallyGrid(Item):
+    """(stage 2) 2E's windows as chalk tally marks in a calendar: a row per start year, a column per start month. Every mark is
+    laid out pale from t_in; as a sweep passes (in date order, sweep=(t0, t1)) the marks flagged True turn vermilion and the
+    others turn chalk white. cells = [((row, col), flag)] in date order; (x0, y0) = the centre of cell (0, 0)."""
+    z = 34
+
+    def __init__(self, x0, y0, px, py, cells, t_in, sweep, mark=(20.0, 15.0), width=9.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.px, self.py, self.cells, self.sweep = x0, y0, px, py, list(cells), sweep
+        self.mw, self.mh, self.wd = mark[0], mark[1], width
+        self.nrow = max(r for (r, _c), _f in self.cells) + 1
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x0 - self.px, self.y0 - self.py, self.x0 + 12 * self.px, self.y0 + (self.nrow + 1) * self.py)
+
+    def cues(self):
+        return [("tick", self.sweep[0] + (self.sweep[1] - self.sweep[0]) * k / 6, 0.12, {}) for k in range(7)] if self.sfx else []
+
+    def lit_at(self, i):
+        n = len(self.cells)
+        return self.sweep[0] + (self.sweep[1] - self.sweep[0]) * i / max(1, n - 1)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        pale = paint((128, 128, 124), 0.85 * a, stroke=self.wd); pale.setStrokeCap(skia.Paint.kRound_Cap)
+        chalk = paint(FINK, 0.92 * a, stroke=self.wd); chalk.setStrokeCap(skia.Paint.kRound_Cap)
+        red = paint(ACC, a, stroke=self.wd * 1.25); red.setStrokeCap(skia.Paint.kRound_Cap)
+        for i, ((r, col), flag) in enumerate(self.cells):
+            cx, cy = self.x0 + col * self.px, self.y0 + r * self.py
+            tl = self.lit_at(i)
+            p_ = pale if t < tl else (red if flag else chalk)
+            c.drawLine(cx - self.mw * 0.45, cy + self.mh, cx + self.mw * 0.45, cy - self.mh, p_)
+
+
+class TickMark(Item):
+    """(stage 2) a vermilion chalk tick drawn on at t_in (two strokes); (x, y) = its lowest point, s = its height"""
+    z = 62
+
+    def __init__(self, x, y, s, t_in, width=16.0, rgb=ACC, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.s, self.wd, self.rgb = x, y, s, width, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s, self.y - self.s * 1.5, self.s * 2.5, self.s * 2)
+
+    def cues(self):
+        return [("chalk", self.t_in, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ramp(t, self.t_in, 0.35)
+        if a <= 0 or u <= 0:
+            return
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeCap(skia.Paint.kRound_Cap); p.setStrokeJoin(skia.Paint.kRound_Join)
+        ax, ay = self.x - self.s * 0.42, self.y - self.s * 0.45
+        bx, by = self.x + self.s * 0.75, self.y - self.s * 1.15
+        u1, u2 = clamp(u / 0.35), clamp((u - 0.35) / 0.65)
+        path = skia.Path(); path.moveTo(ax, ay)
+        path.lineTo(ax + (self.x - ax) * u1, ay + (self.y - ay) * u1)
+        if u2 > 0:
+            path.lineTo(self.x + (bx - self.x) * u2, self.y + (by - self.y) * u2)
+        c.drawPath(path, p)
+
+
+class SizedSacks(Item):
+    """(stage 2) sacks of different sizes that drop in one by one: sacks = [(x, y, w, h, t)] (3D: one sack a year, its AREA true
+    to that year's monthly sum); lit = (t, indices) rims those sacks vermilion from t."""
+    z = 31
+
+    def __init__(self, sacks, t_in, lit=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.sacks, self.lit = list(sacks), lit
+
+    def bounds(self, res):
+        xs = [s[0] for s in self.sacks]; ys = [s[1] for s in self.sacks]
+        return skia.Rect.MakeLTRB(min(xs) - 400, min(ys) - 400, max(xs) + 400, max(ys) + 400)
+
+    def cues(self):
+        if not self.sfx:
+            return []
+        ts = sorted(set(round(s[4], 2) for s in self.sacks if s[4] > 0.1))
+        return [("thud", t, 0.2, {}) for t in ts[:1]] + [("tick", t, 0.12, {}) for t in ts[1:]]
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t)
+        if a0 <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        for i, (x, y, w, h, ts) in enumerate(self.sacks):
+            u = ramp(t, ts, 0.30)
+            if u <= 0:
+                sp_ = paint(FINK, 0.30 * a0 * ramp(t, self.t_in, 0.3), stroke=7)
+                sp_.setPathEffect(skia.DashPathEffect.Make([30.0, 22.0], 0))
+                c.drawRoundRect(skia.Rect.MakeXYWH(x - w * 0.45, y - h * 0.45, w * 0.9, h * 0.9), 30, 30, sp_)
+                continue
+            lit = ramp(t, self.lit[0], 0.3) if (self.lit and t >= self.lit[0] and i in self.lit[1]) else 0.0
+            dy = (1 - ease_out_back(u)) * -h * 0.35
+            sc = 1.0 + 0.10 * (1 - u)
+            draw_sack(c, x, y + dy, w * sc, h * sc, a0 * clamp(u * 2), 1.0, (_hash(i * 3.1) - 0.5) * 8, _hash(i * 1.7), lit, k)
+
+
+class Plate(Item):
+    """(stage 2) a scrap of dark slate under a note that lies on a busy surface (the sacks of a stack bay): a soft-edged dark
+    rounded rect. (x, y) = centre."""
+    z = 50
+
+    def __init__(self, x, y, w, h, t_in, alpha=0.62, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.w, self.h, self.alpha = x, y, w, h, alpha
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        c.drawRRect(skia.RRect.MakeRectXY(R, 24, 24), paint((20, 22, 24), self.alpha * a, blur=14))

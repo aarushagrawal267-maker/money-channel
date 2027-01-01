@@ -12,7 +12,12 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/",
    "source": "https://www.flickr.com/photos/10038095@N02/2134072765",
    "license_ok": true,
-   "crop": [0.24, 0.04, 1.0, 0.96],
+   "crop": [
+    0.24,
+    0.04,
+    1.0,
+    0.96
+   ],
    "used": "NOT PLACED (stage 1). PLAN: chapter IV (REAL HISTORY), station 4A, as a small print lying on a slate beside the 211-window histogram ('India's markets'), label 'DALAL STREET, MUMBAI' and the credit line 'PHOTO: NIYANTHA · CC BY 2.0'; never captioned as the source of the Nifty 50 (the data is NSE Indices'). Looked at (1 Jan 2027): a street of stone office buildings, a few distant pedestrians seen from behind, parked cars; a bank's blue sign at the top left edge: the crop 0.24,0.04,1.0,0.96 cuts the sign and the nearest walkers. Already credited in the repo as assets/photos/dalal_street_mumbai.{jpg,json} (the spec name).",
    "label": "DALAL STREET, MUMBAI"
   }
@@ -27,6 +32,26 @@
    "words": "... one could invest a fixed amount in a mutual fund Scheme periodically at fixed intervals - say once a month instead of making a lump-sum investment.",
    "source": "[AMFI-SIP-PAGE] AMFI, www.amfiindia.com/mutual-fund, read 31 Dec 2026 (the research file quotes it exactly); facts.py asserts C_REC word for word against the research docstring",
    "marked": "line 1 ('a fixed amount') on 'fixed' (line 12), line 3 ('say once a month') on 'once' (line 13)"
+  },
+  {
+   "id": "R2",
+   "where": "2F (chapter II, lines 38-39)",
+   "kind": "typed RECREATION card (items.RecCard, Vesper Libre), no emblem, no letterhead, no logo",
+   "header": "FINRA (US REGULATOR) · 19 MAY 2026",
+   "footer": "RECREATION · REAL WORDS · FINRA.ORG",
+   "words": "“… spreading out your investments gradually / has lower risk but often produces lower returns / than lump sum investing …” / “… doesn't apply when your funds are coming / from a defined contribution plan since / you're investing the money as you earn it …”",
+   "source": "[FINRA-DCA-2026] FINRA, 'The Benefits and Limitations of Dollar-Cost Averaging', 19 May 2026 (www.finra.org/investors/insights/dollar-cost-averaging); the research file quotes both sentences exactly; facts.py asserts each quoted run word for word against the research docstring (_q2)",
+   "marked": "line 2 on 'lower' (line 38); line 7 on 'earned' and line 5 on 'apply' (line 39)"
+  },
+  {
+   "id": "R3",
+   "where": "3E (chapter III, lines 51-52)",
+   "kind": "typed RECREATION card (items.RecCard, Vesper Libre), no emblem, no letterhead, no logo",
+   "header": "AMFI · MUTUAL FUNDS SAHI HAI · SIP CALCULATOR",
+   "footer": "RECREATION · REAL WORDS · READ 31 DEC 2026",
+   "words": "“Mutual Funds do not have a fixed rate of return / and it is not possible to predict the rate of return.” / “Please note that these calculators are for / illustrations only and do not represent actual returns.”",
+   "source": "[AMFI-MFSH] AMFI's Mutual Funds Sahi Hai SIP calculator page, read 31 Dec 2026; the research file quotes the disclaimer exactly; facts.py asserts both quotes word for word (_q2); line 52 quotes its first part aloud",
+   "marked": "lines 1-2 on 'fixed' (line 52)"
   }
  ]
 }

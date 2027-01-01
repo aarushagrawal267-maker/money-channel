@@ -74,7 +74,8 @@ the finale's whole-world view.
 
 ## Chapters II-VI and the finale (PLANS)
 
-**II · AVERAGING, HONESTLY** (lines 25-40; row 2, y 3,000, LEFT: 2A at x 27,000 ... 2F at 0). ILLUSTRATION (made-up prices)
+**II · AVERAGING, HONESTLY** (lines 25-40; row 2, y 3,000, LEFT: 2A at x 27,000 ... 2F at 0). BUILT in stage 2 (as built: STATE.md
+"What chapter 2 contains"; 2E = lines 36-37, 2F = FINRA + the salary flip side + NEXT, lines 38-40). The plan was: ILLUSTRATION (made-up prices)
 until 2D. 2A (25-29): five SAME ₹10,000 sacks poured at five chalked price slates (₹10, 12, 15, 20, 25) into five heaps sized
 true to their units (1,000 / 833 / 667 / 500 / 400), counts landing on their words; 3,400 UNITS for ₹50,000; two lines on one ₹
 axis: AVERAGE COST ₹14.71 vs AVERAGE PRICE ₹16.40 (COMPUTED). Rule 5: never type RUPEE-COST AVERAGING while line 29 says
@@ -87,7 +88,8 @@ SRC_TRI. 2E (36-39): lump sum vs SIP: 319 twelve-month windows as 319 ticks, 223
 INDEX, WAITING CASH EARNING NOTHING; 195 / ≈ 61% if it earned 6%); FINRA's words on a RECREATION card (19 May 2026), the
 salary flip side lit on line 39. 2F (40): NEXT: III.
 
-**III · THE MATHS OF TIME** (41-53; row 3, y 6,000, RIGHT). Every frame: `F.ILLUS`. 3A (41-42): AMFI's formula chalked (FV =
+**III · THE MATHS OF TIME** (41-53; row 3, y 6,000, RIGHT). BUILT in stage 2 (as built: STATE.md "What chapter 3 contains"). The
+plan was: Every frame: `F.ILLUS`. 3A (41-42): AMFI's formula chalked (FV =
 P × ((1 + i)^n - 1) / i × (1 + i), i = rate / 12, payments at the start of each month); a 10-year bin: ₹12 lakh jute + wheat to
 ₹20.7 lakh. 3B (43-45): 10 / 20 / 30-year bins on ONE scale: the 30-year bin (₹2.28 crore) runs off the top and the camera pans
 up it (TRUE_SCALE); 3× THE YEARS, 11× THE MONEY; a bracket: the last ten years add more than the first twenty. 3C (46-48):

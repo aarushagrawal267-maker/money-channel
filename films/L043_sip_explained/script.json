@@ -205,128 +205,128 @@
      "id": 25,
      "text": "Take five months, ₹10,000 each, with the NAV at ₹10, ₹12, ₹15, ₹20 and ₹25.",
      "spoken": "Take five months, ten thousand rupees each, with the N-A-V at ten, twelve, fifteen, twenty and twenty-five rupees.",
-     "hero": "PLAN 2A: five SAME ₹10,000 sacks at five chalked price slates (₹10 ... ₹25)",
-     "typed": "ILLUSTRATION · MADE-UP PRICES",
+     "hero": "2A (ILLUSTRATION · MADE-UP PRICES on every frame of 2A-2C): five chalked price slates (₹? until each price is said), five SAME ₹10,000 sacks drop in on 'ten thousand'; pour spots chalked under them",
+     "typed": "FIVE MONTHS · FIVE PRICES · ILLUSTRATION · MADE-UP PRICES · SAME ₹10,000 · MONTH 1 · MONTH 2 · MONTH 3 · MONTH 4 · MONTH 5 · ₹10 · ₹12 · ₹15 · ₹20 · ₹25 · ₹ PER UNIT",
      "gap_after": 0.4
     },
     {
      "id": 26,
      "text": "At ₹10, the money buys 1,000 units. At ₹25, just 400.",
      "spoken": "At ten rupees, the money buys a thousand units. At twenty-five, just four hundred.",
-     "hero": "PLAN 2A: heaps sized true to units: 1,000 ... 400",
-     "typed": "1,000 UNITS · 400 UNITS",
+     "hero": "2A: each sack pours into a heap whose AREA is true to its units: 1,000 on 'thousand', ≈ 833 / ≈ 667 / 500 follow, 400 on 'four'",
+     "typed": "1,000 UNITS · ≈ 833 UNITS · ≈ 667 UNITS · 500 UNITS · 400 UNITS · HEAP AREA = UNITS, TO SCALE",
      "gap_after": 0.4
     },
     {
      "id": 27,
      "text": "In all, ₹50,000 buys 3,400 units.",
      "spoken": "In all, fifty thousand rupees buys three thousand, four hundred units.",
-     "hero": "PLAN 2A: the five heaps add up",
-     "typed": "3,400 UNITS · ₹50,000",
+     "hero": "2A: a bracket under the five counts; 5 SACKS = ₹50,000 on 'fifty', 3,400 UNITS on 'three'",
+     "typed": "5 SACKS = ₹50,000 · 3,400 UNITS",
      "gap_after": 0.4
     },
     {
      "id": 28,
      "text": "So a unit cost ₹14.71 on average, while the average price was ₹16.40.",
      "spoken": "So a unit cost fourteen point seven one rupees on average, while the average price was sixteen point four.",
-     "hero": "PLAN 2A: two lines on one ₹ axis: average cost vs average price",
-     "typed": "AVERAGE COST ₹14.71 · AVERAGE PRICE ₹16.40 · COMPUTED",
+     "hero": "2A: a ₹ ruler from ₹0 with the five prices marked; the red chalk line AVERAGE COST ₹14.71 on 'fourteen', the white one AVERAGE PRICE ₹16.40 on 'sixteen'",
+     "typed": "AVERAGE COST ₹14.71 · ₹50,000 ÷ 3,400 UNITS · AVERAGE PRICE ₹16.40 · (10 + 12 + 15 + 20 + 25) ÷ 5 · COMPUTED",
      "gap_after": 0.45
     },
     {
      "id": 29,
      "text": "That is rupee-cost averaging: more units when they are cheap.",
      "spoken": "That is rupee cost averaging: more units when they are cheap.",
-     "hero": "PLAN 2A: more grain in the cheap months (never type the spoken name of the method)",
-     "typed": "MORE UNITS WHEN CHEAP",
+     "hero": "2A: the two cheap heaps ringed vermilion on 'more' / 'cheap' (the method's name is never typed while it is said)",
+     "typed": "LOW PRICE · MORE GRAIN",
      "gap_after": 0.55
     },
     {
      "id": 30,
      "text": "Then run the same five prices backwards, from ₹25 down to ₹10.",
      "spoken": "Then run the same five prices backwards, from twenty-five rupees down to ten.",
-     "hero": "PLAN 2B: the same five prices reversed",
-     "typed": "₹25 → ₹10",
+     "hero": "2B: the same five columns; on 'backwards' the heaps drain and the slates glide along arcs into reverse order, the heaps re-form (₹25 in month 1 ... ₹10 in month 5); the bin fills with five bands of jute (₹50,000 put in)",
+     "typed": "PRICES REVERSED · ₹25 → ₹10 · ₹25 · ₹20 · ₹15 · ₹12 · ₹10",
      "gap_after": 0.4
     },
     {
      "id": 31,
      "text": "Again 3,400 units, at the same average cost.",
      "spoken": "Again three thousand, four hundred units, at the same average cost.",
-     "hero": "PLAN 2B: the same heaps in reverse",
-     "typed": "3,400 UNITS · ₹14.71",
+     "hero": "2B: STILL 3,400 UNITS on 'three'; AVERAGE COST ₹14.71 · UNCHANGED on 'cost'",
+     "typed": "STILL 3,400 UNITS · AVERAGE COST ₹14.71 · UNCHANGED",
      "gap_after": 0.4
     },
     {
      "id": 32,
      "text": "But at ₹10 a unit, they are worth ₹34,000, for ₹50,000 put in.",
      "spoken": "But at ten rupees a unit, they are worth thirty-four thousand rupees, for fifty thousand put in.",
-     "hero": "PLAN 2B: a bin ending below the red chalk line",
-     "typed": "WORTH ₹34,000 · ₹50,000 IN",
+     "hero": "2B: the ₹10 slate ringed on 'ten'; on 'worth' the jute drains into a hatched empty band: WORTH ₹34,000 on 'thirty-four'; the red chalk line at ₹50,000 on 'fifty'",
+     "typed": "WORTH ₹34,000 · 3,400 UNITS × ₹10 · COMPUTED · PUT IN: ₹50,000 · SHORT BY ₹16,000 · IF SOLD AT ₹10",
      "gap_after": 0.45
     },
     {
      "id": 33,
      "text": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
      "spoken": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
-     "hero": "PLAN 2C: two bins side by side (₹85,000 / ₹34,000), the red line at ₹50,000; answer B",
-     "typed": "B · ANSWERED",
+     "hero": "2C: two bins on one scale (₹85,000 above the red line, ₹34,000 with the hatched loss below it); ANSWER B: a NEW small slate with a vermilion tick on 'costs'",
+     "typed": "SAME UNITS · SAME COST · TWO RESULTS · VALUE = 3,400 UNITS × LAST PRICE · COMPUTED · ₹10 → ₹25 · ₹85,000 · 3,400 × ₹25 · ₹25 → ₹10 · ₹34,000 · 3,400 × ₹10 · B · ANSWERED · AVERAGING: WHAT IT REALLY DOES · IT SETS THE AVERAGE COST · NOT THE RESULT · THE LAST PRICE DECIDES THAT",
      "gap_after": 0.6
     },
     {
      "id": 34,
      "text": "On the real index, rescaled to ₹10 near a market top, the first instalment bought 1,000 units.",
      "spoken": "On the real index, rescaled to ten rupees near a market top, the first instalment bought a thousand units.",
-     "hero": "PLAN 2D: the real 2008 path: 24 monthly heaps, rescaled",
-     "typed": "INDEX RESCALED TO ₹10 ON 1 JAN 2008 · NOT A FUND NAV",
+     "hero": "2D (PAST · SRC_TRI · RESCALED on every frame; the chapter's revealing move): the camera arrives pushed in on Jan 2008; the first heap pours on 'first', 1,000 UNITS on 'thousand'",
+     "typed": "24 MONTHS · JAN 2008 – DEC 2009 · INDEX LEVEL RESCALED TO ₹10 ON 1 JAN 2008 · MECHANICS, NOT A FUND NAV · PAST · INDEX, NOT A FUND · BEFORE COSTS AND TAX · COMPUTED · NIFTY 50 TRI · NSE INDICES · TO 31 DEC 2026 · 1 JAN 2008 · ₹10.00 · 1,000 UNITS",
      "gap_after": 0.4
     },
     {
      "id": 35,
      "text": "Eleven months later, after a crash, the same amount bought about 2,270.",
      "spoken": "Eleven months later, after a crash, the same amount bought about two thousand, two hundred and seventy.",
-     "hero": "PLAN 2D: the biggest heap, 1 Dec 2008",
-     "typed": "≈ 2,270 UNITS · 1 DEC 2008 · ₹4.41",
+     "hero": "2D: the camera pulls back on 'Eleven' while the 2008 heaps pour (UNITS_2008); the Dec 2008 heap ringed, ≈ 2,270 UNITS on 'two'; the 2009 heaps follow",
+     "typed": "11 MONTHS LATER · 1 DEC 2008 · ₹4.41 · ≈ 2,270 UNITS · HEAP AREA = UNITS BOUGHT · ₹10,000 EACH MONTH",
      "gap_after": 0.55
     },
     {
      "id": 36,
      "text": "Does spreading money out beat putting it all in at once?",
      "spoken": "Does spreading money out beat putting it all in at once?",
-     "hero": "PLAN 2E: a strip of 319 twelve-month windows",
-     "typed": "319 PAST 12-MONTH WINDOWS",
+     "hero": "2E (PAST · SRC_TRI on every frame): all 319 past 12-month windows as chalk tally marks in a calendar (row = start year)",
+     "typed": "LUMP SUM OR 12 MONTHLY SACKS? · ₹1.2 LAKH AT ONCE, OR ₹10,000 A MONTH FOR 12 MONTHS · FIRST TRADING DAYS · BOTH VALUED AT MONTH 12'S LAST CLOSE · EACH MARK = ONE 12-MONTH WINDOW, BY ITS START MONTH · LUMP SUM AHEAD · MONTHLY SACKS AHEAD · PAST · INDEX, NOT A FUND · BEFORE COSTS AND TAX · COMPUTED · NIFTY 50 TRI · NSE INDICES · TO 31 DEC 2026",
      "gap_after": 0.4
     },
     {
      "id": 37,
      "text": "With the money already in hand, investing all at once did better in about 7 of 10 past 12-month windows.",
      "spoken": "With the money already in hand, investing all at once did better in about seven of ten past twelve-month windows.",
-     "hero": "PLAN 2E: 223 lump-sum ahead",
-     "typed": "≈ 7 IN 10 · COMPUTED · WAITING CASH EARNING NOTHING",
+     "hero": "2E: from 'hand' a sweep lights the 223 lump-sum windows vermilion; 223 OF 319 and ≈ 7 IN 10 on 'seven', with its condition",
+     "typed": "223 OF 319 · ≈ 7 IN 10 · COMPUTED · ONLY IF ALL ₹1.2 LAKH IS READY ON DAY 1 · AND THE WAITING CASH EARNS NOTHING · IF IT EARNED 6% A YEAR: 195 OF 319 · ≈ 61% · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 38,
      "text": "A US regulator's investor guide warns that spreading out often brings lower returns.",
      "spoken": "A US regulator's investor guide warns that spreading out often brings lower returns.",
-     "hero": "PLAN 2E: FINRA's words on a RECREATION card",
-     "typed": "FINRA (US REGULATOR) · 19 MAY 2026 · RECREATION",
+     "hero": "2F: FINRA's words on a RECREATION card (19 May 2026), marked on 'lower'",
+     "typed": "FINRA · AND A SALARY · FINRA (US REGULATOR) · 19 MAY 2026 · [FINRA's sentence on spreading out] · RECREATION · REAL WORDS · FINRA.ORG",
      "gap_after": 0.4
     },
     {
      "id": 39,
      "text": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
      "spoken": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
-     "hero": "PLAN 2E: the salary flip side lit",
-     "typed": "A SALARY SIP IS NOT A CHOICE AGAINST A LUMP SUM",
+     "hero": "2F: the card's flip-side quote marked on 'earned'; PAY ARRIVES MONTH BY MONTH; twelve sacks drop in on 'salary' (1C's twelve); NO LUMP SUM IN HAND on 'comparison'",
+     "typed": "[FINRA's sentence on money invested as it is earned] · PAY ARRIVES MONTH BY MONTH · NO LUMP SUM IN HAND · NOT A CHOICE AGAINST ONE",
      "gap_after": 0.55
     },
     {
      "id": 40,
      "text": "If the timing of each rupee matters this much, what does time itself do?",
      "spoken": "If the timing of each rupee matters this much, what does time itself do?",
-     "hero": "PLAN 2F: the hand-off",
-     "typed": "NEXT: III · THE MATHS OF TIME",
+     "hero": "2F: NEXT and the vermilion arrow out LEFT; then the turn: U2, over the cross-aisle to J3",
+     "typed": "NEXT: III · THE MATHS OF TIME · (U2) CLOSED · II · AVERAGING / AVERAGE COST BELOW AVERAGE PRICE / NO PROMISE OF A PROFIT",
      "gap_after": 2.8
     }
    ]
@@ -338,104 +338,104 @@
      "id": 41,
      "text": "Assume, for illustration only, a steady 10% a year, by the industry body's calculator method.",
      "spoken": "Assume, for illustration only, a steady ten percent a year, by the industry body's calculator method.",
-     "hero": "PLAN 3A: the calculator formula chalked; the ILLUSTRATION stamp",
-     "typed": "ILLUSTRATION · ASSUMED 10% A YEAR · NOT A FORECAST",
+     "hero": "3A (ILLUSTRATION on every frame of III): AMFI's formula on a slate, lit on 'calculator' / 'method'",
+     "typed": "THE CALCULATOR'S METHOD · ILLUSTRATION · ASSUMED 10% A YEAR · NOT A FORECAST · AMFI CALCULATOR METHOD · FV = P × ((1 + i)^n - 1) ÷ i × (1 + i) · P = THE SUM PAID EACH MONTH · i = YEARLY RATE ÷ 12 · n = NUMBER OF MONTHS · PAID AT THE START OF EACH MONTH · AMFI · MUTUAL FUNDS SAHI HAI · SIP CALCULATOR · READ 31 DEC 2026",
      "gap_after": 0.4
     },
     {
      "id": 42,
      "text": "Ten years of ₹10,000 a month: ₹12 lakh in, about ₹20.7 lakh at the end.",
      "spoken": "Ten years of ten thousand a month: twelve lakh in, about twenty point seven lakh at the end.",
-     "hero": "PLAN 3A: a 10-year bin",
-     "typed": "₹20.7 LAKH · ₹12 LAKH PUT IN",
+     "hero": "3A: 120 sacks drop in a year a row from 'Ten years'; the 10-year bin: ₹12 LAKH PUT IN on 'twelve', ₹20.7 LAKH on 'twenty'",
+     "typed": "120 SACKS · 10 YEARS · ₹12 LAKH PUT IN · ₹20.7 LAKH · 10 YEARS",
      "gap_after": 0.4
     },
     {
      "id": 43,
      "text": "Twenty years: about ₹76.6 lakh.",
      "spoken": "Twenty years: about seventy-six point six lakh.",
-     "hero": "PLAN 3B: the 20-year bin",
-     "typed": "₹76.6 LAKH",
+     "hero": "3B: three bins on one scale from ₹0; the 20-year bin fills, ₹76.6 LAKH on 'seventy-six'",
+     "typed": "10 · 20 · 30 YEARS · ONE SCALE · FROM ₹0 · JUTE = MONEY PUT IN · WHEAT = GROWTH · 10 YEARS ₹12 LAKH IN · 20 YEARS ₹24 LAKH IN · 30 YEARS ₹36 LAKH IN · ₹76.6 LAKH",
      "gap_after": 0.4
     },
     {
      "id": 44,
      "text": "Thirty years: about ₹2.28 crore. Three times the years, eleven times the money.",
      "spoken": "Thirty years: about two point two eight crore. Three times the years, eleven times the money.",
-     "hero": "PLAN 3B: the 30-year bin runs off the top; the camera pans up",
-     "typed": "₹2.28 CRORE · 3× THE YEARS · 11× THE MONEY",
+     "hero": "3B: on 'Thirty' the 30-year bin fills and runs off the top; the camera climbs it (the chapter's revealing move); ₹2.28 CRORE on 'two'; 3× THE YEARS on 'Three', 11× THE MONEY on 'eleven'",
+     "typed": "₹2.28 CRORE · 3× THE YEARS · 11× THE MONEY · ₹2.28 CRORE ÷ ₹20.7 LAKH · COMPUTED",
      "gap_after": 0.45
     },
     {
      "id": 45,
      "text": "The last ten years add more than the first twenty did, because growth earns growth.",
      "spoken": "The last ten years add more than the first twenty did, because growth earns growth.",
-     "hero": "PLAN 3B: a bracket on the last ten years",
-     "typed": "YEARS 21-30 ADD ₹1.51 CRORE",
+     "hero": "3B (the camera at the top): a dashed line at the 20-year level; a bracket on the last ten years: +₹1.51 CRORE on 'more'",
+     "typed": "YEARS 21–30 ADD · +₹1.51 CRORE · VS ₹76.6 LAKH IN YEARS 1–20 · COMPUTED",
      "gap_after": 0.6
     },
     {
      "id": 46,
      "text": "Start at 30 and stop at 60: that is the ₹2.28 crore.",
      "spoken": "Start at thirty and stop at sixty: that is the two point two eight crore.",
-     "hero": "PLAN 3C: start at 30, stop at 60",
-     "typed": "AGE 30 → 60 · ₹2.28 CRORE",
+     "hero": "3C: bins lying along the aisle on the same scale: AGE 30–60 fills on 'thirty', ₹2.28 CRORE on 'two'",
+     "typed": "START LATER · ALL STOP AT 60 · AGE 30–60 · 30 YEARS · ₹2.28 CRORE · ₹36 LAKH IN",
      "gap_after": 0.4
     },
     {
      "id": 47,
      "text": "Start at 35 instead: about ₹1.34 crore. Start at 40: about ₹76.6 lakh.",
      "spoken": "Start at thirty-five instead: about one point three four crore. Start at forty: about seventy-six point six lakh.",
-     "hero": "PLAN 3C: start at 35 / 40",
-     "typed": "AGE 35 → ₹1.34 CRORE · AGE 40 → ₹76.6 LAKH",
+     "hero": "3C: AGE 35–60 on 'thirty-five', ₹1.34 CRORE on 'one'; AGE 40–60 on 'forty', ₹76.6 LAKH on 'seventy-six'",
+     "typed": "AGE 35–60 · 25 YEARS · ₹1.34 CRORE · ₹30 LAKH IN · AGE 40–60 · 20 YEARS · ₹76.6 LAKH · ₹24 LAKH IN",
      "gap_after": 0.4
     },
     {
      "id": 48,
      "text": "Catching up from 40 would take nearly ₹30,000 a month.",
      "spoken": "Catching up from forty would take nearly thirty thousand rupees a month.",
-     "hero": "PLAN 3C: the catch-up",
-     "typed": "≈ ₹29,768 A MONTH FROM 40 · COMPUTED",
+     "hero": "3C: a dashed outline stretches the 40-60 bin to the 30-60 bin's length: ₹29,768 A MONTH on 'thirty'",
+     "typed": "₹29,768 A MONTH · FROM 40 · COMPUTED · TO REACH ₹2.28 CRORE AT 60",
      "gap_after": 0.55
     },
     {
      "id": 49,
      "text": "Or raise the ₹10,000 by 5% every year.",
      "spoken": "Or raise the ten thousand by five percent every year.",
-     "hero": "PLAN 3D: yearly sacks growing 5% a row",
-     "typed": "+5% A YEAR",
+     "hero": "3D: twenty sacks, one a year, each 5% bigger in area, drop in from 'five'; +5% A YEAR lit",
+     "typed": "A RAISE EVERY YEAR · YEAR 1: ₹10,000 A MONTH · YEAR 20: ₹25,270 A MONTH · ONE SACK PER YEAR · AREA = THAT YEAR'S MONTHLY SUM · +5% A YEAR",
      "gap_after": 0.4
     },
     {
      "id": 50,
      "text": "Over twenty years, about ₹39.7 lakh goes in, and it grows to about ₹1.08 crore.",
      "spoken": "Over twenty years, about thirty-nine point seven lakh goes in, and it grows to about one point zero eight crore.",
-     "hero": "PLAN 3D: the step-up bin beside the flat one",
-     "typed": "₹39.7 LAKH IN · ₹1.08 CRORE",
+     "hero": "3D: the step-up bin beside the flat one: ₹39.7 LAKH IN on 'thirty-nine', ₹1.08 CRORE on 'one'",
+     "typed": "FLAT ₹10,000 · ₹24 LAKH IN · ₹76.6 LAKH · ₹39.7 LAKH IN · ₹1.08 CRORE · BOTH 20 YEARS",
      "gap_after": 0.55
     },
     {
      "id": 51,
      "text": "At 8% or 12% instead, every one of these numbers moves.",
      "spoken": "At eight or twelve percent instead, every one of these numbers moves.",
-     "hero": "PLAN 3E: 8% and 12% as ghost marks (no hero number for 12%)",
-     "typed": "8% · 12% · ASSUMED",
+     "hero": "3E: the 20-year bin at 10% with faint dashed marks at the 8% and 12% levels on 'eight' / 'twelve' (no rupee figure for either)",
+     "typed": "OTHER RATES, OTHER NUMBERS · 20 YEARS · 10% · ₹76.6 LAKH · 8% · 12% · FAINT MARKS: 8% AND 12%, ALSO ASSUMED",
      "gap_after": 0.4
     },
     {
      "id": 52,
      "text": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
      "spoken": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
-     "hero": "PLAN 3E: AMFI's disclaimer on a RECREATION card",
-     "typed": "AMFI CALCULATOR PAGE · RECREATION",
+     "hero": "3E: AMFI's calculator disclaimer on a RECREATION card, marked on 'fixed'",
+     "typed": "AMFI · MUTUAL FUNDS SAHI HAI · SIP CALCULATOR · [AMFI's calculator disclaimer] · RECREATION · REAL WORDS · READ 31 DEC 2026",
      "gap_after": 0.55
     },
     {
      "id": 53,
      "text": "So nobody gets a steady rate. What did real years do?",
      "spoken": "So nobody gets a steady rate. What did real years do?",
-     "hero": "PLAN 3F: the hand-off",
-     "typed": "NEXT: IV · REAL HISTORY",
+     "hero": "3F: ten equal heaps (the assumed steady years) struck through on 'nobody'; NEXT and the arrow out RIGHT; then the turn: U3, over the cross-aisle to J4",
+     "typed": "THE SAME 10%, EVERY YEAR? · ASSUMED: EVERY YEAR ALIKE · REAL YEARS: UP, DOWN, UNEVEN · NEXT: IV · REAL HISTORY · (U3) CLOSED · III · THE MATHS OF TIME / 3× THE YEARS · 11× THE MONEY / ILLUSTRATION · NOT A FORECAST",
      "gap_after": 2.8
     }
    ]

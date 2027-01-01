@@ -1,6 +1,13 @@
 # L043_sip_explained: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (1 Jan 2027 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
+STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (AVERAGING, HONESTLY, lines 25-40) and III (THE MATHS OF TIME,
+lines 41-53) to chapter I's standard: `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK in facts.py (md5 after stage 2:
+f956ce2e3c23d9861b8bfa6b5c6c2164 = stage 3's protected base), new items at the end of items.py (chapter I pixel-identical), hero /
+typed of lines 25-53, R2 (FINRA) and R3 (AMFI's calculator disclaimer) in photos.json / credits.md, answer B (2C), probe sheets,
+strips, 720p drafts, checks. See "Done (stage 2)" and "What stage 3 must know (from stage 2)". Nothing is uploaded, scheduled,
+committed or pushed.
+
+STAGE 1 DONE (1 Jan 2027 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
 script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en; see "The voice"; FROZEN), meta.json,
 photos.json (P01 planned for IV; R1 in 1C), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I
 (with the hook) to the full standard, with self-review (probe sheet, strips, a 720p draft, checks). Chapters II-VI and the finale
@@ -115,6 +122,168 @@ the units it buys**; money PUT IN is jute (one band a year in a bin), the GAIN i
 48): red chalk / stencil red. Type: Kadwa Bold (fig / head), Yantramanav (cond / condm / condb / label), Vesper Libre (serif:
 RECREATION cards), Dekko (hand: chalked prices). New for the channel (checked against `films/*/STATE.md` and
 `pipeline/briefs/looks_used.txt`: no godown, mandi, grain or sack world before; 163's jute sack was one prop).
+
+## Done (stage 2, 1 Jan 2027 UTC)
+
+- `chapters/ch02.py` and `chapters/ch03.py` (below); hero / typed of lines 25-53 (`heroes43_s2.py`, the typed strings built from
+  facts.py; make_beats **0 warnings**; id / text / spoken / gap_after of all 96 lines asserted unchanged against
+  `script_voiced.json`; fact_notes untouched; the frozen voice files' md5s re-checked OK against `tools/long_film/L043/voice_hash.txt`).
+- **facts.py: a STAGE-2 BLOCK** (`insert_block43_s2.py` + `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<<
+  STAGE-2 BLOCK END`, above the "later stages" line; the MODEL and FILM BLOCKS untouched: the script asserts everything outside the
+  block equals stage 1's md5 f13bb4c7...). **md5 of facts.py after stage 2: f956ce2e3c23d9861b8bfa6b5c6c2164** (= stage 3's protected base). The block
+  holds every on-screen string of II-III, computed and asserted: `_q2` (a RECREATION line must stand word for word in the research
+  docstring), `_units_s` (1,000 / ≈ 833), `ILLUS_A` / `ILLUS_B` (F.ILLUS in two lines); II: `S2A_*` (the five prices, the counts,
+  5 SACKS = ₹50,000, 3,400 UNITS, the ₹ ruler's ticks, AVERAGE COST ₹14.71 / AVERAGE PRICE ₹16.40 with their sums, LOW PRICE ·
+  MORE GRAIN), `S2B_*` (PRICES REVERSED · ₹25 → ₹10, STILL 3,400 UNITS, AVERAGE COST ₹14.71 · UNCHANGED, WORTH ₹34,000, PUT IN:
+  ₹50,000, SHORT BY ₹16,000, IF SOLD AT ₹10, the bin's ticks), `BIN2_TOP`, `S2C_*` (the two bins ₹85,000 / ₹34,000, VALUE = 3,400
+  UNITS × LAST PRICE · COMPUTED, the answer-B slate), `S2D_*` (the heading, INDEX LEVEL RESCALED TO ₹10 ON 1 JAN 2008 · MECHANICS,
+  NOT A FUND NAV, PAST, SRC_TRI, the 24 heaps = `UNITS_2008`, 1 JAN 2008 · ₹10.00 / 1,000 UNITS, 1 DEC 2008 · ₹4.41 / ≈ 2,270 UNITS,
+  11 MONTHS LATER asserted from the dates), **`LUMP_LIST` / `LUMP_LIST6`** (the model's own `lump_vs_sip_12m` formula window by
+  window: [((start year, month), lump sum ahead?)], asserted to give (319, 223) and (319, 195)), `S2E_*` (223 OF 319, ≈ 7 IN 10 ·
+  COMPUTED, the condition, IF IT EARNED 6% A YEAR: 195 OF 319 · ≈ 61% · COMPUTED), `S2F_*` (the FINRA card: two exact quotes with
+  ellipses, header FINRA (US REGULATOR) · 19 MAY 2026; PAY ARRIVES MONTH BY MONTH / NO LUMP SUM IN HAND / NOT A CHOICE AGAINST ONE;
+  NEXT: III · THE MATHS OF TIME); III: `S3_PPL` (9.5 world px per ₹1 lakh: ONE scale for every bin of III), `S3A_*` (the formula
+  lines, 120 SACKS · 10 YEARS, ₹20.7 LAKH, ₹12 LAKH PUT IN), `S3B_*` (the three bins, ticks ₹50 LAKH .. ₹2 CRORE, 3× THE YEARS / 11×
+  THE MONEY with ₹2.28 CRORE ÷ ₹20.7 LAKH · COMPUTED, YEARS 21–30 ADD +₹1.51 CRORE / VS ₹76.6 LAKH IN YEARS 1–20 · COMPUTED), `S3C_*`
+  (AGE 30–60 / 35–60 / 40–60, ₹2.28 CRORE / ₹1.34 CRORE / ₹76.6 LAKH, ₹29,768 A MONTH asserted to reach `late[30]`), `S3D_*` (the 20
+  yearly monthly sums, YEAR 20: ₹25,270 A MONTH, FLAT ₹10,000 ₹24 LAKH IN ₹76.6 LAKH, +5% A YEAR ₹39.7 LAKH IN ₹1.08 CRORE), `S3E_*`
+  (the 8% / 12% levels, drawn only, labels "8%" / "12%"; AMFI's calculator disclaimer, two exact quotes), `S3F_*` (NEXT: IV · REAL
+  HISTORY). `PAYOFF` for U2 / U3 keeps stage 1's drafts (no override). No figure typed by hand in the chapters.
+- `items.py`: new items at the END and three small opt-in extensions of stage-1 items (the docstring lists them): `GrainBin(below=True)`
+  (the value below the money put in: jute stops at the value, the gone part is an empty hatched band), `GrainHeap(spot=)`,
+  `Slate(qmark=True)` ("?" for each digit on a pale line), `Turned`, `PriceColumn`, `TallyGrid`, `TickMark`, `SizedSacks`, `Plate`.
+  **Chapter I draws exactly as before**: frames at 0, 2.5, 8, 14.5, 18, 24, 40, 57, 71.5, 85, 100 s rendered with stage 1's items.py +
+  ch01.py (a scratch copy) and with stage 2's are pixel-identical (max difference 0; the check is sensitive: 124 s differs).
+- Helper scripts: `insert_block43_s2.py` (STAGE1_MD5 set), `heroes43_s2.py`, `hdsheet43.py` (1080p frames on a sheet),
+  `facts/stage2_block.py` (scratchpad and `tools/long_film/L043/`, README updated).
+
+### What chapter 2 contains (`chapters/ch02.py`, II · AVERAGING, HONESTLY, row 2, y 3,000, running LEFT, 2A at x 27,000 ... 2F at 0)
+
+- **2A (25-29) FIVE MONTHS · FIVE PRICES** (ILLUSTRATION · MADE-UP PRICES on every frame of 2A-2C; SAME ₹10,000): five price slates
+  (`PriceColumn`, "₹?" until each price is said on "ten" (nth 1) / "twelve" / "fifteen" / "twenty" / "twenty-five"), five SAME ₹10,000
+  sacks drop in on "thousand", chalked pour spots (all the same size) under them; line 26: each sack tips and pours (a grain stream)
+  into a heap whose AREA is true to its units (R0 185 px for 1,000): 1,000 on "thousand", ≈ 833 / ≈ 667 / 500 as their heaps pour,
+  400 on "four" ("?" counts from L(26)); line 27: a bracket, 5 SACKS = ₹50,000 on "fifty", 3,400 UNITS on "three"; right: a ₹ ruler
+  (₹ PER UNIT, ₹0-25, 36 px per ₹1) with the five prices as rungs (chalked as said), ghost labels AVERAGE PRICE / AVERAGE COST from
+  arrival ("₹??.??" from L(28)); line 28: the red chalk line and **₹14.71** (AVERAGE COST, ₹50,000 ÷ 3,400 UNITS, COMPUTED) on
+  "fourteen", the white dashed line and **₹16.40** (AVERAGE PRICE, (10 + 12 + 15 + 20 + 25) ÷ 5, COMPUTED) on "sixteen"; line 29:
+  the ₹10 / ₹12 heaps ringed vermilion and their slates underlined on "more" / "cheap", LOW PRICE · MORE GRAIN (the method's name
+  is never typed); HEAP AREA = UNITS, TO SCALE.
+- **2B (30-32) PRICES REVERSED · ₹25 → ₹10**: the same five columns (slate, heap, count) in 2A's order under fixed MONTH 1-5 labels;
+  on "backwards" the outer pair, then the inner pair, swap: each heap drains, its slate glides along an arc DOWN through the emptied
+  places (the right-mover deeper, so no two slates meet; the count hides while moving), the heap re-forms at its new month
+  (`PriceColumn(reform=True)`); a bin (₹0-60,000 on 0.011 px per ₹1, the same scale as 2C) fills with five bands of jute (the five
+  sacks' ₹50,000) from 139.7 s; STILL 3,400 UNITS on "three", AVERAGE COST ₹14.71 · UNCHANGED on "cost"; line 32: the ₹10 slate
+  ringed on "ten", on "worth" the top of the jute drains into a hatched empty band (`GrainBin(below=True)`), **WORTH ₹34,000** on
+  "thirty-four" (3,400 UNITS × ₹10 · COMPUTED under the bin), the red chalk line at **PUT IN: ₹50,000** on "fifty", SHORT BY ₹16,000
+  / IF SOLD AT ₹10. (Never "₹50,000 PUT IN": line 32's words.)
+- **2C (33) SAME UNITS · SAME COST · TWO RESULTS**: two bins on 2B's scale, full on arrival: ₹10 → ₹25 (jute ₹50,000 + wheat to
+  **₹85,000**, screen-only, computed) and ₹25 → ₹10 (jute ₹34,000 + the hatched band), the red chalk line PUT IN: ₹50,000 across
+  both, VALUE = 3,400 UNITS × LAST PRICE · COMPUTED; **ANSWER B**: a NEW slate (B · ANSWERED / AVERAGING: WHAT IT REALLY DOES / IT
+  SETS THE AVERAGE COST with a vermilion `TickMark` on "costs" / NOT THE RESULT on "result" / THE LAST PRICE DECIDES THAT), a flash.
+- **2D (34-35) 24 MONTHS · JAN 2008 – DEC 2009** (INDEX LEVEL RESCALED TO ₹10 ON 1 JAN 2008 / MECHANICS, NOT A FUND NAV / PAST · … /
+  NIFTY 50 TRI · … TO 31 DEC 2026 top left on every frame): **chapter II's revealing move**: the camera arrives pushed in (zoom 1.25,
+  centre x - 620, y - 188: the tags, the 2008 row's start and its callout in frame), holds; the Jan 2008 heap pours on "first", **1,000
+  UNITS** on "thousand" (1 JAN 2008 · ₹10.00 from "ten"); on "Eleven" the camera pulls back to the station (1.35 s) while Feb-Nov 2008
+  pour one by one; 11 MONTHS LATER and an arrow; the Dec 2008 heap pours and is ringed, **≈ 2,270 UNITS** on "two" (1 DEC 2008 ·
+  ₹4.41); the 2009 heaps follow. Two rows of 12 heaps (pitch 270, area true to units, 84 px radius = 1,000 units), every heap a
+  `UNITS_2008` value, chalked spots until each pours; month letters; HEAP AREA = UNITS BOUGHT · ₹10,000 EACH MONTH. No line is drawn
+  between months (no in-between values).
+- **2E (36-37) LUMP SUM OR 12 MONTHLY SACKS?** (₹1.2 LAKH AT ONCE, OR ₹10,000 A MONTH FOR 12 MONTHS / FIRST TRADING DAYS · BOTH
+  VALUED AT MONTH 12'S LAST CLOSE; PAST + SRC_TRI on every frame): all 319 windows as chalk tally marks in a calendar (`TallyGrid`:
+  28 rows = start years 1999-2026, 12 columns = start months; `LUMP_LIST`), pale from arrival; from "hand" a sweep in date order turns
+  the 223 lump-sum windows vermilion and the 96 others chalk white; **223 OF 319** ("???" from line 36) and ≈ 7 IN 10 · COMPUTED on
+  "seven"; the condition lit on "hand": ONLY IF ALL ₹1.2 LAKH IS READY ON DAY 1 / AND THE WAITING CASH EARNS NOTHING; IF IT EARNED 6%
+  A YEAR: 195 OF 319 · ≈ 61% · COMPUTED on "past"; a legend.
+- **2F (38-40) FINRA · AND A SALARY**: FINRA's words on a RECREATION card (R2; header FINRA (US REGULATOR) · 19 MAY 2026; footer
+  RECREATION · REAL WORDS · FINRA.ORG; "… spreading out your investments gradually has lower risk but often produces lower returns
+  than lump sum investing …" marked on "lower"; "… doesn't apply when your funds are coming from a defined contribution plan since
+  you're investing the money as you earn it …" marked on "earned" / "apply"); right: PAY ARRIVES MONTH BY MONTH (ghost, lit on
+  "earned"), twelve sacks drop into their slots JAN-DEC on "salary" (1C's twelve), NO LUMP SUM IN HAND on "comparison", NOT A CHOICE
+  AGAINST ONE on "apply"; line 40: NEXT: III · THE MATHS OF TIME and the arrow out LEFT on "itself"; Veil at E(40) + 0.1. Then
+  scene.py's turn (U2 = stage 1's draft payoff; J3).
+
+### What chapter 3 contains (`chapters/ch03.py`, III · THE MATHS OF TIME, row 3, y 6,000, running RIGHT, 3A at x 0 ... 3F at 27,000)
+
+Every frame: F.ILLUS (two lines under each heading; four lines right-aligned in 3B). Every bin on ONE linear scale from ₹0 (9.5 world
+px per ₹1 lakh); jute = money put in (a band = one year's ₹1.2 lakh), wheat = growth.
+- **3A (41-42) THE CALCULATOR'S METHOD**: a slate (FV = P × ((1 + i)^n - 1) ÷ i × (1 + i) on "calculator"; P = THE SUM PAID EACH
+  MONTH / i = YEARLY RATE ÷ 12 / n = NUMBER OF MONTHS / PAID AT THE START OF EACH MONTH on "method"; no figures, so pale from arrival);
+  AMFI · MUTUAL FUNDS SAHI HAI · SIP CALCULATOR · READ 31 DEC 2026; 120 chalked sack slots fill a year a row from "Ten" (120 SACKS · 10
+  YEARS); the 10-year bin: jute to **₹12 LAKH PUT IN** on "twelve", wheat to **₹20.7 LAKH** on "twenty" (true scale: a small bin).
+- **3B (43-45) 10 · 20 · 30 YEARS**: three bins (axis ₹50 LAKH .. ₹2 CRORE; the ₹1.5 / ₹2 CRORE labels appear as the camera climbs,
+  on dark `Plate`s where they lie on the stack bay's sacks); the 10-year bin full; the 20-year fills on "Twenty", **₹76.6 LAKH** on
+  "seventy-six"; on "Thirty" the 30-year bin fills, RUNS OFF THE TOP (its top at y - 1,715, over the stack bay) and **the camera climbs
+  it** (chapter III's revealing move: 204.96 -> 206.03, to centre y - 1,040) and holds there for lines 44-45: **₹2.28 CRORE** on "two"
+  on a small slate beside the bin's top (with an arrow); one slate (lines pale with "?" digits until their words, `qmark`): 3× THE
+  YEARS on "Three", 11× THE MONEY on "eleven", ₹2.28 CRORE ÷ ₹20.7 LAKH / COMPUTED; line 45: a dashed line at the 20-year level on
+  "first", a vermilion bracket on the 30-year bin from ₹76.6 lakh to its top, YEARS 21–30 ADD **+₹1.51 CRORE** on "more", VS ₹76.6 LAKH
+  / IN YEARS 1–20 · COMPUTED on "twenty". The legend (JUTE = MONEY PUT IN / WHEAT = GROWTH / ONE SCALE · FROM ₹0) right of the bins.
+- **3C (46-48) START LATER · ALL STOP AT 60**: three bins lying along the aisle (`Turned(GrainBin, 90°)`, the same 9.5 px per lakh,
+  growing RIGHT from x - 1,300; empty boxes until their words): AGE 30–60 fills on "thirty", **₹2.28 CRORE** on "two"; AGE 35–60 on
+  "thirty-five", **₹1.34 CRORE** on "one"; AGE 40–60 on "forty", **₹76.6 LAKH** on "seventy-six" (₹36 / ₹30 / ₹24 LAKH IN); line 48: a
+  dashed outline stretches the 40-60 bin to the 30-60 bin's length (TO REACH ₹2.28 CRORE AT 60 inside it) and **₹29,768 A MONTH** on
+  "thirty" / FROM 40 · COMPUTED (the voice: "nearly thirty thousand").
+- **3D (49-50) A RAISE EVERY YEAR**: twenty sacks, one a year, each 5% bigger in AREA (`SizedSacks`), drop into chalked slots from
+  "five" (YEAR 1: ₹10,000 A MONTH; YEAR 20: ₹25,270 A MONTH; the first and last rimmed); ONE SACK PER YEAR · AREA = THAT YEAR'S
+  MONTHLY SUM; two bins: FLAT ₹10,000 (₹24 LAKH IN, ₹76.6 LAKH, full) and +5% A YEAR (lit on "five"): jute to **₹39.7 LAKH IN** on
+  "thirty-nine", wheat to **₹1.08 CRORE** on "one"; BOTH 20 YEARS.
+- **3E (51-52) OTHER RATES, OTHER NUMBERS**: the 20-year bin at 10% (₹76.6 LAKH) with FAINT dashed marks at the 8% and 12% levels on
+  "eight" / "twelve" (labels "8%" / "12%" only; no rupee figure for either: 12%'s ₹99.9 lakh is never a number on screen); FAINT
+  MARKS: 8% AND 12%, ALSO ASSUMED; AMFI's calculator disclaimer on a RECREATION card (R3: "Mutual Funds do not have a fixed rate of
+  return and it is not possible to predict the rate of return." and "Please note that these calculators are for illustrations only
+  and do not represent actual returns."), marked on "fixed".
+- **3F (53) THE SAME 10%, EVERY YEAR?**: ten equal heaps (ASSUMED: EVERY YEAR ALIKE); the camera arrives early (L + 0.05) so the
+  vermilion strike lands on "nobody"; REAL YEARS: UP, DOWN, UNEVEN and NEXT: IV · REAL HISTORY on "real", the arrow out RIGHT; Veil at
+  E(53) + 0.1. Then scene.py's turn (U3 = stage 1's draft: 3× THE YEARS · 11× THE MONEY / ILLUSTRATION · NOT A FORECAST; J4).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` (a still per line + extras: the 2B swap, the 2D push-in) and `out/contact_ch03.jpg` (a still per line +
+  extras: mid-climb and the top of 3B); `out/strips_ch02.jpg` (1F -> U1 -> the scale -> J2 -> 2A, every station move, the 2D
+  pull-back, 2F -> U2 -> J3 -> 3A) and `out/strips_ch03.jpg` (every move, the 3B climb, 3F -> U3 -> J4 -> 4A placeholder): the joins
+  are clean; whips show the props (the open sack, the scale weights, the trunk). 1080p sheets at doubtful moments
+  (`scratchpad/L043/hd_a.jpg`: the drain and WORTH ₹34,000, PUT IN, the two bins of 2C, the lit calendar, the top of the climb): the
+  heaps read as wheat heaps and the sacks as sacks at 1080p; the hatched band reads as empty; every note legible.
+- The 720p drafts with the voice **`out/draft_ch02.mp4`** (109.4-190.6 s, 2,436 frames, about 5 min on 3 workers) and
+  **`out/draft_ch03.mp4`** (190.0-251.0 s, 1,830 frames, about 5 min), frames pulled at 28 + 28 landing moments
+  (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`): "?" (or nothing) before each word, the figure at once, never an
+  in-between value; every ILLUSTRATION / PAST / SRC_TRI / RESCALED / COMPUTED / RECREATION label present where its figure shows.
+- `checks43.py films/L043_sip_explained 0 252 0.25`: **0 findings**. `rule443.py films/L043_sip_explained 1 53`: clean but for the
+  accepted RECREATION quotes (R1 in 12-13; R3 in 52). `make_beats.py`: **0 warnings**. `facts.py`: every assert passes. Voice md5s
+  OK. `scene.py` and `chapters/ch01.py` unchanged (md5 as stage 1); chapter I pixel-identical (above).
+- md5 after stage 2: facts.py f956ce2e3c23d9861b8bfa6b5c6c2164, items.py c294e82d5f7a04d0db4c46d33e678d0e, chapters/ch02.py
+  ffd1a3d97b3085942dece76f45159b49, chapters/ch03.py dcac3b9dc3cbb323b9060e748dc0291e; scene.py 89c4476d..., ch01.py b9f97f97...
+  (unchanged); narration.m4a a3eae4e78ed413e344c456e0940da02b (unchanged).
+- Fixed after the passes: 2A's heap area was empty during line 25 (chalked pour spots) and its ruler column empty for 15 s (ghost
+  AVERAGE labels; the "?" figures from L(28) only, so no red "?" breathes for 9 s); the price subs ran off the right edge (the sums
+  as two lines; the ruler moved left); LOW PRICE · MORE GRAIN crossed the 5 % margin; 2B's columns piled up mid-swap (now the heaps
+  drain and re-form while the slates glide on separate arcs, pairs in turn); 2B's grid lines crossed the bin (drawn behind it); 2B's
+  bin sat black and empty for 5 s (fills after the swap); 2C's two COMPUTED subs collided (one VALUE = … · COMPUTED note); 2C's slate
+  line was 17.9 px caps (wider slate, condensed type); 2D's heading touched the 7 % line in the push-in (re-aimed) and the 2008 row was
+  half empty in the close frame (chalked spots); 2E's marks were too faint (bigger, brighter); 3A's slate line at 19.9 px (wider
+  slate); 3B's labels at the top sat on busy sacks (one slate, the value on its own slate, plates under the tick labels), the heading
+  block met the 30-year bin (four-line stamp) and the ₹1.5 CRORE label sat in the top 7 % before the climb (appears on "Thirty"); 3E's
+  bin covered the stamp (lowered); 3F's strike happened mid-whip (the camera arrives early); 2C pinned 0.3 s longer.
+
+### Unsure (stage 2)
+
+- **Rule 5 vs the brief's wording of the lump-sum condition**: the brief's "WITH THE MONEY ALREADY IN HAND" repeats 6 words of line
+  37, which is spoken while the count is on screen; the screen carries the same condition reworded: ONLY IF ALL ₹1.2 LAKH IS READY ON
+  DAY 1 / AND THE WAITING CASH EARNS NOTHING (the voice itself says "with the money already in hand"). Likewise line 29's plan "MORE
+  UNITS WHEN CHEAP" -> LOW PRICE · MORE GRAIN; "₹50,000 PUT IN" -> PUT IN: ₹50,000; "+5% EVERY YEAR" -> A RAISE EVERY YEAR / +5% A YEAR.
+- **2A's heaps are true in AREA** (radius ∝ √units: 1,000 -> 185 px, 400 -> 117 px), labelled HEAP AREA = UNITS, TO SCALE (and 2D's,
+  3D's sacks likewise); a reader may judge size by diameter. The counts are printed under every heap.
+- **2B's swap** moves the slates across the middle column (₹15) for about 0.4 s each pair (the moving counts hide; the ₹15 count is
+  briefly crossed). Accepted as motion.
+- **3A's 10-year bin is small** (true to the chapter's one scale: ₹20.7 lakh = 196 px); the 120 sacks carry the station visually.
+- **3B's 30-year bin lies across the stack bay** (its top 565 px beyond the aisle's kerb, over the sacks) so the camera can climb it
+  without reaching chapter II's aisle; the labels up there sit on slates / plates.
+- **The ₹16,000 (SHORT BY)** is a difference of two shown figures, not labelled COMPUTED on its own line (the bin's sub carries
+  3,400 UNITS × ₹10 · COMPUTED). ₹85,000 (2C) is screen-only (3,400 × ₹25), shown from arrival, with the COMPUTED note.
+- **U2 and U3 keep stage 1's PAYOFF drafts** (U2: AVERAGE COST BELOW AVERAGE PRICE / NO PROMISE OF A PROFIT; U3: 3× THE YEARS · 11×
+  THE MONEY / ILLUSTRATION · NOT A FORECAST); they read well in the turns. Stage 4 may reword.
+- `meta.json` not touched (no timing change); its chapter list already names II's and III's YouTube chapters.
 
 ## Done (stage 1, 1 Jan 2027 UTC)
 
@@ -338,8 +507,8 @@ RECREATION cards), Dekko (hand: chalked prices). New for the channel (checked ag
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The machine (with the hook) | `chapters/ch01.py` | 1-24 | 0.40 | 109.71 | 109.3 s | 336 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II Averaging, honestly | `chapters/ch02.py` | 25-40 | 112.51 | 187.82 | 75.3 s | 243 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The maths of time | `chapters/ch03.py` | 41-53 | 190.62 | 247.44 | 56.8 s | 187 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II Averaging, honestly | `chapters/ch02.py` | 25-40 | 112.51 | 187.82 | 75.3 s | 243 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The maths of time | `chapters/ch03.py` | 41-53 | 190.62 | 247.44 | 56.8 s | 187 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV Real history | `chapters/ch04.py` | 54-66 | 250.24 | 314.82 | 64.6 s | 217 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V Costs and tax | `chapters/ch05.py` | 67-77 | 317.62 | 381.25 | 63.6 s | 211 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI Staying power | `chapters/ch06.py` | 78-93 | 384.05 | 454.99 | 70.9 s | 226 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -416,6 +585,34 @@ chapters: 2.80 s (the turn). Line times: `beats.md`, or `ctx.L(i)` / `ctx.E(i)`.
   frame-fixed overlay (`ctx.disclaimer`, off from `ctx.t_final`) and every closing text left of about 54 % then; key figures at 20
   px caps or more (the two bins' values, the histogram's labels).
 
+## What stage 3 must know (from stage 2)
+
+- **Protected base**: facts.py md5 after stage 2 = **f956ce2e3c23d9861b8bfa6b5c6c2164**. Copy `insert_block43_s2.py` as
+  `insert_block43_s3.py` with `STAGE1_MD5` -> that md5 and markers `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END` (the
+  stage-2 block then counts as part of the protected base; the script must strip only ITS OWN block). Names already bound by stage 2
+  (scan before adding): `_q2`, `_units_s`, `_lump_list`, `ILLUS_A`, `ILLUS_B`, `BIN2_TOP`, `LUMP_LIST`, `LUMP_LIST6`, `S3_PPL`, and
+  every `S2A_*` .. `S2F_*`, `S3A_*` .. `S3F_*` (no `S4*` / `S5*` yet). `PAYOFF_OVERRIDE` is still empty (U2 / U3 use stage 1's drafts).
+- `heroes43_s2.py` is the pattern for `heroes43_s3.py` (lines 54-77); run make_beats after it (0 warnings now).
+- **Items for IV-V** (items.py, all opt-in; chapter I unchanged): `GrainHeap(spot=)` and `TallyGrid` (IV's 211-window histogram or the
+  five-year windows could reuse the chalk-mark calendar; `TallyGrid(cells=[((row, col), flag)], sweep=(t0, t1))`), `GrainBin(below=
+  True)` (a value below the money put in: IV's "₹1 lakh -> about ₹62,000 after ten instalments" (4C) and the five-year lost window
+  (4F) can show the hatched loss band; the red `ChalkLine` at the money put in), `Turned` (bins lying along the aisle),
+  `Slate(qmark=True)` (pale lines show "?" digits until lit: a laid-out slate with no figure readable early), `Plate` (a dark scrap
+  under a note that lies on the stack bay's sacks), `TickMark` (answer A in IV, C in V: a NEW small slate with a vermilion tick, as
+  2C did), `SizedSacks`, `PriceColumn`.
+- **Layout lessons**: keep type inside x ± 1,830 (Kadwa is WIDE: measure every long label with `tw43.py`; a 72-px condb line of 60
+  characters is ~2,100 px); two-line source stamps are fine (split F constants at " · " and assert the join); a station whose right
+  half is empty for a whole line needs ghost labels or chalked spots; anything above the aisle's kerb (y - 1,150 of its row) lies on
+  the stack bay's sacks and needs a slate or `Plate`; a push-in is fine when every text in the close frame is either wholly inside
+  its readable box or wholly outside the frame (texts that would straddle the edge appear after the pull-back). checks43 only looks
+  at holds: moving columns / swaps still need a look in a strip.
+- **Timing lessons**: a figure that lands during a whip is missed: arrive early (3F arrives at L + 0.05 so the strike lands on
+  "nobody"). The turn's U slates: U2 / U3 are fully chalked as the camera lands (scene.py already starts them at E - 0.20).
+- **Scratch copies**: `scene.py` resolves `__file__`, so a scratch copy with a SYMLINKED scene.py loads the real film; copy
+  scene.py (and put a `_kit` symlink beside the copy's folder: scene.py imports `parents[0]/_kit`).
+- **Chapter IV starts at L(54) = 250.24** on 4A (x 27,000, y 9,000, travelling LEFT); III's last key is E(53) - 0.15 = 247.29 on 3F
+  (x 27,000, y 6,000); scene.py's turn (U3 -> J4) is unchanged.
+
 ## How a chapter is written
 
 Create `chapters/chNN.py` with `def build(film, doc, ctx):`. `scene.py` imports and calls it; until the file exists the chapter
@@ -459,7 +656,8 @@ Items (items.py docstring): `GodownBoard`, `DuskLight`, `basalt_tex`, `jute_tex`
 marks, auto-fit, `row_y()`), `Copies`, `GrainHeap` (`radius(t)`), `PriceChalk`, `ClockDial`, `TrustPlan` (`spots()`), `JuteBar`
 (`top()`), `Stencil`, `PayoffSlate`, `NumeralLit`; from L042: `Slip` (a manila sack tag), `Inlay`, `LitTxt`, `RecCard` (`need_h`,
 `.quote`), `Rule`, `Arrow`, `Bracket` (`vertical=True`), `Ring`, `Ping`, `wrap_words`, `BoardBand`, `Veil`, `Flash`, `type_fade`,
-`Disclaimer`.
+`Disclaimer`; stage 2: `GrainBin(below=True)`, `GrainHeap(spot=)`, `Slate(qmark=True)`, `Turned`, `PriceColumn`, `TallyGrid`,
+`TickMark`, `SizedSacks`, `Plate`.
 
 ## Probing one chapter
 
@@ -495,6 +693,9 @@ in one take), `medium_check43.py`, `freeze43.sh` (voice_hash.txt + the frozen sc
 heights), `rule443.py` (RecCard quotes reported as accepted), `words43.py`, `tw43.py`, `still43.py`, `sheet43.py`, `strips.py`,
 `frames.py`, `times43.py`; generic copies: `line_retest35.py`, `merge_vc.py`, `landcheck35.py`, `endcheck35.py`;
 `insert_block43_s2.py` (a TEMPLATE for stage 2: set `STAGE1_MD5` to facts.py's stage-1 md5 above, write `facts/stage2_block.py`).
+Stage 2 added: `insert_block43_s2.py` (STAGE1_MD5 = f13bb4c7..., inserts `facts/stage2_block.py`), `heroes43_s2.py` (hero / typed of
+lines 25-53; asserts the voice fields), `hdsheet43.py` (1080p frames downsized on one sheet: `python3 hdsheet43.py PROJECT OUT.jpg
+t1,t2,... [cols]`), `facts/stage2_block.py`.
 Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes43.py` as
 `heroes43_sN.py`.
 
@@ -536,8 +737,12 @@ Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
 - [ ] `pipeline/briefs/looks_used.txt`: add THE GODOWN AT DUSK (L043) (pipeline is read-only for film stages: the owner's job).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 25-53); answer B (2C).
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 25-53); answer B (2C); STAGE-2 BLOCK; items; heroes 25-53; R2, R3;
+      probe sheets, strips, 720p drafts with frame sheets; checks43 0-252 s 0 findings; rule443 1-53 clean (quotes accepted).
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 54-77); answers A (IV) and C (5C); P01 at 4A if used.
+- [ ] Stage 4 (note from stage 2): **every YouTube chapter must be at least 11 s**; "What an SIP is" (line 12 -> line 14) is only
+      about 10 s (0:44-0:54): merge it with the NAV chapter (e.g. "What an SIP is: units and NAV") in `make_meta43.py`, re-run it and
+      re-check the chapter list in meta.json.
 - [ ] Stage 4: chapter VI (`ch06.py`; lines 78-93), the finale (`finale.py`; lines 94-96: the two bins + the 211-window
       histogram; the end screen), continuity, sound and score, the full render and captions, the thumbnail (`thumb_t`), the
       pipeline files (`tools/film_spec.py`), credits.md final. Re-check AMFI's page on build day (newer data only changes screen

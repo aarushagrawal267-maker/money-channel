@@ -40,3 +40,12 @@ Stage 1 (1 Jan 2027 UTC):
   facts/header.txt, facts/film_block.py   the sources of facts.py's header and FILM BLOCK
   names.txt, script_voiced.json, script_frozen.json, voice_hash.txt   the name test, the voiced / frozen script, md5s of the
                        frozen voice files
+
+Stage 2 (1 Jan 2027 UTC):
+  insert_block43_s2.py STAGE1_MD5 = f13bb4c793823b2672b11ab9b9b5129d; puts facts/stage2_block.py between "# >>> STAGE-2 BLOCK BEGIN"
+                       / "# <<< STAGE-2 BLOCK END" above the "later stages" line (re-running replaces it). facts.py md5 after stage 2:
+                       f956ce2e3c23d9861b8bfa6b5c6c2164 (stage 3's protected base: copy this script as insert_block43_s3.py)
+  facts/stage2_block.py  the STAGE-2 BLOCK (every on-screen string of chapters II-III, LUMP_LIST, asserts)
+  heroes43_s2.py       hero / typed of lines 25-53 (asserts id / text / spoken / gap_after against script_voiced.json); then
+                       make_beats.py
+  hdsheet43.py         1080p frames (downsized to 960x540) on one sheet: python3 hdsheet43.py PROJECT OUT.jpg t1,t2,... [cols]

@@ -12,6 +12,15 @@
 - R1 (1C, chapter I, lines 12-13): AMFI's definition of a SIP, www.amfiindia.com/mutual-fund (read 31 Dec 2026): "... one could
   invest a fixed amount in a mutual fund Scheme periodically at fixed intervals - say once a month instead of making a lump-sum
   investment." (header AMFI · WHAT SIP MEANS; footer RECREATION · AMFI WEBSITE · READ 31 DEC 2026).
+- R2 (2F, chapter II, lines 38-39): FINRA (US regulator), "The Benefits and Limitations of Dollar-Cost Averaging", 19 May 2026
+  (www.finra.org/investors/insights/dollar-cost-averaging): "… spreading out your investments gradually has lower risk but often
+  produces lower returns than lump sum investing …" and "… doesn't apply when your funds are coming from a defined contribution plan
+  since you're investing the money as you earn it …" (header FINRA (US REGULATOR) · 19 MAY 2026; footer RECREATION · REAL WORDS ·
+  FINRA.ORG).
+- R3 (3E, chapter III, lines 51-52): AMFI's Mutual Funds Sahi Hai SIP calculator page (read 31 Dec 2026): "Mutual Funds do not have
+  a fixed rate of return and it is not possible to predict the rate of return." and "Please note that these calculators are for
+  illustrations only and do not represent actual returns." (header AMFI · MUTUAL FUNDS SAHI HAI · SIP CALCULATOR; footer
+  RECREATION · REAL WORDS · READ 31 DEC 2026).
 
 ## Drawn (generic objects; no logos)
 Everything else is drawn in code (skia): a wholesale grain godown's floor from above at dusk (basalt flagstones, plain jute sacks
