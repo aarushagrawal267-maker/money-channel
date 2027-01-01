@@ -655,8 +655,11 @@ Open loop A (tease): "And by the end, the one number that shows free may not sta
 # The ONLY lines a coordinator may change after stage 1. Re-check both before the final render and before upload.
 FEE_STATUS = "ON HOLD"             # the 0.4% fee on shop payments above ₹2,000: announced 15 Sep 2026 [NPCI-MDR], put on
                                    # hold 13 Oct 2026 (DT Next); still no date: Indian Startup News 14 Nov, Inc42 1 Dec, FPJ 10 Dec 2026
-CAP_STATUS = "DEADLINE 31 DEC 2026 · A FURTHER EXTENSION BEING WEIGHED"   # [NPCI-CAP] Inc42 1 Dec, FPJ 10 Dec 2026 (SECOND)
-STATUS_AS_OF = "27 DEC 2026"       # the day both statuses were last checked (the research date)
+                                   # re-checked 1 Jan 2027: still on hold, no new date (Finance Ministry reply in the Rajya Sabha,
+                                   # 22 Dec 2026, as reported by IBTimes India / CIOL / Angel One)
+CAP_STATUS = "EXTENDED TO 31 DEC 2027 · ANNOUNCED 31 DEC 2026"   # [NPCI-CAP] NPCI circular of 31 Dec 2026 as reported by IANS
+                                   # (ianslive.in, millenniumpost.in, 31 Dec 2026): third postponement, to 31 Dec 2027 (SECOND)
+STATUS_AS_OF = "1 JAN 2027"        # the day both statuses were last checked (was 27 DEC 2026, the research date)
 FEE_STATUS_S = f"STATUS: {FEE_STATUS}  ·  AS OF {STATUS_AS_OF}"
 CAP_STATUS_S = f"STATUS: {CAP_STATUS}  ·  AS OF {STATUS_AS_OF}"
 CAP_DEADLINES = ["31 Dec 2022", "31 Dec 2024", "31 Dec 2026"]   # sources.md [NPCI-CAP]: Inc42 31 Dec 2024 ("original

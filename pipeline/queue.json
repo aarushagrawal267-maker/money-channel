@@ -1796,6 +1796,16 @@
       "spec": "L041_home_loan",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L030_upi",
+      "kind": "long",
+      "pillar": "business",
+      "currency": "inr",
+      "idea": "How India's UPI Works: 800 Million Payments a Day",
+      "spec": "L030_upi",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }
