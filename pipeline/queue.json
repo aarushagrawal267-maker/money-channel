@@ -1786,6 +1786,16 @@
       "spec": "L040_amul",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L041_home_loan",
+      "kind": "long",
+      "pillar": "financing_traps",
+      "currency": "inr",
+      "idea": "Home Loan EMI Explained: Why ₹50 Lakh Costs ₹1.04 Crore",
+      "spec": "L041_home_loan",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

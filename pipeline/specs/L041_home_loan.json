@@ -1,0 +1,640 @@
+{
+ "id": "L041_home_loan",
+ "film": true,
+ "format": "long",
+ "title": "Home Loan EMI Explained: Why ₹50 Lakh Costs ₹1.04 Crore",
+ "description": "Home loan EMI explained: why does a ₹50 lakh home loan cost about ₹1.04 crore? This explainer takes one 20-year loan apart: how the EMI is built (interest is charged on what is still owed, so early EMIs are mostly interest), why ten years of payments clear less than a third of the loan, what a longer tenure costs, who moves a floating rate (the RBI repo rate and the external benchmark rule), the tenure-creep trap and the RBI's 2023 reset rules, prepayment, and the tax rules, with dates.\n\nNotes on the figures:\n- The loan is an ILLUSTRATION, not anyone's real loan: ₹50 lakh, 20 years, 8.5% floating, rate unchanged unless stated, principal and interest only (no fees, insurance or taxes). 8.5% is a round rate inside SBI's home-loan card range of 8.00%-9.30% (SBI, 15 Dec 2026).\n- Computed here: the EMI of ₹43,391 and ₹1.04 crore over 240 EMIs; the EMI splits; year 1; EMI 143 and EMI 166; paid vs owed after 10 years; the 20/25/30-year and 8%/9% comparisons; each rate step; the 2022-23 tenure-creep illustration (arithmetic only: lenders cap tenure by policy); the ₹5 lakh prepayment; the minimum own money under the RBI's 80% cap.\n- Dated figures: repo rate 6.00% as of December 2026 (RBI, 4 Dec 2026); SBI's EBLR 8.65% and card rates (15 Dec 2026); bank housing loans ₹34.92 lakh crore (30 Sep 2026, RBI Bulletin); tax rules for the tax year 2026-27 (Income-tax Act, 2025, in force 1 Apr 2026). Rates and tax rules change: the repo rate shown is as of December 2026 and the tax rules are for the tax year 2026-27.\n- SBI is named only as the source of dated published rates.\n\nSources (short): RBI circulars and directions on external benchmarks (4 Sep 2019; 28 Nov 2025; 1 Oct 2025), EMI reset (10 and 18 Aug 2023), pre-payment charges (2012, 2014, 2019, 2 Jul 2025), loan-to-value caps (updated 1 Oct 2026) and the Key Facts Statement; RBI MPC resolutions (May 2022 to 4 Dec 2026); SBI EBLR history and home-loan rates (15 Dec 2026); RBI Bulletin, 25 Nov 2026; Income-tax Act, 2025 and ICAI's mapping (Apr 2026); Finance Bill 2023 memorandum.\n\nFor education only. Not financial advice. No lender is recommended.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#HomeLoan #EMI #HomeLoanEMI #RBI #PersonalFinanceIndia",
+ "tags": [
+  "home loan emi explained",
+  "home loan emi",
+  "how home loan works",
+  "home loan interest",
+  "emi calculation formula",
+  "reducing balance emi",
+  "home loan tenure",
+  "repo rate home loan",
+  "eblr",
+  "rbi repo rate 2026",
+  "home loan prepayment",
+  "home loan tenure increase",
+  "section 24b home loan",
+  "income tax act 2025 home loan",
+  "50 lakh home loan emi",
+  "personal finance india"
+ ],
+ "localizations": {
+  "es": {
+   "title": "EMI de una hipoteca en India: ₹50 lakh cuestan ₹1,04 crore",
+   "summary": "Cómo funciona un préstamo hipotecario en India, con un ejemplo ILUSTRATIVO (₹50 lakh, 20 años, 8,5% variable): por qué las primeras cuotas son casi todo intereses, el plazo, el tipo repo del RBI, la trampa del plazo que se alarga, el prepago y los impuestos, con fechas. Solo con fines educativos; no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "EMI do financiamento na Índia: ₹50 lakh viram ₹1,04 crore",
+   "summary": "Como funciona um empréstimo para casa na Índia, com um exemplo ILUSTRATIVO (₹50 lakh, 20 anos, 8,5% variável): por que as primeiras prestações são quase só juros, o prazo, a taxa repo do RBI, a armadilha do prazo que se estica, o pré-pagamento e os impostos, com datas. Apenas educativo; não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "होम लोन EMI समझिए: ₹50 लाख का लोन ₹1.04 करोड़ क्यों बनता है",
+   "summary": "भारत में होम लोन कैसे काम करता है, एक उदाहरण के साथ (₹50 लाख, 20 साल, 8.5% फ़्लोटिंग; ILLUSTRATION): शुरुआती EMI में ज़्यादातर ब्याज क्यों होता है, अवधि, RBI का रेपो रेट, बढ़ती अवधि का जाल, प्रीपेमेंट और टैक्स के नियम, तारीख़ों के साथ। सिर्फ़ शिक्षा के लिए; यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Cicilan KPR di India: Kenapa ₹50 Lakh Jadi ₹1,04 Crore",
+   "summary": "Cara kerja kredit rumah di India dengan satu contoh ILUSTRASI (₹50 lakh, 20 tahun, bunga mengambang 8,5%): mengapa cicilan awal hampir semuanya bunga, tenor, suku bunga repo RBI, jebakan tenor yang memanjang, pelunasan dipercepat, dan pajak, dengan tanggal. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Kreditrate in Indien: Warum ₹50 Lakh ₹1,04 Crore kosten",
+   "summary": "Wie ein Immobilienkredit in Indien funktioniert, an einem BEISPIEL (₹50 Lakh, 20 Jahre, 8,5 % variabel): warum die ersten Raten fast nur Zinsen sind, die Laufzeit, der Repo-Satz der RBI, die Falle der verlängerten Laufzeit, Sondertilgung und Steuern, mit Datum. Nur zur Bildung; keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Prêt immobilier en Inde : ₹50 lakh coûtent ₹1,04 crore",
+   "summary": "Comment fonctionne un prêt immobilier en Inde, sur un exemple ILLUSTRATIF (₹50 lakh, 20 ans, 8,5 % variable) : pourquoi les premières mensualités sont surtout des intérêts, la durée, le taux repo de la RBI, le piège de la durée qui s'allonge, le remboursement anticipé et les impôts, avec les dates. À but éducatif ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "₹50 LAKH → ₹1.04 CRORE",
+  "line": "Home loan EMI explained",
+  "tag": "ILLUSTRATION · 20 YEARS · 8.5%",
+  "color": "society green",
+  "photo": null,
+  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with WHY DOES ₹50 LAKH / COST ₹1.04 CRORE?, the two bars on one scale with the red-oxide interest block and ₹54.1 LAKH landed. Stage 4 picks the frame on the render and LOOKS at the png"
+ },
+ "currency": "INR (lakh / crore)",
+ "scenes": [
+  {
+   "say": "Fifty lakh rupees, borrowed for a home.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One point zero four crore rupees, paid back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "This is one illustration: twenty years at eight point five percent, with the rate never changing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is two hundred and forty monthly instalments of forty-three thousand, three hundred and ninety-one rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So where does the other fifty-four lakh go?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Into interest: more than the loan itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ten years in, the instalments paid add up to fifty-two lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "More than the whole loan. And thirty-five lakh rupees is still owed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Why do ten years of payments clear less than a third of the loan?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When rates rose in twenty twenty-two, how could a twenty-year loan stretch towards fifty years?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And when rates rise, which one choice can cost more than three times as much?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First: what is inside a single E M I?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each month, the bank first charges interest on whatever is still owed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Eight point five percent a year means one-twelfth of that, each month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Whatever is left of the E M I pays down the loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In month one, all fifty lakh is still owed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So thirty-five thousand, four hundred and seventeen rupees of that first E M I is interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Just seven thousand, nine hundred and seventy-four rupees pays down the loan. The first E M I is about eighty-two percent interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The balance dips a little, so next month's interest is a little less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over the first year, four point two one lakh rupees goes to interest, and only about one lakh to the loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each of the first twelve instalments is more than eighty percent interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Year after year, the interest part shrinks, and the principal part grows.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But only at E M I one hundred and forty-three, in year twelve, does the principal finally win.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Half the loan is repaid only at E M I one hundred and sixty-six, in year fourteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is why ten years of payments clear less than a third of it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So why not take thirty years, and a smaller E M I?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same fifty lakh, same eight point five percent, over twenty, twenty-five or thirty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The E M I falls: forty-three thousand, three hundred and ninety-one; forty thousand, two hundred and sixty-one; then thirty-eight thousand, four hundred and forty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But the interest climbs: fifty-four point one lakh, seventy point eight lakh, then eighty-eight point four lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty years saves four thousand, nine hundred and forty-five rupees a month, and costs thirty-four point three lakh more in interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The rate matters too. At eight percent, the twenty-year E M I is forty-one thousand, eight hundred and twenty-two rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At nine percent, it is forty-four thousand, nine hundred and eighty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even at eight percent, twenty years costs just over one crore rupees in all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The R B I also caps a bank's home loan at a share of the home's value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For loans above thirty lakh, up to seventy-five lakh rupees, the cap is eighty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So a fifty lakh loan needs a home of at least sixty-two point five lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At least twelve point five lakh of the buyer's own money, with stamp duty and registration on top.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And on a floating-rate loan, the rate does not stay put. So who moves it?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It starts at the Reserve Bank of India, with its policy repo rate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Since the first of October, twenty nineteen, banks must link new floating-rate home loans to an external benchmark.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The repo rate itself is one of the benchmarks allowed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The bank adds its own spread on top, set when the loan is sanctioned.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the rate must be reset at least once in three months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From May twenty twenty-two to February twenty twenty-three, the repo rose from four percent to six point five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is two point five points in nine months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "S B I's E B L R, the benchmark for its home loans, rose by the same two point five points.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "What does one step do to our loan?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty-five basis points more: about eight hundred rupees a month, or about a year longer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifty basis points: about one thousand, six hundred rupees more, or over two years longer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rates fall too. Fifty basis points down: one thousand, five hundred and sixty-nine rupees less a month, or twenty months sooner.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A bigger E M I, or a longer loan. When the rate rises, who decides which?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Another illustration: fifty lakh over twenty years at six point seven five percent, an E M I of thirty-eight thousand and eighteen rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After a year, the rate jumps by that same two point five points, to nine point two five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then thirty-seven thousand, five hundred and ninety-eight rupees of the next E M I is interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep the E M I unchanged, and the loan runs five hundred and ninety-nine months: about fifty years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Interest: about one point seven eight crore rupees, instead of forty-one point two lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Above nine point three five percent, that E M I would not even cover the interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "It is arithmetic only: lenders cap tenures by their own policy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But in August twenty twenty-three, the R B I said its reviews had revealed several instances of unreasonable elongation of tenor.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Without proper consent and communication to the borrowers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its rules, for all loans by the end of twenty twenty-three: tell borrowers at sanction, and at every increase.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Borrowers choose a higher E M I, a longer tenure, or a mix, and may prepay at any time.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "No negative amortisation. A quarterly statement with the instalments left.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A switch to a fixed rate? Since October twenty twenty-five, only where the lender offers it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So can the race run the other way?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For years, R B I rules have barred banks from charging for prepaying a floating-rate home loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That later covered every floating-rate loan to individuals, other than for business.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Newer Directions put banks, co-operative banks, N B F Cs and housing finance companies under one rule, for new loans.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Any source of money, no lock-in. Fixed-rate loans follow the lender's own policy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One illustration: five lakh rupees paid in after the sixtieth E M I, when forty-four point zero six lakh is still owed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep the E M I, and the loan ends thirty-six instalments early: three years sooner.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is about ten point seven lakh less interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Or keep the end date: the E M I drops by four thousand, nine hundred and twenty-four rupees, and about three point nine lakh is saved.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Spare money has other jobs too: an emergency fund, a costlier debt.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Paying early is one choice. Another comes every time the rate moves.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rates fell in twenty twenty-five: four cuts, one point two five points in all.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then two rises in twenty twenty-six took the repo to six percent, as of December twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Put those seventy-five basis points on our fifty lakh loan, from the thirteenth E M I.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Keep the E M I: thirty-nine more instalments, and sixteen point six lakh more interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Raise it by two thousand, three hundred and twenty-one rupees instead: the same end date, and five point three lakh more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same rise in rates. More than three times the cost.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And tax? Under the new Income-tax Act, in force from April twenty twenty-six, for the tax year twenty twenty-six to twenty-seven:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Section twenty-two, formerly twenty-four B, allows up to two lakh rupees a year of interest on a self-occupied home.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Our loan's first-year interest is four point two one lakh: about twice that cap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Principal repaid can count inside section one twenty-three's shared one point five lakh, formerly section eighty C.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Both are old-regime only. The default regime, section two hundred and two, allows neither for a self-occupied home.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For scale: bank home loans stood at thirty-four point nine two lakh crore rupees on the thirtieth of September, twenty twenty-six, about fifteen percent of all bank credit.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A few habits, not advice. Read the Key Facts Statement: it prints the total interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Know your loan's benchmark, its spread, and its reset dates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When a rate changes, ask in writing: did the E M I move, or the tenure? And what does each cost?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Check each quarterly statement for the instalments left.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Before paying early, ask how it will be applied: a smaller E M I, or a shorter loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifty lakh borrowed. One point zero four crore paid back.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Between the two: the rate, the tenure, and every rupee paid early.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/rbi_mumbai_hq_2024.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/housing_unit_construction.jpg"
+   }
+  }
+ ]
+}

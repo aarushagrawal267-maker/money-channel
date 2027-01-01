@@ -73,6 +73,18 @@ Written for L041 stage 3 (chapters IV-V), at the END of this file:
     FormCard      a generic drawn statement: real labels, grey bars where values go, one row marked
     Dabba         a round steel tin from above (emergency money)
     ChipBlock     a block of white (or red-oxide) chips that slides in along keys, a label in ink (₹5 lakh paid in)
+Written for L041 stage 4 (chapter VI and the finale), at the END of this file:
+    GrowStair     StairRow + add (more treads after the last, two-tone from more_shares, edged green: the keep-the-EMI stair)
+                  and widen (treads after m0 widen to fw2, the added part green: a raised EMI, to scale)
+    CellSquare    a square of 100 terrazzo cells (a whole); n cells wash green on their word; ring_t frames them (6D)
+    KfsForm       a generic drawn Key Facts Statement: grey rows, the RBI template's own words in Tiro, a value box whose
+                  figure lands on its word, a marker band (RECREATION)
+    CapNiche      a limit as a recessed brass-framed niche (what fits is allowed); dashed = does not apply; strike_t (6C)
+    HInlayBar     a horizontal inlaid bar on one rupee scale (white / red-oxide segments) that grows from its left end
+    GranitePlate  a small black granite plate in a brass frame (dated labels sit on it)
+    AnswerFile    a TiedFile whose answer is written on its inner page (the cover lifts away and fades out): answer C
+    LeverIcon     (the finale) a lever as a small object lit on its word: a rate step, a flight with one more tread, treads
+                  lifted out
 Copied from L040 / L039 / L038 (recoloured): Rule, Arrow, Bracket, Ring, Ping, wrap_words, BoardBand, Veil, Flash,
     PayoffBoard (the U board's chalked payoff; was PayoffSlate), NumeralLit (the J numeral lit in the accent), type_fade.
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
@@ -2476,3 +2488,433 @@ class ChipBlock(TreadPiece):
             c.drawRect(R.makeOutset(8, 8), paint(ACC, a * lit, stroke=9))
         if self.label and res is not None:
             draw_text(c, res, self.label, x, y + self.size * 0.35, self.size, self.font, INK, a, 0.03, "center")
+
+
+# ====================================================================== stage 4 (chapter VI and the finale): new items
+# GrowStair, CellSquare, KfsForm, CapNiche, HInlayBar, GranitePlate, LeverIcon (listed in the module docstring).
+
+class GrowStair(StairRow):
+    """StairRow with the stage-4 changes (all optional): add=(t, n): n more treads after the last (n may be fractional: the
+    last one part-sized), each two-tone at its share from more_shares (the keep-the-EMI stair: 39 more EMIs), edged green;
+    widen=(t, fw2, m0): the treads after m0 widen to fw2 (a raised EMI, to scale), their added part washed green.
+    GrowStair(x0, y0, shares, t_in, more_shares=None, add=None, widen=None, **StairRow_kwargs)"""
+
+    def __init__(self, x0, y0, shares, t_in, more_shares=None, add=None, widen=None, **k):
+        super().__init__(x0, y0, shares, t_in, **k)
+        self.more, self.grow, self.widen = list(more_shares or []), add, widen
+        self.add_ = add                                              # nflights() / bounds() count the added treads
+
+    def cues(self):
+        out = super().cues()
+        if self.sfx and self.widen is not None and self.widen[0] > 0.1:
+            out.append(("slide", self.widen[0], 0.3, {}))
+        return out
+
+    def draw(self, c, res, t):
+        super().draw(c, res, t)
+        f = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if f <= 0:
+            return
+        sc = abs(c.getTotalMatrix().getScaleX()) + abs(c.getTotalMatrix().getSkewX())
+        detail = self.th * sc > 26
+        n = len(self.shares)
+        if self.widen is not None and t >= self.widen[0]:
+            tw, fw2, m0 = self.widen
+            u = ease_out_cubic(ramp(t, tw, 0.45))
+            for m in range(m0 + 1, n + 1):
+                R0 = self.tread_rect(m, t)
+                w = R0.width() + (fw2 - R0.width()) * u
+                if w <= R0.width() + 0.2:
+                    continue
+                G = skia.Rect.MakeLTRB(R0.right(), R0.top(), R0.left() + w, R0.bottom())
+                draw_tread(c, skia.Rect.MakeXYWH(R0.left(), R0.top(), w, R0.height()), f,
+                           share=(self.retint[1][m - 1] if self.retint is not None and m > self.retint[2] else self.shares[m - 1]),
+                           detail=detail)
+                c.drawRect(G, paint(ACC, 0.95 * f * u))
+        if self.grow is not None and t >= self.grow[0]:
+            ta, na = self.grow
+            whole = int(math.floor(na))
+            frac = na - whole
+            cnt = whole + (1 if frac > 0.01 else 0)
+            for i in range(cnt):
+                m = n + i + 1
+                u = ramp(t, ta + 0.02 * i, 0.15)
+                if u <= 0:
+                    continue
+                R = self.tread_rect(m, t)
+                if i == whole:
+                    R = skia.Rect.MakeXYWH(R.left(), R.top(), R.width() * frac, R.height())
+                s = self.more[m - 1] if m - 1 < len(self.more) else None
+                draw_tread(c, R, f * u, share=s, detail=detail)
+                c.drawRect(R.makeInset(1.5, 1.5), paint(ACC, 0.95 * f * u, stroke=3.5))
+
+
+class CellSquare(Item):
+    """A square of cols x rows terrazzo cells (100 = a whole; brass joints), laid out grey from t_in; lit=(t, n): from t the
+    first n cells (row by row from the top) wash in the accent in a quick wave, edged green; ring_t draws a green frame
+    round the lit cells. (x0, y0) = top left. CellSquare(x0, y0, cols, rows, cell, t_in, gap=10, lit=None, ring_t=None)"""
+    z = 29
+
+    def __init__(self, x0, y0, cols, rows, cell, t_in, gap=10.0, lit=None, ring_t=None, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x0, self.y0, self.cols, self.rows, self.cell, self.gap, self.lit, self.ring_t = x0, y0, cols, rows, cell, gap, lit, ring_t
+
+    def W(self):
+        return self.cols * (self.cell + self.gap) - self.gap
+
+    def cell_rect(self, i):
+        r, k = divmod(i, self.cols)
+        return skia.Rect.MakeXYWH(self.x0 + k * (self.cell + self.gap), self.y0 + r * (self.cell + self.gap), self.cell, self.cell)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 200, self.y0 - 200, self.W() + 400, self.rows * (self.cell + self.gap) + 400)
+
+    def cues(self):
+        return [("tick", self.lit[0], 0.25, {})] if (self.sfx and self.lit and self.lit[0] > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        Fr = skia.Rect.MakeXYWH(self.x0, self.y0, self.W(), self.rows * (self.cell + self.gap) - self.gap).makeOutset(self.gap + 6, self.gap + 6)
+        drop(c, Fr, 0.40 * a, 26, 16)
+        c.drawRect(Fr, paint(BRASS_DK, 0.85 * a))
+        n_lit, tl = (self.lit[1], self.lit[0]) if self.lit is not None else (0, None)
+        for i in range(self.cols * self.rows):
+            R = self.cell_rect(i)
+            _fill_tex(c, R, tread_tex(), 520.0, a)
+            c.drawRect(R, paint((20, 18, 16), 0.42 * a))
+            if i < n_lit and t >= tl:
+                u = ramp(t, tl + 0.025 * i, 0.25)
+                if u > 0:
+                    c.drawRect(R, paint(ACC_LT, 0.62 * a * u))
+                    c.drawRect(R.makeInset(4, 4), paint(ACC, 0.95 * a * u, stroke=7))
+            c.drawRect(R, paint(BRASS, 0.85 * a, stroke=3))
+        if self.ring_t is not None and n_lit:
+            v = ease_out_cubic(ramp(t, self.ring_t, 0.4))
+            if v > 0:
+                full, part = divmod(n_lit, self.cols)
+                p = skia.Path()
+                x0, y0, s = self.x0 - self.gap, self.y0 - self.gap, self.cell + self.gap
+                p.moveTo(x0, y0); p.lineTo(x0 + self.cols * s, y0); p.lineTo(x0 + self.cols * s, y0 + full * s)
+                p.lineTo(x0 + part * s, y0 + full * s); p.lineTo(x0 + part * s, y0 + (full + 1) * s)
+                p.lineTo(x0, y0 + (full + 1) * s); p.close()
+                pp = paint(ACC, 0.95 * a * v, stroke=12); pp.setStrokeJoin(skia.Paint.kRound_Join)
+                c.drawPath(p, pp)
+
+
+class KfsForm(Item):
+    """A generic drawn Key Facts Statement (paper, RECREATION): a title and a sub, grey rows where a form's other lines go (no
+    filler words), real rows (the RBI template's own words, Tiro serif) each with a value box; values=[(row, text, t)] lands a
+    value in its box at t (a figure never shows before its word); hi=(row, t) lays a pale green band under a real row (and
+    the next, if it continues). (x, y) = centre. rows = [(text or None, has_box)]: None = a grey row.
+    KfsForm(x, y, w, h, t_in, title, sub, rows, values=(), hi=None, size=64, footer=RECREATION)"""
+    z = 39
+
+    def __init__(self, x, y, w, h, t_in, title, sub, rows, values=(), hi=None, size=64, footer="RECREATION", t_out=None,
+                 sfx=True, title_size=110, box_w=420):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.w, self.h, self.title, self.sub, self.rows = x, y, w, h, title, sub, list(rows)
+        self.values, self.hi, self.size, self.footer, self.ts, self.bw = list(values), hi, size, footer, title_size, box_w
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("pencil", self.hi[1], 0.3, {})] if (self.sfx and self.hi and self.hi[1] > 0.1) else []
+
+    def _layout(self):
+        top = self.y - self.h / 2
+        y0 = top + 80 + self.ts * 0.75 + 120
+        foot = 95 if self.footer else 40
+        step = (self.h - (y0 - top) - foot) / max(1, len(self.rows))
+        return [(y0 + k * step + self.size * 0.7, step) for k in range(len(self.rows))]
+
+    def box_rect(self, k):
+        yb, step = self._layout()[k]
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        return skia.Rect.MakeLTRB(R.right() - 60 - self.bw, yb - self.size * 1.05, R.right() - 60, yb + self.size * 0.35)
+
+    def texts_for_check(self, res, t=None):
+        top = self.y - self.h / 2
+        lx = self.x - self.w / 2 + 70
+        out = [(self.title, self.ts, "head", (lx + kit.text_width(res, self.title, self.ts, "head", 0.02) / 2, top + 80 + self.ts * 0.75)),
+               (self.sub, 64, "condb", (self.x + self.w / 2 - 70 - kit.text_width(res, self.sub, 64, "condb", 0.04) / 2,
+                                        top + 80 + self.ts * 0.75))]
+        for (s, _b), (yb, _st) in zip(self.rows, self._layout()):
+            if s:
+                out.append((s, self.size, "serif", (lx + kit.text_width(res, s, self.size, "serif", 0.0) / 2, yb)))
+        if self.footer:
+            out.append((self.footer, 64, "condb", (self.x, self.y + self.h / 2 - 45)))
+        tt = t if t is not None else 1e9
+        for (k, s, tv) in self.values:
+            if tt >= tv:
+                B = self.box_rect(k)
+                out.append((s, self.size * 1.15, "fig", (B.centerX(), B.bottom() - self.size * 0.35)))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.34 * a, 36, 20)
+        c.drawRect(R, paint(PAPER, a))
+        c.drawRect(R.makeInset(24, 24), paint((200, 190, 170), 0.6 * a, stroke=3))
+        top = R.top()
+        lx = R.left() + 70
+        yt = top + 80 + self.ts * 0.75
+        draw_text(c, res, self.title, lx, yt, self.ts, "head", INK, a, 0.02, "left")
+        draw_text(c, res, self.sub, R.right() - 70, yt, 64, "condb", MUTE, a, 0.04, "right")
+        c.drawLine(R.left() + 60, yt + 50, R.right() - 60, yt + 50, paint((190, 180, 160), a, stroke=4))
+        lay = self._layout()
+        if self.hi is not None:
+            k0, th = self.hi
+            u = ease_out_cubic(ramp(t, th, 0.5))
+            if u > 0:
+                k1 = k0 + 1 if (k0 + 1 < len(self.rows) and self.rows[k0 + 1][0] and not self.rows[k0][1]) else k0
+                y_a, y_b = lay[k0][0] - self.size * 0.95, lay[k1][0] + self.size * 0.40
+                c.drawRect(skia.Rect.MakeLTRB(R.left() + 40, y_a, R.left() + 40 + (self.w - 80) * u, y_b), paint(HILITE, 0.95 * a))
+        for k, ((s, box), (yb, step)) in enumerate(zip(self.rows, lay)):
+            if s:
+                draw_text(c, res, s, lx, yb, self.size, "serif", INK, a, 0.0, "left")
+            else:
+                c.drawRect(skia.Rect.MakeLTRB(lx, yb - self.size * 0.55, lx + self.w * 0.42, yb - self.size * 0.15), paint((196, 190, 178), a))
+            if box or not s:
+                B = self.box_rect(k)
+                c.drawRect(B, paint((236, 230, 216), a))
+                c.drawRect(B, paint((170, 160, 140), a, stroke=3))
+                if not s:
+                    c.drawRect(B.makeInset(30, B.height() * 0.32), paint((196, 190, 178), a))
+        for (k, s, tv) in self.values:
+            v = ramp(t, tv, 0.12)
+            if v > 0:
+                B = self.box_rect(k)
+                draw_text(c, res, s, B.centerX(), B.bottom() - self.size * 0.35, self.size * 1.15, "fig", INK, a * v, 0.0, "center")
+        if self.footer:
+            draw_text(c, res, self.footer, self.x, R.bottom() - 45, 64, "condb", ACC_DK, a, 0.08, "center")
+
+
+class CapNiche(Item):
+    """A limit drawn as a recessed niche in the terrazzo with a brass frame (w x h above its base line): what fits inside is
+    allowed, nothing above its top. dashed=True: an empty dashed outline (a limit that does not apply); strike_t draws a green
+    strike across it; lit_t edges it in the accent. (x0, base_y) = bottom left. CapNiche(x0, base_y, w, h, t_in, lit_t=None,
+    dashed=False, strike_t=None)"""
+    z = 28
+
+    def __init__(self, x0, base_y, w, h, t_in, lit_t=None, dashed=False, strike_t=None, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x0, self.base, self.w, self.h, self.lit_t, self.dashed, self.strike_t = x0, base_y, w, h, lit_t, dashed, strike_t
+
+    def rect(self):
+        return skia.Rect.MakeLTRB(self.x0, self.base - self.h, self.x0 + self.w, self.base)
+
+    def bounds(self, res):
+        return self.rect().makeOutset(200, 200)
+
+    def cues(self):
+        out = []
+        if self.sfx and self.lit_t is not None and self.lit_t > 0.1:
+            out.append(("tick", self.lit_t, 0.25, {}))
+        if self.sfx and self.strike_t is not None:
+            out.append(("pencil", self.strike_t, 0.3, {}))
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = self.rect()
+        if self.dashed:
+            c.drawRect(R, paint(TERR_DK, 0.45 * a))
+            p = paint(BRASS_LT, 0.85 * a, stroke=7); p.setPathEffect(skia.DashPathEffect.Make([24, 16], 0))
+            c.drawRect(R.makeInset(3, 3), p)
+        else:
+            c.drawRect(R, paint((16, 15, 14), 0.78 * a))                                   # the recess: dark
+            c.drawRect(skia.Rect.MakeLTRB(R.left(), R.top(), R.right(), R.top() + 26),
+                       _vgrad(R.left(), R.top(), R.left(), R.top() + 26, [(0, 0, 0, 0.6), (0, 0, 0, 0.0)], None, a))
+            c.drawRect(R.makeOutset(8, 8), paint(BRASS, a, stroke=16))
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        if lit > 0:
+            c.drawRect(R.makeOutset(24, 24), paint(ACC, 0.95 * a * lit, stroke=9))
+        if self.strike_t is not None:
+            u = ease_out_cubic(ramp(t, self.strike_t, 0.35))
+            if u > 0:
+                pp = paint(ACC, 0.95 * a, stroke=14); pp.setStrokeCap(skia.Paint.kRound_Cap)
+                c.drawLine(R.left() - 20, R.bottom() + 20, R.left() - 20 + (R.width() + 40) * u, R.bottom() + 20 - (R.height() + 40) * u, pp)
+
+
+class HInlayBar(Item):
+    """A HORIZONTAL bar inlaid in the floor on one rupee scale: segments [(w, kind)] laid left to right from x0 ('prin' white
+    chips, 'int' red-oxide, 'neutral' grey), brass-edged; grow=(t0, dur): the bar grows from x0 to its full length (a picture
+    of the amount; its figure is a separate Land); ghost=True: a dashed brass outline only. (x0, y) = left end, centre line.
+    HInlayBar(x0, y, h, segs, t_in, grow=None, ghost=False, lit_t=None)"""
+    z = 30
+
+    def __init__(self, x0, y, h, segs, t_in, grow=None, ghost=False, lit_t=None, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x0, self.y, self.h, self.segs, self.grow, self.ghost, self.lit_t = x0, y, h, list(segs), grow, ghost, lit_t
+
+    def length(self):
+        return sum(w for w, _k in self.segs)
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 200, self.y - self.h - 200, self.length() + 400, self.h * 2 + 400)
+
+    def cues(self):
+        return [("slide", self.grow[0], 0.3, {})] if (self.sfx and self.grow and self.grow[0] > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        L = self.length()
+        u = ease_out_cubic(ramp(t, self.grow[0], self.grow[1])) if self.grow else 1.0
+        if u <= 0:
+            return
+        shown = L * u
+        top = self.y - self.h / 2
+        if self.ghost:
+            p = paint(BRASS_LT, 0.9 * a, stroke=max(4.0, self.h * 0.08)); p.setPathEffect(skia.DashPathEffect.Make([self.h * 0.3, self.h * 0.2], 0))
+            c.drawRect(skia.Rect.MakeXYWH(self.x0, top, shown, self.h), p)
+            return
+        drop(c, skia.Rect.MakeXYWH(self.x0, top, shown, self.h), 0.40 * a, max(12.0, self.h * 0.25), max(8.0, self.h * 0.15))
+        x = self.x0
+        for w, kind in self.segs:
+            wv = min(w, max(0.0, self.x0 + shown - x))
+            if wv <= 0:
+                break
+            R = skia.Rect.MakeXYWH(x, top, wv, self.h)
+            tex = {"prin": prin_tex(), "int": int_tex()}.get(kind, tread_tex())
+            _fill_tex(c, R, tex, max(520.0, self.h * 5), a, off=(self.x0, top))
+            if kind == "neutral":
+                c.drawRect(R, paint((20, 18, 16), 0.38 * a))
+            x += w
+        c.drawRect(skia.Rect.MakeXYWH(self.x0, top, shown, self.h), paint(BRASS, a, stroke=max(4.0, self.h * 0.07)))
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        if lit > 0:
+            c.drawRect(skia.Rect.MakeXYWH(self.x0, top, shown, self.h).makeOutset(self.h * 0.12, self.h * 0.12),
+                       paint(ACC, 0.95 * a * lit, stroke=max(5.0, self.h * 0.08)))
+
+
+class GranitePlate(Item):
+    """A small black granite plate in a brass frame laid in the floor (dated labels sit on it as separate type items).
+    (x, y) = centre. GranitePlate(x, y, w, h, t_in, lit_t=None)"""
+    z = 27
+
+    def __init__(self, x, y, w, h, t_in, lit_t=None, t_out=None, sfx=False):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t = x, y, w, h, lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.45 * a, 24, 14)
+        c.save(); c.clipRect(R)
+        _fill_tex(c, R, granite_tex(), 900.0, a, off=(R.left(), R.top()))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.07), (0, 0, 0, 0.0), (0, 0, 0, 0.2)], None, a))
+        c.restore()
+        c.drawRect(R, paint(BRASS, a, stroke=10))
+        lit = ramp(t, self.lit_t, 0.3) if self.lit_t is not None else 0.0
+        if lit > 0:
+            c.drawRect(R.makeOutset(16, 16), paint(ACC, 0.9 * a * lit, stroke=7))
+
+
+class LeverIcon(Item):
+    """(the finale) one of the three levers as a small drawn object, dim until lit_t, then lit in the accent: 'rate' a rate
+    that steps up (two levels, the jump drawn at once), 'tenure' a flight of treads with one more added (green), 'early' a run
+    of treads with the last ones lifted out (dashed outlines stay). (x, y) = centre, s = its size (world px).
+    LeverIcon(kind, x, y, s, t_in, lit_t)"""
+    z = 96
+
+    def __init__(self, kind, x, y, s, t_in, lit_t, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.kind, self.x, self.y, self.s, self.lit_t = kind, x, y, s, lit_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s * 1.5, self.y - self.s * 1.5, self.s * 3, self.s * 3)
+
+    def cues(self):
+        return [("tick", self.lit_t, 0.3, {})] if (self.sfx and self.lit_t > 0.1) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        v = ramp(t, self.lit_t, 0.3)
+        s, x, y = self.s, self.x, self.y
+        dim = _mix((92, 88, 82), FINK, v)
+        acc = _mix((92, 88, 82), ACC, v)
+        if self.kind == "rate":
+            wd = s * 0.11
+            p = paint(acc, a, stroke=wd); p.setStrokeCap(skia.Paint.kButt_Cap)
+            c.drawLine(x - s * 0.55, y + s * 0.25, x, y + s * 0.25, paint(dim, a, stroke=wd))
+            c.drawLine(x, y + s * 0.25, x, y - s * 0.20, p)
+            c.drawLine(x, y - s * 0.20, x + s * 0.55, y - s * 0.20, p)
+        else:
+            n, tw, th = 5, s * 0.95, s * 0.17
+            x0, y0 = x - tw / 2, y - n * th / 2
+            for j in range(n):
+                R = skia.Rect.MakeXYWH(x0, y0 + j * th, tw, th * 0.86)
+                if self.kind == "early" and j >= n - 2:
+                    lift = s * 0.35 * ease_out_cubic(v)
+                    pd = paint(BRASS_LT, 0.9 * a, stroke=max(3.0, s * 0.025)); pd.setPathEffect(skia.DashPathEffect.Make([s * 0.06, s * 0.04], 0))
+                    c.drawRect(R, pd)
+                    draw_tread(c, R.makeOffset(-s * 0.15 * ease_out_cubic(v), -lift), a * (1 - 0.35 * v), share=0.55, detail=False)
+                    continue
+                draw_tread(c, R, a, share=0.75 - 0.1 * j, detail=False)
+            if self.kind == "tenure":
+                R = skia.Rect.MakeXYWH(x0, y0 + n * th, tw, th * 0.86 * ease_out_cubic(v))
+                if v > 0:
+                    draw_tread(c, R, a, share=0.3, detail=False)
+                    c.drawRect(R, paint(ACC, 0.95 * a * v, stroke=max(3.0, s * 0.03)))
+
+
+class AnswerFile(TiedFile):
+    """(6B) A TiedFile whose answer is written on its inner page: on open_t the tape slides off, the cover lifts away and
+    fades out completely (it never lingers over its neighbours), and the page shows a green tick and the answer lines in ink.
+    AnswerFile(x, y, w, h, t_in, letter, lines, answer=(), lit_t=None, open_t=None, size=64, answer_size=60)"""
+
+    def __init__(self, x, y, w, h, t_in, letter, lines=(), answer=(), answer_size=60, **k):
+        super().__init__(x, y, w, h, t_in, letter, lines, **k)
+        self.answer, self.asize = list(answer), answer_size
+
+    def texts_for_check(self, res, t=None):
+        tt = 1e9 if t is None else t
+        if self.open_t is not None and tt >= self.open_t + 0.6:
+            out = []
+            for k, s in enumerate(self.answer):
+                w = kit.text_width(res, s, self.asize, "condb", 0.02)
+                out.append((s, self.asize, "condb", (self.x - self.w * 0.22 + w / 2, self.y - self.h * 0.12 + k * self.asize * 1.35)))
+            return out
+        return super().texts_for_check(res, t)
+
+    def draw(self, c, res, t):
+        op = ease_in_out(ramp(t, self.open_t + 0.25, 0.5)) if self.open_t is not None else 0.0
+        if op <= 0:
+            return super().draw(c, res, t)
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        drop(c, R, 0.45 * a, 30, 18)
+        c.drawRect(R.makeInset(20, 20), paint(PAPER, a))
+        tk = skia.Path(); tk.moveTo(-self.w * 0.42, -self.h * 0.02); tk.lineTo(-self.w * 0.36, self.h * 0.14); tk.lineTo(-self.w * 0.27, -self.h * 0.18)
+        pp = paint(ACC_DK, a * op, stroke=self.h * 0.06); pp.setStrokeCap(skia.Paint.kRound_Cap); pp.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(tk, pp)
+        for k, s in enumerate(self.answer):
+            draw_text(c, res, s, -self.w * 0.22, -self.h * 0.12 + k * self.asize * 1.35, self.asize, "condb", INK, a * op, 0.02, "left")
+        if op < 1:                                          # the cover lifts away and fades out
+            c.save(); c.translate(0, -self.h * 0.6 * op); c.rotate(-6 * op)
+            ca = a * (1 - op)
+            c.drawRect(R, paint((206, 176, 122), ca))
+            c.drawRect(R.makeInset(16, 16), paint((150, 120, 70), 0.5 * ca, stroke=4))
+            draw_text(c, res, self.letter, R.left() + self.w * 0.11, self.h * 0.16, self.h * 0.42, "fig", (110, 80, 40), 0.85 * ca, 0.0, "center")
+            c.restore()
+        c.restore()

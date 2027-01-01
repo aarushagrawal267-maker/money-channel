@@ -52,3 +52,21 @@ Stage 3 (1 Jan 2027 UTC; chapters IV-V):
   heroes41_s3.py       hero / typed of lines 52-75 (typed built from facts.py); asserts id / text / spoken / gap_after of all
                        94 lines against script_voiced.json; then make_beats.py (0 warnings)
   facts/stage3_block.py  the source of the STAGE-3 BLOCK
+
+Stage 4 (1 Jan 2027 UTC; chapter VI, the finale, sound, the render, the upload files):
+  insert_block41_s4.py facts/stage4_block.py -> facts.py between "# >>> STAGE-4 BLOCK BEGIN" / "# <<< STAGE-4 BLOCK END"
+                       above the "later stages" line; asserts everything outside the block (the STAGE-2 / STAGE-3 blocks
+                       included) equals stage 3's facts.py (md5 ef4c13ad35cb7d6aeeda1398d5801cd2); optional argv[1] = another
+                       facts.py (a scratch copy); writes atomically (tmp + rename: a render worker never reads half a file)
+  heroes41_s4.py       hero / typed of lines 76-94 (typed built from facts.py); asserts the voice fields of all 94 lines
+                       against script_voiced.json; optional argv[1] = a film folder; then make_beats.py (0 warnings)
+  facts/stage4_block.py  the source of the STAGE-4 BLOCK
+  times41.py           L / E of lines and W of words from kit.Timing: times41.py PROJECT A B [line:word[#nth] ...]
+                       (W is a SUBSTRING match: "six" finds "twenty-six" first, "two" finds "twenty-two": use #1)
+  hdsheet41.py         1080p frames from the film code, scaled, on one sheet: hdsheet41.py PROJECT OUT.jpg t1,t2 [cols] [w]
+  review41.py          review sheets from the final render (24 evenly spaced frames, stations, VI, the turns, the end window)
+  landvid41.py         before / at / after crops of the render around landing words (the Land rule on the video)
+  camcmp39.py, pixcmp39.py (L039/L040; scratch paths set to scratchpad/L041/s4)   camera and pixels of two builds before a cut
+  mix_check35.py, endcheck35.py   Whisper medium.en on the final mix, line by line; the end screen's right 40 % measured
+The film folder holds stage 4's own scripts: render_final.py (the split render), make_sfx.py, make_score.py, mix_final.py,
+burn_captions_end.py (see STATE.md "Done (stage 4)").

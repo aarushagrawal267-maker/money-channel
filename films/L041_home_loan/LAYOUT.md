@@ -152,27 +152,43 @@ screen only.
   curves vs the original; A TRADE-OFF · NOT ADVICE (an emergency fund, a costlier debt).
 - 5E/5F (75) NEXT: VI; arrow out RIGHT.
 
-**VI · ONE RISE, TWO PRICES · TAX · HABITS** (lines 76-92, row 6, y 15,000, LEFT) — stage 4. Pays OPEN QUESTION C.
-- 6A (76-77) the repo path from 0: 2025's four cuts (7 FEB, 9 APR, 6 JUN, 5 DEC: 6.50 -> 5.25, −1.25) and 2026's two rises (7 OCT
-  5.50, 4 DEC 6.00): 6.00% `F.SRC_REPO`; SBI's EBLR 8.65% (`F.SRC_SBI`), 6-11 days after each repo move (COMPUTED, 2023-2026
-  only); the card range 8.00%-9.30% (`F.SRC_SBI`) as a band.
-- 6B (78-81) the example, +0.75 from EMI 13: KEEP THE EMI: 39 treads added (279 in all), +₹16.6 LAKH; RAISE IT ₹2,321 (to
-  ₹45,712): same 240 treads, +₹5.3 LAKH; × MORE THAN 3; **answer C**: a NEW TiedFile C opened.
-- 6C (82-86) tax as dated facts (`F.SRC_TAX`): SECTION 22 (FORMERLY 24(b)): ₹2,00,000 A YEAR ON A SELF-OCCUPIED HOME (₹30,000
-  IF THE CONDITIONS ARE NOT MET); year-1 interest ₹4.21 LAKH = 2.1× THE CAP; SECTION 123 + SCHEDULE XV (FORMERLY 80C): ₹1,50,000
-  SHARED; SECTION 202 · THE DEFAULT REGIME: NEITHER. No regime advice, no rupee savings.
-- 6D (87) THE 100-CELL SQUARE: all bank credit ₹229.9 lakh crore; about 15 cells = housing ₹34.92 LAKH CRORE (`F.SRC_CREDIT`;
-  "ABOUT 15%": different RBI returns); +11.5% IN A YEAR.
-- 6E/6F (88-92) HABITS, NOT ADVICE: a generic KFS form (R6, ILLUSTRATION: "Total Interest Amount to be charged during the entire
-  tenor of the loan" with the example's ₹54.1 lakh); BENCHMARK · SPREAD · RESET DATES; ASK IN WRITING: EMI OR TENURE?; THE
-  QUARTERLY STATEMENT: EMIs LEFT; HOW WILL A PREPAYMENT BE APPLIED?; `F.EDUCATION` + `F.NO_LENDER` in the world; the arrow out
-  LEFT; Veil at E(92) + 0.1.
+**VI · ONE RISE, TWO PRICES · TAX · HABITS** (lines 76-92, row 6, y 15,000, LEFT) — BUILT in stage 4 (STATE.md "What chapter 6
+contains"; `chapters/ch06.py`). Pays OPEN QUESTION C (6B: a NEW tied file C, its answer written on its page).
+- 6A (76-77) THE REPO AND SBI'S EBLR, 2025–26: step lines on a % axis from 0 (Jan 2025 - Dec 2026): the repo from 6.50% steps down
+  at 7 FEB, 9 APR, 6 JUN, 5 DEC (drawn across "fell ... twenty-five"; the dates light on "four"), −1.25 POINTS / 6.50% TO 5.25%
+  on "one"; the rises at 7 OCT ("two") and 4 DEC ("rises"); 6.00% / AS OF DEC 2026 / RBI · 4 DEC 2026 on "six" (marked on
+  "December"); SBI's EBLR follows each move a moment later (6–11 DAYS, 2023–26, COMPUTED); SBI'S EBLR 8.65%, the card range
+  8.00%–9.30% as a band at the right edge (the example's 8.5% ticked inside), SBI · 15 DEC 2026.
+- 6B (78-81) THE 2026 RISE, ON OUR LOAN (ILLUSTRATION, +75 BP FROM EMI 13): two 240-tread stairs on one tread scale; the upper
+  one redder from EMI 13 on "thirteenth" and 39 treads longer on "thirty-nine" (+39 EMIs, 279 in all, the last part-sized); the
+  lower keeps 240 treads, each from EMI 13 wider (to scale); the unit tread widens +₹2,321 (₹43,391 TO ₹45,712); extra interest
+  as horizontal red-oxide bars on one scale: +₹16.6 LAKH / +₹5.3 LAKH; two more ₹5.3 lakh bars slide in end to end (MORE THAN
+  3×); file C untied on "three times", ringed, C · ANSWERED.
+- 6C (82-86) TAX, AS DATED FACTS: three granite plates (ACT NO. 30 OF 2025 · IN FORCE 1 APR 2026 · TAX YEAR 2026–27) and
+  F.SRC_TAX from the end of line 82; SECTION 22 (FORMERLY 24(b)): a ₹2 LAKH brass-framed niche; the year-1 interest column
+  (₹4.21 LAKH) beside it, two niches' height stacked (≈ 2.1× THE CAP); SECTION 123 + SCHEDULE XV (FORMERLY 80C): a ₹1.5 LAKH
+  niche, shared, the year-1 principal (₹99,511) inside; OLD REGIME · BY OPTION tags; SECTION 202 (the default regime): two dashed
+  niches struck, NEITHER / FOR SELF-OCCUPIED PROPERTY. No rupee savings, no regime advice.
+- 6D (87) HOUSING IN BANK CREDIT: a 10 × 10 square of terrazzo cells (gross bank credit ₹229.9 LAKH CRORE, 1 cell ≈ ₹2.3 lakh
+  crore); 15 cells wash green as ₹34.92 LAKH CRORE (HOUSING LOANS · BANKS, 30 SEP 2026 · RBI BULLETIN) lands; ABOUT 15 CELLS
+  framed (two RBI returns: approximate); +11.5% IN A YEAR.
+- 6E (88-89) FIVE HABITS: 1 · READ THE KFS (R6, a generic drawn KFS, the template's total-interest line with the example's ₹54.1
+  LAKH); 2 · KNOW THE TERMS (a BENCHMARK tread, a SPREAD piece dropped onto it, the month ring: RESET DATES); F.EDUCATION and
+  F.NO_LENDER printed in the world (bottom right).
+- 6F (90-92) 3 · A QUESTION, IN WRITING (a slip; WIDER TREAD? / MORE TREADS?); 4 · CHECK THE STATEMENT (IV's quarterly statement,
+  NUMBER OF EMIs LEFT marked); 5 · PREPAYING: APPLIED HOW? (V's ₹5 lakh block, SMALLER EMI? / SHORTER LOAN?); the green arrow out
+  LEFT on "loan"; Veil at E(92) + 0.1.
 
-## The finale and the end screen (stage 4: `chapters/finale.py`; the placeholder already parks the world)
+## The finale and the end screen (BUILT in stage 4: `chapters/finale.py`)
 
-- Line 92's 3.0 s gap: the turn onto U6, then ONE zoom about a fixed point to the whole stairwell at `ctx.Z_END`, centred at
-  `ctx.END_AT` (6-54 % across, 20-56 % down). Line 93: 1A's two bars (₹50 LAKH · ₹1.04 CRORE) recalled big, left of 54 %;
-  line 94: the three levers between them (RATE · TENURE · PAYING EARLY), each a small object (a rate dial, a flight, a lifted
-  run of treads). Closing rows `F.EDUCATION` / `F.NO_LENDER` / ILLUSTRATION · COMPUTED left of 54 %.
-- **End screen**: `meta.json` `end_screen` = the last 16 s from L(93) - 0.4: nothing fixed in the right 40 %; keep every
-  closing text left of about 54 %.
+- The turn onto U6 (stage 1's payoff, chalked from E(92) - 0.20 over 0.40 s, as U1-U5): the camera lands at E + 0.45 and holds to
+  E + 1.30; then ONE zoom about a fixed point (1.25 s) to the whole stairwell at `ctx.Z_END`, centred at `ctx.END_AT` (6.5-53.5 %
+  across, the landings 22-53 % down); every station's small type fades as it begins, the veils lift, the legend card is left out.
+- Line 93: 1A's two bars return above the stairwell, horizontal, on one scale (the white ₹50 lakh; the ₹50 lakh + the red-oxide
+  interest): ₹50 LAKH / BORROWED on "borrowed", ₹1.04 CRORE / REPAID on "paid" (28 px caps); 1A ringed in the world.
+- Line 94: between the two bars the three levers, laid out dim from the landing, light on their words: RATE (a rate that steps),
+  TENURE (a flight with one more tread), PAYING EARLY (treads lifted out) (22 px caps); 1B's three files open in the world.
+- From E(93) + 0.2: F.END_ROWS under the stairwell at 63-73 % (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / NO LENDER IS
+  RECOMMENDED / THE LOAN IS AN ILLUSTRATION / RATES AND TAX RULES CHANGE; 26 / 24 px caps).
+- **End screen**: `meta.json` `end_screen` = the last 16 s from L(93) - 0.4: nothing in the right 40 % (asserted in finale.py;
+  measured on the render with endcheck35.py); end captions centred under the stairwell (`burn_captions_end.py`).

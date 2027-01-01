@@ -1,13 +1,23 @@
 # L041_home_loan: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (THE TENURE-CREEP TRAP, lines 52-65; pays open question B)
+STATE: FINISHED (stage 4, 1 Jan 2027 UTC). Stage 4 built chapter VI (ONE RISE, TWO PRICES · TAX · HABITS, lines 76-92; pays open
+question C in 6B) and the finale (lines 93-94: the turn onto U6, ONE lift-off to the whole stairwell, 1A's two bars with the three
+levers between them, the closing rows, the end screen), did the continuity pass, made the sound (effects of the stairwell at night)
+and a code-made score ("a stairwell at night": flugelhorn-like line, electric-bass-like pulse, hollow guitar-like swells, a clock
+tick; D major, 76 bpm; B minor for IV), mixed it (−15.0 LUFS, −1.9 dBTP; 0 of 1,413 words under 8 dB), rendered the film at
+1080p in 30 chunks (**`out/final.mp4`, 457.97 s, 13,739 frames**), burned the captions (**`out/final_captions.mp4`**), reviewed the
+render (sheets in `out/review_*.jpg`, `out/landcheck_ch06.jpg`; the end screen measured: only the dark in the right 40 %), chose
+the thumbnail (1A's hook at 21.3 s) and produced the upload files with `tools/film_spec.py` (`pipeline/specs/L041_home_loan.json`,
+`output/L041_home_loan.mp4`, `output/L041_home_loan_thumb.png`, `output/L041_home_loan_chapters.txt`). facts.py md5
+**6104d6971e846e8e50b7f2087fa649f2** (a STAGE-4 BLOCK; everything outside it is stage 3's). Nothing is uploaded, scheduled,
+committed or pushed. See "Done (stage 4)". The owner's steps are in "Remaining checklist".
+
+STAGE 3 (1 Jan 2027 UTC) built chapters IV (THE TENURE-CREEP TRAP, lines 52-65; pays open question B)
 and V (PAYING EARLY, lines 66-75) to the standard of I-III: `chapters/ch04.py`, `chapters/ch05.py`, a STAGE-3 BLOCK at the end of
 facts.py (every assert passes; md5 **ef4c13ad35cb7d6aeeda1398d5801cd2**), 7 new items at the END of items.py, hero / typed of lines 52-75
 (make_beats 0 warnings), the RBI's 10 Aug 2023 sentence (R4), its 1 Oct 2025 wording change (R4B) and the 7 May 2014 pre-payment
-sentence (R5) on RECREATION cards, U4 / U5 chalked early (U5 overridden), and chapter I's U1 board retimed the same way (3 lines
-at the end of `ch01.py`, nothing else in chapter I changed). Probed, stripped, checked (checks41 **0 findings over 0-351.5 s**;
-rule441 1-75 only the RECREATION quotes), 720p drafts with the voice. Chapter VI and the finale are still placeholders. Nothing is
-uploaded, scheduled, committed or pushed. See "Done (stage 3)" and "What stage 4 must know (from stage 3)".
+sentence (R5) on RECREATION cards, U4 / U5 chalked early (U5 overridden), and chapter I's U1 board retimed the same way. See "Done
+(stage 3)".
 
 STAGE 2 (1 Jan 2027 UTC) built chapters II (THE TENURE TRADE, lines 27-38) and III (WHO MOVES YOUR RATE, lines 39-51):
 `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK in facts.py, items at the end of items.py, hero / typed of lines 27-51, P01
@@ -119,6 +129,229 @@ Each tread's inlay is two-tone and true to scale: **red-oxide = interest, white 
 ONE scale (chapter I: 1 lakh = 11 world px). **ONE accent: SOCIETY GREEN** (122, 228, 180). Type: Poppins (fig / head), Sarala
 (cond / condb / label), Tiro Devanagari Hindi (serif, RECREATION cards): Latin + Devanagari families. New for the channel
 (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 4, 1 Jan 2027 UTC): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `render_final.py`, `make_sfx.py`, `make_score.py`,
+`mix_final.py`, `burn_captions_end.py` (new; L040's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a`
+(all derived; rebuilt by the commands below; `mix_final.py` writes `audio/duck_key.wav` and deletes it after the mix), `facts.py`
+(a **STAGE-4 BLOCK** above the "later stages" line, written by `insert_block41_s4.py`: everything outside it is byte-identical to
+stage 3's facts.py, md5 ef4c13ad...; **md5 after stage 4: 6104d6971e846e8e50b7f2087fa649f2**; every assert passes), `items.py` (a
+stage-4 section at the END, listed in its docstring: `GrowStair`, `CellSquare`, `KfsForm`, `CapNiche`, `HInlayBar`, `GranitePlate`,
+`AnswerFile`, `LeverIcon`; nothing above it changed), `script.json` (hero / typed of lines 76-94 by `heroes41_s4.py`; id / text /
+spoken / gap_after of all 94 lines asserted unchanged), `beats.md` (0 warnings), `photos.json` (recreation R6), `credits.md`
+(rewritten from the film), `meta.json` (the description's dated line re-worded; `thumb_t` 21.3 kept and its note), `LAYOUT.md` (VI
+and the finale as built), this file. **The voice files are unchanged** (md5 of `audio/takes/*.wav`, `narration.m4a`,
+`timing.json`, `words.json` equal to `tools/long_film/L041/voice_hash.txt`). scene.py (md5 d9f2032c...) and chapters 1-5
+untouched. Chapter 6 and the finale were built in a scratch copy (`scratchpad/L041/s4/dev/L041_home_loan`; audio / assets / fonts
+symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (`chapters/ch06.py`, VI · ONE RISE, TWO PRICES · TAX · HABITS, lines 76-92; row 6, y 15,000, LEFT)
+- **6A (76-77) THE REPO AND SBI'S EBLR, 2025–26** (lit on "Rates"; SBI'S EBLR MOVED 6–11 DAYS AFTER EACH REPO CHANGE, 2023–26 ·
+  COMPUTED; REPO: RBI MPC RESOLUTIONS · SBI'S EBLR: SBI · EBLR HISTORY): two `StepLine`s on a % axis from 0 (0-10 %, Jan 2025 - Dec
+  2026, the years faint): the repo from 6.50% (since 8 Feb 2023) steps down at 7 FEB, 9 APR, 6 JUN, 5 DEC (drawn across "fell ...
+  twenty-five", each date with its step; the four dates light green on "four"); −1.25 POINTS / 6.50% TO 5.25% · 4 CUTS bracketed
+  on "one"; the rises at 7 OCT ("two") and 4 DEC ("rises"); **6.00% / AS OF DEC 2026 / RBI · 4 DEC 2026 on the second "six"**
+  (underlined on "December"); SBI's EBLR (brass) follows every move 0.18 s later (its own dated levels); SBI HOME LOAN (TL) CARD
+  8.00%–9.30% (a dashed band at the right edge, 15 Dec 2026, the example's 8.5% ticked inside it), SBI'S EBLR 8.65%, SBI · 15 DEC
+  2026 after "six". Steps jump, never roll; no "today", "now" or "current".
+- **6B (78-81) THE 2026 RISE, ON OUR LOAN** (ghost until "Put"; ILLUSTRATION · ₹50 LAKH · 20 YEARS · 8.5% FLOATING · COMPUTED; +75
+  BP on "seventy-five", FROM EMI 13 · 8.5% TO 9.25% on "thirteenth"): two 240-tread stairs (`GrowStair`, one tread scale, a dashed
+  brass line at EMI 240): EMI KEPT: every tread from EMI 13 turns redder on "thirteenth" (the keep-the-EMI shares at 9.25%), 39
+  treads are laid after the last on "thirty-nine" (two-tone, edged green, the last part-sized: **+39 EMIs**, 279 IN ALL · THE LAST
+  ONE PART-SIZED); EMI RAISED: the same 240 treads, each from EMI 13 wider to scale on "two thousand" (SAME 240 EMIs · SAME END on
+  "same"); the unit tread (THE EMI, TO SCALE) widens by a green part: **+₹2,321** / ₹43,391 TO ₹45,712 · FROM EMI 13; EXTRA
+  INTEREST · ONE SCALE · ₹ LAKH as horizontal red-oxide bars (`HInlayBar`, 70 px a lakh): **+₹16.6 LAKH** on "sixteen", **+₹5.3
+  LAKH** on "five"; line 81: two more ₹5.3 lakh bars slide in end to end on "More" and three still fall short of the ₹16.6 lakh
+  bar (a green dashed line at its end): **MORE THAN 3×** / 3 × ₹5.3 LAKH < ₹16.6 LAKH on "three"; **ANSWER C**: a NEW tied file C
+  (`AnswerFile`, 1B's question) is untied on "three times", its cover lifts away and its page reads KEEPING THE EMI COST / OVER 3×
+  AS MUCH; ringed; C · ANSWERED. The camera holds 6B to E(81) + 0.25 (line 81 is short), then the move to 6C (0.85 s).
+- **6C (82-86) TAX, AS DATED FACTS** (ghost until "tax"; LIMITS ONLY · NO RUPEE SAVINGS · NOT TAX ADVICE): three granite plates (ACT
+  NO. 30 OF 2025 on "Act", IN FORCE 1 APR 2026 on "April", TAX YEAR 2026–27 on "year"); **F.SRC_TAX** (INCOME-TAX ACT, 2025 · IN
+  FORCE 1 APR 2026 · TAX YEAR 2026-27) from the end of line 82 (line 82 says the Act's name: typed with it, it would repeat 3+
+  spoken words); SECTION 22 (FORMERLY 24(b)) on "Section" / "formerly"; a brass-framed niche (`CapNiche`, 140 px a lakh) of
+  **₹2 LAKH** on the second "two" (A YEAR, AT MOST / ON HOME-LOAN INTEREST / SELF-OCCUPIED PROPERTY; ₹30,000 IF THE CONDITIONS /
+  ARE NOT MET); line 84: the year-1 interest column rises beside it, **₹4.21 LAKH** on "four", the cap drawn across it (dashed), two
+  niches' height stacked beside it: **≈ 2.1×** THE CAP · COMPUTED on "twice"; line 85: SECTION 123 + SCHEDULE XV · FORMERLY 80C; a
+  **₹1.5 LAKH** niche on "one point five" (A YEAR, AT MOST / SHARED WITH ALL / SCHEDULE XV ITEMS), the year-1 principal (₹99,511,
+  chapter I's figure, white chips) rising inside it on "Principal"; line 86: OLD REGIME · BY OPTION under both sections on
+  "old-regime"; SECTION 202 on "section" (DEFAULT REGIME · FORMERLY 115BAC / DEFAULT SINCE FY 2023-24): two dashed empty niches
+  struck green, **NEITHER** / FOR SELF-OCCUPIED PROPERTY on "neither".
+- **6D (87) HOUSING IN BANK CREDIT** (ghost until "scale"; RBI BULLETIN · 25 NOV 2026 · TABLE 15): a 10 × 10 square of terrazzo
+  cells (`CellSquare`) = GROSS BANK CREDIT · 100 CELLS / ₹229.9 LAKH CRORE / 1 CELL ≈ ₹2.3 LAKH CRORE; 15 cells wash green on
+  "thirty-four" as **₹34.92** LAKH CRORE (HOUSING LOANS · BANKS; 30 SEP 2026 · RBI BULLETIN) lands; +11.5% IN A YEAR · TO 30 SEP
+  2026 on "September"; the 15 cells framed and **ABOUT 15 CELLS** / TWO RBI RETURNS: APPROXIMATE on "fifteen". (The figure and its
+  unit are two type items: "₹34.92 LAKH CRORE" typed as one would repeat 3 caption words, make_beats' lint.)
+- **6E (88-89) FIVE HABITS** (ghost until "habits"; F.EDUCATION and F.NO_LENDER printed in the world at the bottom right from the
+  station's arrival, 418 s): **1 · READ THE KFS** on "Read": R6, a generic drawn KFS (`KfsForm`: KFS · A GENERIC FORM · NO BANK;
+  grey rows; the template's own words "Annual Percentage Rate (APR)" and "Total Interest Amount to be charged during the entire
+  tenor of the loan", marked on "prints"; the example's **₹54.1 LAKH** lands in its box on "total"; RECREATION; ILLUSTRATION: THE
+  EXAMPLE'S FIGURE · NO LOGO / KFS: NEW RETAIL TERM LOANS FROM 1 OCT 2024 · RBI); **2 · KNOW THE TERMS** on "Know": a BENCHMARK tread
+  (E.G. THE REPO RATE) edged on "benchmark", a SPREAD piece dropped onto it on "spread" (SET AT SANCTION), the month ring lighting 3
+  of 12 on "reset" (RESET DATES / EBLR: 3 MONTHS AT MOST).
+- **6F (90-92)**: **3 · A QUESTION, IN WRITING** on "ask": a slip IN WRITING / EMI UP, OR MORE EMIs? / COST OF EACH? on "writing";
+  III / V's two levers as pictures: a tread widening (WIDER TREAD? on "E M I"), a stair with a flight added (MORE TREADS? on
+  "tenure"); **4 · CHECK THE STATEMENT** on "Check": IV's generic quarterly statement (the RBI's list, NUMBER OF EMIs LEFT marked on
+  "instalments"); **5 · PREPAYING: APPLIED HOW?** on "paying": V's ₹5 LAKH block lit on "applied", two arrows: SMALLER EMI? (a
+  tread narrows) on "smaller", SHORTER LOAN? (treads lift out) on "shorter"; the green arrow out LEFT on "loan"; Veil at E(92) +
+  0.1. Every habit re-worded (rule 5): never "ask in writing", "before paying early", "the total interest", "habits, not advice".
+
+### The finale (`chapters/finale.py`)
+- U6 keeps stage 1's payoff (CLOSED · VI · ONE RISE, TWO PRICES / KEEP THE EMI OR RAISE IT / ASK WHICH ONE MOVED), chalked early and
+  fast as U1-U5 (from E(92) - 0.20 over 0.40 s; its flash as the camera lands); the camera glides from 6F to U6 (E + 0.45), holds
+  to E + 1.30 (the whole board reads about a second), then **ONE lift-off** (16 keys, log zoom, smoothstep, about a fixed point,
+  1.25 s) to the whole stairwell at `ctx.Z_END`, centred at `ctx.END_AT` (6.5-53.5 % across; the landings 22-53 % down). Every
+  station's small type fades from t_go + 0.25 (Txt / Num get a t_out; other items through `items.type_fade`; U6's at t_go + 0.7):
+  1A's hook question fades with it (rule441: line 93 is clean); the veils lift (the six landings read evenly, the J numerals stay);
+  the legend card (it sat over U6) is left out. The frame-fixed disclaimer ends at the finale's start (asserted gone before the
+  end screen).
+- Line 93: 1A's two bars return above the stairwell, horizontal, on one scale (`HInlayBar`, 28 px caps figures): the white bar
+  grows from "Fifty", **₹50 LAKH** / BORROWED land on "borrowed"; the ₹50 lakh + red-oxide interest bar grows from "One", **₹1.04
+  CRORE** (green) / REPAID land on "paid"; 1A itself ringed green in the world on "Fifty". Line 94: between the two bars the three
+  levers (`LeverIcon` + type, laid out dim from the landing, 22 px caps): **RATE** (a rate that steps) on "rate", **TENURE** (a
+  flight with one more tread) on "tenure", **PAYING EARLY** (treads lifted out) on "paid"; 1B's three tied files open in the world
+  (silent). From E(93) + 0.2 the closing rows under the stairwell at 63.2 / 66.5 / 69.7 / 72.9 %: FOR EDUCATION ONLY · NOT
+  FINANCIAL ADVICE (26 px caps) / NO LENDER IS RECOMMENDED / THE LOAN IS AN ILLUSTRATION / RATES AND TAX RULES CHANGE (24 px caps;
+  `F.END_ROWS`, the third row on two lines). Everything ends left of 54 % (asserted at the landing and the end zoom). A slow 1.2 %
+  push-in to the end; fade-out 0.6 s.
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py` synthesises
+  THE STAIRWELL AT NIGHT and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **171 cues** after the word guard (31
+  turned down, 16 left out): night 46 (the stairwell at night under the whole film from the end of line 1: a low room bed 60-400
+  Hz, a ceiling fan turning far away (a 150-700 Hz swish at the blades' 3.3 Hz), the faint hum of a tube light; in some segments a
+  door latch far off or a train far away, **only in the pauses between words**; 12 s segments every 10 s), air 36 (camera
+  glides; the lift-off), chips 20 (marble chips poured into an inlay: treads filling, bars growing), treads 17 (treads set, a soft
+  brass tap on each nosing), paper 11 (a slip laid and pressed flat), brass 8 (a rate line's step, a strip, a ring segment), steps 6
+  (soft chappal steps on terrazzo down the flight at each turn and from 6F to U6), chalk 6 (the U payoffs on the notice board), key
+  5 (a key turning as each J numeral lights), tile 5, latch 4 (5B's doorways), untie 3 / cover 3 (the tied files A, B, C opened),
+  tin 1 (the steel dabba). The hook (line 1) is the voice alone; restraint as L036-L040 (one of a kind per gap, 0.12 s between hits,
+  no small tick on a line's first word, a run of treads / chips / tiles never runs into a line's first word, IV's 50-year stair of
+  lines 55-58 sparser and softer); hits nudged into the gaps between words; soft touches under words turned down; no marker stroke
+  under a word; no cash-register ding, no siren or alarm on the rate rises, no lift bell, no sting.
+- Score (`make_score.py`, made in code): **"a stairwell at night": a soft flugelhorn-like line (additive brass harmonics with a
+  formant near 900 Hz, a breathy noise, a scoop into each note, a late vibrato, under 2 kHz), a round electric-bass-like pulse on the
+  downbeats, soft hollow guitar-like chord swells (plucked partials with a volume swell, no attack) and a quiet clock-like woodblock
+  tick (one a beat: one EMI a month), in D major at 76 bpm**: I clear and measured (D - A/C# - Bm7 - Gmaj7, the tick), II (Gmaj7 -
+  D/F# - Em7 - A7sus4; the flugelhorn from line 33), III steady (D - Bm7 - G - A, two swells a bar, the tick), **IV turns to B minor
+  with a slower pulse** (Bm - G - Em7 - F#sus4, the bass on 1 only, softer swells, no tick; lines 55-58 held LEVEL: the flugelhorn
+  alone, no new chord, the pre-duck held; `mix_final.py`'s steady duck key), V relieved (D - G/D - A/C# - D), VI calm and practical
+  (Gmaj7 - A - F#m7 - Bm7; the flugelhorn for the habits); turns: a guitar swell under each payoff and the next chapter's root on the
+  bass; the finale: Gmaj7 under the lift-off, Em9 on "Fifty", A7sus4 on "One", Gmaj7 on "Between", **Dmaj9 on "early"** (448.93 s):
+  a slow swell up the chord, a low D, the flugelhorn's A, 4 dB lower after the voice, faded with the picture. Low-passed at 3.2
+  kHz (energy above 4 kHz 2.5e-7 of the total); 8 dB pre-duck, −20 dB above 650 Hz under every word, soft words −12 dB, no new chord
+  in the 0.45 s before a line. Not L025-L040's instruments, keys or tempi (the brief's example followed).
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.72, the steady duck key over lines 55-58;
+  `--music audio/score.wav --music-db -6 --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4`) ->
+  **−15.0 LUFS integrated, true peak −1.9 dBTP, LRA 2.6**. Per word (`word_mask35.py`, voice vs score + effects in 1-4 kHz, read
+  through ffmpeg): **0 of 1,413 words under 8 dB**, 13 under 10 dB; the ducked score alone never comes within 26 dB of a word.
+- Whisper medium.en (beam 5; soundfile -> numpy) on the final mix, line by line (`mix_check35.py`,
+  `scratchpad/L041/s4/mix_check.json`): mean 0.926 (the scorer counts "E M I" / "EMI", number formats and "installments" as
+  misses), 53 of 94 lines at 0.97 or more; **every line hears the same in the mix as in the bare voice except 5 and 52**: 5 "the
+  other 54 Lac" (the bare voice "$54,000,000": Whisper's lakh blind spot, not masking) and 52 "and EMI" for "an EMI" (no cue under
+  "an"; every word keeps 8+ dB: decoding noise). The lines STATE asked for, on the final mix: **56** "1.78 core rupees" (= the bare
+  voice: Whisper's crore blind spot; the captions read "₹1.78 crore"), **85** "Section 123's shared 1.5 lakh, formerly Section 80C"
+  (exact), **87** "34.92 lakh rupees" (medium drops "crore", = the bare voice, as stage 1 found; the captions read "₹34.92 lakh
+  crore"), **94** "every rupee paid early" (exact). No word is masked by the effects or the score.
+
+### Continuity pass
+- On the render (`out/review_sheet24.jpg`, `out/review_stations.jpg`, `out/review_six.jpg`, `out/review_turns.jpg`,
+  `out/review_end.jpg`, `out/landcheck_ch06.jpg`): the three open questions are answered the same way (a NEW tied file, untied on
+  the answer, ringed, the answer under it or on its page: A in 1F, B in 4C, C in 6B), 3F's tied C hands over to 6B, 1B's three stay
+  tied until they open in the whole-world view; 1F's stair returns in 6B (retinted, 39 added; wider), 3B's benchmark / spread and
+  month ring in 6E, 3F / 5F's wider tread / more treads in 6F, 4E's quarterly statement in 6F, 5C's ₹5 lakh block in 6F, 1A's two
+  bars in the finale; the step lines keep 3C's style (from 0, dated levels, jumps drawn at once); every U payoff and J numeral reads
+  (U1-U6 fully chalked while the camera rests; J2-J6 lit). Chapters 1-5 needed no change. U2 and U4 keep stage 1's drafts, U3 / U5
+  the overrides, U6 stage 1's draft.
+- The cut: `camcmp39.py` (camera and focus identical for frames 9,900-10,514 with the placeholder chapter 6 and the real one) and
+  `pixcmp39.py` (frames 300, 5,000, 10,400, 10,514 pixel-identical), so chapters 1-5 were rendered while chapter 6 was built.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 30 chunks of ~450-460 frames, a fixed cut at frame 10,515 (350.5 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 23 chunks in 2,338 s on 3 workers (while chapter 6 was built); the 7 chunks
+  of chapter 6 and the finale in 636 s; after the review two of them (c023, c025) re-rendered (290 s on 2 workers); joined
+  losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 13,739 frames, 457.97 s (7:38.0), 1920x1080, 30 fps, 1.27 GB**.
+- Reviewed on the render: 24 evenly spaced frames, the stations the brief named (1A, 1B, 1D, 1F, 2A, 2B, 2D, 3C, 3D, 4A, 4B, 4C, 4D,
+  5A, 5C, 5D), 6A-6F at two moments each, every turn (U1-U5, J2-J6, U6, the lift-off, the landing), the landings of VI and the
+  finale (−1.25 POINTS, 6.00%, +75 BP, +39 EMIs, +₹16.6 LAKH, +₹2,321, +₹5.3 LAKH, MORE THAN 3×, ₹2 LAKH, ₹4.21 LAKH, ≈ 2.1×, ₹1.5
+  LAKH, ₹34.92, ABOUT 15 CELLS, ₹54.1 LAKH, ₹50 LAKH, ₹1.04 CRORE: "?" or nothing before the word, the figure at once, nothing
+  between) and the end window (12 frames 442.0-457.7 s). **End screen measured** (`endcheck35.py`, the right 40 %, full height,
+  every 0.5 s from 441.973 s on `out/final.mp4`): only the dark: the largest local edge 5.8 luminance levels (grain; type gives
+  100+), mean luminance 7.3.
+- Found and fixed on the render (c023, c025 re-rendered): **6.00% landed on "twenty-six"** (W(77, "six") is a substring match:
+  1.3 s early) and **₹2 LAKH on "twenty-two"** (W(83, "two")): both now `nth=1`, checked on the re-render (358.08 s "?.??%",
+  358.24 s 6.00%; 390.38 s "₹? LAKH", 390.54 s ₹2 LAKH). Found and fixed during the build (dev probes and 1080p stills, before the
+  render): 6A's line names drawn over their lines (moved to 2026, where both lines are flat), the axis label against the EBLR line,
+  the card label past the 5 % margin (the chart narrowed); 6B's "?" figures floating beside empty bars (the bar figures now appear
+  on their words), the C answer landing as the camera left (the answer now opens on "three times" and the camera holds 6B 0.4 s
+  longer), the file's cover lifting over the tread's labels (`AnswerFile`: the cover fades out, the answer is written on its page),
+  the file's question at 19.4 px caps (64), C · ANSWERED under its ring; 6C's labels overlapping (FORMERLY 24(b) vs YEAR-1
+  INTEREST; ₹2 LAKH under the cap line; ≈ 2.1× THE CAP · COMPUTED into SECTION 202; the principal's label under SCHEDULE XV ITEMS;
+  the struck niches over their text): a smaller scale and a new layout; 6E's honesty lines doubling the frame's own line at the top
+  right (moved to the bottom right), the KFS rows at 19.8 px caps (64), the term labels crowded; 6F's SHORTER LOAN? past the margin;
+  the finale's levers not fitting (22 px caps, the row starting a little before the bars), the closing third row at 19.8 px (split
+  on two lines); make_beats: "₹34.92 LAKH CRORE" typed as one string (figure and unit split); rule441: F.SRC_TAX during line 82
+  (shown from its end).
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the stairwell
+  at 30 % and kept left of 58 %; a figure never split from its unit (₹4.21 / lakh, lakh / crore); names never split: Key Facts
+  Statement, Income-tax Act, section 22 / 123's / 202 / 80C, basis points, tax year, self-occupied home, bank credit, quarterly
+  statement, EMIs left, 30 September) -> **`out/final_captions.mp4`** (1.10 GB, 13,739 frames, 689 s on 3 workers; the burner's parts in `out/burn` deleted); `out/captions.srt` (218 cues;
+  text from script.json: EMI, EBLR, RBI, SBI, NBFCs, Key Facts Statement, Income-tax Act, 24(b), 80C, section 123 / 202, ₹43,391,
+  ₹1.04 crore, ₹16.6 lakh, ₹5.3 lakh, ₹2,321, ₹34.92 lakh crore, 8.5%, 75 basis points, whatever Whisper hears; line 91's text
+  says "EMIs left" where the voice says "instalments", as the frozen script has it). `tools/noise_scan.py out/final_captions.mp4`:
+  **0 / 1831** (and 0 / 1831 on `output/L041_home_loan.mp4`). Reviewed: `out/review_captions.jpg` (EMI, lakh / crore, ₹34.92
+  lakh crore, Key Facts Statement spelled right; the end-screen chunks centred under the stairwell, left of 58 %).
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L041/s4/thumb/cmp540.png`): (a) 1A's hook at 20.8 and **21.3 s** (everything landed and
+  still: WHY DOES ₹50 LAKH / COST ₹1.04 CRORE?, the ₹50 LAKH and ₹1.04 CRORE bars on one scale, the red-oxide ₹54.1 LAKH INTEREST
+  block, ₹54.1 LAKH > ₹50 LAKH, the ₹43,391 tread; no "?", the ILLUSTRATION · COMPUTED line readable); (b) 1B's PAID ₹52.1 LAKH vs
+  STILL OWED ₹35.0 LAKH (29.2 s: the figures small, the tied files dominate) and 1D's 82% INTEREST (68.5 s: clear but not the
+  title's promise). `tools/film_thumb.py` takes a long film's frame as is (time only: no tighter framing). **Chosen: (a) at
+  `thumb_t` 21.3 s**: the title's own question in big type and the contrast it promises (₹50 lakh vs ₹1.04 crore, the interest
+  block bigger than the loan); no person, no logo, no bank name.
+- `python3 tools/film_spec.py films/L041_home_loan` -> `pipeline/specs/L041_home_loan.json`, `output/L041_home_loan.mp4`
+  (re-encoded crf 21 from the captioned master: 632 MB, 13,739 frames; noise_scan 0 / 1831), `output/L041_home_loan_thumb.png`
+  (1324 x 745, 1.64 MB < 2 MB; looked at, at 540 px: no "?", nothing mid-move), `output/L041_home_loan_chapters.txt`: **17
+  chapters, the first at 0:00, the shortest 12 s**: 0:00 Why ₹50 lakh costs ₹1.04 crore · 0:30 Three questions · 0:43 Inside one
+  EMI · 0:55 EMI 1, EMI 2 and year one · 1:21 240 EMIs: when principal wins · 1:44 The tenure trade: 20, 25 or 30 years · 2:23 The
+  RBI's cap on borrowing · 2:46 Who moves your rate: repo and EBLR · 3:20 What one rate step does · 3:46 The tenure-creep trap ·
+  4:23 The RBI's 2023 reset rules · 4:57 Paying early: the rules · 5:18 One ₹5 lakh part-prepayment · 5:51 2025-26: one rise, two
+  prices · 6:19 Tax: sections 22, 123 and 202 · 6:50 Scale, then habits (not advice) · 7:22 Back to ₹50 lakh and ₹1.04 crore
+  (meta.json's titles unchanged: plain and searchable).
+- meta.json's description: the dated line re-worded so it stays true on and after the air date ("Rates and tax rules change: the
+  repo rate shown is as of December 2026 and the tax rules are for the tax year 2026-27."; the channel adds a dated update line
+  after the 5 Feb decision); every other item kept (the ILLUSTRATION and its assumptions, the computed-figures note, the dated
+  figures with their sources, SBI as data only, short sources with dates, "For education only. Not financial advice. No lender is
+  recommended.", the hashtags). Measured as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private",
+  publish_at="2027-02-08T18:00:00Z")` builds it (run from `pipeline/`; `scratchpad/L041/s4/description_final.txt`; P02's scene
+  pointed at the film's credit pair for the measurement, see "Unsure (stage 4)"): **3,537 bytes** (under the 4,700 asked; limit
+  5,000), both photo credits at full level; the localized ones 3,842-4,202 bytes (hi the longest).
+- Disk: the 720p drafts `out/draft_ch0*.mp4` deleted at the start; the render chunks deleted once `out/final.mp4` and
+  `out/final_captions.mp4` existed and were reviewed (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders all 30
+  to join again). Kept: `out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt` and the small review files
+  (`out/contact_ch06.jpg`, `out/contact_ch07.jpg`, `out/review_*.jpg`, `out/landcheck_ch06.jpg`). No job left running.
+
+### Unsure (stage 4)
+- **The upload's photo credits**: `tools/film_spec.py` writes the spec's photo scenes as `assets/photos/<asset>.jpg`; the repo's
+  `assets/photos/` holds `rbi_mumbai_hq_2024.json` (P01) but NOT `housing_unit_construction.json` (P02's credit pair sits beside the
+  photo in the film: `films/L041_home_loan/assets/photos/P02_housing_unit_construction.{jpg,json}`). `pipeline/upload.py` would
+  stop ("Photo ... has no credit file") until the owner copies that pair to `assets/photos/housing_unit_construction.{jpg,json}`
+  (stage 1 left it to the owner; this stage touched nothing outside the film folder, `output/` and the spec). The description was
+  measured with a temporary spec whose P02 scene points at the film's copy (the same credit text).
+- **6A's SBI lines are screen-only** (the voice of lines 76-77 names no bank): SBI'S EBLR 8.65% and the card range appear with their
+  date after "six"; the EBLR steps follow the repo's 0.18 s later (a picture of "6-11 days later", labelled COMPUTED, 2023-26 only).
+- **6B's wider treads** (EMI raised, to scale: 52 -> 55 px) are barely visible on the stair; the unit tread (+₹2,321 green) carries
+  it. The keep-the-EMI stair's last tread is drawn at 0.26 of a tread (the 279th EMI's true part).
+- **6C**: "₹30,000 IF THE CONDITIONS ARE NOT MET" is the brief's wording (the Act: ₹30,000 "in any other case", i.e. when the home is
+  not bought or built within five years of the end of the tax year of borrowing, with the lender's certificate). The year-1
+  principal (₹99,511) is chapter I's figure, shown inside the shared ₹1.5 lakh niche (true to scale) with no rupee saving implied.
+- **The finale's callback is above the stairwell** (horizontal bars, not 1A's vertical ones: the band above the world is short);
+  1A itself is ringed in the world on "Fifty". The levers' icons are small (32 px); their words carry them.
+- Whisper on line 52 heard "and EMI" in the mix and "an EMI" in the bare voice (no cue under the word, 8+ dB margin): left as is.
+- U2 and U4 keep stage 1's payoff drafts; U6 keeps stage 1's draft ("KEEP THE EMI OR RAISE IT / ASK WHICH ONE MOVED").
 
 ## Done (stage 3, 1 Jan 2027 UTC)
 
@@ -687,8 +920,8 @@ ONE scale (chapter I: 1 lakh = 11 world px). **ONE accent: SOCIETY GREEN** (122,
 | 3 III Who moves your rate | `chapters/ch03.py` | 39-51 | 166.94 | 223.81 | 56.9 s | 184 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV The tenure-creep trap | `chapters/ch04.py` | 52-65 | 226.61 | 294.68 | 68.1 s | 206 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V Paying early | `chapters/ch05.py` | 66-75 | 297.48 | 348.76 | 51.3 s | 147 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI One rise, two prices · tax · habits | `chapters/ch06.py` | 76-92 | 351.56 | 439.37 | 87.8 s | 275 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 93-94 | 442.37 | 449.44 | 7.1 s + 8.54 s tail (end 457.97) | 22 | U6, then the lift-off to the whole stairwell | placeholder (stage 4) |
+| 6 VI One rise, two prices · tax · habits | `chapters/ch06.py` | 76-92 | 351.56 | 439.37 | 87.8 s | 275 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 93-94 | 442.37 | 449.44 | 7.1 s + 8.54 s tail (end 457.97) | 22 | U6, then the lift-off to the whole stairwell | BUILT (stage 4) |
 
 Total 457.973 s (7:38.0), 1,357 spoken words (spelled acronyms counted once; 1,415 by `split()`), 94 lines; end screen
 441.973-457.973. Word balance per stage: stage 1 (lines 1-26) 327 words / 101.1 s; stage 2 (27-51) 380 / 119.5 s; stage 3 (52-75)
@@ -857,6 +1090,10 @@ Stage 2 wrote (scratchpad and `tools/long_film/L041/`): `insert_block41_s2.py` (
 Stage 3: copy them as `insert_block41_s3.py` (protected base **b131cadb269feacdd4b06b1c4388877c**) and `heroes41_s3.py`.
 Stage 3 wrote (scratchpad and `tools/long_film/L041/`): `insert_block41_s3.py` (+ `facts/stage3_block.py`), `heroes41_s3.py`.
 Stage 4: copy them as `insert_block41_s4.py` (protected base **ef4c13ad35cb7d6aeeda1398d5801cd2**) and `heroes41_s4.py`.
+Stage 4 wrote (scratchpad and `tools/long_film/L041/`, README updated): `insert_block41_s4.py` (+ `facts/stage4_block.py`; an
+optional facts.py path; atomic write), `heroes41_s4.py`, `times41.py`, `hdsheet41.py`, `review41.py`, `landvid41.py`; copied and
+adapted from L039 / L040: `camcmp39.py`, `pixcmp39.py`, `mix_check35.py`, `endcheck35.py`. In the film folder: `render_final.py`,
+`make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`.
 
 ## Known quirks and traps
 
@@ -893,6 +1130,14 @@ Stage 4: copy them as `insert_block41_s4.py` (protected base **ef4c13ad35cb7d6ae
   date line on "loans". `W(63, "negative")` falls 0.3 s before the camera lands on 4E: its stop bar falls on "amortisation".
 - (stage 3) `Num` / `Land` take `t_out=` (a label that must go when its picture changes: 5D's ₹43,391 fades before the tread narrows).
 - (stage 3) `FormCard` rows wider than the card run past its edge: split a long row as `(text, False)` + `(rest, True)`.
+- (stage 4) `W(i, word)` is a SUBSTRING match: `W(77, "six")` found "twenty-six" (6.00% landed 1.3 s early) and `W(83, "two")`
+  "twenty-two"; both are `nth=1` now. Check every number word against the years and compounds of its line.
+- (stage 4) `make_beats.py` flags a figure typed with its unit when the caption says the same 3 words ("₹34.92 LAKH CRORE"):
+  the figure and its unit are two type items. rule441 flags a source line that repeats the line's words (F.SRC_TAX during line
+  82): show it after the line.
+- (stage 4) `StairRow` does not draw `add=` (only `FlightRow` does): `GrowStair` adds it with two-tone shares.
+- (stage 4) `tools/film_build.sh ... final` would rebuild the cues with the stock sfx and mix: never run it; the sound is
+  `render.py --cues` (finale._sound) -> `make_score.py` -> `make_sfx.py` -> `mix_final.py ... --stems`.
 
 ## Remaining checklist
 
@@ -906,8 +1151,9 @@ Stage 4: copy them as `insert_block41_s4.py` (protected base **ef4c13ad35cb7d6ae
       make_beats), 720p drafts with frame sheets; facts STAGE-2 BLOCK; P01, P02, R3 placed.
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 52-75): built, probed, stripped, checked (checks41, rule441,
       make_beats), 720p drafts with frame sheets; facts STAGE-3 BLOCK; B answered in IV (4C); R4, R4B, R5 placed; U1 retimed.
-- [ ] Stage 4: chapter VI (`ch06.py`, lines 76-92; C answered in 6B) and the finale (`chapters/finale.py`, 93-94), continuity,
-      sound, the full render, captions, thumbnail, pipeline files.
+- [x] Stage 4: chapter VI (`ch06.py`, lines 76-92; C answered in 6B) and the finale (`chapters/finale.py`, 93-94), continuity,
+      sound (effects + code-made score, mixed), the full 1080p render (reviewed, two chunks re-rendered), captions, thumbnail
+      (1A at 21.3 s), pipeline files (`tools/film_spec.py`).
 - [ ] The owner: listen once, commit, upload / schedule (Mon 8 Feb 2027, 23:30 IST = 2027-02-08T18:00:00Z); on build day after 5
       Feb 2027 read the RBI's Feb 2027 resolution and the Finance Bill 2027 (TIME_SENSITIVE: the screen's dated labels stay true as
       dated; the description says rates and tax rules change); set the 117_mortgage_prepay Short's "Related video" to this film once
@@ -915,3 +1161,8 @@ Stage 4: copy them as `insert_block41_s4.py` (protected base **ef4c13ad35cb7d6ae
       "THE STAIRWELL AT NIGHT: a housing-society stairwell from above at night, charcoal terrazzo landings with brass divider strips,
       brass-nosed terrazzo treads (1 tread = 1 EMI, two-tone red-oxide interest / white principal), granite floor plates, a green
       notice board, chappals, rangoli, tulsi pot, society green (L041)".
+- [ ] The owner, before upload: copy P02's credit pair `films/L041_home_loan/assets/photos/P02_housing_unit_construction.{jpg,json}`
+      to `assets/photos/housing_unit_construction.{jpg,json}` (pipeline/upload.py reads photo credits there; see "Unsure (stage 4)");
+      commit the stage-4 files (`chapters/ch06.py`, `chapters/finale.py`, facts.py, items.py, script.json, beats.md, photos.json,
+      credits.md, meta.json, LAYOUT.md, STATE.md, the five stage-4 scripts, `sfx_cues*.json`); `out/` stays ignored (renders are
+      rebuilt from code + audio: `render_final.py`, then `burn_captions_end.py`).

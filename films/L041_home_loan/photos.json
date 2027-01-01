@@ -68,6 +68,17 @@
    "words": "banks will not be permitted to charge foreclosure charges/ pre-payment penalties on all floating rate term loans sanctioned to individual borrowers, with immediate effect.",
    "source": "[RBI-PREPAY-2014] RBI/2013-14/582, DBOD.Dir.BC.No.110/13.03.00/2013-14, 7 May 2014; facts.py S5A_CARD asserts each line against the research docstring (joined = RBI_QUOTES['prepay 2014'])",
    "marked": "'charges/ pre-payment penalties on all floating' on 'every', 'rate term loans sanctioned to individual' on 'individuals'"
+  },
+  {
+   "id": "R6",
+   "where": "6E (chapter VI, line 88)",
+   "kind": "a generic drawn Key Facts Statement form (items.KfsForm, paper): title KFS, grey rows where a form's other lines go (no filler words), the RBI template's own words in Tiro Devanagari; no bank name, no logo, no letterhead",
+   "header": "KFS · A GENERIC FORM · NO BANK",
+   "footer": "RECREATION",
+   "words": "Annual Percentage Rate (APR) / Total Interest Amount to be charged during the entire tenor of the loan",
+   "value": "₹54.1 LAKH in the total-interest box: the example's own total interest (ILLUSTRATION: ₹50 lakh, 20 years, 8.5%; COMPUTED), landing on 'total'",
+   "source": "[RBI-RBC-2025] RBI (Commercial Banks - Responsible Business Conduct) Directions, 2025, para 348: the KFS for new retail and MSME term loans sanctioned on or after 1 Oct 2024, 'a computation sheet of Annual Percentage Rate (APR)', and the KFS template's line 'Total Interest Amount to be charged during the entire tenor of the loan'; facts.py S6E_KFS_ROWS are _q()-checked word for word against the research docstring",
+   "marked": "the total-interest line marked on 'prints'; notes beside it: ILLUSTRATION: THE EXAMPLE'S FIGURE · NO LOGO / KFS: NEW RETAIL TERM LOANS FROM 1 OCT 2024 · RBI"
   }
  ],
  "photo_leads_not_fetched": {
