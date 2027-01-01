@@ -401,3 +401,10 @@
   Before upload: check AMFI Jan 2027 data (~10 Feb) vs the dated voice, and the Budget capital-gains lines (5 Feb task).
 - 1 Jan 2027 UTC: Fri 19 Feb 2027 long slot: topic L046_credit_score (US, money_math; searchable question; Shorts 037/080 are doors).
   Light research agent started (brief briefL046_research.txt); writes pipeline/specs/L046_credit_score_research.py + _sources.md.
+- 1 Jan 2027 UTC: L046_credit_score research done and checked (rc=0, all asserts pass). Average FICO 714 (FICO, Apr 2026 data,
+  released 25 Aug 2026; confirmed by search); factors 35/30/15/10/10 (myFICO, updated Oct 2026); mortgage gap on $300,000 30-yr:
+  7.49% (780-850) vs 8.25% (620-639) = $158/mo, $56,956 (COMPUTED; myFICO rates as of 31 Dec 2026, read 1 Jan 2027; my arithmetic check OK);
+  car gap (Experian Q3 2026, released 3 Dec 2026, VantageScore 4.0 tiers) super prime 4.37% vs subprime 13.69% on $43,898/60 mo = $11,915.
+  Title idea "How Does a Credit Score Work? The $57,000 Difference" (52) depends on weekly myFICO rates: at stage 1 decide between it
+  and the stable "How Does a Credit Score Work? What Really Moves Your FICO"; re-run mortgage_gap() on build day AND before upload.
+  TIME_SENSITIVE: Experian Q4 2026 (~early Mar 2027, after airing), FICO next average (~Mar 2027), FHFA rules.
