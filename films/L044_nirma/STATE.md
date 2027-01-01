@@ -1,10 +1,14 @@
 # L044_nirma: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (1 Jan 2027 UTC). Stage 1 built the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the
-script (lint 0 warnings), the voice (Chatterbox; built, checked with small.en and medium.en; see "The voice"; FROZEN), meta.json,
-photos.json (no photograph; R1-R3 in chapter I), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I
-(with the hook) to the full standard, with self-review (probe sheet, strips, a 720p draft, checks). Chapters II-VI and the finale
-are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled, committed or pushed.
+STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (`chapters/ch02.py`, lines 23-34) and III (`chapters/ch03.py`,
+lines 35-47) to chapter I's standard: a STAGE-2 BLOCK in facts.py (every on-screen string of II-III asserted; U3's payoff
+overridden), new items at the END of items.py (chapter I pixel-identical), hero / typed of lines 23-47 (make_beats 0 warnings),
+answers A (2F) and B (3F), probe sheets, strips, two 720p drafts with frames sheets, checks44 / clear44 / rule444 clean. See "Done
+(stage 2)" and "What stage 3 must know (from stage 2)". Chapters IV-VI and the finale are still placeholders.
+STAGE 1 DONE (1 Jan 2027 UTC): the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the script (lint 0 warnings),
+the voice (Chatterbox; built, checked with small.en and medium.en; see "The voice"; FROZEN), meta.json, photos.json (no photograph;
+R1-R3 in chapter I), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I (with the hook) to the full
+standard, with self-review (probe sheet, strips, a 720p draft, checks). Nothing is uploaded, scheduled, committed or pushed.
 
 Long cinematic film, 1920x1080, **7:32.6 (452.580 s)**, 94 lines, **1,332 spoken words** (`split()` of `spoken`), 6 takes (= the 6
 chapters; lines 92-94, the finale, are inside take 6). **"Nirma Success Story: From a Bicycle to Soda Ash and Cement"** (58
@@ -124,6 +128,155 @@ Cambay Bold (fig / head), Jaldi (cond / condb / label / labelm / hand), Sahitya 
 numerals, the painted question). A LIGHT look: dark ink on white salt; `film.fade_out = 0`; `Veil` (redraws the board), never
 `Shade`. New for the channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`: no salt pan, brine or
 soda-ash world before; Short 163's sunny rooftop with cloth lines and coins is not echoed).
+
+## Done (stage 2, 1 Jan 2027 UTC)
+
+- `chapters/ch02.py` (II · CHEAP BY DESIGN) and `chapters/ch03.py` (III · THE GIANT'S ANSWER), below. Hero / typed of lines 23-47
+  (`heroes44_s2.py`: typed strings built from facts.py; RECREATION quotes described, not copied; id / text / spoken / gap_after of
+  all 94 lines asserted unchanged against `script_voiced.json`; fact_notes untouched); `make_beats.py`: **0 warnings**. The frozen
+  voice files' md5s re-checked OK (`md5sum -c ../../tools/long_film/L044/voice_hash.txt`).
+- **facts.py: a STAGE-2 BLOCK** (`insert_block44_s2.py` + `facts/stage2_block.py`, between `# >>> STAGE-2 BLOCK BEGIN` / `# <<<
+  STAGE-2 BLOCK END`, above the "later stages" line; the MODEL and FILM BLOCKS untouched: the script asserts everything outside the
+  block equals stage 1's md5 0b9488d3...). **md5 of facts.py after stage 2: 6f2cd8112f09c491118b399e4c12f729** (= stage 3's protected
+  base). It holds every on-screen string of II-III, computed and asserted: `_q2` (a RECREATION line must stand word for word in the
+  research docstring), `S2A_*` .. `S2F_*`, `S3A_*` .. `S3F_*`, `_s97` / `_s01` (MARKET_SHARE rows), and `PAYOFF_OVERRIDE.update({3:
+  ...})`: U3 = CLOSED · III · THE ANSWER / WHEEL · DECENTRALISED · COSTS REBUILT / LEVEL BY c.2001: 38% EACH (stage 1's draft "40%
+  (1997) → 38% EACH (c.2001)" joined two different measures with an arrow, i.e. a trend: removed). U2 keeps stage 1's draft.
+  `S2C_JINGLE_NOTE` is defined but not shown (harmless). No figure is typed by hand in the chapters.
+- `items.py`: new items at the END only (the docstring lists them): `TickMark`, `FileFolder`, `PaintedBicycle`, `PouchOutline`,
+  `Slips`, `CaseCard` (a RecCard lying face down that flips), `StampMark`, `draw_figure` / `Figures` (generic pictogram people),
+  `ShopCounter`, `SoundArcs`, `RiverWash` (with an oil/water jar, `jar_t=`), `RatioJar` (spare), `draw_plant` / `PlantSplit`,
+  `CostStack`, `DropPlate`. **Chapter I draws exactly as before**: frames at 0, 2.5, 8, 14.5, 24, 40, 57, 71.5, 85, 92, 93.5 s rendered
+  at 1080p from a scratch copy with stage 1's facts.py / items.py / scene.py / ch01.py and from the stage-2 film are pixel-identical
+  (max difference 0; `pixdump44.py` / `pixcmp44.py`; 95.5 s differs: the turn now lands on the built 2A). scene.py and ch01.py
+  unchanged.
+- `photos.json` `recreations` R4-R8 and `credits.md` (draft) updated: R4 Nirma's website words (2B), R5 Prahalad & Hart (2B), R6 the
+  1981 citation + the exemption's words via the Supreme Court (2D), R7 the INSEAD abstract (3A), R8 Prahalad & Hart's "initially
+  dismissed" (3A); credits.md's "Drawn" now names the generic pictogram figures (2E, 3C) and the bicycle pictogram (2A).
+- md5 after stage 2: facts.py 6f2cd8112f09c491118b399e4c12f729, items.py d03f98dd71d09a1b96ace6981c95cef4, chapters/ch02.py
+  07838187e8134a90e5fb9f2bbaa452a0, chapters/ch03.py 0b49bd3fe4fc8c4071e45c8cabe22453, script.json 91ae0bf3f33874c215f6f075a54356c6;
+  scene.py 50332534... and chapters/ch01.py 69a79cd8... unchanged; narration.m4a 64239551baac39aab7d23f7fdf1e43c9 unchanged.
+
+### What chapter II contains (`chapters/ch02.py`, row 2, y 3,000, running LEFT, 2A at x 27,000 ... 2F at 0)
+
+- **2A (23-25) THE FIRST SALES · 1969**, chapter II's revealing move: the camera arrives pushed in (zoom 1.35) on a plain manila office
+  file (FILE · ROLE AND DEPARTMENT; no emblem, no photo, no likeness, no age): KARSANBHAI PATEL ("name") / B.SC. CHEMISTRY · GUJARAT
+  UNIVERSITY / GEOLOGY AND MINING DEPT, GUJARAT ("Department") / NUVOCO DRHP, 2021 · BUSINESS TODAY (rows grey until typed on); on
+  "tells" (line 24) it pulls back to the whole station: a bicycle painted on the salt (a side-view pictogram with a woven basket of
+  pouch tops) rides a painted dashed path from HOME (right) to OFFICE (left) and drops a plain clear pouch at each of 20 doorstep
+  ticks: 15 solid, then 5 rose dashed outlines (the range); **15–20** lands on "twenty" ("??–??" before) with PACKETS EACH DAY and AS
+  TOLD BY BUSINESS TODAY; line 25: 15 small money-back slips flutter down onto the pouches and a manila slip lands on "money-back":
+  MONEY BACK / WITH EVERY PACKET / THEBETTERINDIA.COM / 4 FEB 2019.
+- **2B (26-27) CHEAPER BECAUSE … · BY SOURCE · NEITHER GIVES A COST FIGURE**: two RECREATION cards pinned side by side (Sahitya 92):
+  Nirma's words (R4: "It was really an innovative, quality product – with indigenous process, packaging and low-profiled marketing
+  …"; NIRMA LTD · ABOUT NIRMA (WEBSITE) / RECREATION · NIRMA.CO.IN · READ 31 DEC 2026; marked on "indigenous" / "packaging" /
+  "low-profiled") and Prahalad & Hart's (R5: "Nirma created a new business system that included a new product formulation, low-cost
+  manufacturing process, …"; C.K. PRAHALAD & S.L. HART · 10 JAN 2002 / RECREATION · REAL WORDS · STRATEGY+BUSINESS; marked on
+  "formulation" / "manufacturing"); NIRMA'S OWN WORDS and PRAHALAD & HART, 2002 under them, lit on their names.
+- **2C (28-29) THE PACK · THE SELLING**: 1A's plain clear pouch (HOME-MADE) beside 1A's plain white carton (BRANDED), the pouch rimmed
+  rose and tipped on "plain": “IN PLASTIC POUCHES” (Outlook's words) on "pouches", OUTLOOK, 18 OCT 1997 on "Outlook"; a tin plate
+  painted line by line (digits "?" until lit): AGENCY: POORNIMA ADVERTISING ("agency") / THE JINGLE ("jingle") / FIRST AIRED: LATE
+  1970s ("seventies") / AFAQS · 15 DEC 2025; painted sound arcs pulse while the voice says the title phrase (spoken only, never typed;
+  no lyric, no melody, no ad, no actress).
+- **2D (30-32) THE PROCESS · THE RULES**, side by side as two facts (a dashed divider): 1E's spray tower (inked, droplets falling;
+  SPRAY-DRIED / 1968 GRADE on "spray-dried") beside a dry-mix pan whose paddle turns on "dry-mixed" (DRY-MIXED / **1978 GRADE** on
+  "seventy-eight", "???? GRADE" before); IS 4955 · BIS · FOREWORD, DEC 2001 · GENERIC DIAGRAMS; a citation card (R6) lies face down
+  (THE RULES / A COURT CASE: no figure before its word) and flips over on "eighty-one": 1981 E.L.T. 617 (GUJ.) · HIGH COURT OF GUJARAT
+  / Nirma Chemical Works & Ors. v. Union of India & Ors. / “… no process is ordinarily carried on with the aid of power” / RECREATION
+  · CITED BY SUPREME COURT, 17 SEP 1991; the exemption's words marked on "powered", the case name on "Nirma"; EXCISE DUTY · EXEMPT on
+  "exempt"; line 32: a rose rubber stamp A COURT-UPHELD EXEMPTION lands on "upheld" just under the card. Never "evasion", no duty
+  figure, never "Nirma invented / used dry mixing" (the grade and the case are separate facts).
+- **2E (33) MANY HANDS · SIMPLE FIGURES · GENERIC**: generic pictogram people painted on the salt (round head, no face, no likeness),
+  ghost until their words: WORKERS · MIXING at 1F's mixing pan (its paddle turns on "mixed"), WORKERS · PACKING (four plain pouches
+  fill on "packed"), SHOPKEEPERS · STOCKING (a figure behind a teak counter; five plain pouches set on it on "stocked"); a tin plate
+  (screen only, lit on "built"): NIRMA PRIVATE LIMITED · INCORPORATED 25 FEB 1980 / FIRST FACTORY: TRIKAMPURA · NUVOCO DRHP, 2021 ·
+  NIRMA'S TIMELINE. (Not "by hand": that detail is SECOND.)
+- **2F (34) QUESTION A · ANSWERED**: a NEW tin plate A · PRICE OR COST? · **THE COST** (at L(34) + 0.25) with a rose tick, KEPT LOW, BY
+  DESIGN; 1C's plate B (THE GIANT'S REPLY? / ANSWER: CHAPTER III) lights with a flash on "giant"; NEXT: III · THE GIANT'S ANSWER and the
+  rose arrow out LEFT; Veil 0.30 at E(34) + 0.1. The camera holds the answer 1.55 s (L(34) + 0.25 .. E(34) - 0.15), then scene.py's
+  turn (U2, the canal, J3).
+
+### What chapter III contains (`chapters/ch03.py`, row 3, y 6,000, running RIGHT, 3A at x 0 ... 3F at 27,000)
+
+- **3A (35-36) THE CASE WRITERS**: the INSEAD abstract on a RECREATION card (R7: "His product, marketed in a revolutionary way,
+  overtakes the long-time market leader, Hindustan Lever (HLL), …"; INSEAD CASE 4985 · BUTLER & GHOSHAL · 18 DEC 2002 / RECREATION ·
+  CASE ABSTRACT, READ 31 DEC 2026), marked on "overtook"; Prahalad & Hart's card lies face down (PRAHALAD & HART / THEIR ACCOUNT) and
+  flips on line 36: R8 “HLL, in typical MNC fashion, initially dismissed Nirma's strategy.” (EXACT words; the voice says
+  "multinational"), marked on "typical" and "dismissed"; HLL = HINDUSTAN LEVER (LATER HUL) lit on "Hindustan".
+- **3B (37-38) A CODE NAME · A NEW BRAND**: a manila file (DARDEN CASE SERIES · 3 SEP 2004 / HINDUSTAN LEVER (HLL) / HLL'S CODE NAME)
+  stamped PROJECT STING in rose on "sting" (the name only, never its expansion); a grey dashed spot where a plain white pouch drops in
+  on "Wheel" with only the typed word WHEEL on its tag (no pack design; a rectangular flash, no ring: nothing like a wheel device);
+  LAUNCHED IN THE 1980s on "eighties" (no year), HUL'S OWN WORDS · NO EXACT YEAR and HUL WHEEL PAGE · READ 31 DEC 2026 on "account".
+- **3C (39-42) HOW WHEEL WAS BUILT · SOURCE: PRAHALAD & HART, 2002 (STRATEGY+BUSINESS)** (visible for all four lines), chapter III's
+  revealing move: the camera arrives pushed in (zoom 1.22) on a generic river-wash diagram on a tin sheet (a river band, a washing
+  stone with a cloth and suds, a simple figure; an oil-over-water jar whose oil layer thins on "less"): FOR RIVERS · PUBLIC WATER
+  SYSTEMS ("rivers") / OIL : WATER RATIO · REDUCED ("less"); on "production" it pulls back while one plant pictogram splits into five
+  small ones with dashed delivery lines to plain pouches (DECENTRALISED on "decentralised" · SCHEMATIC · NOT A MAP); line 41: six plain,
+  unlabelled teak blocks re-stack from one tall column into three wide and two high on "changed" (COST STRUCTURE: CHANGED · DIAGRAM ·
+  NOT TO SCALE · NO FIGURES GIVEN), a dashed rose LOW PRICE POINT line at the new top on "low"; line 42: NOT ONLY A PRICE CUT: (lit on
+  "price") and **COSTS REBUILT** stencilled in rose on "rebuilt" (held about 1.4 s).
+- **3D (43-45) THE SHARE CARDS · NOT A LINE**: two dashed card spots laid out on arrival; two tin cards set down (never a line, never
+  one axis): **40%** ("forty") · NIRMA'S SHARE · DETERGENTS + WASHING POWDER · OUTLOOK, 18 OCT 1997; **38% EACH** ("thirty-eight") ·
+  NIRMA AND HLL · DETERGENTS · c.2001 · PRAHALAD & HART, JAN 2002 · CITING INDIAINFOLINE.COM ("??" before); a rose ≠ painted between
+  them and DIFFERENT MEASURES · TWO SNAPSHOTS, NOT A LINE on "measures"; “CLOSE COMPETITORS” · c.2001 (Prahalad & Hart's words, for
+  the voice's "the gap had closed") stencilled on "But" and held to L(46).
+- **3E (46) WHEEL, DECADES ON**: the plain WHEEL pouch with 1B's dated price **₹93** · WHEEL 1 KG MRP · AS REPORTED 10 NOV 2026 (lands as
+  the camera arrives, on "Hindustan"); a tin card: **167 MILLION** on "sixty-seven" · HOUSEHOLDS · HUL'S CLAIM · HUL WEBSITE · UNDATED
+  PAGE / READ 31 DEC 2026 ("???" before).
+- **3F (47) QUESTION B · ANSWERED**: a NEW tin plate B · THE GIANT'S REPLY? · **ITS OWN COSTS, REBUILT** with a rose tick · PRAHALAD &
+  HART'S ACCOUNT; 1C's plate C (SODA ASH IN CALIFORNIA? / ANSWER: IV AND V) lights on "ingredients"; NEXT: IV · MAKING THE INGREDIENTS
+  and the rose arrow out RIGHT; Veil 0.30 at E(47) + 0.1; then scene.py's turn (U3 with the override, the canal, J4, the IV
+  placeholder).
+
+### Checked (stage 2; final code, final timing, words.json)
+
+- `out/contact_ch02.jpg` (a still per line + the push-in at 98.0, the pull-back at 101.2, the ride at 104.5) and
+  `out/contact_ch03.jpg` (a still per line + the push-in at 181.5, the pull-back at 184.3, COSTS REBUILT at 193.9, 3D's arrival at
+  195.3); `out/strips_ch02.jpg` (1F -> U1 -> the canal -> J2 -> 2A; the 2A pull-back; every station move; 2F -> U2 -> J3 -> 3A) and
+  `out/strips_ch03.jpg` (every move, the 3C pull-back, 3F -> U3 -> J4 -> the 4A placeholder): the joins are clean; whips pass salt
+  heaps, drums, baskets and tarpaulins. 1080p sheets at doubtful moments (`scratchpad/L044/s2/a1.jpg`, `hd1.jpg`, `hd2.jpg`): the
+  bicycle, pouches, file, spray tower, mixing pan, pictogram people, river-wash sheet, factory pictograms and blocks read as what
+  they are; the packs are plain (typed tags only; nothing like any brand); every card quote is word for word (asserted by `_q2`) with
+  its source and date; every COMPUTED / RECREATION / source / date label sits where its figure shows.
+- The 720p drafts with the voice **`out/draft_ch02.mp4`** (92.6-160.2 s, 2,028 frames, 235 s on 3 workers) and
+  **`out/draft_ch03.mp4`** (156.0-220.6 s, 1,938 frames, about 222 s; re-rendered after the 3E fix), frames at 26 + 32 landing moments
+  (`out/draft_ch02_frames.jpg`, `out/draft_ch03_frames.jpg`): "?" before each word, the figure at once, never an in-between value
+  (15–20, 1970s, 1978, the 1981 card flip, 25 FEB 1980, 40%, 38% EACH, ₹93, 167 MILLION).
+- `checks44.py films/L044_nirma 93 220 0.25`: **0 findings**; `clear44.py films/L044_nirma 93 220 0.25` (24 px): **0 findings**;
+  `rule444.py films/L044_nirma 1 47`: clean but for the accepted RECREATION quotes (R1 17, R3 21, R4 26, R5 27, R6 31-32, R7 35, R8
+  36); `make_beats.py`: **0 warnings**; `facts.py`: every assert passes; voice md5s OK.
+- **Fixed after the passes**: 2A's pushed-in heading sat on the 7 % line and 5 % margin (re-aimed twice); 2A's count block touched the
+  money-back slip and the right half was empty (block moved left and down, the slip lower); the bicycle parked on the outlined
+  pouches (stops shifted, the ride ends past them); the Better India slip's domain ran past the slip (wider); 2B's header / footer ran
+  past the cards (shorter C.K. PRAHALAD & S.L. HART · 10 JAN 2002 and RECREATION · REAL WORDS · STRATEGY+BUSINESS) and its sub
+  under the heading crossed the corner plank (now beside the heading; headings on stations with a top-left plank start at x - 1,760:
+  2B, 2D, 3D); 2D's stamp sat on the card's footer (lowered), GENERIC DIAGRAMS crossed the plank and the tower sheet (moved down); the
+  case card's header typed "Gujarat High Court" with line 31 (now 1981 E.L.T. 617 (GUJ.) · HIGH COURT OF GUJARAT); 2E's shopkeeper
+  stood on the counter (the counter now hides his legs); 2C's packs and plate enlarged; 3A's P&H footer ran past its card (wider
+  cards, bigger type); 3B's pouch got a rose RING on landing that could read as a wheel device (now a rectangular flash); 3C's
+  delivery lines and pouches ran into the labels (now out of the plants' sides at mid-height) and the cost label crossed the 5 %
+  margin; 3D arrived with no cards (dashed spots laid out on arrival); 3E's ping covered 167 MILLION (a plate flash) and its plate
+  was half empty (shorter); 3D's hold ran into 3E's first key (3E's camera now arrives on "Hindustan" and ₹93 lands then).
+
+### Unsure (stage 2)
+
+- **Rule 5 vs the brief's source labels**: "AS BUSINESS TODAY TELLS IT" repeats 5 words of line 24 and "THE BETTER INDIA, 4 FEB 2019"
+  3 of line 25, both spoken while they show; the screen says **AS TOLD BY BUSINESS TODAY** and **THEBETTERINDIA.COM · 4 FEB 2019** (the
+  publication's web name). Likewise "15–20 PACKETS EACH DAY" (not "a day"), "DETERGENTS + WASHING POWDER" (not "and"), "FOR RIVERS ·
+  PUBLIC WATER SYSTEMS" (Prahalad & Hart's "public water systems"), "OIL : WATER RATIO · REDUCED" (not "oil to water"), “CLOSE
+  COMPETITORS” · c.2001 for "THE GAP CLOSED" (P&H's own words), LOW PRICE POINT (not "a low price"), THE JINGLE / AGENCY: (not "an ad
+  agency"). The jingle's title phrase is spoken, never typed.
+- **2A's 20 doorsteps**: 15 solid pouches + 5 rose outlines show the range 15-20 (Business Today's telling), not a count of a real
+  day; HOME and OFFICE are the path's ends (BT: "on his way to the office").
+- **The 2D case card's quote** is the exemption notification's wording as the Supreme Court quoted it (17 Sep 1991), not the 1981
+  judgment's text (unread); the footer says CITED BY SUPREME COURT. The notification number is not shown (the research has 179/77-CE in
+  the SC text and 101/66 in SECOND snippets of the Nirma case).
+- **3C's diagrams are schematic**: one plant -> five small ones, six blocks re-stacked lower, the oil layer thinning: no figures, all
+  labelled SCHEMATIC / DIAGRAM · NOT TO SCALE · NO FIGURES GIVEN; P&H give no numbers.
+- **U2 / U3 are still being painted when the camera lands** (scene.py starts PayoffBoard at E - 0.20, its third line ends about E +
+  0.95; the camera lands at E + 0.55 and leaves at E + 1.10): the same as U1 in stage 1; a continuity fix for stage 4 (L043 started
+  them at E - 0.70). scene.py was not touched.
+- 2F and 3F hold their answer about 1.5 s and 2.5 s (lines 34 and 47 are 2.1 s and 2.9 s long); stage 4 may judge on the full render.
 
 ## Done (stage 1, 1 Jan 2027 UTC)
 
@@ -342,8 +495,8 @@ soda-ash world before; Short 163's sunny rooftop with cloth lines and coins is n
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I A premium-only market (with the hook) | `chapters/ch01.py` | 1-22 | 0.40 | 93.26 | 92.9 s | 289 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II Cheap by design | `chapters/ch02.py` | 23-34 | 96.06 | 156.48 | 60.4 s | 190 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The giant's answer | `chapters/ch03.py` | 35-47 | 159.28 | 216.96 | 57.7 s | 172 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II Cheap by design | `chapters/ch02.py` | 23-34 | 96.06 | 156.48 | 60.4 s | 190 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The giant's answer | `chapters/ch03.py` | 35-47 | 159.28 | 216.96 | 57.7 s | 172 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV Making the ingredients | `chapters/ch04.py` | 48-60 | 219.76 | 276.90 | 57.1 s | 177 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V Two countries and cement | `chapters/ch05.py` | 61-75 | 279.70 | 352.41 | 72.7 s | 221 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI What cheap costs | `chapters/ch06.py` | 76-91 | 355.21 | 433.98 | 78.8 s | 247 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -414,6 +567,46 @@ Word balance per stage: stage 1 (lines 1-22) 289 words / 92.9 s; stage 2 (23-47)
   the whole salt works 6-54 % across from L(92) - 0.45 (the right 40 % is the dry earth beyond). Keep any frame-fixed overlay
   (`ctx.disclaimer`, off from `ctx.t_final`) and every closing text left of about 54 % then; the finale's key figures at about **56 px
   cap height** at 1080p (₹3 / ₹3.50, ₹13, ₹93, ₹2,520 CR, ₹1,846 CR), troughs and heaps large enough to read on a phone.
+
+## What stage 3 must know (from stage 2)
+
+- **Protected base**: facts.py md5 after stage 2 = **6f2cd8112f09c491118b399e4c12f729**. `insert_block44_s3.py` is READY (scratchpad
+  and `tools/long_film/L044/`): `STAGE2_MD5` set, markers `# >>> STAGE-3 BLOCK BEGIN` / `# <<< STAGE-3 BLOCK END`, it strips only its
+  own block and reads `facts/stage3_block.py`. Names already bound by stage 2 (scan before adding): `_q2`, `_s97`, `_s01`, every
+  `S2A_*` .. `S2F_*` and `S3A_*` .. `S3F_*` (no `S4*` / `S5*` yet); `PAYOFF_OVERRIDE` holds 3 (U3); U4 / U5 are stage 1's drafts.
+  `_q2(s)` asserts a RECREATION line word for word against the research docstring (reuse it for IV's 1997 quote and "including its
+  competitors").
+- `heroes44_s2.py` is the pattern for `heroes44_s3.py` (lines 48-75; set `n == 28`); run make_beats after it (0 warnings now).
+- **Chapter IV starts at L(48) = 219.76** on 4A (x 27,000, y 9,000, travelling LEFT); III's last key is E(47) - 0.15 = 216.81 on 3F
+  (x 27,000, y 6,000); scene.py's turn (U3 -> the canal -> J4) is unchanged. 3F's NEXT reads NEXT: IV · MAKING THE INGREDIENTS.
+- **Line 56 ("Soda ash is made from salt and limestone")**: on screen tie it to THIS Gujarat salt works (the salt-and-limestone route:
+  type "SALT + LIMESTONE → SODA ASH" with the → drawn by `items.Arrow` or typed in Jaldi, never in Cambay / Biryani; light this world's
+  own pans: Kalatalav came "with Soda Ash and Industrial Salt (Salt Works)", 1997) and keep it visibly DISTINCT from the NATURAL soda
+  ash of California in V (line 62: Searles Valley, "natural soda ash", trona from the ground): e.g. label IV's "MADE FROM SALT +
+  LIMESTONE · GUJARAT" and V's "NATURAL SODA ASH · MINED · CALIFORNIA", different pictures (pans and a limestone heap vs a desert
+  works), never one picture for both.
+- **Items ready for IV-V** (items.py END; all opt-in; chapter I unchanged): `FileFolder` (a plain office file with typed rows: e.g. the
+  1994 listing / 2012 delisting as dates), `StampMark` (a rose rubber stamp: LISTED · BSE 4 APR 1994 / DELISTED ...), `CaseCard` (a
+  RecCard face down that flips on its word: the 1997 quote, "including its competitors"), `DropPlate` (a tin card set down: the
+  separate capacity panels), `draw_plant` / `PlantSplit` (factory pictograms: Alindra, Kalatalav, Porbandar on a Gujarat inset),
+  `draw_figure` / `Figures` (generic pictogram people: the plant builders, the US workforce; never a likeness), `PouchOutline`
+  (dashed spots where something lands: no station arrives half-empty), `TickMark` (answer C in 5F: a NEW small plate + a rose tick,
+  as 2F / 3F), `ShopCounter`, `Slips`, `SoundArcs`, `CostStack`, `RiverWash`.
+- **Layout lessons**: the board puts a small thing at each station's outer corners (x - 2,060, y - 640 and x + 2,060, y + 560): a
+  heap, a basket or a PLANK whose blade reaches x - 1,780 (top left) and crosses a heading / note starting at x - 1,830. Planks sit at
+  **4B, 4D, 4F, 5B, 5F (top left)** and 4A, 4E, 5B, 5D (bottom right): start headings there at x - 1,760 and keep notes off (x - 1,830,
+  y - 600) and off the bottom-right corner (hash in `SaltWorksBoard`; stage 2 did the same at 2B, 2D, 3D). Cambay is WIDE: card
+  headers / footers must fit the card (measure with `tw44.py`; RecCard footers at 74 need card width + 100). A push-in is fine when
+  every text in the close frame is wholly inside its readable box or wholly outside the frame: give labels that would straddle the edge
+  a `t_in` after the pull-back (2A, 3C). Two stations in a row of two cards get monotonous: 2B pins two cards, 3A flips one.
+- **Timing lessons**: 2-3 s lines (2F, 3F) hold their answer 1.5-2.5 s; a figure that lands during a whip is missed (3E's ₹93 lands
+  when the camera arrives); when a hold is extended into the next line, start the next station's first key later (3D -> 3E).
+- **Rule 5**: source names of 3+ words spoken in the same line must be reworded on screen (AS TOLD BY BUSINESS TODAY,
+  THEBETTERINDIA.COM); card headers count too unless they are RecCard text (rule444 then reports them as accepted).
+- **For stage 4** (carried here so it is not lost): the YouTube chapter at line 79 ("The US bill", `meta.json` `chapters`) also holds
+  lines 84-86 (IISc on phosphates, the demerger proposed and withdrawn): retitle it in `make_meta44.py` (e.g. "The US bill, phosphates
+  and a withdrawn demerger") and re-run it, keeping every chapter at least 11 s. Also: U1-U3's third line is still being painted as
+  the camera lands (see "Unsure (stage 2)"): start PayoffBoard earlier in stage 4's continuity pass.
 
 ## How a chapter is written
 
@@ -493,7 +686,11 @@ the description measured as upload.py builds it), `set_tail44.py`, `chtable44.py
 between two splices in one take), `medium_check44.py`, `freeze44.sh` (voice_hash.txt + the frozen script copies), `checks44.py` +
 `checks_lib.py` (L044 cap heights), `clear44.py` (Trough counted as a bar), `rule444.py` (RecCard quotes reported as accepted),
 `words44.py`, `tw44.py`, `still44.py`, `hdsheet44.py`, `strips.py`, `frames.py`; `insert_block44_s2.py` (a TEMPLATE for stage 2: set
-`STAGE1_MD5` to facts.py's stage-1 md5 above, write `facts/stage2_block.py`).
+`STAGE1_MD5` to facts.py's stage-1 md5 above, write `facts/stage2_block.py`). Stage 2 wrote: `facts/stage2_block.py` (the STAGE-2
+BLOCK; inserted by `insert_block44_s2.py`, STAGE1_MD5 set), `heroes44_s2.py` (hero / typed of lines 23-47; asserts the voice fields
+of all 94 lines), `pixdump44.py` + `pixcmp44.py` (dump 1080p frames of a build as .npy / compare two dumps: the chapter I
+pixel-identical check), `insert_block44_s3.py` (a TEMPLATE for stage 3: STAGE2_MD5 = facts.py's md5 after stage 2, markers STAGE-3
+BLOCK, reads `facts/stage3_block.py`). All in both places; the README lists them.
 
 ## Known quirks and traps
 
@@ -535,7 +732,9 @@ between two splices in one take), `medium_check44.py`, `freeze44.sh` (voice_hash
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
 - [ ] `pipeline/briefs/looks_used.txt`: add THE SALT WORKS AT NOON (L044) (pipeline is read-only for film stages: the owner's job).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 23-47); answers A (2F) and B (3F); STAGE-2 BLOCK; heroes 23-47.
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 23-47); answers A (2F) and B (3F); STAGE-2 BLOCK; heroes 23-47; R4-R8
+      in photos.json and credits.md; probe sheets, strips, 720p drafts + frames sheets; checks44 / clear44 / rule444 / make_beats clean;
+      chapter I pixel-identical.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-75); answer C (5F); the pan grid; STAGE-3 BLOCK; heroes 48-75.
 - [ ] Stage 4: chapter VI (`ch06.py`; lines 76-91), the finale (`finale.py`; lines 92-94), continuity, sound and score, the full render
       and captions, the thumbnail, the pipeline files, credits.md final.

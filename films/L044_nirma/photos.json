@@ -31,6 +31,56 @@
    "words": "“… primarily because Nirma is being distributed and sold to this previously ignored market segment.”",
    "source": "[DARDEN-2004] Werhane, Gorman, Ahmad, Mead, 'Hindustan Lever Limited (HLL) and Project STING (A)', Darden School, 3 Sep 2004 (case abstract, store.darden.virginia.edu); the run is asserted word for word against the research docstring; the sentence's start is cut and marked with an ellipsis",
    "marked": "'previously ignored market segment' on 'ignored' (line 21)"
+  },
+  {
+   "id": "R4",
+   "where": "2B (chapter II, line 26)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · ABOUT NIRMA (WEBSITE)",
+   "footer": "RECREATION · NIRMA.CO.IN · READ 31 DEC 2026",
+   "words": "“It was really an innovative, quality product – with indigenous process, packaging and low-profiled marketing …”",
+   "source": "[NIRMA-WEB] Nirma Ltd website, home page 'About Nirma', nirma.co.in, read 31 Dec 2026 (QUOTES['nirma_how']); asserted word for word by _q2 in facts.py's STAGE-2 BLOCK; the sentence continues after 'marketing' (marked …)",
+   "marked": "'indigenous process' on 'indigenous', 'packaging' on 'packaging', 'low-profiled marketing' on 'low-profiled' (line 26)"
+  },
+  {
+   "id": "R5",
+   "where": "2B (chapter II, line 27)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "C.K. PRAHALAD & S.L. HART · 10 JAN 2002",
+   "footer": "RECREATION · REAL WORDS · STRATEGY+BUSINESS",
+   "words": "“Nirma created a new business system that included a new product formulation, low-cost manufacturing process, …”",
+   "source": "[SB-2002] C.K. Prahalad and Stuart L. Hart, 'The fortune at the bottom of the pyramid', strategy+business issue 26, 10 Jan 2002 (READ*); asserted word for word by _q2; the sentence continues (marked …)",
+   "marked": "'a new product formulation' on 'formulation', 'low-cost manufacturing process' on 'manufacturing' (line 27)"
+  },
+  {
+   "id": "R6",
+   "where": "2D (chapter II, lines 31-32)",
+   "kind": "typed RECREATION citation card (items.CaseCard: lies face down, flips over on 'eighty-one'), no emblem, no court seal",
+   "header": "1981 E.L.T. 617 (GUJ.) · HIGH COURT OF GUJARAT",
+   "footer": "RECREATION · CITED BY SUPREME COURT, 17 SEP 1991",
+   "words": "Nirma Chemical Works & Ors. v. Union of India & Ors. / “… no process is ordinarily carried on with the aid of power”",
+   "source": "[SC-1991] Supreme Court of India, Collector of Central Excise, Jaipur v. Rajasthan State Chemical Works, 17 Sep 1991 (READ*): it cites 'Nirma Chemical Works & Ors. v. Union of india & Ors., 1981 E.L.T. 617 (Guj.)' and quotes the exemption notification's words; the 1981 judgment itself was NOT read. COURT_1981 in the MODEL BLOCK",
+   "marked": "the exemption's words on 'powered' (line 31), the case name on 'Nirma' (line 32); a rose stamp A COURT-UPHELD EXEMPTION under the card on 'upheld'"
+  },
+  {
+   "id": "R7",
+   "where": "3A (chapter III, line 35)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "INSEAD CASE 4985 · BUTLER & GHOSHAL · 18 DEC 2002",
+   "footer": "RECREATION · CASE ABSTRACT, READ 31 DEC 2026",
+   "words": "“His product, marketed in a revolutionary way, overtakes the long-time market leader, Hindustan Lever (HLL), …”",
+   "source": "[INSEAD-2002] Charlotte Butler and Sumantra Ghoshal, 'Hindustan Lever Limited: Levers for Change', INSEAD case 4985, 18 Dec 2002, abstract (READ*; QUOTES['insead']); asserted by _q2; the sentence continues (marked …)",
+   "marked": "'overtakes the long-time market leader' on 'overtook' (line 35)"
+  },
+  {
+   "id": "R8",
+   "where": "3A (chapter III, line 36)",
+   "kind": "typed RECREATION card (items.CaseCard: face down, flips over at L(36)), no emblem, no letterhead, no logo",
+   "header": "C.K. PRAHALAD & S.L. HART · 10 JAN 2002",
+   "footer": "RECREATION · REAL WORDS · STRATEGY+BUSINESS",
+   "words": "“HLL, in typical MNC fashion, initially dismissed Nirma's strategy.”",
+   "source": "[SB-2002] Prahalad and Hart, strategy+business, 10 Jan 2002 (READ*; QUOTES['hll_dismissed']): their EXACT words ('MNC'; the voice says 'multinational'); asserted by _q2",
+   "marked": "'in typical MNC fashion' on 'typical', 'initially dismissed' on 'dismissed' (line 36)"
   }
  ],
  "not_used": [

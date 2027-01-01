@@ -48,3 +48,12 @@ Stage 1 (1 Jan 2027 UTC):
                        script, md5s of the frozen voice files
 L043's other helpers (line_retest35.py, merge_vc.py, landcheck35.py, endcheck35.py, pixcmp43.py, camcmp43.py, rechunk43.py,
 desc_measure43.py, word_mask35.py, mix_check35.py) are in tools/long_film/L043/: adapt "43" -> "44" and the paths before use.
+
+Stage 2 (1 Jan 2027 UTC, chapters II-III):
+  facts/stage2_block.py  the STAGE-2 BLOCK of facts.py (every on-screen string of II-III, asserted; U3's PAYOFF_OVERRIDE);
+                       insert with insert_block44_s2.py (STAGE1_MD5 = 0b9488d335009fe872d51f2bd96fbdd3; re-running replaces the block)
+  heroes44_s2.py       hero / typed of lines 23-47 from facts.py (asserts the voice fields of all 94 lines against
+                       script_voiced.json); then make_beats.py (0 warnings)
+  pixdump44.py + pixcmp44.py   dump 1080p frames of a build as .npy / compare two dumps (chapter I pixel-identical check:
+                       a scratch copy with stage 1's facts.py, items.py, scene.py, ch01.py, a _kit symlink beside it)
+  insert_block44_s3.py a TEMPLATE for stage 3 (protected base = facts.py md5 after stage 2; markers STAGE-3 BLOCK)
