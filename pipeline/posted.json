@@ -3532,5 +3532,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L042_india_salary",
+    "video_id": "R8OUn9cdm6Q",
+    "url": "https://youtu.be/R8OUn9cdm6Q",
+    "title": "Average Salary in India: ₹22,699 a Month. Who Earns It?",
+    "uploaded_at": "2027-01-01T08:21:54Z",
+    "publish_at": "2027-02-10T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
