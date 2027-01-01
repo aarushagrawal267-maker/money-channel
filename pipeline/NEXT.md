@@ -399,3 +399,5 @@
   P01 not placed (stage 4 decides; spec/credits must match). New facts md5 796fa0fe = stage 4 base.
 - 1 Jan 2027 UTC: L043 stage 4 (VI, finale, sound, full render, thumbnail, film_spec, 10-s chapter merge) started (brief briefL043_4.txt).
   Before upload: check AMFI Jan 2027 data (~10 Feb) vs the dated voice, and the Budget capital-gains lines (5 Feb task).
+- 1 Jan 2027 UTC: Fri 19 Feb 2027 long slot: topic L046_credit_score (US, money_math; searchable question; Shorts 037/080 are doors).
+  Light research agent started (brief briefL046_research.txt); writes pipeline/specs/L046_credit_score_research.py + _sources.md.
