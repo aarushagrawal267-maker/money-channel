@@ -59,6 +59,16 @@ Written for L042 (stage 2, chapters II-III; at the END of this file):
     FanBand       a translucent band joining a span of one bar to a span of another (who holds what)
     Loupe         a magnifier that re-draws given segments magnified (widths kept: a hair's gap shows)
     LitTxt2       ghost -> white on its word -> yellow when named
+Written for L042 (stage 3, chapters IV-V; at the END of this file):
+    draw_person / PersonFig   a station-sign person (skirt=True: the usual sign for women; same colour, size, pose)
+    ClockFace     a round station clock lying on the platform; its hands sweep from spin_t (hours being counted)
+    CellSquare    a 100-cell square (10 x 10, 1 cell = 1 %), fractional fill painted in row by row
+    draw_form / ReturnForm    a generic printed form (ILLUSTRATION: grey rows, no words), one row boxed at box_t
+    LetterOut     a manila envelope; a generic letter (grey rows, a signature line) slides out at slide_t
+    PlatformMirror  the platform's convex safety mirror: a reflection (a form or a stack of slips) fades in, a glint sweeps
+    BookingWindow a teak booking-office window (arched grille, counter slot) with a blue enamel sign
+    SlipStack     returns lying edge to edge as a horizontal bar (one scale); part=(length, t, rgb) tints a sub-part
+    DatePlate     a small steel plate; its date painted white at lit_t (empty before)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -2470,3 +2480,460 @@ class LitTxt2(LitTxt):
         v = ramp(t, self.lit_t, 0.3)
         self.rgb = _mix(_mix(self.dim_rgb, self.lit_rgb, v), self.rgb2, ramp(t, self.lit2, 0.25))
         kit.Txt.draw(self, c, res, t)
+
+
+# ====================================================================== stage 3 (chapters IV-V): new items
+
+
+def draw_person(c, x, y, h, fill, a=1.0, skirt=False):
+    """A painted standing person (the sign-painter's pictogram, as on station signs): the figure of draw_figure, filled; with
+    skirt=True the usual sign for women (a flared tunic to the knees). Both neutral, same colour, same height. (x, y) = centre."""
+    if a <= 0:
+        return
+    hr = h * 0.12
+    top = y - h / 2
+    p = paint(fill, a)
+    c.drawCircle(x, top + hr, hr, p)
+    bt = top + 2 * hr + h * 0.04
+    sw = h * 0.40
+    arms = skia.Path()
+    aw = h * 0.085
+    for sx in (-1, 1):
+        ax0 = x + sx * (sw / 2 + h * 0.03)
+        p_ = skia.Path()
+        p_.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(ax0 - aw / 2, bt + h * 0.02, ax0 + aw / 2, bt + h * 0.38), aw * 0.5, aw * 0.5))
+        p_.transform(skia.Matrix.RotateDeg(-sx * 7, skia.Point(ax0, bt)))
+        arms.addPath(p_)
+    c.drawPath(arms, p)
+    body = skia.Path()
+    lg = h * 0.125
+    if skirt:
+        wb = bt + h * 0.20                                  # waist
+        hem = bt + h * 0.52                                 # the tunic's hem
+        body.moveTo(x - sw / 2 + h * 0.06, bt)
+        body.lineTo(x + sw / 2 - h * 0.06, bt)
+        body.quadTo(x + sw / 2, bt, x + sw / 2, bt + h * 0.06)
+        body.lineTo(x + h * 0.13, wb)
+        body.lineTo(x + h * 0.26, hem)
+        body.lineTo(x - h * 0.26, hem)
+        body.lineTo(x - h * 0.13, wb)
+        body.lineTo(x - sw / 2, bt + h * 0.06)
+        body.quadTo(x - sw / 2, bt, x - sw / 2 + h * 0.06, bt)
+        body.close()
+        legs_top = hem - h * 0.02
+    else:
+        bb = bt + h * 0.42
+        hw = h * 0.30
+        body.moveTo(x - sw / 2 + h * 0.06, bt)
+        body.lineTo(x + sw / 2 - h * 0.06, bt)
+        body.quadTo(x + sw / 2, bt, x + sw / 2, bt + h * 0.06)
+        body.lineTo(x + hw / 2, bb)
+        body.lineTo(x - hw / 2, bb)
+        body.lineTo(x - sw / 2, bt + h * 0.06)
+        body.quadTo(x - sw / 2, bt, x - sw / 2 + h * 0.06, bt)
+        body.close()
+        legs_top = bb - h * 0.02
+    c.drawPath(body, p)
+    for sx in (-1, 1):
+        x0 = x + sx * h * 0.018
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(min(x0, x0 + sx * lg), legs_top, max(x0, x0 + sx * lg), y + h / 2),
+                                          lg * 0.45, lg * 0.45), p)
+
+
+class PersonFig(Item):
+    """A large painted person on the platform (women / men pictograms, both in the same world's colour): painted in at t_in
+    (a quick rise), pulse=(t, dur) brightens once. PersonFig(x, y, h, t_in, rgb=SAL, skirt=False). (x, y) = centre."""
+    z = 34
+
+    def __init__(self, x, y, h, t_in, rgb=SAL, skirt=False, pulse=None, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.h, self.rgb, self.skirt, self.pulse = x, y, h, rgb, skirt, pulse
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.h, self.y - self.h, self.h * 2, self.h * 2)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, 0.35)); a = self.fade(t) * u
+        if a <= 0:
+            return
+        rgb = self.rgb
+        if self.pulse:
+            rgb = _mix(rgb, FINK, 0.45 * math.sin(math.pi * ramp(t, self.pulse[0], self.pulse[1])))
+        c.save(); c.translate(10, 12)
+        draw_person(c, self.x, self.y, self.h * (0.9 + 0.1 * u), SH, 0.35 * a, self.skirt)
+        c.restore()
+        draw_person(c, self.x, self.y, self.h * (0.9 + 0.1 * u), rgb, 0.96 * a, self.skirt)
+
+
+class ClockFace(Item):
+    """A round station clock lying on the platform (steel rim, white face, 12 ticks, two hands; no numbers): the hands sweep
+    from spin_t over dur (turns = minute-hand turns): hours being counted. ClockFace(x, y, r, t_in, spin_t=None, turns=1.0)."""
+    z = 35
+
+    def __init__(self, x, y, r, t_in, spin_t=None, turns=1.0, dur=1.2, rgb=SAL, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.spin_t, self.turns, self.dur, self.rgb = x, y, r, spin_t, turns, dur, rgb
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.5, self.y - self.r * 1.5, self.r * 3, self.r * 3)
+
+    def cues(self):
+        return [("tick", self.spin_t, 0.3, {})] if self.sfx and self.spin_t else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.08, y + r * 0.08, r * 1.10, paint(SH, 0.45 * a, blur=r * 0.10))
+        c.drawCircle(x, y, r * 1.10, _rgrad(x - r * 0.4, y - r * 0.4, r * 1.7, [(232, 236, 240), STEEL, (92, 96, 102)], None, a))
+        c.drawCircle(x, y, r, paint((248, 246, 238), a))
+        c.drawCircle(x, y, r * 0.97, paint(self.rgb, 0.85 * a, stroke=r * 0.04))
+        for k in range(12):
+            ang = math.radians(k * 30)
+            l0 = r * (0.74 if k % 3 == 0 else 0.82)
+            c.drawLine(x + math.sin(ang) * l0, y - math.cos(ang) * l0, x + math.sin(ang) * r * 0.90, y - math.cos(ang) * r * 0.90,
+                       paint(INK, 0.85 * a, stroke=r * (0.07 if k % 3 == 0 else 0.035)))
+        u = ease_in_out(ramp(t, self.spin_t, self.dur)) if self.spin_t is not None else 0.0
+        mang = math.radians(300 + 360 * self.turns * u)
+        hang = math.radians(250 + 30 * self.turns * u)
+        for ang, L_, w in ((hang, 0.50, 0.10), (mang, 0.76, 0.06)):
+            p = paint(INK, a, stroke=r * w); p.setStrokeCap(skia.Paint.kRound_Cap)
+            c.drawLine(x, y, x + math.sin(ang) * r * L_, y - math.cos(ang) * r * L_, p)
+        c.drawCircle(x, y, r * 0.08, paint(self.rgb, a))
+
+
+class CellSquare(Item):
+    """A 100-cell square (10 x 10, 1 cell = 1 %): n cells (may be fractional: the last one filled in part) paint in, row by
+    row from the top-left, from lit_t over dur; unlit cells are pale outlines laid out from t_in. pulse_t flares the filled
+    cells once. CellSquare(x0, y0, cell, t_in, n, lit_t, dur=0.9, rgb=SAL). (x0, y0) = top-left."""
+    z = 34
+
+    def __init__(self, x0, y0, cell, t_in, n, lit_t, dur=0.9, rgb=SAL, gap=8.0, pulse_t=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y0, self.cell, self.n, self.lit_t, self.dur, self.rgb, self.gap = x0, y0, cell, n, lit_t, dur, rgb, gap
+        self.pulse_t = pulse_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 200, self.y0 - 200, self.cell * 10 + 400, self.cell * 10 + 400)
+
+    def cues(self):
+        return [("tick", self.lit_t, 0.3, {})] if self.sfx and self.lit_t else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        g, cs = self.gap, self.cell
+        pu = 0.0
+        if self.pulse_t is not None:
+            pu = math.sin(math.pi * clamp((t - self.pulse_t) / 0.6)) if t > self.pulse_t else 0.0
+        filled = self.n * ease_out_cubic(ramp(t, self.lit_t, self.dur)) if self.lit_t is not None else 0.0
+        for k in range(100):
+            r_, q_ = divmod(k, 10)
+            R = skia.Rect.MakeXYWH(self.x0 + q_ * cs + g / 2, self.y0 + r_ * cs + g / 2, cs - g, cs - g)
+            c.drawRect(R, paint(EDGE_W, 0.07 * a))
+            c.drawRect(R, paint(EDGE_W, 0.30 * a, stroke=3))
+            part = clamp(filled - k)
+            if part > 0:
+                F_ = skia.Rect.MakeXYWH(R.left() + 3, R.top() + 3, (R.width() - 6) * part, R.height() - 6)
+                c.drawRect(F_, paint(_mix(self.rgb, FINK, 0.45 * pu), 0.95 * a))
+
+
+def draw_form(c, R, a=1.0, header=(70, 110, 150), rows=14, box_row=None, box_u=0.0, seed=1.0):
+    """A generic printed form on cream paper (an ILLUSTRATION: grey rows, no words): a header band, a ₹-box at the top left
+    (drawn, not typed), two columns of grey rows; box_row is outlined in yellow as box_u goes 0 -> 1 (the row that matters)."""
+    drop(c, R, 0.40 * a, 30, 16)
+    c.drawRect(R, paint(PAPER, a))
+    c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.10), (80, 70, 50, 0.08)], None, a))
+    w, h = R.width(), R.height()
+    Hd = skia.Rect.MakeLTRB(R.left() + w * 0.06, R.top() + h * 0.05, R.right() - w * 0.06, R.top() + h * 0.13)
+    c.drawRect(Hd, paint(header, 0.85 * a))
+    B = skia.Rect.MakeXYWH(R.left() + w * 0.06, R.top() + h * 0.17, h * 0.09, h * 0.09)
+    c.drawRect(B, paint(INK, 0.7 * a, stroke=max(3.0, w * 0.006)))
+    for k in range(rows):
+        yy = R.top() + h * 0.31 + k * (h * 0.62 / rows)
+        lw = w * (0.30 + 0.25 * _hash(seed * 7.1 + k))
+        c.drawRect(skia.Rect.MakeXYWH(R.left() + w * 0.06, yy, lw, h * 0.018), paint((168, 162, 150), 0.8 * a))
+        c.drawRect(skia.Rect.MakeXYWH(R.left() + w * 0.66, yy - h * 0.012, w * 0.28, h * 0.04), paint((150, 144, 132), 0.55 * a, stroke=2))
+        if box_row == k and box_u > 0:
+            Bx = skia.Rect.MakeXYWH(R.left() + w * 0.03, yy - h * 0.03, w * 0.94, h * 0.08)
+            path = skia.Path(); path.addRect(Bx)
+            meas = skia.PathMeasure(path, False); L_ = meas.getLength()
+            seg = skia.Path(); meas.getSegment(0, L_ * box_u, seg, True)
+            c.drawPath(seg, paint(ACC_DK, a, stroke=max(5.0, w * 0.012)))
+
+
+class ReturnForm(Item):
+    """A generic return form lying on the platform (ILLUSTRATION: grey rows, no words; label it outside): one row boxed in
+    yellow at box_t. ReturnForm(x, y, w, h, t_in, box_t=None, box_row=10, rot=0). (x, y) = centre."""
+    z = 36
+
+    def __init__(self, x, y, w, h, t_in, box_t=None, box_row=10, rot=0.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.box_t, self.box_row, self.rot = x, y, w, h, box_t, box_row, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("pencil", self.box_t, 0.3, {})] if self.sfx and self.box_t else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-self.w / 2, -self.h / 2, self.w, self.h)
+        bu = ease_out_cubic(ramp(t, self.box_t, 0.4)) if self.box_t is not None else 0.0
+        draw_form(c, R, a, box_row=self.box_row, box_u=bu)
+        c.restore()
+
+
+class LetterOut(Item):
+    """A manila envelope lying on the platform; at slide_t a generic letter (ILLUSTRATION: a grey header, grey rows, a
+    signature line; no words) slides up out of its open mouth by dist. LetterOut(x, y, w, h, t_in, slide_t, dist=None).
+    (x, y) = the envelope's centre."""
+    z = 36
+
+    def __init__(self, x, y, w, h, t_in, slide_t, dist=None, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.slide_t = x, y, w, h, slide_t
+        self.lw, self.lh = w * 0.84, h * 1.55
+        self.dist = dist if dist is not None else self.lh * 0.78
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h - self.lh * 1.2, self.w * 2, self.h * 2 + self.lh * 1.2)
+
+    def cues(self):
+        return [("slide", self.slide_t, 0.5, {})] if self.sfx and self.slide_t else []
+
+    def letter_rect(self, t):
+        u = ease_out_cubic(ramp(t, self.slide_t, 0.6)) if self.slide_t is not None else 0.0
+        top = self.y - self.h / 2 + 30 - self.dist * u
+        return skia.Rect.MakeXYWH(self.x - self.lw / 2, top, self.lw, self.lh)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        E_ = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, E_, 0.45 * a, 34, 18)
+        c.drawRect(E_, paint((196, 170, 118), a))                            # the envelope's back (inside)
+        Lr = self.letter_rect(t)
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(Lr.left() - 60, Lr.top() - 60, Lr.right() + 60, E_.bottom()))
+        c.drawRect(Lr.makeOffset(10, 14), paint(SH, 0.30 * a, blur=10))
+        c.drawRect(Lr, paint(PAPER, a))
+        w, h = Lr.width(), Lr.height()
+        c.drawRect(skia.Rect.MakeXYWH(Lr.left() + w * 0.08, Lr.top() + h * 0.05, w * 0.50, h * 0.045), paint((120, 124, 130), 0.85 * a))
+        c.drawRect(skia.Rect.MakeXYWH(Lr.right() - w * 0.30, Lr.top() + h * 0.05, w * 0.22, h * 0.025), paint((168, 162, 150), 0.8 * a))
+        for k in range(12):
+            yy = Lr.top() + h * 0.16 + k * h * 0.045
+            lw = w * (0.60 + 0.24 * _hash(k * 3.3 + 1.7)) if k % 4 != 3 else w * 0.42
+            c.drawRect(skia.Rect.MakeXYWH(Lr.left() + w * 0.08, yy, lw, h * 0.014), paint((170, 164, 152), 0.8 * a))
+        sig = skia.Path()
+        sx0, sy0 = Lr.left() + w * 0.55, Lr.top() + h * 0.76
+        sig.moveTo(sx0, sy0)
+        sig.cubicTo(sx0 + w * 0.08, sy0 - h * 0.05, sx0 + w * 0.12, sy0 + h * 0.04, sx0 + w * 0.22, sy0 - h * 0.02)
+        sig.cubicTo(sx0 + w * 0.28, sy0 - h * 0.05, sx0 + w * 0.30, sy0 + h * 0.02, sx0 + w * 0.36, sy0)
+        c.drawPath(sig, paint((60, 70, 110), 0.75 * a, stroke=max(3.0, w * 0.008)))
+        c.drawRect(skia.Rect.MakeXYWH(sx0, sy0 + h * 0.03, w * 0.36, 3), paint((150, 144, 132), 0.8 * a))
+        c.restore()
+        # the envelope's front (a pocket below the mouth) and its open flap above
+        Fr = skia.Rect.MakeLTRB(E_.left(), E_.top() + self.h * 0.12, E_.right(), E_.bottom())
+        front = skia.Path()
+        front.moveTo(Fr.left(), Fr.top()); front.lineTo(Fr.centerX(), Fr.top() + self.h * 0.38); front.lineTo(Fr.right(), Fr.top())
+        front.lineTo(Fr.right(), Fr.bottom()); front.lineTo(Fr.left(), Fr.bottom()); front.close()
+        c.drawPath(front, paint((226, 204, 150), a))
+        c.drawPath(front, _vgrad(Fr.left(), Fr.top(), Fr.right(), Fr.bottom(), [(255, 250, 230, 0.14), (60, 46, 20, 0.12)], None, a))
+        c.drawLine(Fr.left(), Fr.bottom(), Fr.centerX(), Fr.top() + self.h * 0.38, paint((170, 146, 96), 0.7 * a, stroke=4))
+        c.drawLine(Fr.right(), Fr.bottom(), Fr.centerX(), Fr.top() + self.h * 0.38, paint((170, 146, 96), 0.7 * a, stroke=4))
+        flap = skia.Path()
+        flap.moveTo(E_.left(), E_.top()); flap.lineTo(E_.centerX(), E_.top() - self.h * 0.30); flap.lineTo(E_.right(), E_.top()); flap.close()
+        c.drawPath(flap, paint((208, 184, 132), a))
+        c.drawPath(flap, paint((160, 136, 88), 0.7 * a, stroke=4))
+
+
+class PlatformMirror(Item):
+    """The convex safety mirror of a platform (seen flat): a steel rim with a bracket, a dark glass; at show_t a reflection
+    fades in (kind 'form': a generic return form, grey rows, no words; 'slips': a stack of return slips), and at glint_t a
+    bright band sweeps across the glass. PlatformMirror(x, y, r, t_in, show_t=None, glint_t=None, kind='form')."""
+    z = 37
+
+    def __init__(self, x, y, r, t_in, show_t=None, glint_t=None, kind="form", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.show_t, self.glint_t, self.kind = x, y, r, show_t, glint_t, kind
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.2, self.r * 3.4)
+
+    def cues(self):
+        return [("pop", self.glint_t, 0.3, {})] if self.sfx and self.glint_t else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawRect(skia.Rect.MakeXYWH(x - r * 0.06, y + r * 0.95, r * 0.12, r * 0.50), paint((70, 74, 80), a))   # the bracket
+        c.drawCircle(x + r * 0.06, y + r * 0.08, r * 1.08, paint(SH, 0.5 * a, blur=r * 0.08))
+        c.drawCircle(x, y, r * 1.08, _rgrad(x - r * 0.4, y - r * 0.5, r * 1.8, [(236, 240, 244), STEEL, (80, 84, 90)], None, a))
+        c.save()
+        clip = skia.Path(); clip.addCircle(x, y, r)
+        c.clipPath(clip, skia.ClipOp.kIntersect, True)
+        c.drawCircle(x, y, r, _rgrad(x - r * 0.3, y - r * 0.3, r * 1.4, [(120, 136, 150), (62, 72, 84), (30, 34, 40)], None, a))
+        v = ease_out_cubic(ramp(t, self.show_t, 0.5)) if self.show_t is not None else 0.0
+        if v > 0:
+            if self.kind == "form":
+                R = skia.Rect.MakeXYWH(x - r * 0.42, y - r * 0.58, r * 0.84, r * 1.16)
+                c.save(); c.translate(x, y); c.rotate(-6); c.translate(-x, -y)
+                draw_form(c, R, a * v, rows=9, seed=3.0)
+                c.restore()
+            else:
+                for k in range(9):
+                    S = skia.Rect.MakeXYWH(x - r * 0.55 + k * r * 0.02, y - r * 0.50 + k * r * 0.11, r * 1.00, r * 0.16)
+                    c.drawRect(S.makeOffset(6, 8), paint(SH, 0.35 * a * v, blur=6))
+                    c.drawRect(S, paint(PAPER, a * v))
+                    c.drawRect(skia.Rect.MakeXYWH(S.left() + r * 0.06, S.top() + r * 0.05, r * 0.45, r * 0.03), paint((168, 162, 150), 0.8 * a * v))
+        c.drawCircle(x, y, r, _rgrad(x, y, r, [(0, 0, 0, 0.0), (0, 0, 0, 0.0), (0, 0, 0, 0.35)], [0.0, 0.7, 1.0], a))
+        if self.glint_t is not None and t >= self.glint_t:
+            u = ramp(t, self.glint_t, 0.7)
+            if u < 1:
+                gx = x - r * 1.4 + r * 2.8 * ease_in_out(u)
+                gp = skia.Path()
+                gp.moveTo(gx - r * 0.18, y - r * 1.2); gp.lineTo(gx + r * 0.10, y - r * 1.2)
+                gp.lineTo(gx + r * 0.10 - r * 0.6, y + r * 1.2); gp.lineTo(gx - r * 0.18 - r * 0.6, y + r * 1.2); gp.close()
+                c.drawPath(gp, paint((255, 255, 250), 0.35 * a * math.sin(math.pi * u)))
+        c.drawCircle(x - r * 0.35, y - r * 0.40, r * 0.30, paint((255, 255, 255), 0.07 * a, blur=r * 0.10))
+        c.restore()
+        c.drawCircle(x, y, r, paint((60, 64, 70), a, stroke=r * 0.05))
+
+
+class BookingWindow(Item):
+    """A teak booking-office window (drawn flat, as the boards are): an arched frame, a steel grille, a counter slot at the
+    bottom and a blue enamel sign above with its word. BookingWindow(x, y, w, h, t_in, sign='RETURNS'). (x, y) = centre."""
+    z = 31
+
+    def __init__(self, x, y, w, h, t_in, sign="", sign_size=84, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.w, self.h, self.sign, self.ss = x, y, w, h, sign, sign_size
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def slot_xy(self):
+        """the right end of the counter slot (where the returns come out)"""
+        return self.x + self.w / 2, self.y + self.h / 2 - self.h * 0.16
+
+    def sign_rect(self):
+        return skia.Rect.MakeXYWH(self.x - self.w * 0.46, self.y - self.h / 2 - self.ss * 1.9, self.w * 0.92, self.ss * 1.6)
+
+    def texts_for_check(self, res, t=None):
+        S = self.sign_rect()
+        return [(self.sign, self.ss, "head", (S.centerX(), S.centerY() + self.ss * 0.33))] if self.sign else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.5 * a, 50, 24, rr=20)
+        c.drawRRect(skia.RRect.MakeRectXY(R, 24, 24), paint(TEAK, a))
+        c.drawRRect(skia.RRect.MakeRectXY(R, 24, 24), _vgrad(R.left(), R.top(), R.right(), R.bottom(),
+                                                            [(255, 220, 170, 0.16), (0, 0, 0, 0.0), (0, 0, 0, 0.28)], None, a))
+        In = skia.Rect.MakeLTRB(R.left() + self.w * 0.12, R.top() + self.w * 0.30, R.right() - self.w * 0.12, R.bottom() - self.h * 0.28)
+        arch = skia.Path()
+        arch.moveTo(In.left(), In.bottom()); arch.lineTo(In.left(), In.top())
+        arch.arcTo(skia.Rect.MakeLTRB(In.left(), In.top() - In.width() / 2, In.right(), In.top() + In.width() / 2), 180, 180, False)
+        arch.lineTo(In.right(), In.bottom()); arch.close()
+        c.drawPath(arch, paint((22, 18, 14), a))
+        c.save(); c.clipPath(arch, True)
+        for k in range(1, 9):
+            gx = In.left() + k * In.width() / 9
+            c.drawLine(gx, In.top() - In.width(), gx, In.bottom(), paint(STEEL, 0.85 * a, stroke=10))
+        c.drawLine(In.left(), In.top() + In.height() * 0.45, In.right(), In.top() + In.height() * 0.45, paint(STEEL, 0.85 * a, stroke=10))
+        c.restore()
+        c.drawPath(arch, paint(TEAK_LT, a, stroke=16))
+        sl = skia.Rect.MakeLTRB(R.left() + self.w * 0.16, R.bottom() - self.h * 0.20, R.right() - self.w * 0.02, R.bottom() - self.h * 0.12)
+        c.drawRRect(skia.RRect.MakeRectXY(sl, 10, 10), paint((16, 12, 8), a))
+        c.drawRect(skia.Rect.MakeLTRB(R.left() + 20, R.bottom() - self.h * 0.08, R.right() - 20, R.bottom() - 20), paint(TEAK_LT, 0.6 * a))
+        if self.sign:
+            S = self.sign_rect()
+            c.drawRect(S.makeOffset(10, 14), paint(SH, 0.4 * a, blur=10))
+            c.drawRRect(skia.RRect.MakeRectXY(S, 14, 14), paint(ENAMEL, a))
+            c.drawRRect(skia.RRect.MakeRectXY(S.makeInset(12, 12), 8, 8), paint(ENAMEL_W, 0.9 * a, stroke=6))
+            draw_text(c, res, self.sign, S.centerX(), S.centerY() + self.ss * 0.33, self.ss, "head", ENAMEL_W, a, 0.06, "center")
+
+
+class SlipStack(Item):
+    """Return slips lying edge to edge as a horizontal bar (a count of returns on one scale): cream slips roll on from the left
+    at t_in over dur. part=(length, t, rgb): from t the first `length` px are tinted and outlined (a sub-part); rest=(t, k) dims
+    the rest. SlipStack(x0, y, length, h, t_in, dur=0.5, part=None). (x0, y) = left end, vertical centre."""
+    z = 34
+
+    def __init__(self, x0, y, length, h, t_in, dur=0.5, part=None, rest=None, step=26.0, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.L, self.h, self.dur, self.part, self.rest, self.step = x0, y, length, h, dur, part, rest, step
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x0 - 200, self.y - self.h - 200, self.L + 400, self.h * 2 + 400)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.4, {})] if self.sfx and self.t_in > 0.1 else []
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        L = self.L * u
+        R = skia.Rect.MakeXYWH(self.x0, self.y - self.h / 2, L, self.h)
+        c.drawRect(R.makeOffset(12, 10), paint(SH, 0.38 * a, blur=10))
+        pv = ease_out_cubic(ramp(t, self.part[1], 0.35)) if self.part else 0.0
+        rk = 1.0 - (1 - self.rest[1]) * ramp(t, self.rest[0], 0.4) if self.rest else 1.0
+        c.drawRect(R, paint(_mix((150, 146, 136), PAPER, rk), a))
+        if self.part and pv > 0:
+            P = skia.Rect.MakeXYWH(self.x0, R.top(), min(L, self.part[0]), self.h)
+            c.drawRect(P, paint(_mix(PAPER, self.part[2], 0.55 * pv), a))
+        x = self.x0 + self.step
+        while x < self.x0 + L - 2:
+            c.drawLine(x, R.top() + 4, x, R.bottom() - 4, paint((150, 140, 120), 0.55 * a, stroke=3))
+            x += self.step
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.left(), R.bottom(), [(255, 255, 255, 0.14), (60, 50, 30, 0.14)], None, a))
+        if self.part and pv > 0:
+            P = skia.Rect.MakeXYWH(self.x0, R.top(), min(L, self.part[0]), self.h)
+            c.drawRect(P.makeOutset(8, 8), paint(self.part[2], a * pv, stroke=10))
+
+
+class DatePlate(Item):
+    """A small steel date plate screwed to the platform (laid out from t_in); its date is painted white at lit_t (the plate
+    is empty before: no date sits beside the wrong figure). DatePlate(x, y, w, h, t_in, text, lit_t, size=76). (x, y) = centre."""
+    z = 36
+
+    def __init__(self, x, y, w, h, t_in, text, lit_t, size=76, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.text, self.lit_t, self.size = x, y, w, h, text, lit_t, size
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        return [("tick", self.lit_t, 0.25, {})] if self.sfx and self.lit_t else []
+
+    def texts_for_check(self, res, t=None):
+        if t is not None and self.lit_t is not None and t < self.lit_t:
+            return []
+        return [(self.text, self.size, "head", (self.x, self.y + self.size * 0.33))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.35)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R, 0.45 * a, 24, 12, rr=14)
+        c.drawRRect(skia.RRect.MakeRectXY(R, 14, 14), paint(INDIC, a))
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeInset(10, 10), 8, 8), paint((84, 86, 90), 0.8 * a, stroke=5))
+        for sx in (R.left() + 26, R.right() - 26):
+            c.drawCircle(sx, self.y, 9, paint((130, 132, 136), a))
+        v = ramp(t, self.lit_t, 0.25) if self.lit_t is not None else 1.0
+        if v > 0:
+            draw_text(c, res, self.text, self.x, self.y + self.size * 0.33, self.size, "head", FINK, a * v, 0.04, "center")

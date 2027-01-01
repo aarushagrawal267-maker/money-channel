@@ -455,104 +455,104 @@
      "id": 55,
      "text": "First, place. Salaried workers in cities averaged ₹26,247 a month; in villages, ₹17,841.",
      "spoken": "First, place. Salaried workers in cities averaged twenty-six thousand, two hundred and forty-seven rupees a month; in villages, seventeen thousand, eight hundred and forty-one.",
-     "hero": "PLAN 4A: URBAN ₹26,247 vs RURAL ₹17,841 (salaried averages, one scale)",
-     "typed": "",
+     "hero": "4A: 1F's two grids come back (cities 48, villages 14 in 100 salaried), each lit as its place is named; two bars on ONE scale from ₹0: ₹26,247 lands on 'twenty-six', ₹17,841 on 'seventeen'",
+     "typed": "CITIES VS VILLAGES · REGULAR WAGE/SALARIED · AVERAGE ₹ / MONTH · 2025 · ONE SCALE FROM ₹0 · CITIES (URBAN) ₹26,247 · VILLAGES (RURAL) ₹17,841 · 48 IN 100 WORKERS SALARIED · 14 IN 100 WORKERS SALARIED · ₹0 · ₹10,000 · ₹20,000 · GRIDS: CHAPTER I · USUAL STATUS · ROUNDED TO WHOLE FIGURES · PLFS 2025 · STATEMENT 11 · JAN-DEC 2025 · RELEASED 27 MAR 2026",
      "gap_after": 0.4
     },
     {
      "id": 56,
      "text": "About one and a half times as much.",
      "spoken": "About one and a half times as much.",
-     "hero": "PLAN 4A: ≈ 1.5× (COMPUTED 1.47)",
-     "typed": "",
+     "hero": "4A: one copy of the villages bar laid along the cities bar (+ a dashed remainder); ≈ 1.5× on 'half' (COMPUTED)",
+     "typed": "≈ 1.5× · ₹26,247 ÷ ₹17,841 = 1.47 · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 57,
      "text": "Then the job: the group averages spanned about four times.",
      "spoken": "Then the job: the group averages spanned about four times.",
-     "hero": "PLAN 4B: 2B's job bars, small: ≈ 4×",
-     "typed": "",
+     "hero": "4B: 2B's nine job-group bars come back small (one scale from ₹0); four copies of the lowest bar along the highest; ≈ 4.1× on 'four' (COMPUTED)",
+     "typed": "JOB GROUPS · CHAPTER II · ₹ / MONTH · GROUP AVERAGES · ONE SCALE FROM ₹0 · MANAGERS ₹50,408 · ELEMENTARY OCCUPATIONS ₹12,270 · ≈ 4.1× · ₹50,408 ÷ ₹12,270 · COMPUTED · PLFS 2025 · TABLE 51 · JAN-DEC 2025 · RELEASED 27 MAR 2026",
      "gap_after": 0.45
     },
     {
      "id": 58,
      "text": "Then gender. Women in salaried jobs averaged ₹18,353; men, ₹24,217.",
      "spoken": "Then gender. Women in salaried jobs averaged eighteen thousand, three hundred and fifty-three rupees; men, twenty-four thousand, two hundred and seventeen.",
-     "hero": "PLAN 4C: women ₹18,353 vs men ₹24,217 (salaried averages, one scale)",
-     "typed": "",
+     "hero": "4C (revealing move: arrives CLOSE on the earnings): a woman and a man painted as station-sign figures (same colour, same size); bars on one scale from ₹0: ₹18,353 on 'eighteen', ₹24,217 on 'twenty-four'",
+     "typed": "WOMEN AND MEN · SALARIED AVERAGES · ₹ / MONTH · ONE SCALE FROM ₹0 · PLFS 2025 · STATEMENT 11 · 2025 · WOMEN ₹18,353 · MEN ₹24,217",
      "gap_after": 0.4
     },
     {
      "id": 59,
      "text": "About ₹76 for every ₹100: a gap between group averages, across different jobs, places and hours.",
      "spoken": "About seventy-six rupees for every hundred: a gap between group averages, across different jobs, places and hours.",
-     "hero": "PLAN 4C: ≈ ₹76 PER ₹100 (COMPUTED) · GROUP AVERAGES · DIFFERENT JOBS, PLACES, HOURS",
-     "typed": "",
+     "hero": "4C: the men's bar beyond the women's hatched; ≈ ₹76 PER ₹100 on 'seventy-six' (COMPUTED); GROUP AVERAGES on 'group'; three small pictures (job groups, places, a clock) on 'jobs', 'places', 'hours'",
+     "typed": "≈ ₹76 PER ₹100 · ₹18,353 ÷ ₹24,217 = 0.76 · COMPUTED · GROUP AVERAGES",
      "gap_after": 0.4
     },
     {
      "id": 60,
      "text": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
      "spoken": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
-     "hero": "PLAN 4C: hours a week 50.8 vs 42.9; per hour roughly 90 per 100 (COMPUTED, rough)",
-     "typed": "",
+     "hero": "4C: the camera pulls back to reveal the hours: two station clocks sweep, two rows of hour cells fill (42.9 / 50.8); +7.9 HOURS on 'eight'; PER HOUR ≈ ₹90 PER ₹100 on 'ten' (COMPUTED, rough)",
+     "typed": "DIFFERENT JOBS, PLACES, HOURS · HOURS ACTUALLY WORKED A WEEK · 42.9 HOURS · 50.8 HOURS · +7.9 HOURS · PER HOUR · ≈ ₹90 PER ₹100 · EARNINGS ÷ HOURS, EACH GROUP · COMPUTED · ROUGH: PAY AND HOURS ARE SEPARATE QUESTIONS · 1 CELL = 1 HOUR · PLFS 2025 · STATEMENT 14",
      "gap_after": 0.4
     },
     {
      "id": 61,
      "text": "So it does not show unequal pay for the same work.",
      "spoken": "So it does not show unequal pay for the same work.",
-     "hero": "PLAN 4C: NOT 'EQUAL WORK, LESS PAY'",
-     "typed": "",
+     "hero": "4C: NOT 'EQUAL WORK, LESS PAY' painted on 'not' (group averages across different jobs, places and hours)",
+     "typed": "NOT “EQUAL WORK, LESS PAY”",
      "gap_after": 0.5
     },
     {
      "id": 62,
      "text": "Then paperwork. Among salaried employees outside farming in 2025, 58.2% had no written job contract.",
      "spoken": "Then paperwork. Among salaried employees outside farming in twenty twenty-five, fifty-eight point two percent had no written job contract.",
-     "hero": "PLAN 4D: three 100-cell squares (non-farm salaried, 2025): 58.2 no written contract",
-     "typed": "",
+     "hero": "4D: three 100-cell squares (non-farm salaried employees, 2025); the first paints in and 58.2% lands on 'fifty-eight'",
+     "typed": "PAPERWORK · NON-FARM SALARIED EMPLOYEES · 1 CELL = 1% OF EMPLOYEES · 2025 · NO WRITTEN CONTRACT · 58.2% · PLFS 2025 · STATEMENT 10 · NON-AGRICULTURE · JAN-DEC 2025 · RELEASED 27 MAR 2026",
      "gap_after": 0.4
     },
     {
      "id": 63,
      "text": "47.3% were not eligible for paid leave, and 51.7% for any social security benefit.",
      "spoken": "Forty-seven point three percent were not eligible for paid leave, and fifty-one point seven percent for any social security benefit.",
-     "hero": "PLAN 4D: 47.3 no paid leave, 51.7 no social security (ghost 2024 with the comparability caution)",
-     "typed": "",
+     "hero": "4D: 47.3% on 'forty-seven' (no paid leave), 51.7% on 'fifty-one' (no social security)",
+     "typed": "NO PAID LEAVE · 47.3% · NO SOCIAL SECURITY · 51.7% · NO SOCIAL SECURITY: NONE OF PF/PENSION, GRATUITY, HEALTH/MATERNITY",
      "gap_after": 0.5
     },
     {
      "id": 64,
      "text": "The rules are changing. The four Labour Codes, which took effect on 21 November 2025, require appointment letters.",
      "spoken": "The rules are changing. The four Labour Codes, which took effect on the twenty-first of November, twenty twenty-five, require appointment letters.",
-     "hero": "PLAN 4E: a generic appointment letter (ILLUSTRATION); CODE ON WAGES · IN FORCE 21 NOV 2025",
-     "typed": "",
+     "hero": "4E: a generic appointment letter (ILLUSTRATION) slides out of its envelope on 'appointment'; the 21 NOV 2025 plate on 'twenty-first'",
+     "typed": "THE LABOUR CODES · EVERY WORKER: AN APPOINTMENT LETTER · ILLUSTRATION · A GENERIC LETTER · NO REAL TEXT · 21 NOV 2025 · LABOUR CODES IN FORCE · APPOINTMENT LETTERS · A FLOOR WAGE",
      "gap_after": 0.4
     },
     {
      "id": 65,
      "text": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
      "spoken": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
-     "hero": "PLAN 4E: the floor wage: FLOOR-WAGE METHOD · RULES OF 8 MAY 2026 (no amount)",
-     "typed": "",
+     "hero": "4E: THE FLOOR WAGE on 'floor'; the 8 MAY 2026 plate on 'later' (the method, no amount)",
+     "typed": "THE FLOOR WAGE · 8 MAY 2026 · BASED ON MINIMUM LIVING STANDARDS · A METHOD, NOT AN AMOUNT · FLOOR-WAGE METHOD · RULES OF 8 MAY 2026",
      "gap_after": 0.4
     },
     {
      "id": 66,
      "text": "The old floor, ₹176 a day, was only advisory.",
      "spoken": "The old floor, a hundred and seventy-six rupees a day, was only advisory.",
-     "hero": "PLAN 4E: ₹176 A DAY · NON-STATUTORY · AS STATED MARCH 2021",
-     "typed": "",
+     "hero": "4E: THE EARLIER FLOOR; ₹176 A DAY on 'seventy-six' with NON-STATUTORY · AS STATED MARCH 2021, boxed on 'advisory'",
+     "typed": "CODE ON WAGES · IN FORCE 21 NOV 2025 · MAR 2021 · THE EARLIER FLOOR · ₹176 · A DAY · NON-STATUTORY · AS STATED MARCH 2021",
      "gap_after": 0.45
     },
     {
      "id": 67,
      "text": "One more mirror: the income-tax returns people file.",
      "spoken": "One more mirror: the income-tax returns people file.",
-     "hero": "PLAN 4F: NEXT: V · THE TAX MIRROR; arrow out LEFT",
-     "typed": "",
+     "hero": "4F: the chapter in four lines; the platform's convex mirror shows a generic tax return on 'mirror'; NEXT and the yellow arrow out LEFT; then the turn: U4, over the footbridge to J5",
+     "typed": "WHAT MOVES EARNINGS · SALARIED, 2025 · PLACE CITIES ≈ 1.5× VILLAGES · JOB TOP GROUP ≈ 4.1× LOWEST · GENDER ≈ ₹76 PER ₹100 · GROUP AVERAGES · PAPERWORK 58.2% NO WRITTEN CONTRACT · RATIOS COMPUTED · PLFS 2025 · JAN-DEC 2025 · TAX RETURNS · ILLUSTRATION · NEXT: V · THE TAX MIRROR · (U4) CLOSED · IV · WHAT MOVES EARNINGS / PLACE · JOB · HOURS · PAPERWORK / THE CODES: A LETTER, A FLOOR",
      "gap_after": 2.8
     }
    ]
@@ -564,96 +564,96 @@
      "id": 68,
      "text": "Most workers never file an income-tax return.",
      "spoken": "Most workers never file an income-tax return.",
-     "hero": "PLAN 5A: MOST WORKERS NEVER FILE (no share computed)",
-     "typed": "",
+     "hero": "5A: a crowd of 100 pale painted workers and an EMPTY queue lane marked TAX RETURNS; MOST NEVER FILE on 'never' (no share computed)",
+     "typed": "WHO FILES A RETURN? · 100 WORKERS · 1 FIGURE = 1 IN 100 WORKERS · MOST NEVER FILE · RETURNS ARE COUNTED AS RETURNS, NOT WORKERS · DIFFERENT COUNTS, DIFFERENT YEARS · NO SHARE COMPUTED · TAX RETURNS",
      "gap_after": 0.4
     },
     {
      "id": 69,
      "text": "In one official breakdown, a few years old, individuals filed 6.37 crore returns.",
      "spoken": "In one official breakdown, a few years old, individuals filed six point three seven crore returns.",
-     "hero": "PLAN 5B: 6.37 CRORE INDIVIDUAL RETURNS · INCOME TAX DEPT · AY 2021-22 · RELEASED OCT 2023",
-     "typed": "",
+     "hero": "5B: a teak booking window; the AY 2021-22 returns roll out as a slip stack and 6.37 CRORE lands on 'six point three seven'",
+     "typed": "INDIVIDUAL TAX RETURNS · INCOME TAX DEPT · AY 2021-22 · RELEASED OCT 2023 · RETURNS · AY 2021-22 · 6.37 CRORE",
      "gap_after": 0.4
     },
     {
      "id": 70,
      "text": "That was about ninety percent more than eight years before.",
      "spoken": "That was about ninety percent more than eight years before.",
-     "hero": "PLAN 5B: ≈ +90% SINCE AY 2013-14 (3.36 crore)",
-     "typed": "",
+     "hero": "5B: the AY 2013-14 stack (3.36 crore) rolls out; ≈ +90% on 'ninety' (COMPUTED)",
+     "typed": "AY 2013-14 · 3.36 CRORE · ≈ +90% · 6.37 ÷ 3.36 CRORE = 1.90 · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 71,
      "text": "More than half, 3.47 crore, declared gross total income of up to ₹5 lakh a year.",
      "spoken": "More than half, three point four seven crore, declared gross total income of up to five lakh rupees a year.",
-     "hero": "PLAN 5B: split bar: 3.47 CRORE UP TO ₹5 LAKH GROSS TOTAL INCOME (54.5%)",
-     "typed": "",
+     "hero": "5B: the first 3.47 crore of the slips tint yellow on 'half'; 3.47 CRORE on 'three point four seven'",
+     "typed": "3.47 CRORE · ₹5 LAKH OR LESS A YEAR · 54.5% OF THESE RETURNS · COMPUTED · MORE THAN ₹5 LAKH",
      "gap_after": 0.4
     },
     {
      "id": 72,
      "text": "And the department notes that people below the taxable limit may not be filing at all.",
      "spoken": "And the department notes that people below the taxable limit may not be filing at all.",
-     "hero": "PLAN 5B: RecCard: the department's caveat (RECREATION)",
-     "typed": "",
+     "hero": "5B: the department's caveat on a RECREATION card (its own words), marked on 'taxable' and 'filing'",
+     "typed": "GROSS TOTAL INCOME DECLARED · ONE RETURN ≠ ONE WORKER · INCOME TAX DEPT · ITR DATA · 26 OCT 2023 · [the department's note on the ₹5 lakh range] · RECREATION · REAL WORDS",
      "gap_after": 0.45
     },
     {
      "id": 73,
      "text": "The average declared was about ₹7 lakh a year: a figure for filers only.",
      "spoken": "The average declared was about seven lakh rupees a year: a figure for filers only.",
-     "hero": "PLAN 5C: AVERAGE DECLARED ≈ ₹7 LAKH · FILERS ONLY",
-     "typed": "",
+     "hero": "5C (arrives CLOSE on a generic return, ILLUSTRATION): the total row boxed on 'declared'; ≈ ₹7 LAKH on 'seven'; FILERS ONLY stamped on 'filers'",
+     "typed": "AVERAGE GROSS TOTAL INCOME · INDIVIDUAL RETURNS · AY 2021-22 · RELEASED OCT 2023 · A RETURN · ILLUSTRATION · NO REAL TEXT · ≈ ₹7 LAKH · A YEAR · AN AVERAGE, NOT A MEDIAN · ONLY PEOPLE WHO FILED · FILERS ONLY",
      "gap_after": 0.45
     },
     {
      "id": 74,
      "text": "At the very top, in a later year, over 2.16 lakh people declared more than ₹1 crore.",
      "spoken": "At the very top, in a later year, over two point one six lakh people declared more than one crore rupees.",
-     "hero": "PLAN 5C: OVER 2.16 LAKH ABOVE ₹1 CRORE · AY 2023-24 · TO 31 DEC 2023",
-     "typed": "",
+     "hero": "5C: pulls back to a tall rupee scale from ₹0: the average near the bottom, the scale draws up to a yellow line; OVER 2.16 LAKH on 'two point', ₹1 CRORE on 'crore'",
+     "typed": "₹ DECLARED A YEAR · ONE SCALE FROM ₹0 · ≈ ₹7 LAKH · ₹1 CRORE · THE TOP · OVER · 2.16 LAKH · PEOPLE DECLARING · MORE THAN ₹1 CRORE A YEAR · INCOME TAX DEPT · AY 2023-24 · TO 31 DEC 2023 · AY 2023-24: NOT COMBINED WITH AY 2021-22",
      "gap_after": 0.5
     },
     {
      "id": 75,
      "text": "Then the tax line, under the rules for the tax years 2025-26 and 2026-27.",
      "spoken": "Then the tax line, under the rules for the tax years twenty twenty-five to twenty-six and twenty twenty-six to twenty-seven.",
-     "hero": "PLAN 5D: TAX YEARS 2025-26 AND 2026-27 · NEW REGIME",
-     "typed": "",
+     "hero": "5D: the salaried average's bar (₹22,699 a month) on one scale from ₹0; on 'line' a yellow line is painted across the platform far to the right: the nil-tax limit",
+     "typed": "EARNINGS VS TAXABLE INCOME · ₹ A MONTH · ONE SCALE FROM ₹0 · DIFFERENT CONCEPTS · SALARIED AVERAGE · EARNINGS, 2025 · ₹22,699 · PLFS 2025 · JAN-DEC 2025 · RELEASED 27 MAR 2026 · NIL-TAX LIMIT · TAX LINE: UNION BUDGET 2025-26, 1 FEB 2025",
      "gap_after": 0.35
     },
     {
      "id": 76,
      "text": "In the new regime, no income tax is due up to ₹12 lakh a year.",
      "spoken": "In the new regime, no income tax is due up to twelve lakh rupees a year.",
-     "hero": "PLAN 5D: ₹12 LAKH A YEAR: no income tax (new regime)",
-     "typed": "",
+     "hero": "5D: the date painted (as line 75 ends); ₹12 LAKH / A YEAR on 'twelve'",
+     "typed": "NEW REGIME · TAX YEARS 2025-26 AND 2026-27 · ₹12 LAKH · A YEAR · NIL-TAX LIMIT · TAXABLE INCOME · SALARIED TAXPAYERS: ₹12.75 LAKH WITH THE STANDARD DEDUCTION",
      "gap_after": 0.4
     },
     {
      "id": 77,
      "text": "That's ₹1 lakh a month: more than four times the salaried average.",
      "spoken": "That is one lakh rupees a month: more than four times the salaried average.",
-     "hero": "PLAN 5D: ₹1,00,000 a month vs ₹22,699: ≈ 4.4× (COMPUTED; earnings vs taxable income)",
-     "typed": "",
+     "hero": "5D: the limit's bar (a month) rolls out to the line, ₹1,00,000 on 'one lakh'; four copies of the ₹22,699 bar along it; ≈ 4.4× on 'four' (COMPUTED; earnings vs taxable income)",
+     "typed": "₹1,00,000 · ₹12 LAKH ÷ 12 = ₹1,00,000 A MONTH · ≈ 4.4× · ₹1,00,000 ÷ ₹22,699 · COMPUTED · ₹0 · ₹50,000 · ₹1,00,000",
      "gap_after": 0.45
     },
     {
      "id": 78,
      "text": "So tax data mirrors the people who file, not the typical worker.",
      "spoken": "So tax data mirrors the people who file, not the typical worker.",
-     "hero": "PLAN 5E: tax data mirrors the filers",
-     "typed": "",
+     "hero": "5E: the platform mirror shows a stack of returns (glint on 'mirrors'); the 100 workers, pale; ≠ on 'not'",
+     "typed": "A MIRROR OF THE FILERS · IN THE MIRROR: RETURNS · 100 WORKERS · 3 WORLDS · 3 UNITS · MOST OF THE 100 ARE NOT IN IT",
      "gap_after": 0.45
     },
     {
      "id": 79,
      "text": "So what can one person honestly take from all this?",
      "spoken": "So what can one person honestly take from all this?",
-     "hero": "PLAN 5F: NEXT: VI · QUESTIONS TO ASK; arrow out RIGHT",
-     "typed": "",
+     "hero": "5F: the chapter in three lines; an empty rack with five numbered slots, a '?' in each lit on 'honestly'; NEXT and the yellow arrow out RIGHT; then the turn: U5, over the footbridge to J6",
+     "typed": "FROM FIGURES TO QUESTIONS · RETURNS: FILERS ONLY · THE TOP: OVER 2.16 LAKH · AY 2023-24 · TAX LINE ≈ 4.4× · COMPUTED · 5 QUESTIONS · 3 HABITS · NOT ADVICE · NEXT: VI · QUESTIONS TO ASK · (U5) CLOSED · V · THE TAX MIRROR / RETURNS MIRROR THE FILERS / NIL-TAX LIMIT ≈ 4.4× SALARIED EARNINGS · COMPUTED",
      "gap_after": 2.8
     }
    ]

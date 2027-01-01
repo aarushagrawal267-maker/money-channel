@@ -54,3 +54,13 @@ Stage 2 (1 Jan 2027 UTC; chapters II-III):
   tw42.py              text widths in world px with the film's fonts: python3 tw42.py 'TEXT|size|font' ...
 Stage 3: copy insert_block42_s2.py as insert_block42_s3.py with STAGE-2's facts.py md5 (STATE.md) as the protected base and the
 markers "# >>> STAGE-3 BLOCK BEGIN" / "# <<< STAGE-3 BLOCK END"; heroes42_s2.py as heroes42_s3.py for lines 55-79.
+
+Stage 3 (1 Jan 2027 UTC; chapters IV-V):
+  insert_block42_s3.py facts/stage3_block.py -> facts.py between "# >>> STAGE-3 BLOCK BEGIN" / "# <<< STAGE-3 BLOCK END", above
+                       the "later stages" line; asserts everything outside the block (the STAGE-2 block included) equals stage 2's
+                       facts.py (md5 1b722ab80abd88ccde8396a7f49f82e6); re-running replaces the block in place
+  facts/stage3_block.py  the STAGE-3 BLOCK (every on-screen string of IV-V, computed and asserted; no PAYOFF override)
+  heroes42_s3.py       hero / typed of lines 55-79 (typed built from facts.py; labels lit after a line listed under the next line);
+                       asserts id / text / spoken / gap_after of all 95 lines against script_voiced.json; then run make_beats.py
+Stage 4: copy insert_block42_s3.py as insert_block42_s4.py with STAGE-3's facts.py md5 (STATE.md) as the protected base and the
+markers "# >>> STAGE-4 BLOCK BEGIN" / "# <<< STAGE-4 BLOCK END"; heroes42_s3.py as heroes42_s4.py for lines 80-95.

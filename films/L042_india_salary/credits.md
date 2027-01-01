@@ -16,8 +16,9 @@
 - R3 (3E, chapter III, line 52): IHD and ILO, India Employment Report 2024, executive summary (Mar 2024): "While wages of casual
   labourers maintained a modest upward trend during 2012-22, real wages of regular workers either remained stagnant or declined."
   (header IHD AND ILO · INDIA EMPLOYMENT REPORT 2024 · MAR 2024).
-- Planned (stage 3): the Income Tax Department's caveat ("This range of income includes individuals having income below taxable
-  limit who may not be filing returns.", PIB, 26 Oct 2023).
+- R4 (5B, chapter V, lines 69-72): the Income Tax Department's caveat on the up-to-₹5-lakh range, PIB (Ministry of Finance) ITR
+  release of 26 Oct 2023: "This range of income includes individuals having income below taxable limit who may not be filing
+  returns." (header INCOME TAX DEPT · ITR DATA · 26 OCT 2023).
 
 ## Drawn (generic objects; no railway logo, no station name, no brand)
 Everything else is drawn in code (skia): the suburban railway station from above (cement-tile platforms, coping, white edge lines,
@@ -28,6 +29,10 @@ queue lanes, the yellow painted figure blocks, the card tickets (open questions;
 calendar month page, the 30-day strip, the day sheet, the steel cash tin (coins as plain discs, no currency art) and the scale dials.
 Chapters II-III add painted bars and columns, a small black indicator board, a magnifying loupe, 100-cell bars and a rail of
 years (all drawn; the two illustrations in 2A and 2C are labelled ILLUSTRATION and carry no real values).
+Chapters IV-V add station-sign figures (a woman and a man, same colour and size), station clocks, hour cells, 100-cell squares,
+a manila envelope with a generic appointment letter and generic return forms (both labelled ILLUSTRATION: grey rows, no
+words), steel date plates, a teak booking window (sign: RETURNS), return slips as bars, the platform's convex mirror, a tall
+rupee scale and a yellow line painted across the platform (the nil-tax limit). No tax-department or ministry emblem.
 No rupee notes, no company, college, app, job portal or platform is shown or named.
 
 ## Data (every figure is dated and sourced on screen; see meta.json `sources` for the links)

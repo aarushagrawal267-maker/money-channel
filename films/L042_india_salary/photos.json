@@ -52,6 +52,16 @@
    "words": "While wages of casual labourers maintained a modest upward trend during 2012-22, real wages of regular workers either remained stagnant or declined.",
    "source": "[ILO-IER-2024] IHD and ILO, India Employment Report 2024, executive summary (Mar 2024); facts.py S3E_CARD asserts the lines word for word",
    "marked": "the second line on 'real'"
+  },
+  {
+   "id": "R4",
+   "where": "5B (chapter V, lines 69-72)",
+   "kind": "typed RECREATION card (items.RecCard, Karma), no logo",
+   "header": "INCOME TAX DEPT · ITR DATA · 26 OCT 2023",
+   "footer": "RECREATION · REAL WORDS",
+   "words": "This range of income includes individuals having income below taxable limit who may not be filing returns.",
+   "source": "[PIB-ITR-2023] PIB (Ministry of Finance), income-tax time series / ITR statistics release, 26 Oct 2023 (PRID=1971680); facts.py S5B_CARD asserts the lines word for word",
+   "marked": "the first line on 'taxable', the second on 'filing'"
   }
  ],
  "photo_leads_not_fetched": [

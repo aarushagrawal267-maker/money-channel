@@ -1,6 +1,11 @@
 # L042_india_salary: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (AVERAGE VS TYPICAL, lines 26-40) and III (NOMINAL VS REAL,
+STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (WHAT MOVES EARNINGS, lines 55-67) and V (THE TAX MIRROR,
+lines 68-79): `chapters/ch04.py`, `chapters/ch05.py`, a STAGE-3 BLOCK in facts.py (with `PAYOFF_OVERRIDE[5]`), new items at the
+end of items.py, hero / typed of lines 55-79, one RECREATION card (R4, the department's caveat), with self-review (contact sheets,
+strips, 1080p stills and landing crops, 720p drafts with frame sheets, checks42 0 findings over 0-380 s, rule442 clean but for
+the four quotes, make_beats 0 warnings). See "Done (stage 3)" and "What stage 4 must know (from stage 3)".
+Stage 2 built chapters II (AVERAGE VS TYPICAL, lines 26-40) and III (NOMINAL VS REAL,
 lines 41-54): `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK in facts.py, new items at the end of items.py, hero /
 typed of lines 26-54, three RECREATION cards (R1-R3), answers B (2F) and C (3F), with self-review (probe sheets, strips, 720p
 drafts with frame sheets, checks42 0 findings over 0-252 s, rule442 clean but for the three quotes). See "Done (stage 2)" and
@@ -114,6 +119,182 @@ train-indicator board (U: the payoff slides in as tin plates) at its end. **THE 
 people, COMPUTED); figures painted in their world's colour: **SALARIED blue, SELF-EMPLOYED terracotta (unpaid helpers paler),
 CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig / head), Amiko (cond / condb / label), Karma
 (serif: tickets, RECREATION cards). New for the channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`).
+
+## Done (stage 3, 1 Jan 2027 UTC)
+
+- `chapters/ch04.py` and `chapters/ch05.py` (below); hero / typed of lines 55-79 (`heroes42_s3.py`, the typed strings built from
+  facts.py; labels lit only after a line because that line says their words are listed under the next line; make_beats **0
+  warnings**; id / text / spoken / gap_after of all 95 lines asserted unchanged against `script_voiced.json`; only `hero` / `typed`
+  of lines 55-79 changed (checked against a copy taken before); fact_notes untouched; the frozen voice files' md5s re-checked OK
+  against `tools/long_film/L042/voice_hash.txt`; narration.m4a md5 0ae5044d74671331f4e839a49e5bbf68).
+- **facts.py: a STAGE-3 BLOCK** (`insert_block42_s3.py` + `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<<
+  STAGE-3 BLOCK END`, above the "later stages" line; the script asserts everything outside the block, the STAGE-2 block included,
+  equals stage 2's md5 1b722ab8...). **md5 of facts.py after stage 3: 46b805789efdd6f29bbed718e555d4ed** (= stage 4's protected base). The block
+  holds every on-screen string of IV-V, computed and asserted: `_x` (≈ 1.5×), `SRC_S11`; `S4A_*` (rows ₹26,247 / ₹17,841, 1F's
+  grid labels 48 / 14 IN 100 WORKERS SALARIED, ≈ 1.5× with ₹26,247 ÷ ₹17,841 = 1.47 · COMPUTED, ticks), `S4B_*` (reuses S2B_ROWS
+  / S2B_RATIO ≈ 4.1×), `S4C_*` (₹18,353 / ₹24,217, ≈ ₹76 PER ₹100 with ₹18,353 ÷ ₹24,217 = 0.76 · COMPUTED, GROUP AVERAGES, DIFFERENT
+  JOBS, PLACES, HOURS, NOT “EQUAL WORK, LESS PAY”, hours 42.9 / 50.8 HOURS, `S4C_CELLS` 52, +7.9 HOURS, PER HOUR ≈ ₹90 PER ₹100 with
+  EARNINGS ÷ HOURS, EACH GROUP · COMPUTED / ROUGH: PAY AND HOURS ARE SEPARATE QUESTIONS; asserted = `per_hour_ratio_regular`, "roughly
+  ten percent"), `HRS`, `C25`, `S4D_*` (58.2% / 47.3% / 51.7%, the social-security note, Statement 10 source), `S4E_*` (IN FORCE 21
+  NOV 2025, the letter label and ILLUSTRATION note, THE FLOOR WAGE · BASED ON MINIMUM LIVING STANDARDS · A METHOD, NOT AN AMOUNT
+  (asserted: `CODE_ON_WAGES["floor_wage_amount"] is None`, the PRS / PIB words in _DOC), SRC_RULES, SRC_CODES, THE EARLIER FLOOR ₹176
+  / A DAY with SRC_NFLMW, the plates 21 NOV 2025 / 8 MAY 2026 / MAR 2021), `S4F_*`, `S5A_*`, `S5B_*` (3.36 / 6.37 CRORE, ≈ +90% with
+  6.37 ÷ 3.36 CRORE = 1.90 · COMPUTED, 3.47 CRORE, ₹5 LAKH OR LESS A YEAR, 54.5% OF THESE RETURNS · COMPUTED, the measure, the card
+  header and `S5B_CARD` = the department's sentence, `_card()`-checked), `S5C_*` (≈ ₹7 LAKH / A YEAR, FILERS ONLY, AN AVERAGE, NOT A
+  MEDIAN, the scale ₹0 .. ₹1 CRORE (asserted over 14× the average), OVER / 2.16 LAKH, SRC_CRORE, AY 2023-24: NOT COMBINED WITH AY
+  2021-22), `S5D_*` (₹22,699 vs ₹1,00,000 a month, ₹12 LAKH / A YEAR, ₹12 LAKH ÷ 12 = ₹1,00,000 A MONTH, ≈ 4.4× with ₹1,00,000 ÷
+  ₹22,699 · COMPUTED, NIL-TAX LIMIT, `S5D_DATE` NEW REGIME · TAX YEARS 2025-26 AND 2026-27 (asserted inside SRC_TAX), SALARIED
+  TAXPAYERS: ₹12.75 LAKH WITH THE STANDARD DEDUCTION, TAX LINE: UNION BUDGET 2025-26, 1 FEB 2025), `S5E_*`, `S5F_*`, and
+  **`PAYOFF_OVERRIDE.update({5: ...})`** = (CLOSED · V · THE TAX MIRROR / RETURNS MIRROR THE FILERS / NIL-TAX LIMIT ≈ 4.4× SALARIED
+  EARNINGS · COMPUTED): stage 1's accent plate compared "₹12 LAKH" (a year) with "THE AVERAGE SALARY" (a month) without units or
+  concepts. U4 keeps stage 1's draft. No number typed by hand in the chapters (the only literal strings there are the rack's slot
+  numbers 1-5, "₹0", "?" and "≠").
+- `items.py`: new items at the END (listed in the module docstring under "Written for L042 (stage 3)"): `draw_person` / `PersonFig`
+  (a station-sign person; `skirt=True` the usual sign for women; same colour and size for both), `ClockFace` (a station clock whose
+  hands sweep), `CellSquare` (a 100-cell square, fractional fill, painting in row by row), `draw_form` / `ReturnForm` (a generic form,
+  ILLUSTRATION: grey rows, one row boxed), `LetterOut` (an envelope; a generic letter slides out), `PlatformMirror` (the convex
+  platform mirror: a reflection fades in, a glint sweeps; kind 'form' or 'slips'), `BookingWindow` (a teak booking window with an
+  enamel sign), `SlipStack` (returns edge to edge as a bar; a tinted part), `DatePlate` (a steel plate, its date painted on its
+  word). The stage-1/2 items are unchanged.
+- `photos.json` `recreations`: R4 (the department's caveat, PIB / Ministry of Finance ITR release of 26 Oct 2023); `credits.md`
+  updated.
+- Helper scripts: `insert_block42_s3.py`, `facts/stage3_block.py`, `heroes42_s3.py` (scratchpad and `tools/long_film/L042/`, README
+  updated).
+
+### What chapter 4 contains (`chapters/ch04.py`, IV · WHAT MOVES EARNINGS, row 4, y 9,000, running LEFT, 4A at x 27,000 ... 4F at 0)
+
+- **4A (55-56) CITIES VS VILLAGES** (REGULAR WAGE/SALARIED · AVERAGE ₹ / MONTH · 2025 · ONE SCALE FROM ₹0): 1F's two grids come back
+  (pitch 55; cities 48 lit on "cities", villages 14 on "villages"; GRIDS: CHAPTER I · USUAL STATUS · ROUNDED); two blue bars on one
+  scale (lanes laid out, "?" blocks): ₹26,247 on "twenty-six", ₹17,841 on "seventeen"; line 56: one yellow copy of the villages bar
+  along the cities bar + a dashed remainder, ≈ 1.5× on "half" (₹26,247 ÷ ₹17,841 = 1.47 · COMPUTED); PLFS 2025 · STATEMENT 11 source.
+- **4B (57) JOB GROUPS · CHAPTER II**: 2B's nine bars roll back on small (names; the two ends named larger with their values); four
+  yellow copies of the lowest bar along the highest on "spanned"; ≈ 4.1× on "four" (₹50,408 ÷ ₹12,270 · COMPUTED); TABLE 51 source.
+- **4C (58-61) WOMEN AND MEN · SALARIED AVERAGES** (₹ / MONTH · ONE SCALE FROM ₹0 · PLFS 2025 · STATEMENT 11 · 2025). **Chapter IV's
+  revealing move**: the camera arrives CLOSE (zoom 1.20) on the earnings: a woman and a man painted as station-sign figures (same
+  blue, same size), ₹18,353 on "eighteen", ₹24,217 on "twenty-four"; line 59: the men's bar beyond the women's hatched, a dashed
+  guide, ≈ ₹76 PER ₹100 on "seventy-six" (₹18,353 ÷ ₹24,217 = 0.76 · COMPUTED), GROUP AVERAGES on "group", three small pictures (job
+  bars, a 3 x 3 of figures, a clock) on "jobs", "places", "hours"; DIFFERENT JOBS, PLACES, HOURS painted as line 59 ends. Line 60: the
+  camera pulls back to reveal HOURS ACTUALLY WORKED A WEEK (laid out off frame: two station clocks and two rows of 52 hour cells): the
+  clocks' hands sweep as the cells fill to 42.9 and 50.8 HOURS; a dashed guide, a bracket and +7.9 HOURS on "eight"; PER HOUR ≈ ₹90
+  PER ₹100 on "ten" (EARNINGS ÷ HOURS, EACH GROUP · COMPUTED / ROUGH: PAY AND HOURS ARE SEPARATE QUESTIONS; 1 CELL = 1 HOUR · PLFS 2025 ·
+  STATEMENT 14). Line 61: NOT “EQUAL WORK, LESS PAY” (yellow) on "not".
+- **4D (62-63) PAPERWORK · NON-FARM SALARIED EMPLOYEES** (1 CELL = 1% OF EMPLOYEES · 2025): three 100-cell squares paint in row by
+  row: NO WRITTEN CONTRACT 58.2% on "fifty-eight", NO PAID LEAVE 47.3% on "forty-seven", NO SOCIAL SECURITY 51.7% on "fifty-one"
+  (names ghost until their line; NO SOCIAL SECURITY: NONE OF PF/PENSION, GRATUITY, HEALTH/MATERNITY with the last); PLFS 2025 ·
+  STATEMENT 10 source. No 2024 figure is shown (the optional ghost was left out).
+- **4E (64-66) THE LABOUR CODES**: a manila envelope; a generic appointment letter (grey rows, a signature line; ILLUSTRATION · A
+  GENERIC LETTER · NO REAL TEXT) slides out on "appointment", EVERY WORKER: AN APPOINTMENT LETTER on "letters"; three steel date
+  plates (empty until their word): 21 NOV 2025 on "twenty-first" (LABOUR CODES IN FORCE / APPOINTMENT LETTERS · A FLOOR WAGE), 8 MAY
+  2026 on "later" (THE FLOOR WAGE / BASED ON MINIMUM LIVING STANDARDS / A METHOD, NOT AN AMOUNT; FLOOR-WAGE METHOD · RULES OF 8 MAY 2026
+  at the foot), MAR 2021 on "old" (THE EARLIER FLOOR, ₹176 / A DAY on "seventy-six", NON-STATUTORY · AS STATED MARCH 2021, NON-STATUTORY
+  boxed on "advisory"); CODE ON WAGES · IN FORCE 21 NOV 2025 painted after line 65 (which says "Code on Wages"). No amount, no
+  minister, no praise.
+- **4F (67)**: WHAT MOVES EARNINGS · SALARIED, 2025 in four lines (PLACE: CITIES ≈ 1.5× VILLAGES / JOB: TOP GROUP ≈ 4.1× LOWEST /
+  GENDER: ≈ ₹76 PER ₹100 · GROUP AVERAGES / PAPERWORK: 58.2% NO WRITTEN CONTRACT; RATIOS COMPUTED · PLFS 2025); the platform's convex
+  mirror shows a generic tax return (TAX RETURNS · ILLUSTRATION) with a glint on "mirror"; NEXT: V · THE TAX MIRROR and the yellow
+  arrow out LEFT; Veil at E(67) + 0.1. Then scene.py's turn (U4: stage 1's draft; J5).
+
+### What chapter 5 contains (`chapters/ch05.py`, V · THE TAX MIRROR, row 5, y 12,000, running RIGHT, 5A at x 0 ... 5F at 27,000)
+
+- **5A (68) WHO FILES A RETURN?**: 100 painted workers, pale (100 WORKERS · 1 FIGURE = 1 IN 100 WORKERS); MOST NEVER FILE on "never";
+  RETURNS ARE COUNTED AS RETURNS, NOT WORKERS / DIFFERENT COUNTS, DIFFERENT YEARS · NO SHARE COMPUTED; an EMPTY queue lane marked TAX
+  RETURNS and an arrow to the next station (no figure walks: no share of workers is implied).
+- **5B (69-72) INDIVIDUAL TAX RETURNS** (INCOME TAX DEPT · AY 2021-22 · RELEASED OCT 2023): a teak booking window (RETURNS); returns as
+  slip stacks on one scale: AY 2021-22 rolls out, 6.37 CRORE on "six point"; line 70: AY 2013-14 rolls out (3.36 CRORE), ≈ +90% on
+  "ninety" (6.37 ÷ 3.36 CRORE = 1.90 · COMPUTED); line 71: the first 3.47 crore of the slips tint yellow on "half" with a bracket, 3.47
+  CRORE on "three point", ₹5 LAKH OR LESS A YEAR and MORE THAN ₹5 LAKH on "five", 54.5% OF THESE RETURNS · COMPUTED; GROSS TOTAL INCOME
+  DECLARED / ONE RETURN ≠ ONE WORKER after line 71; line 72: R4 (INCOME TAX DEPT · ITR DATA · 26 OCT 2023; the department's sentence,
+  RECREATION · REAL WORDS) laid out from arrival, its lines marked on "taxable" and "filing".
+- **5C (73-74) AVERAGE GROSS TOTAL INCOME** (INDIVIDUAL RETURNS · AY 2021-22 · RELEASED OCT 2023). **Chapter V's revealing move**: the
+  camera arrives CLOSE (zoom 1.20) on a generic return (A RETURN · ILLUSTRATION · NO REAL TEXT): its total row boxed on "declared", ≈ ₹7
+  LAKH / A YEAR on "seven" (AN AVERAGE, NOT A MEDIAN), FILERS ONLY stamped (violet, on the cream form) and ONLY PEOPLE WHO FILED on
+  "filers"; on "At the very top" it pulls back to a tall rupee scale from ₹0 (₹ DECLARED A YEAR · ONE SCALE FROM ₹0): the average as a
+  short blue bar at the foot (a dashed connector from the block), the scale draws up to a yellow line at ₹1 CRORE (label on "crore"),
+  THE TOP / OVER / 2.16 LAKH on "two point" / PEOPLE DECLARING / MORE THAN ₹1 CRORE A YEAR; INCOME TAX DEPT · AY 2023-24 · TO 31 DEC 2023
+  and AY 2023-24: NOT COMBINED WITH AY 2021-22.
+- **5D (75-77) EARNINGS VS TAXABLE INCOME** (₹ A MONTH · ONE SCALE FROM ₹0 · DIFFERENT CONCEPTS): SALARIED AVERAGE · EARNINGS, 2025
+  ₹22,699 (blue bar, PLFS 2025 source) from arrival; a yellow line painted across the whole platform on "line" (the light follows it),
+  NIL-TAX LIMIT; NEW REGIME · TAX YEARS 2025-26 AND 2026-27 painted as line 75 ends; line 76: ₹12 LAKH / A YEAR on "twelve", NIL-TAX
+  LIMIT · TAXABLE INCOME, SALARIED TAXPAYERS: ₹12.75 LAKH WITH THE STANDARD DEDUCTION; line 77: the limit's white bar rolls out to the
+  line, ₹1,00,000 / A MONTH on "one" (beside the line), ₹12 LAKH ÷ 12 = ₹1,00,000 A MONTH; four yellow copies of the ₹22,699 bar along
+  it + remainder and ≈ 4.4× on "four" (₹1,00,000 ÷ ₹22,699 · COMPUTED); TAX LINE: UNION BUDGET 2025-26, 1 FEB 2025. No "now / today /
+  current" anywhere.
+- **5E (78) A MIRROR OF THE FILERS**: the platform mirror (as 4F) shows a stack of returns (glint on "mirrors"; IN THE MIRROR: RETURNS);
+  the 100 workers, pale (100 WORKERS · 3 WORLDS · 3 UNITS); ≠ lit and MOST OF THE 100 ARE NOT IN IT on "not".
+- **5F (79) FROM FIGURES TO QUESTIONS**: RETURNS: FILERS ONLY / THE TOP: OVER 2.16 LAKH · AY 2023-24 / TAX LINE ≈ 4.4× · COMPUTED; a teak
+  ticket rack with five EMPTY numbered slots, a '?' in each lit on "honestly" (5 QUESTIONS · 3 HABITS · NOT ADVICE); NEXT: VI ·
+  QUESTIONS TO ASK and the yellow arrow out RIGHT; Veil at E(79) + 0.1. Then scene.py's turn (U5: the override; J6 -> VI placeholder).
+
+### Checked (stage 3; final code, final timing, words.json)
+
+- `out/contact_ch04.jpg` / `out/contact_ch05.jpg` (a still per line plus extras at the 4C push-in and pull-back, the 4D arrival, the
+  5A arrival, the 5C push-in and pull-back); `out/strips_ch04.jpg` (III -> U3 -> J4 -> 4A, every station move, the 4C pull-back, IV ->
+  U4 -> J5 -> 5A) and `out/strips_ch05.jpg` (every move, the 5C pull-back, the 5D line, V -> U5 -> J6 -> the VI placeholder): the joins
+  are clean; mid-move frames show the benches, handcart, newspaper bundles, fire buckets and the water cooler. 1080p stills of 4A, 4B,
+  4C (fullest), 4D, 4E, 4F, 5B, 5C, 5D, 5E, 5F, and 1080p landing crops before / at / after ₹26,247, ₹17,841, ≈ 1.5×, ≈ 4.1×, ≈ ₹76 PER
+  ₹100, +7.9 HOURS, ≈ ₹90 PER ₹100, 58.2% / 47.3% / 51.7%, 21 NOV 2025, ₹176, 6.37 CRORE, ≈ +90%, 3.47 CRORE, ≈ ₹7 LAKH, 2.16 LAKH, ₹1
+  CRORE, ₹12 LAKH, ₹1,00,000, ≈ 4.4× (scratch files, deleted): "?" (or nothing) before the word, the figure at once, never an
+  in-between value; dates appear with their plates; every COMPUTED / ILLUSTRATION / RECREATION / source / date label is present
+  where its figure shows. The 720p drafts with the voice **`out/draft_ch04.mp4`** (249.0-325.6 s, 271 s on 3 workers) and
+  **`out/draft_ch05.mp4`** (322.0-379.6 s; re-made after the U5 override), frames pulled at the hit words (`out/draft_ch04_frames.jpg`,
+  `out/draft_ch05_frames.jpg`).
+- `checks42.py films/L042_india_salary 0 380 0.25`: **0 findings** (chapters I-III unchanged too). `rule442.py films/L042_india_salary
+  1 79`: only the RECREATION quotes (lines 30, 37, 52, 72: the accepted exception). `make_beats.py`: **0 warnings**. `facts.py`: every
+  assert passes. Voice md5s OK. `scene.py`, `chapters/ch01.py` .. `ch03.py` unchanged (md5 as stage 2). All camera keys of IV-V in
+  increasing time order (checked on `film.cam_keys`).
+  md5 after stage 3: facts.py 46b805789efdd6f29bbed718e555d4ed, items.py 6e959331509671594cd0ded1259fd47a, chapters/ch04.py 757ce7713e166a1f1ba7c7f28ecc0be8, chapters/ch05.py 1b745c39209e8db4b945cc6a176f6d06.
+- Fixed after the passes: 4A's grid labels ran into the row names (spaced), its grids were too small to read as people (pitch 50 ->
+  55), the axis ran under the ratio's working (shortened), the top right was empty (longer bars); 4C's bottom labels overlapped
+  (DIFFERENT JOBS ... under the per-hour block; re-laid out), the hours note ran off the right and hit the 4C code, the push-in put the
+  heading at the 7 % line (re-aimed); 4D's source ran off the right (shortened) and the social-security note read as the paid-leave
+  one (moved to the foot); 4E's letter note ran into the first plate (moved under the envelope), the rules source showed before line
+  65 (lit on "later"), a sub ran past the 5 % margin (shortened); 5B's labels ran under the card (rows moved up), ₹5 LAKH OR LESS and
+  MORE THAN ₹5 LAKH showed before "five lakh" (lit on "five"); 5C's FILERS ONLY stamp was yellow on cream (violet), the scale's
+  labels collided with the sources and the ≈ ₹7 LAKH mark was 19.4 px caps (re-laid out, 70), its top label ran past the margin (scale
+  moved left); 5D's planned close-up could not happen (the voice says "line" 0.34 s into line 75: keys would have run backwards; now
+  the whole station with the light following the paint), its date label touched the row label, the ₹1,00,000 inside the bar was crossed
+  by the tiles (a block beside the line now) and the tick label sat under the yellow line; 5E's ≠ was too small; bottom-right sources
+  at y + 706 overlapped the painted station codes (moved left of them).
+
+### Unsure (stage 3)
+
+- **The women's pictogram** is the standard station-sign figure with a flared tunic (the same colour, size and pose as the men's);
+  it reads at phone size; no other difference is drawn.
+- **Per hour ≈ ₹90 PER ₹100**: women's and men's averages each divided by their group's average weekly hours (Statement 14); labelled
+  COMPUTED and ROUGH (the pay and hours questions differ; hours are weekly, pay is the preceding calendar month).
+- **4B** shows all nine names small (the two ends larger) in a 3-s station; **4F / 5F** are 2.6-s stations (recaps of figures that
+  already landed, with their COMPUTED labels).
+- **5A's lane** is deliberately empty (no figure walks to the window: returns and workers are different counts and years).
+- **5C's scale** puts the AY 2021-22 average (≈ ₹7 lakh) and the ₹1 crore threshold on one rupee scale (a threshold has no year); the
+  2.16 lakh count (AY 2023-24) is a label above the line, not a bar, and says NOT COMBINED WITH AY 2021-22.
+- **5D's ₹12.75 lakh note** (salaried, standard deduction) is screen-only (the research's PIB quote); the voice's "more than four
+  times" stays true with it.
+- **5F's rack** hands five EMPTY slots to chapter VI (numbers and '?', no question text): stage 4 may fill them in VI (the wording of
+  the five questions is VI's) or leave the rack as it is.
+- **U5 is overridden** (above); U4 keeps stage 1's draft (PLACE · JOB · HOURS · PAPERWORK / THE CODES: A LETTER, A FLOOR).
+- The J5 board's sub (stage 1, FILM BLOCK) shows "THE ₹12 LAKH LINE" before line 76 says it; left as it is (the FILM BLOCK is protected).
+- The drafts' sound is the voice only (stage 4 builds the effects; the new items cue "tick" / "slide" / "pencil" / "pop").
+
+## What stage 4 must know (from stage 3)
+
+- **facts.py**: stage 3's protected base md5 is **46b805789efdd6f29bbed718e555d4ed**. Add a STAGE-4 BLOCK the same way (`insert_block42_s4.py`: copy
+  `insert_block42_s3.py`, set that md5, rename the markers to STAGE-4; it must assert everything outside its own markers, the
+  STAGE-2 and STAGE-3 blocks included, is unchanged). Names bound by stage 3 (scan before adding): `_x`, `SRC_S11`, `HRS`, `C25`,
+  `S4A_*` .. `S4F_*`, `S5A_*` .. `S5F_*`, `_limit_m`, `_top`, and **`PAYOFF_OVERRIDE`** (= {2: ..., 5: ...}; extend it with
+  `PAYOFF_OVERRIDE.update({6: ...})`).
+- **Callbacks left for VI**: 4D's three squares (`CellSquare`, 58.2 / 47.3 / 51.7) for "counting the paperwork as pay" and "more than
+  half without a written contract"; 4A's place bars for "the same kind of work and place"; 4C's station-sign figures (`PersonFig`)
+  if needed; 5F's rack with five EMPTY numbered slots (ticket rack at (27,000 + 820, 12,000 - 190), 1,700 x 880; VI is on row 6);
+  the platform mirror (`PlatformMirror`) for "whose numbers?" (tax returns = filers); 1C's lanes and 1D's objects as stage 2 said.
+- **Items to reuse** (stage 3): `PersonFig`, `ClockFace`, `CellSquare`, `ReturnForm` / `draw_form`, `LetterOut`, `PlatformMirror`,
+  `BookingWindow`, `SlipStack`, `DatePlate`. ch04 / ch05 keep the local helpers `hold()`, `txt()`, `inlay()`, `land()`, `block()`
+  (a yellow block laid out with "?" from q_from).
+- **Patterns kept in stage 3**: a label whose words a line says is painted as that line ends (DIFFERENT JOBS, PLACES, HOURS; CODE ON
+  WAGES; GROSS TOTAL INCOME DECLARED; the tax years); a key figure and its unit are two items ("₹176" / "A DAY", "≈ ₹7 LAKH" / "A
+  YEAR", "OVER" / "2.16 LAKH") so no typed phrase repeats the caption; bottom-right lines at y + 706 stay left of x + 1,740 (the station
+  code); a push-in needs at least ~1 s before its word (5D's "line" came 0.34 s into its line: no push there).
+- **Rows**: row 6 (y 15,000) travels LEFT from x 27,000; J6 shows VI · QUESTIONS TO ASK · FIVE QUESTIONS · THREE HABITS · NOT ADVICE;
+  5F hands off with NEXT: VI · QUESTIONS TO ASK and the yellow arrow out RIGHT.
 
 ## Done (stage 2, 1 Jan 2027 UTC)
 
@@ -522,8 +703,8 @@ CASUAL green**. **ONE accent: SIGNAL YELLOW** (250, 206, 40). Type: Kanit (fig /
 | 1 I Three worlds of work (with the hook) | `chapters/ch01.py` | 1-25 | 0.40 | 103.69 | 103.3 s | 312 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II Average vs typical | `chapters/ch02.py` | 26-40 | 106.49 | 175.40 | 68.9 s | 217 | row 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III Nominal vs real | `chapters/ch03.py` | 41-54 | 178.20 | 249.20 | 71.0 s | 217 | row 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV What moves earnings | `chapters/ch04.py` | 55-67 | 252.00 | 322.27 | 70.3 s | 209 | row 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V The tax mirror | `chapters/ch05.py` | 68-79 | 325.07 | 376.11 | 51.0 s | 177 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV What moves earnings | `chapters/ch04.py` | 55-67 | 252.00 | 322.27 | 70.3 s | 209 | row 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V The tax mirror | `chapters/ch05.py` | 68-79 | 325.07 | 376.11 | 51.0 s | 177 | row 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI Questions to ask | `chapters/ch06.py` | 80-92 | 378.91 | 437.68 | 58.8 s | 178 | row 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 93-95 | 440.68 | 456.46 | 15.8 s + 5.36 s tail (end 461.83) | 54 | U6, then the lift-off to the whole station | placeholder (stage 4) |
 
@@ -694,6 +875,8 @@ as upload.py builds it), `set_tail42.py`, `chtable42.py`, `make_est42.py`, `name
 Stage 2 wrote (scratchpad and `tools/long_film/L042/`): `insert_block42_s2.py` (used: + `facts/stage2_block.py`), `heroes42_s2.py`
 (hero / typed of lines 26-54), `words42.py` (every spoken word of lines A..B with its heard time: pick W() words),
 `tw42.py` (text widths with the film's fonts).
+Stage 3 wrote (scratchpad and `tools/long_film/L042/`): `insert_block42_s3.py` (used: + `facts/stage3_block.py`), `heroes42_s3.py`
+(hero / typed of lines 55-79).
 Later stages: copy it as `insert_block42_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes42.py` as
 `heroes42_sN.py`.
 
@@ -738,7 +921,8 @@ Later stages: copy it as `insert_block42_sN.py` with the previous stage's facts.
       `fonts/` with the film (the owner's job: this stage does not commit or push).
 - [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 26-54): built, probed, stripped, checked (checks42, rule442,
       make_beats), 720p drafts with frame sheets; facts STAGE-2 BLOCK; answers B (2F) and C (3F); R1-R3 recreations.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 55-79).
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 55-79): built, probed, stripped, checked (checks42, rule442,
+      make_beats), 720p drafts with frame sheets; facts STAGE-3 BLOCK (U5 override); R4 recreation.
 - [ ] Stage 4: chapter VI (`ch06.py`, lines 80-92, P01 placed) and the finale (`chapters/finale.py`, 93-95), continuity, sound,
       the full render, captions, thumbnail, pipeline files (`tools/film_spec.py`).
 - [ ] The owner: listen once, commit, upload / schedule (Wed 10 Feb 2027, 23:30 IST = 2027-02-10T18:00:00Z); after the Union Budget
