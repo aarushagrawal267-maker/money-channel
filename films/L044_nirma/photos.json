@@ -18,8 +18,8 @@
     0.7,
     0.74
    ],
-   "where": "5A (chapter V, lines 61-62): a print on the salt beside Nirma's 2007 timeline card, under the route map",
-   "credit_line": "PHOTO: MDS08011 · CC BY 4.0 / TRONA, CALIFORNIA, 22 MAY 2023 (a manila tag on the print's sky)",
+   "where": "5A (chapter V, lines 61-62): a print on the salt beside Nirma's 2007 timeline card, under the route map; and again in 6B (chapter VI, lines 79-80): a smaller print beside the US bill, so the viewer knows which US business it is",
+   "credit_line": "PHOTO: MDS08011 · CC BY 4.0 / TRONA, CALIFORNIA, 22 MAY 2023 (5A: a manila tag on the print's sky); PHOTO: MDS08011 · CC BY 4.0 / TRONA, CALIFORNIA · CHAPTER V (6B: the same, on a manila tag under the print)",
    "checked": "LOOKED AT on 1 Jan 2027: a Searles Valley Minerals facility in Trona (white plant buildings, desert hills, parked pick-ups, power lines); no person as the subject; two company signs (right of frame) are CROPPED OUT (crop 0.05-0.70 across, 0.40-0.74 down); fetched with its licence from the Commons API (extmetadata: CC BY 4.0, own work, 22 May 2023) in two tries; repo copy assets/photos/searles_mineral_facility_trona.jpg + .json"
   }
  ],
@@ -133,6 +133,36 @@
    "words": "“Acquisition of Searles Valley Minerals Inc., US, with product portfolio like natural Soda ash and Boron”",
    "source": "[NIRMA-JOURNEY] Nirma Ltd, 'Our Journey', nirma.co.in/our-journey/, read 31 Dec 2026 (READ), the 2007 entry; asserted by _q2 (S5A_Q). (It carries the company's name for line 61, whose three-word name may not be typed while spoken: rule 5)",
    "marked": "'Searles Valley Minerals' on 'Searles' (line 61), 'natural Soda ash and Boron' on 'Natural' (line 62)"
+  },
+  {
+   "id": "R12",
+   "where": "6A (chapter VI, line 77)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · ANNUAL REPORT, 28 MAY 2026",
+   "footer": "RECREATION · REAL WORDS · BOARD'S REPORT 2025-26",
+   "words": "“The Company’s focus continued to be on economy segment exposes it to competition from unorganized players.”",
+   "source": "[NIRMA-AR-2026] Nirma Ltd, 46th Annual Report 2025-26, Board's Report dated 28 May 2026 (READ); QUOTES['economy_segment']; asserted by _q2 (S6A_Q)",
+   "marked": "'economy segment' on 'economy', 'unorganized players' on 'unorganised' (line 77)"
+  },
+  {
+   "id": "R13",
+   "where": "6C (chapter VI, lines 82-83)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · RESULTS OF 5 NOV 2026",
+   "footer": "RECREATION · REAL WORDS · RESULTS OF 5 NOV 2026",
+   "words": "“… the earthquake in 2019 and its consequential operational disruptions, followed by disruptions on account of COVID 2019, Increasingly adverse and evolving regulatory environment in California; and Multiple geopolitical developments, including material trade-related uncertainties”",
+   "source": "[NIRMA-H1-FY27] Nirma Ltd, unaudited standalone results for the half year to 30 Sep 2026, approved 5 Nov 2026 (READ): the company's note on the US subsidiary (the causes in its words; the sentence's start cut and marked '…'); asserted by _q2 (S6C_Q)",
+   "marked": "the lines with 'earthquake', 'COVID', 'California', 'trade' on those words (line 82)"
+  },
+  {
+   "id": "R14",
+   "where": "6E (chapter VI, line 86)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · THE SCHEME WITHDRAWN, 25 AUG 2026",
+   "footer": "RECREATION · REAL WORDS · RESULTS OF 5 NOV 2026",
+   "words": "“… in view of the change in business priorities”",
+   "source": "[NIRMA-H1-FY27] Nirma Ltd, results approved 5 Nov 2026 (READ): the demerger scheme 'withdrawn by circular resolution on 25 Aug 2026' 'in view of the change in business priorities' (the phrase's start cut and marked '…'); asserted by _q2 (S6E_Q)",
+   "marked": "'priorities' on 'priorities' (line 86)"
   }
  ],
  "not_used": [

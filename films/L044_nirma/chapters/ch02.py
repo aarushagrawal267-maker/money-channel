@@ -37,7 +37,7 @@ Pictures move (the bicycle rides, pouches drop, slips flutter, a paddle turns, a
 """
 import kit
 
-from items import (ACC, INK, MUTE, Arrow, CaseCard, FileFolder, Figures, Flash, Inlay, MixingPan, Pack, PaintedBicycle,
+from items import (ACC, INK, MUTE, Arrow, CaseCard, FileFolderLand, Figures, Flash, Inlay, MixingPan, Pack, PaintedBicycle,
                    PouchOutline, RecCard, Rule, ShopCounter, Slips, SoundArcs, SprayTower, StampMark, Tag, TickMark, TinPlate,
                    Veil, wrap_words)
 
@@ -75,7 +75,8 @@ def build(film, doc, ctx):
     paint_(F.S2A_HEAD, x - 1830, y - 690, 104, tA, lit_t=L(23) + 0.1, ghost=True, font="head")
     # the plain office file (role and department; no emblem, no photo), typed on as line 23 names them
     t23n, t23p, t23d = W(23, "name"), W(23, "Patel"), W(23, "Department")
-    add(FileFolder(x - 1080, y - 190, 1500, 760, tA, F.S2A_FILE_HEAD, [
+    # (stage 4, continuity) FileFolderLand: the source row NUVOCO DRHP, 2021 lands whole (it typed through "20", "202")
+    add(FileFolderLand(x - 1080, y - 190, 1500, 760, tA, F.S2A_FILE_HEAD, [
         (F.S2A_FILE[0], 100, "head", INK, t23n),
         (F.S2A_FILE[1], 76, "condb", INK, t23p + 0.25),
         (F.S2A_FILE[2], 76, "condb", INK, t23d),

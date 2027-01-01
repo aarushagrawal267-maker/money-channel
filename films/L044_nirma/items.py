@@ -72,6 +72,12 @@ Written for L044 (stage 3, chapters IV-V; appended at the END, nothing above cha
     StakeRing     a pale ring and a rose arc drawn to a fraction (an ownership stake, screen only)
     MonthTicks    (spare) n small squares filled rose one after another (a span of months)
     FileFolderLand a FileFolder whose rows with a figure land at once (no type-on through a part of a date)
+Written for L044 (stage 4, chapter VI and the finale; appended at the END, nothing above changed):
+    Scaled        draws another item scaled (and optionally rotated) into the world: the finale's kilos, heaps, pouch and tin
+                  sheet keep their close-up detail in the whole-world view (L043's Scaled, with rot=)
+    BloomPool     a GENERIC diagram on a tin sheet (side-on): a plain pouch tips powder into a drain pipe, grey water runs into a
+                  pond; from bloom_t foam gathers at the inflow and olive algal patches spread over the water (NO particular lake)
+    PanStrike     rose strokes struck across a PanGrid's pans one after another (a charge written down: the pans it fills)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -3108,3 +3114,180 @@ class FileFolderLand(FileFolder):
                 n = len(s) if figure else int(len(s) * v + 0.999)
                 draw_text(c, res, s[:n], tx, y, size, font, rgb, a, 0.03, "left")
         c.restore()
+
+
+# ====================================================================== stage 4 (chapter VI and the finale): appended at the END
+class Scaled(Item):
+    """(stage 4) Draws another item scaled by s (and rotated by rot degrees about its local point): the child is laid out in its
+    own (local) world px around (px, py), and that point lands on (wx, wy). The finale draws 1A's troughs, the heaps, a pouch and
+    a tin sheet BIG in the whole-world view this way, so their teak, powder and strokes keep their close-up detail (the child sees
+    a zoom of s x the camera's). Add the Scaled, not the child. (L043's Scaled, with rot.)"""
+
+    def __init__(self, child, px, py, wx, wy, s, rot=0.0, z=None):
+        super().__init__(child.t_in, child.t_out, z if z is not None else child.z, child.sfx)
+        self.child, self.px, self.py, self.wx, self.wy, self.s, self.rot = child, px, py, wx, wy, s, rot
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def cues(self):
+        return self.child.cues()
+
+    def _m(self):
+        m = skia.Matrix.Translate(self.wx, self.wy)
+        m.preScale(self.s, self.s)
+        if self.rot:
+            m.preRotate(self.rot)
+        m.preTranslate(-self.px, -self.py)
+        return m
+
+    def bounds(self, res):
+        b = self.child.bounds(res)
+        return None if b is None else self._m().mapRect(b)
+
+    def draw(self, c, res, t):
+        c.save(); c.concat(self._m())
+        self.child.draw(c, res, t)
+        c.restore()
+
+
+class BloomPool(Item):
+    """(stage 4) a GENERIC diagram painted on a tin sheet, side-on (NO particular lake, no photo, no blame): a plain white pouch at
+    the top left tips powder into a drain pipe; grey water runs along the pipe (from flow_t) and falls into a pond across the
+    bottom right; from bloom_t white foam gathers where it falls and olive algal patches spread over the water. The sheet inks from
+    pale to full at lit_t. Labels are the chapter's. (x, y) = centre, w x h; anchors() gives label points."""
+    z = 36
+    ALGAE = (112, 132, 66)
+
+    def __init__(self, x, y, w, h, t_in, lit_t, flow_t, bloom_t, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lit_t, self.flow_t, self.bloom_t = x, y, w, h, lit_t, flow_t, bloom_t
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def _geo(self):
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        pouch = (R.left() + self.w * 0.11, R.top() + self.h * 0.27)
+        pipe_y = R.top() + self.h * 0.43
+        pipe = (R.left() + self.w * 0.15, R.left() + self.w * 0.42)
+        pond = skia.Rect.MakeLTRB(R.left() + self.w * 0.36, R.top() + self.h * 0.55, R.right() - self.w * 0.03, R.bottom() - self.h * 0.07)
+        return R, pouch, pipe_y, pipe, pond
+
+    def anchors(self):
+        """label points (world): the pouch, the pipe, the pond's surface, the bloom"""
+        R, pouch, pipe_y, pipe, pond = self._geo()
+        return dict(pouch=pouch, pipe=((pipe[0] + pipe[1]) / 2, pipe_y), pond=(pond.centerX(), pond.top()),
+                    bloom=(pond.left() + pond.width() * 0.62, pond.top()), R=R, pond_rect=pond)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        v = ramp(t, self.lit_t, 0.5)
+        R, pouch, pipe_y, pipe, pond = self._geo()
+        drop(c, R.makeOutset(24, 24), 0.42 * a, 44, 20)
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeOutset(26, 26), 30, 30), paint(TIN_EDGE, a))
+        c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, 16, 16), skia.ClipOp.kIntersect, True)
+        if k > 0.05:
+            _fill_tex(c, R, tin_tex(), 1024.0, a, off=(R.left(), R.top()))
+        else:
+            c.drawRect(R, paint(TIN, a))
+        ink = _mix((196, 192, 186), INK, v)
+        # the pond: a shallow basin across the bottom right, water with slow ripples
+        basin = skia.Path()
+        basin.moveTo(pond.left() - 40, pond.top())
+        basin.cubicTo(pond.left() + pond.width() * 0.10, pond.bottom() + 30, pond.right() - pond.width() * 0.10, pond.bottom() + 30,
+                      pond.right() + 40, pond.top())
+        basin.close()
+        c.drawPath(basin, paint(_mix((214, 218, 214), BRINE_LT, v), a))
+        c.save(); c.clipPath(basin, skia.ClipOp.kIntersect, True)
+        for j in range(5):
+            ph = (t * 0.06 + j / 5) % 1.0
+            xx = pond.left() + pond.width() * ph
+            yy = pond.top() + pond.height() * (0.25 + 0.14 * (j % 3))
+            c.drawLine(xx, yy, xx + pond.width() * 0.08, yy, paint(_mix((200, 200, 196), BRINE_DK, v), 0.6 * a, stroke=7))
+        # the bloom: olive algal patches spreading over the surface (from the inflow outward)
+        u = ease_out_cubic(ramp(t, self.bloom_t, 1.4))
+        if u > 0:
+            for j in range(11):
+                fx = 0.08 + 0.84 * _hash(j * 2.7 + 0.4)
+                start = fx * 0.55
+                g = clamp((u - start) / 0.45)
+                if g <= 0:
+                    continue
+                cx_ = pond.left() + pond.width() * fx
+                cy_ = pond.top() + pond.height() * (0.10 + 0.22 * _hash(j * 1.3 + 2.0))
+                rr = pond.height() * (0.18 + 0.16 * _hash(j * 0.7 + 5.0)) * g
+                blob = skia.Path(); blob.addOval(skia.Rect.MakeXYWH(cx_ - rr * 1.7, cy_ - rr * 0.55, rr * 3.4, rr * 1.1))
+                c.drawPath(blob, paint(_mix((200, 204, 196), self.ALGAE, v), 0.85 * a))
+                c.drawPath(blob, paint(_mix((190, 190, 184), (80, 96, 48), v), 0.6 * a, stroke=5))
+        c.restore()
+        c.drawLine(pond.left() - 40, pond.top(), pond.right() + 40, pond.top(), paint(_mix((196, 192, 186), BRINE_DK, v), a, stroke=9))
+        c.drawPath(basin, paint(ink, a, stroke=10))
+        # the drain pipe from the left, falling into the pond at its left end
+        pe = pipe[1]
+        pp = paint(_mix((206, 204, 200), STEEL_DK, v), a, stroke=80); pp.setStrokeCap(skia.Paint.kButt_Cap)
+        c.drawLine(pipe[0], pipe_y, pe, pipe_y, pp)
+        c.drawLine(pipe[0], pipe_y - 40, pe, pipe_y - 40, paint(ink, a, stroke=8))
+        c.drawLine(pipe[0], pipe_y + 40, pe, pipe_y + 40, paint(ink, a, stroke=8))
+        c.drawLine(pe, pipe_y - 40, pe, pipe_y + 40, paint(ink, a, stroke=8))
+        w_ = ramp(t, self.flow_t, 0.4)
+        if w_ > 0:
+            wp = paint(_mix((214, 218, 214), (150, 164, 160), v), 0.95 * a * w_, stroke=22)
+            wp.setPathEffect(skia.DashPathEffect.Make([40.0, 26.0], -(t * 420.0) % 66.0))
+            c.drawLine(pipe[0] + 30, pipe_y, pe - 10, pipe_y, wp)
+            fall = skia.Path(); fall.moveTo(pe + 4, pipe_y); fall.cubicTo(pe + 70, pipe_y, pe + 90, pipe_y + 60, pe + 100, pond.top() + 10)
+            fp = paint(_mix((214, 218, 214), (150, 164, 160), v), 0.9 * a * w_, stroke=20)
+            fp.setPathEffect(skia.DashPathEffect.Make([30.0, 20.0], -(t * 360.0) % 50.0))
+            c.drawPath(fall, fp)
+        # foam where it falls (from bloom_t)
+        fu = ease_out_cubic(ramp(t, self.bloom_t - 0.2, 0.8))
+        if fu > 0:
+            for j in range(9):
+                bx = pe + 60 + 160 * _hash(j * 3.1) * fu
+                by = pond.top() - 10 - 40 * _hash(j * 1.7 + 1.0) * fu - ((t * 18 + j * 13) % 20)
+                c.drawCircle(bx, by, (14 + 10 * _hash(j * 0.9)) * fu, paint((250, 250, 248), 0.95 * a))
+                c.drawCircle(bx, by, (14 + 10 * _hash(j * 0.9)) * fu, paint(ink, 0.7 * a, stroke=5))
+        c.restore()
+        # a plain white pouch (no brand) tipping powder into the pipe's mouth
+        tip = 18.0 * ramp(t, self.flow_t - 0.3, 0.4)
+        pw, ph = self.w * 0.12, self.h * 0.36
+        draw_pack(c, None, pouch[0], pouch[1] - ph * 0.10, pw, ph, "pouch", a * (0.55 + 0.45 * v), tip, 0.0, k)
+        if w_ > 0:
+            gp = paint(POWDER, 0.95 * a * w_, stroke=16)
+            gp.setPathEffect(skia.DashPathEffect.Make([22.0, 14.0], -(t * 900.0) % 36.0))
+            c.drawLine(pouch[0] + pw * 0.35, pouch[1] + ph * 0.2, pipe[0] + 60, pipe_y - 30, gp)
+
+
+class PanStrike(Item):
+    """(stage 4) a charge shown in pans: rose diagonal strokes struck across pans of a PanGrid one after another from t0 (gap
+    apart), the last one only across its fraction, so the struck area is TRUE TO SCALE. pans = [(rect, frac)] from PanGrid.pan(i)."""
+    z = 35
+
+    def __init__(self, pans, t_in, t0, gap=0.06, rgb=ACC, width=16.0, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.pans, self.t0, self.gap, self.rgb, self.wd = list(pans), t0, gap, rgb, width
+
+    def bounds(self, res):
+        xs = [r.left() for r, _ in self.pans] + [r.right() for r, _ in self.pans]
+        ys = [r.top() for r, _ in self.pans] + [r.bottom() for r, _ in self.pans]
+        return skia.Rect.MakeLTRB(min(xs) - 60, min(ys) - 60, max(xs) + 60, max(ys) + 60)
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        if a <= 0:
+            return
+        for i, (R, frac) in enumerate(self.pans):
+            u = ease_out_cubic(ramp(t, self.t0 + self.gap * i, 0.18))
+            if u <= 0:
+                continue
+            Q = skia.Rect.MakeLTRB(R.left(), R.top(), R.left() + R.width() * frac, R.bottom()).makeInset(10, 10)
+            c.save(); c.clipRect(Q, skia.ClipOp.kIntersect, True)
+            pm = paint(self.rgb, 0.9 * a, stroke=self.wd); pm.setStrokeCap(skia.Paint.kRound_Cap)
+            n = 4
+            for j in range(-n, n + 1):
+                x0 = Q.left() + Q.width() * (j / n)
+                c.drawLine(x0, Q.bottom(), x0 + (Q.height()) * u, Q.bottom() - Q.height() * u, pm)
+            c.restore()

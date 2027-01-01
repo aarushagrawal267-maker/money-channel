@@ -1,5 +1,10 @@
 # L044_nirma: build state (read this first, then LAYOUT.md)
 
+STATE: FINISHED (stage 4 done, 1 Jan 2027 UTC). Stage 4 built chapter VI (`chapters/ch06.py`, lines 76-91) and the finale
+(`chapters/finale.py`, lines 92-94, the end screen), did the continuity pass (U1-U6 payoffs whole before the camera lands; 2A's
+source row lands whole), made the sound (effects and a code-made score, mixed to -15 LUFS), rendered the film at 1080p
+(`out/final.mp4`, `out/final_captions.mp4`, 7:32.6), reviewed it, chose the thumbnail (1A at 14.3 s) and wrote the upload files
+with `tools/film_spec.py`. See "Done (stage 4)". Nothing is uploaded, scheduled, committed or pushed.
 STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (`chapters/ch04.py`, lines 48-60) and V (`chapters/ch05.py`,
 lines 61-75) to the standard of I-III: a STAGE-3 BLOCK in facts.py (every on-screen string of IV-V asserted; U5's payoff
 overridden), new items at the END of items.py (chapters I-III pixel-identical), `maps44.json` (Natural Earth coastlines), the photo
@@ -134,6 +139,229 @@ Cambay Bold (fig / head), Jaldi (cond / condb / label / labelm / hand), Sahitya 
 numerals, the painted question). A LIGHT look: dark ink on white salt; `film.fade_out = 0`; `Veil` (redraws the board), never
 `Shade`. New for the channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`: no salt pan, brine or
 soda-ash world before; Short 163's sunny rooftop with cloth lines and coins is not echoed).
+
+## Done (stage 4, 1 Jan 2027 UTC): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `render_final.py`, `make_sfx.py`, `make_score.py`,
+`mix_final.py`, `burn_captions_end.py` (new; L043's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a`
+(all derived; rebuilt by the commands below), `facts.py` (a **STAGE-4 BLOCK** above the "later stages" line, written by
+`insert_block44_s4.py`: everything outside it is byte-identical to stage 3's facts.py, md5 4612a10a...; **md5 after stage 4 (after the review fix):
+a57fa7a4b3b1070863ba7fa7e8921f1c**; every assert passes), `items.py` (a stage-4 section at the END, listed in its docstring:
+`Scaled`, `BloomPool`, `PanStrike`; nothing above it changed), `script.json` (hero / typed of lines 76-94 by `heroes44_s4.py`; id /
+text / spoken / gap_after of all 94 lines asserted unchanged), `beats.md` (0 warnings), `photos.json` (P01 also in 6B; R12-R14),
+`credits.md` (rewritten from the film), `meta.json` (by `make_meta44.py`: the chapter at line 79 retitled, the description dated;
+`thumb_t` 14.3 kept), `LAYOUT.md` (VI and the finale as built), this file; **continuity**: `scene.py` (one line: PayoffBoard from
+E(last) - 1.60; md5 101de28f...) and `chapters/ch02.py` (2A's file is a FileFolderLand; md5 42ee182c...). **The voice files are
+unchanged** (`md5sum -c ../../tools/long_film/L044/voice_hash.txt`: OK; narration.m4a 64239551...). Chapters 1, 3, 4, 5 untouched.
+Chapter 6 and the finale were built in a scratch copy (`scratchpad/L044/s4/dev/L044_nirma`; audio / assets / fonts symlinked) while
+chapters 1-5 rendered.
+
+### What chapter VI contains (`chapters/ch06.py`, VI · WHAT CHEAP COSTS, lines 76-91; row 6, y 15,000, LEFT, 6A at x 27,000 ... 6F at 0)
+- **6A (76-78) THE GIANT CAUGHT UP · c.2001**: III's two dated share cards set down again (40% · NIRMA'S SHARE · DETERGENTS +
+  WASHING POWDER · OUTLOOK, 18 OCT 1997 on "giant"; 38% EACH · NIRMA AND HLL · c.2001 · PRAHALAD & HART, JAN 2002 · CITING
+  INDIAINFOLINE.COM on "caught"; "?" before), a rose ≠ and DIFFERENT MEASURES / TWO SNAPSHOTS, NOT A LINE; the Board's Report on a
+  RECREATION card (**R12**: “The Company’s focus continued to be on economy segment exposes it to competition from unorganized
+  players.” · NIRMA LTD · ANNUAL REPORT, 28 MAY 2026 · RECREATION · REAL WORDS · BOARD'S REPORT 2025-26), marked on "economy" and
+  "unorganised"; seven small plain unbranded pouches drop into dashed spots on "unorganised" (UNORGANISED PLAYERS · GENERIC PACKS ·
+  NO BRAND); line 78: **EVEN CHEAPER RIVALS** stencilled in rose on "rivals" (rule 5: not "cheap has cheaper rivals").
+- **6B (79-80) THE US BILL · IN PANS**: 1 PAN = ₹100 CRORE / HERE A PAN HOLDS A CHARGE, NOT SALES; six empty pans laid out, 5.33
+  fill rose and are struck (true to scale) on "thirty-three": **₹533 CR** WRITTEN DOWN · FY2025-26 · 5.33 PANS · ON THE US HOLDING
+  · STANDALONE · ANNUAL REPORT, 28 MAY 2026; which US business: **P01 again** (the Trona works) with its credit tag (PHOTO:
+  MDS08011 · CC BY 4.0 / TRONA, CALIFORNIA · CHAPTER V) and SEARLES VALLEY MINERALS · US SUBSIDIARY (lit on "US"); line 80: two
+  separate plates, never one axis: TURNOVER **₹2,371 CR** ("seventy-one") · FY2025-26 · AOC-1 · ANNUAL REPORT, 28 MAY 2026 and LOSS
+  **₹211 CR** ("eleven") · AFTER TAX · FY2025-26 · AOC-1.
+- **6C (81-83) JUL-SEP 2026 · THE REASONS GIVEN**: nine pans: FY26's 5.33 pale and struck (₹533 CR · FY2025-26), 3.46 more fill rose
+  on "forty-six": **+ ₹346 CR SET ASIDE** · JUL-SEP 2026 · 3.46 PANS · PROVIDED AGAINST A LOAN GUARANTEE · RESULTS OF 5 NOV 2026;
+  **≈ ₹879 CR IN TWO PERIODS** · ₹533 + ₹346 CR · COMPUTED on "guarantee" (asserted = round(533.38 + 345.53); the 8.79 pans rimmed
+  rose); the company's reasons on a RECREATION card (**R13**, its words: “… the earthquake in 2019 … COVID 2019, Increasingly adverse
+  and evolving regulatory environment in California; and Multiple geopolitical developments, including material trade-related
+  uncertainties” · NIRMA LTD · RESULTS OF 5 NOV 2026 · NOTE ON THE US UNIT), marked on "earthquake", "COVID", "California's",
+  "trade"; line 83: a rose stamp **DATED · RESULTS OF 5 NOV 2026** on "November" (rule 5: not "as of the November 2026 results").
+- **6D (84) OTHER COSTS · PHOSPHATES IN WATER**: a GENERIC diagram on a tin sheet (`BloomPool`: a plain pouch tips powder into a
+  drain, grey water runs into a pond; foam and olive algal patches spread on "lakes"; GENERIC DIAGRAM · NO PARTICULAR LAKE; no photo,
+  no blame): DETERGENT, PHOSPHATE 'BUILDERS' (on "phosphates"), WATER BODY, FOAM · ALGAL BLOOM (on "lakes"); a plate IISc · ENVIS
+  REPORT 108 · **MARCH 2017** (on "Indian") · T.V. RAMACHANDRA AND COLLEAGUES · THE REPORT: RESTRICT PHOSPHATE-BASED DETERGENTS (on
+  "urged"; the report title's words); a rose stamp **GENERAL · NOT ABOUT NIRMA'S FORMULA**.
+- **6E (85-86) 2026 · A SCHEME, THEN NOT**: a plain file NIRMA LTD · SCHEME OF DEMERGER / ALL OPERATING BUSINESSES / **PROPOSED 15
+  APR 2026** (on the first "twenty-six") / **WITHDRAWN 25 AUG 2026** (on the second; FileFolderLand: dates land whole); a rose stamp
+  WITHDRAWN on "withdrew"; ANNUAL REPORT, 28 MAY 2026 · RESULTS OF 5 NOV 2026; line 86: **R14** “… in view of the change in
+  business priorities” (NIRMA LTD · THE SCHEME WITHDRAWN, 25 AUG 2026 / RECREATION · REAL WORDS · RESULTS OF 5 NOV 2026), marked on
+  "priorities". No speculation about why.
+- **6F (87-91) WHAT IT SHOWS · OBSERVATIONS**: **NOT ADVICE** stencilled on "advice"; four tin plates two by two, pale from arrival,
+  each lit (and underlined) on its line while the light walks along them: 1 LOW PRICE, LOW COST: / PROCESS · PACK · ROUTE ("low");
+  2 PRICES CAN BE COPIED; / OWNING THE RAW MATERIALS ("copy"); 3 INTEGRATION: A SHIELD / AT HOME, A RISK ABROAD ("integration"); 4 A
+  SOURCE AND A DATE / ₹3 OR ₹3.50 · BY SOURCE ("source"; "?" before): observations, never orders; none types three words of its line
+  (the brief's "THE SAME INTEGRATION, ABROAD" would: reworded). **QUESTION D · ANSWERED**: a NEW small tin plate D · CHEAP: DID IT
+  LAST? · **NOT SIMPLY** (rose tick) · CHEAPER RIVALS · A US WRITE-DOWN, landing as the camera arrives (L(87) + 0.35); **FOR
+  EDUCATION ONLY · NOT FINANCIAL ADVICE** painted in the world; NEXT: THE KILOS, AGAIN and the rose arrow out LEFT; Veil 0.30 at
+  E(91) + 0.1. The board's legend card (it lay over U6 and the left of 6F, x -7,800 .. -800) is left out (`ctx.board.legend = ()`;
+  never seen in I-V).
+
+### The finale (`chapters/finale.py`)
+- U6's payoff is the STAGE-4 override (CLOSED · VI · WHAT CHEAP COSTS / CHEAPER RIVALS · A US WRITE-DOWN · A WITHDRAWN DEMERGER /
+  ANSWER D: NOT SIMPLY), painted from E(91) - 1.60 while off frame (`ucheck44.py`: 0 % in frame while painting), whole as the camera
+  lands (E + 0.50), read to E + 1.35; then **ONE lift-off** (16 keys, log zoom about a fixed point, smoothstep, 1.2 s) to the end
+  framing. Every station's small type fades from t_go + 0.25 (Txt / Num get a t_out; other items through `items.type_fade`; U6's at
+  t_go + 0.7); the veils lift. The frame-fixed disclaimer ends at the finale's start.
+- **The end framing**: the WHOLE salt works small at the bottom left (x 100-500 px, y 620-795 px at 1080p; all six pan rows, the
+  canals, footbridges, J / U boards, the stations' objects), and above it a white enamel tin sheet (`Scaled(TinPlate)`, x 96-1,036,
+  y 66-614) in three parts, everything left of 54 % (asserted; the right 40 % is the plain dry earth): **the kilos** (left): 1A's two
+  teak troughs BIG (`Scaled(Trough)`) on 1A's own axis ₹0-14 (nominal 1969 rupees, one linear scale, ₹0 / ₹14 ticks): **₹3**
+  (NIRMA'S SITE / OUTLOOK, 2017) and **₹3.50** (rose; OUTLOOK, 1997 / BUSINESS TODAY) BY SOURCE on "first" (a ₹3 tick on the ₹3.50
+  trough), **₹13** (CHEAPEST / BRAND · 1969) on "kilo", ONE KILO · 1969 · BY SOURCE; **the ₹93 kilo on its OWN plate** (top right,
+  never on the 1969 axis): a plain white pouch drops in on "mass-market", **₹93** (rose) on "ninety-three" · WHEEL 1 KG MRP · AS
+  REPORTED 10 NOV 2026 · 2026 RUPEES · NOT ADJUSTED · NOT THE SAME PRODUCT OR PACK · 1969'S KILO ≈ 2× THIS / IN REAL TERMS · COMPUTED
+  (1B's callback, with its subject and direction on screen: two rows);
+  **the heaps** (bottom right, `Scaled(TintHeap)`, areas to scale, r ∝ √value): the kraft powder heap grows on "powder's" (> SOAPS +
+  DETERGENTS **₹1,846 CR**), the white soda ash heap grows past it on "outsold" (SODA ASH **₹2,520 CR**, rimmed rose) · STANDALONE ·
+  FY2025-26 · ANNUAL REPORT, 28 MAY 2026. Key figures 56 px caps at 1080p; every other text 20.1+ px caps at the landing (asserted;
+  checks44 SMALL clean). Line 94: no new figure. From E(92) + 0.2 the closing rows right of the works: FOR EDUCATION ONLY / NOT
+  FINANCIAL ADVICE (24 px caps) / EVERY FIGURE / DATED AND SOURCED (22 px caps), at 63-72 % of the height. A slow 0.6 % push-in to
+  the end. The end captions are centred under the sheet (29.5 %).
+
+- **Fixed after the coordinator's review (1 Jan 2027)**: the finale's ₹93 plate read "≈ 2× IN REAL TERMS · COMPUTED" under ₹93 with
+  no subject (it could be read as "₹93 is 2×"): now two rows, **1969'S KILO ≈ 2× THIS / IN REAL TERMS · COMPUTED** (same 20 px caps;
+  298 / 395 px wide in a 482 px column; `S7_REAL` a pair in the STAGE-4 BLOCK, asserted with the ratio's direction; rule 5 clean:
+  no "that first kilo"); to make room the heaps, the sheet's bottom, the whole works and the closing rows moved down 20 px. facts.py
+  rc 0, heroes44_s4 + make_beats 0 warnings, checks44 / clear44 436-453: 0, rule444 92-94: clean. Chunks c029-c030 re-rendered and
+  spliced by `rechunk44.py` (341 s); `out/final_captions.mp4` burned again and `output/L044_nirma.mp4` re-encoded (crf 21) by
+  film_spec; the mix and audio unchanged (decoded audio md5 of output/L044_nirma.mp4 and out/final_captions.mp4 identical before and after: 0309fc3a...); endcheck44 on output/L044_nirma.mp4, 436.58-452.5 s: the largest local edge 4.0 (the plain earth); duration
+  452.57 s, 13,577 frames; noise_scan 0 / 1810; the description 4,113 bytes. Still: `scratchpad/r44s4/fix_finale.jpg` (448.5 s).
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py` synthesises THE
+  SALT WORKS AT NOON and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **171 cues** (216 built, 45 left out below
+  0.012 by the word guard at **10 dB**, 19 turned down): works 45 (the works at noon under the film from the end of line 1: wind over
+  the pans 150-900 Hz, a low air hum, 16 dB down under every spoken word, a far faint lap of brine only in the pauses; 12 s segments
+  every 10 s), brush 47 (a brush of paint: plates lit, payoffs, ticks; at most one every 2 s: not on every hit), air 31 (camera
+  glides; the lift-off), spray 10 (the stencils), paper 9 (files, cards), plate 5 (a tin plate set down), pump 5 (the diesel brine
+  pump's slow thump at each turn, as the camera crosses the footbridge), sift 5 (heaps), paddle 3 (the steel paddle in powder), rake
+  2, slide 2, **stamp 2** (a rubber stamp twice: A COURT-UPHELD EXEMPTION, 2D; WITHDRAWN, 6E; the other stamps silent), pour 1
+  (powder into a wooden trough), lap 1 (brine into a pan), bag 1, hiss 1, **kite 1** (a far kite's call, once, in line 91's gap as the
+  camera lifts off). (Review: Whisper heard "rubies" for "rupees" in lines 2 and 79 of the first mix: a wash of powder or brine never lies under a
+  word with a "p" or a "b" now (left out), the bed breathes 16 dB down under words, and the score dips 12 dB under every word with a
+  "p" or a "b".) The hook (line
+  1) is the voice alone; no hits in the end screen; hits nudged into the gaps between words; no hit on a line's first word; no cash
+  register, coins, siren, voices or crowd.
+- Score (`make_score.py`, made in code): **"the salt works at noon": a rubab-like plucked lute figure (Karplus-Strong with a bright,
+  short plectrum attack, a skin-bellied body near 250 / 900 Hz, under 2.9 kHz), a soft accordion-like reed pad (two dry reeds, a slow
+  bellows swell, under 2 kHz) that swells at the chapter turns, a low tabla-bayan-like pulse on beats 1 and 3 (62 -> 88 Hz glide,
+  under 700 Hz), a glassy two-operator shimmer only at the turns, in C Mixolydian at 82 bpm**: I bright and curious (C - Bb - F - C,
+  the figure up and back in eighths), II (F - C/E - Gm7 - C), III curious (C - Gm7 - Bb - F, six notes a bar), IV steady and building
+  (Fmaj7 - C - Bb - Csus4, the reed pad entering from line 54), V steady and building (C - F/C - Bb/C - C, the pad and the pulse),
+  **VI a thoughtful turn to A minor with fewer notes** (Am - Fmaj7 - C - G: four notes a bar, the pulse on beat 1 only, the pad low,
+  the same level); the finale: F under the lift-off (held 8 dB down: no swell), Dm7 on "first", G7sus4 on "outsold", **Cadd9 on
+  "cost"** (448.17 s): a slow lute roll, a low C on the reed, a faint shimmer, 4 dB lower after the voice, faded over the last 3 s.
+  Low-passed at 3 kHz (energy above 4 kHz 1.5e-7 of the total); 8 dB pre-duck, −20 dB above 650 Hz under every word, soft words −12
+  dB, no new attack in the 0.45 s before a line. Not L025-L043's instruments, keys or tempi.
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.78; `--music audio/score.wav --music-db -6
+  --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems`) -> **−15.0 LUFS integrated, true
+  peak −2.5 dBTP, LRA 2.7**; the ducked score stem −36.9 LUFS (felt, not followed). Per word (`word_mask44.py`, voice vs score +
+  effects in 1-4 kHz): **0 of 1,332 words under 10 dB** (the closest 10.2 dB).
+- Whisper medium.en (beam 5; soundfile -> numpy) on the FINAL mix, line by line (`mix_check44.py`, `scratchpad/L044/s4/
+  mix_check_final.json`): mean 0.957 (the scorer counts number formats, "NERMA" for Nirma, "tons", "U.S." as misses), 58 of 94 lines
+  at 0.97 or more; every line hears the same in the mix as in the bare voice except 2, 16, 46, 69 and 79: 16 "NERMA's" (medium's
+  spelling of Nirma), 46 "WheelLasted" (two words joined), 69 "tons" (for tonnes): spellings, the same sounds; **2 and 79: "rubies"
+  for "rupees"**. Under both words the effects are only the quiet works bed and the score and effects sit 30-40 dB under the voice
+  (RMS in the window); Whisper hears "rupees" in the bare voice, in the voice through a -15 LUFS limiter / loudnorm / AAC chain, and in
+  the raw sum of voice + ducked score + effects, and flips between "rupees" and "rubies" on the final mix with the crop (a test crop of
+  line 79 heard "rupees", the full run "rubies"). Stage 4 removed every wash under a "p" / "b" word, breathed the bed 16 dB down under
+  words and dipped the score 12 dB under "p" / "b" words; the flip remains a borderline consonant in the voice (which is frozen).
+  The lines the brief asked for, on the final mix: **51** "That year, Curson by Patel told the magazine, I had backward integration
+  in mind from day one." (= the bare voice; the name as accepted in stage 1; the captions read Karsanbhai), **62** "... three plants
+  and a 30-mile railway. The prize was not disclosed." (= the bare voice: the voice's own "p"), **79** (above). No word sits under
+  10 dB of score + effects.
+
+### Continuity pass
+- **U1-U5 payoffs**: scene.py now paints each from E(last) - 1.60 while the camera is still on station F (`ucheck44.py`: the board
+  0 % in frame while it is painted; wholly in frame from about E + 0.37; the camera lands at E + 0.55), so no figure is
+  ever seen typed letter by letter (U1's ₹13, U3's 38%, U5's ₹2,520 CR / ₹1,846 CR); U6 the same from the finale. Checked on the
+  render (`out/review_turns.jpg`: U1-U6 whole as the camera lands; J2-J6).
+- **2A's source row** (NUVOCO DRHP, 2021 · BUSINESS TODAY typed through "20", "202"): the file is now a `FileFolderLand`, so the row
+  lands whole; rows without figures still type on. 3B's file has no figure in a typed row (its date is the header): unchanged. 3D's
+  "38%" lands whole on its TinPlate ("??" before); the partial 38% the brief saw was U3's payoff typing on (fixed above).
+- New contact sheets: `out/contact_ch02.jpg` (chapter II changed), `out/contact_ch06.jpg`, `out/contact_ch07.jpg`. checks44 and
+  clear44 over **0-453 s: 0 findings each**; rule444 1-94: only the accepted RECREATION quotes (R1 17, R3 21, R4 26, R5 27, R6 32, R7
+  35, R8 36, R9 51, R10 58, R11 61-62, R12 77, R14 86); make_beats 0 warnings.
+- The cut: `camdump44.py` — camera and light identical (max difference 0) for frames 0-10,623 between the build that rendered
+  chapters 1-5 and the final build; chapter 6's items appear only after the cut; items.py changed only at its END.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 31 chunks of ~420-445 frames, a fixed cut at frame 10,624 (354.13 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 24 chunks in 2,653 s on 3 workers (while chapter 6 was built); the 7 chunks of
+  chapter 6 and the finale in 741 s; joined losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 13,577 frames, 452.57 s
+  (7:32.6), 1920x1080, 30 fps, 880 MB**. After the review, chunks c024-c029 (chapter VI) were re-rendered and spliced in by
+  `rechunk44.py` (860 s), and the audio re-muxed after the mix changes (stream copy). The chunks are deleted (`out/final_chunks.json`
+  keeps the plan; `render_final.py` re-renders all 31 to join again).
+- **Found and fixed on the render** (c024-c029 re-rendered): 6B's photo was two-thirds covered by its credit tag (the tag now lies
+  under the print; the works and hills read); 6C's card header ran past the card (shortened to NIRMA LTD · RESULTS OF 5 NOV 2026);
+  6D's WATER BODY label sat on the basin's outline (moved left of the basin); 6E's card header touched the card edge (wider card);
+  6F's four plates touched rim to rim (smaller, further apart; the answer plate lower). checks44 / clear44 re-run over 354-453 s: 0;
+  rule444 76-94: only R12 / R14; make_beats 0 warnings. **Found and fixed in the mix**: Whisper heard "rubies" for "rupees" (lines 2
+  and 79) under a powder pour and a brine lap; washes under words with a "p" or "b" left out, the bed 16 dB down under words, the
+  score 12 dB down under words with a "p" or "b" (line 79 now heard right; see the Whisper note for line 2).
+- Reviewed on the render (seek-based frames): `out/review_sheet24.jpg` (24 evenly spaced), `out/review_turns.jpg` (U1-U6 landing and
+  leaving, J2-J6, the lift-off, the landing), `out/review_stations.jpg` (1A frame 0 and landed, 1B, 1C, 2A, 2D, 3D, 3E, 4C, 4F, 5A, 5C,
+  5E, 6A-6F, the finale's lines and last frame), `out/review_land.jpg` (before / after each VI and finale landing word: "?" before,
+  the figure at once, never an in-between value), 1080p frames of 6A, 6B, 6D, 6F and the finale. **End screen measured**
+  (`endcheck44.py`, the right 40 %, full height, every 0.5 s from 436.58 s): only the dry earth: the largest local edge 4.0
+  luminance levels on `out/final.mp4` and 4.1 on `out/final_captions.mp4` (type gives 100+); the end captions stay left of 58 %
+  (`out/review_end.jpg`).
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the sheet at
+  29.5 % and kept left of 58 %; a figure never split from its unit; names never split: Karsanbhai Patel, Hindustan Lever, Searles
+  Valley Minerals, Indian Institute of Science, Prahalad and Hart, Business Today, Nuvoco Vistas) -> **`out/final_captions.mp4`**
+  (746 MB, 13,577 frames; burned again after each fix pass, 1,187 s on 3 workers the last time; the burner's parts deleted);
+  `out/captions.srt` (228 cues; the text is script.json's: Karsanbhai (the voice says "Kursunbhai"), ₹533 crore, ₹3.50, LAB, COVID,
+  years as written; `out/review_captions.jpg`). `tools/noise_scan.py out/final_captions.mp4`: **0 / 1810**.
+
+- md5 after stage 4 (final, after the review fix): facts.py a57fa7a4b3b1070863ba7fa7e8921f1c, items.py ceb1a7586311ba911b661d28d13f7b2a, script.json 1e3198294953c6ca39f6f196ee10319a, scene.py 101de28f48960dd16f3e877b8da80799, chapters/ch02.py 42ee182c265cdbe8e8d7650dae97cea6, chapters/ch06.py 40004733ec400fe4d6f8a34de1f01d02, chapters/finale.py b837c20b34d08eb72bc64ac61f061508, make_sfx.py d435a80b0f25b5158ee79295211a0c1d, make_score.py d42246e699ac6dfbfcf8f9ca678413f9, audio/narration.m4a 64239551baac39aab7d23f7fdf1e43c9 (narration.m4a unchanged).
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L044/s4/thumbcmp.png`): (a) 1A at **14.3 s** (everything landed and still: both troughs, ₹3.50
+  / ₹3 BY SOURCE with their sources, ₹13 CHEAPEST BRAND · 1969, ≈ ¼ · 23–27% · COMPUTED, CHEAP — AND STILL IN BUSINESS?; before the
+  frame-fixed disclaimer) and (b) the finale's landed composition at 449.0 s (six figures and many 20 px rows on the left half, the
+  right 40 % bare earth: small at phone size). `tools/film_thumb.py` takes a long film's frame as is. **Chosen: (a) at `thumb_t`
+  14.3**: big type, one clear contrast (₹3 / ₹3.50 vs ₹13 on one axis), the story's first promise (the title's "From a Bicycle ...");
+  no person, no logo, no pack design, nothing mid-move, no "?". `output/L044_nirma_thumb.png` 1324 x 745, 1.70 MB (< 2 MB), looked
+  at, at 540 px.
+- `python3 tools/film_spec.py films/L044_nirma` (run again after the last description trim) -> `pipeline/specs/L044_nirma.json` (94
+  spoken scenes + one photo scene: `assets/photos/searles_mineral_facility_trona.jpg`, whose `.json` gives upload.py the credit:
+  "Searles mineral facility Trona (...) by Mds08011, CC BY 4.0 (licence link), Commons link"; the recreations line is in the
+  description), `output/L044_nirma.mp4` (re-encoded crf 21 from the captioned master: 401 MB, 13,577 frames, 452.57 s),
+  `output/L044_nirma_thumb.png`, `output/L044_nirma_chapters.txt`: **15 chapters, the first at 0:00, the shortest 11 s**: 0:00
+  Nirma's 1969 kilo: ₹3 or ₹3.50 vs ₹13, in real terms · 0:36 Four open questions · 0:50 A premium-only market, 1959-1969 · 1:36
+  Cheap by design: door to door · 1:49 How it was cheaper: pack, selling, process, rules · 2:39 The giant's answer: Wheel · 3:14
+  Market share: two dated snapshots · 3:39 Making the ingredients: LAB and soda ash · 4:39 Soda ash in California · 4:53 Cement:
+  Nimbol, Lafarge India, Nuvoco · 5:26 FY2025-26: soda ash outsells the powder · 5:55 What cheap costs: cheaper rivals (11 s) · 6:06
+  **US write-down, phosphates and a withdrawn demerger** (retitled: it holds lines 79-86) · 6:53 Four observations, not advice · 7:16
+  Back to the first kilo. meta.json's description: dated for the air date (FY2025-26 annual report of 28 May 2026; results of 5 Nov
+  2026; the ₹93 Wheel 1 kg MRP "as reported on 10 Nov 2026"; Nuvoco FY2025-26 reported 12 Oct 2026); the US business named
+  (Searles Valley Minerals, bought Dec 2007; its own FY2025-26 turnover ₹2,371 crore and loss ₹211 crore; causes in the company's
+  words); the demerger proposed 15 Apr 2026 and withdrawn 25 Aug 2026 ("change in business priorities"); IISc general, not about
+  Nirma's formula; ~₹879 crore COMPUTED; the recreations and map notes; sources with dates; "For education only. Not financial
+  advice."; no "now", "today", "current" or "this year" (asserted in make_meta44.py). Measured as `pipeline/upload.py`
+  `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at="2027-02-15T18:00:00Z")` builds it (run from
+  `pipeline/`; `desc_measure44.py`): **4,113 bytes** (the localized ones 1,171-4,674; P01's credit line is in it).
+- Disk: the 720p drafts deleted at the start; the render chunks deleted once `out/final.mp4` was final; the burner's parts deleted.
+  Kept: `out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt` and the small review files (review_*.jpg, contact_ch0*.jpg).
+  No job left running.
+
+### Unsure (stage 4)
+- **The finale's end framing is its own**: the whole works is small (400 px wide) under a tin sheet that holds the six key figures at
+  56 px caps; "the whole salt works small behind" is read as the world beside / below the composition (as L043's godown), so the
+  stations' objects stay visible and the sheet's figures stay big.
+- **"THE SAME INTEGRATION, ABROAD"** (the brief's plate 3) types three words of line 90 ("the same integration"): plate 3 reads
+  INTEGRATION: A SHIELD / AT HOME, A RISK ABROAD. Likewise 6C's date stamp reads DATED · RESULTS OF 5 NOV 2026 (not "AS OF THE
+  NOVEMBER 2026 RESULTS", line 83's words) and the finale's ₹93 reads WHEEL 1 KG MRP · AS REPORTED 10 NOV 2026 (not "A MASS-MARKET
+  KILO", line 92's words); the pouch's tag is left off.
+- **6B / 6C split the US bill**: lines 79-80 at 6B (the write-down pans, P01, the two plates), 81-83 at 6C (the pans again with the
+  provision, the reasons card, the stamp) so no station carries more than 3 lines; the FY26 pans reappear pale in 6C.
+- **P01 is shown twice** (5A and 6B), with its credit on screen both times; the description credit is one line (upload.py reads
+  assets/photos/searles_mineral_facility_trona.json: creator Mds08011, CC BY 4.0, the Commons link).
+- **The bayan and the reed are synthesis**: the score is quiet (the ducked stem −36.9 LUFS) so every word keeps 10 dB over score +
+  effects; nobody has listened to it by ear (this machine has no speakers): judged by the per-word measure, Whisper and its spectrum.
 
 ## Done (stage 3, 1 Jan 2027 UTC)
 
@@ -697,8 +925,8 @@ soda-ash world before; Short 163's sunny rooftop with cloth lines and coins is n
 | 3 III The giant's answer | `chapters/ch03.py` | 35-47 | 159.28 | 216.96 | 57.7 s | 172 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV Making the ingredients | `chapters/ch04.py` | 48-60 | 219.76 | 276.90 | 57.1 s | 177 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V Two countries and cement | `chapters/ch05.py` | 61-75 | 279.70 | 352.41 | 72.7 s | 221 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI What cheap costs | `chapters/ch06.py` | 76-91 | 355.21 | 433.98 | 78.8 s | 247 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 92-94 | 436.98 | 449.26 | 12.3 s + 3.32 s tail (end 452.58) | 36 | U6, then the lift-off to the whole station | placeholder (stage 4) |
+| 6 VI What cheap costs | `chapters/ch06.py` | 76-91 | 355.21 | 433.98 | 78.8 s | 247 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 92-94 | 436.98 | 449.26 | 12.3 s + 3.32 s tail (end 452.58) | 36 | U6, then the lift-off to the end framing | BUILT (stage 4) |
 
 Total 452.580 s (7:32.6), 1332 spoken words (1332 by split()), 94 lines; end screen 436.580-452.580
 lines 1-22: 289 words, 92.9 s
@@ -927,6 +1155,8 @@ of all 94 lines), `pixdump44.py` + `pixcmp44.py` (dump 1080p frames of a build a
 pixel-identical check), `insert_block44_s3.py` (a TEMPLATE for stage 3: STAGE2_MD5 = facts.py's md5 after stage 2, markers STAGE-3
 BLOCK, reads `facts/stage3_block.py`). Stage 3 wrote: `facts/stage3_block.py` (the STAGE-3 BLOCK; inserted by `insert_block44_s3.py`), `heroes44_s3.py` (hero / typed of lines 48-75), `map44.py` (maps44.json from Natural Earth land-50m via world-atlas@2), `hdframes44.py` (1080p frames of one build), `insert_block44_s4.py` (a TEMPLATE for stage 4: STAGE3_MD5 set, markers STAGE-4 BLOCK, reads `facts/stage4_block.py`); it changed `clear44.py` (PanGrid and CementBags count as bars). All in both places; the README lists them.
 
+Stage 4 wrote (both places; the README lists them): `facts/stage4_block.py` (the STAGE-4 BLOCK; inserted by `insert_block44_s4.py`), `heroes44_s4.py` (hero / typed of lines 76-94), `ucheck44.py` (U boards off frame while painted), `camdump44.py` (camera + light of frames f0..f1 as .npy: the render-while-building check), `cuekinds44.py` (item classes and their cue kinds), `seeksheet44.py` (seek-based review sheets from a long render), `word_mask44.py`, `mix_check44.py`, `endcheck44.py`, `rechunk44.py`, `desc_measure44.py` (L043's stage-4 helpers for this film); it changed `make_meta44.py` (chapter titles, the dated description, the thumbnail note). In the film folder: `render_final.py`, `make_sfx.py`, `make_score.py`, `mix_final.py`, `burn_captions_end.py`.
+
 ## Known quirks and traps
 
 - Fonts: `fig` / `head` Cambay Bold (caps 0.688; ₹ × · – ÷ ≈ ½ ¼; NO →: draw `items.Arrow`), `cond` / `condb` / `label` / `labelm` /
@@ -960,6 +1190,10 @@ BLOCK, reads `facts/stage3_block.py`). Stage 3 wrote: `facts/stage3_block.py` (t
 - (stage 3) The Commons API answered on 1 Jan 2027 (evening): P01 was fetched with its licence (extmetadata) through the thumb.wikimedia.org 3840 px rendition (upload.wikimedia.org's thumb path returned an error page). cdn.jsdelivr.net is reachable (world-atlas). `maps44.json` is read by items.load_maps() (cached per process).
 - (stage 3) render.py leaves `out/chunks/`: deleted after the drafts. A render worker reloads every film module per chunk: stage 3 stopped one V draft, fixed, and re-rendered rather than edit during a render.
 
+- (stage 4) `tools/film_build.sh ... final` would drop the custom cue list and re-render everything: never run it; the chain is `render.py --cues` (finale._sound), `make_sfx.py`, `mix_final.py --stems`, `make_sfx.py` again (the guard hears the ducked score), `mix_final.py --stems`, `render_final.py`, `burn_captions_end.py` (+ `--srt-only`), `tools/film_spec.py`.
+- (stage 4) The board's legend card lay over U6 and the left of 6F (x -7,800 .. -800): chapter 6 sets `ctx.board.legend = ()`.
+- (stage 4) A long `ctx.Land` / Txt in the finale is sized in px at 1080p through the end zoom (about 0.0175): `Rule` widths there are huge in world px, so clear44 counts even a short tick as a "long line" (keep labels 7+ px from ticks).
+
 ## Remaining checklist
 
 - [x] Stage 1: facts (MODEL BLOCK verbatim + FILM BLOCK, all asserts pass), script (lint 0 warnings, fact_notes), the voice (built,
@@ -975,8 +1209,8 @@ BLOCK, reads `facts/stage3_block.py`). Stage 3 wrote: `facts/stage3_block.py` (t
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-75); answer C (5F); the pan grid; STAGE-3 BLOCK; heroes 48-75; P01
       placed with its credit; maps44.json; R9-R11; contact sheets, strips, 720p drafts + frames sheets; checks44 / clear44 / rule444 /
       make_beats clean; chapters I-III pixel-identical.
-- [ ] Stage 4: chapter VI (`ch06.py`; lines 76-91), the finale (`finale.py`; lines 92-94), continuity, sound and score, the full render
-      and captions, the thumbnail, the pipeline files, credits.md final.
+- [x] Stage 4: chapter VI (`ch06.py`; lines 76-91), the finale (`finale.py`; lines 92-94), continuity, sound and score, the full render
+      and captions, the thumbnail, the pipeline files, credits.md final (see "Done (stage 4)").
 - [ ] The owner: re-check Nirma's results page before upload (Q3 FY27 results may land about 11 Feb 2027: the voice and screen are dated
       "FY2025-26, annual report of 28 May 2026" and "as of the November 2026 results", so nothing is wrong, only older; if a new US
       charge, sale or restructuring appears, add a dated note to the description); re-check a dated report of Wheel's 1 kg MRP (₹93,

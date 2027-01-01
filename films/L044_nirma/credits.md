@@ -1,11 +1,12 @@
-# L044_nirma · credits ("Nirma Success Story: From a Bicycle to Soda Ash and Cement") — DRAFT (stages 1-3)
+# L044_nirma · credits ("Nirma Success Story: From a Bicycle to Soda Ash and Cement") — FINAL (stage 4)
 
-## Photographs
-- P01 (5A, chapter V, lines 61-62): "Searles mineral facility Trona" (a Searles Valley Minerals facility in Trona, California,
-  22 May 2023) by Mds08011, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons
-  (https://commons.wikimedia.org/wiki/File:Searles_mineral_facility_Trona.jpg). Cropped to the works (the company signs at the
-  right of the frame are cut out); colour softened to the film's grade. On screen with its credit: PHOTO: MDS08011 · CC BY 4.0 ·
-  TRONA, CALIFORNIA, 22 MAY 2023. Repo copy: assets/photos/searles_mineral_facility_trona.jpg (+ .json).
+## Photograph (one)
+- P01, shown twice: in 5A (chapter V, lines 61-62) and again, smaller, in 6B (chapter VI, lines 79-80): "Searles mineral facility
+  Trona" (a Searles Valley Minerals facility in Trona, California, 22 May 2023) by Mds08011, CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Searles_mineral_facility_Trona.jpg).
+  Cropped to the works (the company signs at the right of the frame are cut out); colour softened to the film's grade. On screen
+  with its credit both times: PHOTO: MDS08011 · CC BY 4.0 (5A: TRONA, CALIFORNIA, 22 MAY 2023; 6B: TRONA, CALIFORNIA · CHAPTER
+  V). Repo copy: assets/photos/searles_mineral_facility_trona.jpg (+ .json: the description credit). No other photograph.
 
 ## Map data
 - IV's Gujarat insets (4C, 4F) and V's route map (5A): coastlines from Natural Earth 1:50m land polygons (public domain,
@@ -13,7 +14,7 @@
   approximate (labelled so on screen); the Trona point is the Commons photo's GPS. Built by tools/long_film/L044/map44.py into
   films/L044_nirma/maps44.json.
 
-## Recreations (drawn in code, marked RECREATION; real words only; no emblem, letterhead or logo)
+## Recreations (drawn in code, marked RECREATION; real words only; no emblem, letterhead or logo): R1-R14, as in photos.json
 - R1 (1D, chapter I, lines 16-17): Nirma Ltd website, home page "About Nirma", nirma.co.in (read 31 Dec 2026): "It was way back in
   ‘60s and ‘70s, where the domestic detergent market had only premium segment, with very few players and was dominated by MNCs."
   (header NIRMA LTD · OUR HISTORY (WEBSITE); footer RECREATION · REAL WORDS · NIRMA.CO.IN · READ 31 DEC 2026).
@@ -51,16 +52,26 @@
   "Acquisition of Searles Valley Minerals Inc., US, with product portfolio like natural Soda ash and Boron" (header NIRMA LTD · OUR
   JOURNEY (WEBSITE) · 2007; footer RECREATION · NIRMA.CO.IN · READ 31 DEC 2026).
 
+- R12 (6A, chapter VI, line 77): Nirma Ltd, 46th Annual Report 2025-26, Board's Report dated 28 May 2026:
+  “The Company’s focus continued to be on economy segment exposes it to competition from unorganized players.” (header NIRMA LTD · ANNUAL REPORT, 28 MAY 2026; footer RECREATION · REAL WORDS · BOARD'S REPORT 2025-26).
+- R13 (6C, chapter VI, lines 82-83): Nirma Ltd, unaudited standalone results for the half year to 30 Sep 2026 (approved 5 Nov
+  2026), the note on the US subsidiary: “… the earthquake in 2019 and its consequential operational disruptions, followed by disruptions on account of COVID 2019, Increasingly adverse and evolving regulatory environment in California; and Multiple geopolitical developments, including material trade-related uncertainties” (the sentence's start cut and marked "…"; header NIRMA LTD · RESULTS OF 5 NOV 2026; footer
+  RECREATION · REAL WORDS · RESULTS OF 5 NOV 2026).
+- R14 (6E, chapter VI, line 86): Nirma Ltd, the same results (5 Nov 2026), on the demerger scheme withdrawn on 25 Aug 2026:
+  “… in view of the change in business priorities” (header NIRMA LTD · THE SCHEME WITHDRAWN, 25 AUG 2026; footer RECREATION · REAL WORDS · RESULTS OF 5 NOV 2026).
+
 ## Drawn (generic objects; no logos, no packs of any real brand)
-Everything is drawn in code (skia): a Gujarat salt works seen from above at noon (white salt-crust pans, raked clay bunds, brine
-canals, plank footbridges, a diesel brine pump on a brick plinth, salt heaps, rakes, bamboo baskets, plain steel drums, a
-wheelbarrow, a tarpaulin), white enamel tin boards (chapter titles and payoffs, painted), teak troughs filled with white powder on
-painted price axes, GENERIC packs (a plain clear plastic pouch, a plain white carton, a plain white pouch, each with a typed manila
-tag only: no livery, no logo, no girl, no swirl, no wheel device), a generic spray-tower diagram, a generic steel mixing pan with a
-wooden paddle, tin plates, rose stencil paint; (chapter II-III) a bicycle painted on the salt as a side-view pictogram, plain manila office files, paper slips, a rose rubber stamp, a teak shop counter, a generic river-wash diagram with an oil/water jar, factory pictograms, plain teak blocks, and simple GENERIC pictogram people (a round head, no face: never a likeness or a portrait of anyone). A plain white pouch carries the typed word WHEEL on its tag only (no pack design). (Chapters IV-V) plain white cartons with
-typed tags (CAKE, SOAP), plain steel drums, heaps of salt, grey limestone, white soda ash and kraft-tinted powder, salt-pan beds,
-factory pictograms, generic pictogram figures (PLANT BUILDERS · GENERIC FIGURES), plain kraft cement bags (no print: 1 BAG = 1
-MMTPA), a painted stake ring, a grid of 71 small salt pans (1 PAN = ₹100 CRORE OF SALES A YEAR), tin plates and rose stamps.
+Everything else is drawn in code (skia): a Gujarat salt works seen from above at noon (white salt-crust pans, raked clay bunds,
+brine canals, plank footbridges, a diesel brine pump on a brick plinth, salt heaps, rakes, bamboo baskets, plain steel drums, a
+wheelbarrow, a tarpaulin), white enamel tin boards and plates (chapter titles, payoffs, figures, painted), teak troughs filled
+with white powder on painted price axes, GENERIC packs (a plain clear plastic pouch, a plain white carton, a plain white pouch,
+plain kraft bags; typed manila tags only: no livery, no logo, no girl, no swirl, no wheel device; a plain white pouch carries the
+typed word WHEEL on its tag only), a generic spray-tower diagram, a generic steel mixing pan with a wooden paddle, rose stencil
+paint, a bicycle painted as a side-view pictogram, plain manila office files, paper slips, rose rubber stamps, a teak shop
+counter, a generic river-wash diagram, factory pictograms, plain teak blocks, simple GENERIC pictogram people (a round head, no
+face: never a likeness or a portrait of anyone), heaps of salt, grey limestone, white soda ash and kraft-tinted powder, salt-pan
+beds, a painted stake ring, grids of small salt pans (1 PAN = ₹100 CRORE), and (chapter VI) small plain unbranded pouches, a
+GENERIC drain-and-pond diagram (NO particular lake), tin plates and stamps. Drawn, generic objects; no logos.
 
 ## Fonts (SIL Open Font License 1.1; see fonts/LICENSES.txt)
 Cambay (Pooja Saxena), Jaldi (Omnibus-Type), Sahitya (Juan Pablo del Peral), Biryani (Dan Reynolds, Mathieu Réguer).
@@ -69,6 +80,14 @@ Cambay (Pooja Saxena), Jaldi (Omnibus-Type), Sahitya (Juan Pablo del Peral), Bir
 Chatterbox (Resemble AI, open model), the channel's narrator settings (films/_kit/voice.json).
 
 ## Sound
-(stage 4)
+All sound effects synthesised in code (make_sfx.py, with the cinematic-film skill's build_sfx.py primitives): the works at noon
+(wind over the pans, a far lap of brine), powder poured into a wooden trough, a heap sifting, brine lapping into a pan, a brush of
+paint, a tin plate set down, a stencil spray, a rubber stamp (twice), paper, a steel paddle in powder, the diesel brine pump's slow
+thump at each turn, a far kite's call once. No samples, nothing to license.
+
+## Score
+A quiet score made in code (make_score.py): a rubab-like plucked lute figure, a soft accordion-like reed pad, a low
+tabla-bayan-like pulse and a glassy shimmer at the turns, in C Mixolydian at 82 bpm (A minor in chapter VI, resolving to C).
+No outside music.
 
 For education only. Not financial advice.

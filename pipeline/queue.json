@@ -1826,6 +1826,16 @@
       "spec": "L043_sip_explained",
       "status": "scheduled",
       "week": null
+    },
+    {
+      "slug": "L044_nirma",
+      "kind": "long",
+      "pillar": "case_study",
+      "currency": "inr",
+      "idea": "Nirma Success Story: From a Bicycle to Soda Ash and Cement",
+      "spec": "L044_nirma",
+      "status": "scheduled",
+      "week": null
     }
   ]
 }

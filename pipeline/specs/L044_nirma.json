@@ -1,0 +1,631 @@
+{
+ "id": "L044_nirma",
+ "film": true,
+ "format": "long",
+ "title": "Nirma Success Story: From a Bicycle to Soda Ash and Cement",
+ "description": "Nirma success story, told by the numbers. In 1969 a home-made washing powder was sold door to door in Ahmedabad for about ₹3 a kilo (Nirma's own website; Outlook, 2017), or ₹3.50 in other accounts (Outlook, 1997; Business Today), when the cheapest brand cost ₹13. How was it cheap by design, how did Hindustan Lever answer with Wheel, and why did a detergent maker end up making its own soda ash, buying a soda ash business in California and building a cement group? And what did it cost?\n\nNotes on the figures:\n- The twist is COMPUTED with the World Bank's consumer price index for India (1969 to 2025, prices x53.3): the ₹3 to ₹3.50 kilo of 1969 is about ₹160 to ₹186 in 2025 rupees, nearly twice the ₹93 MRP of a 1 kg pack of Wheel as reported on 10 Nov 2026. Different products and packs; CPI to 2025 only.\n- Nirma Ltd, FY2025-26 (annual report of 28 May 2026): consolidated revenue ₹12,005 crore (the group, incl. the US business and pharma); standalone (the India company) ₹7,091 crore, of which soda ash ₹2,520 crore and soaps and detergents ₹1,846 crore. US charges: ₹533 crore written down (FY2025-26) and ₹346 crore provided in Jul-Sep 2026 (results of 5 Nov 2026), on its US business, Searles Valley Minerals (Trona, California; bought Dec 2007), whose own FY2025-26 turnover was ₹2,371 crore with a loss of ₹211 crore; causes in the company's words. The board proposed a demerger on 15 Apr 2026 and withdrew it on 25 Aug 2026 ('change in business priorities').\n- Market shares are dated snapshots from different measures (Outlook, Oct 1997: 40%; Prahalad and Hart, Jan 2002: 38% each), never one line. Wheel: launched 'in the 1980s' (HUL). Nuvoco: 27 million tonnes a year in FY2025-26 (reported 12 Oct 2026). Website capacities are the company's own undated figures (read 31 Dec 2026).\n- IISc (Mar 2017) on detergent phosphates and lakes is a general finding, not about Nirma's formula.\n- Also computed: shares of price and revenue, ratios, ~₹879 crore for the two US charges together, and ~₹9,400 crore for Lafarge India's ~$1.4 billion enterprise value (2016 average rate).\n- Documents shown on screen are recreations drawn for this video; quoted words are from the originals. Maps: Natural Earth (public domain) via world-atlas (ISC).\n\nSources (short): Nirma Ltd website and annual report 2025-26 (28 May 2026); half-year results (5 Nov 2026); Nuvoco DRHP (May 2021); BIS IS 4955 (2001); Supreme Court (17 Sep 1991) citing the 1981 Gujarat High Court case; World Bank CPI (Dec 2026); HUL chronology, Wheel page, FY26 results (30 Apr 2026); Prahalad and Hart (Jan 2002); INSEAD (Dec 2002) and Darden (Sep 2004) case abstracts; Outlook (1997, 2017); Business Today; The Better India (2019); afaqs (Dec 2025); LafargeHolcim (Jul 2016); Daily Jagran/PTI and BW Retail World (10 Nov 2026); IISc (Mar 2017).\n\nFor education only. Not financial advice.\n\n#Nirma #BusinessCaseStudy #IndianBusiness #SodaAsh #NirmaSuccessStory",
+ "tags": [
+  "nirma success story",
+  "nirma history",
+  "nirma washing powder",
+  "karsanbhai patel",
+  "nirma case study",
+  "hindustan lever wheel",
+  "nirma soda ash",
+  "soda ash india",
+  "backward integration",
+  "business case study india",
+  "low cost strategy",
+  "bottom of the pyramid",
+  "indian business history",
+  "detergent market india",
+  "nuvoco history"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Nirma: de una bicicleta a la ceniza de sosa y el cemento",
+   "summary": "La historia de Nirma con cifras y fechas: en 1969 un detergente hecho en casa se vendía en Ahmedabad por unos ₹3 el kilo (₹3,50 según otras fuentes), cuando la marca más barata costaba ₹13. Cómo era barato por diseño, cómo respondió Hindustan Lever con Wheel, y por qué el fabricante acabó produciendo su propia ceniza de sosa y creando un grupo cementero. En el año fiscal 2025-26 la ceniza de sosa (₹2.520 crore) vendió más que los jabones y detergentes (₹1.846 crore). Solo con fines educativos; no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "História da Nirma: da bicicleta à barrilha e ao cimento",
+   "summary": "A história da Nirma com números e datas: em 1969 um sabão em pó caseiro era vendido em Ahmedabad por cerca de ₹3 o quilo (₹3,50 em outras fontes), quando a marca mais barata custava ₹13. Como era barato por projeto, como a Hindustan Lever respondeu com a Wheel e por que a empresa passou a fazer a própria barrilha e um grupo de cimento. No ano fiscal 2025-26 a barrilha (₹2.520 crore) vendeu mais que sabões e detergentes (₹1.846 crore). Apenas educativo; não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "Nirma की कहानी: साइकिल से सोडा ऐश और सीमेंट तक",
+   "summary": "Nirma की कहानी, आँकड़ों और तारीख़ों के साथ: 1969 में अहमदाबाद में घर पर बना वॉशिंग पाउडर लगभग ₹3 किलो (कुछ स्रोतों में ₹3.50) बिकता था, जब सबसे सस्ता ब्रांड ₹13 का था। यह बनावट से ही सस्ता कैसे था, Hindustan Lever ने Wheel से कैसे जवाब दिया, और कंपनी अपना सोडा ऐश और सीमेंट कारोबार क्यों बनाने लगी। वित्त वर्ष 2025-26 में सोडा ऐश (₹2,520 करोड़) की बिक्री साबुन और डिटर्जेंट (₹1,846 करोड़) से ज़्यादा रही। सिर्फ़ शिक्षा के लिए; यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Kisah Sukses Nirma: Dari Sepeda ke Soda Abu dan Semen",
+   "summary": "Kisah Nirma dengan angka dan tanggal: pada 1969 deterjen buatan rumah dijual di Ahmedabad sekitar ₹3 per kilo (₹3,50 menurut sumber lain), saat merek termurah ₹13. Bagaimana ia murah karena dirancang begitu, bagaimana Hindustan Lever menjawab dengan Wheel, dan mengapa pembuatnya membuat soda abu sendiri dan membangun grup semen. Pada tahun fiskal 2025-26 soda abu (₹2.520 crore) terjual lebih banyak daripada sabun dan deterjen (₹1.846 crore). Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Nirma-Erfolgsgeschichte: Vom Fahrrad zu Soda und Zement",
+   "summary": "Die Geschichte von Nirma in Zahlen und Daten: 1969 wurde in Ahmedabad ein selbst gemischtes Waschpulver für etwa ₹3 pro Kilo verkauft (in anderen Quellen ₹3,50), als die billigste Marke ₹13 kostete. Wie es von Grund auf billig war, wie Hindustan Lever mit Wheel antwortete und warum der Hersteller eigenes Soda und eine Zementgruppe aufbaute. Im Geschäftsjahr 2025-26 brachte Soda (₹2.520 Crore) mehr Umsatz als Seifen und Waschmittel (₹1.846 Crore). Nur zur Bildung; keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Nirma : du vélo au carbonate de soude et au ciment",
+   "summary": "L'histoire de Nirma en chiffres et en dates : en 1969, une lessive faite maison se vendait à Ahmedabad environ 3 ₹ le kilo (3,50 ₹ selon d'autres sources), quand la marque la moins chère coûtait 13 ₹. Comment elle était bon marché par conception, comment Hindustan Lever a répondu avec Wheel, et pourquoi le fabricant a produit son propre carbonate de soude et bâti un groupe cimentier. Sur l'exercice 2025-26, le carbonate de soude (2 520 crores ₹) a dépassé savons et lessives (1 846 crores ₹). À but éducatif ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "CHEAP — AND STILL IN BUSINESS?",
+  "line": "₹3–₹3.50 vs ₹13 a kilo, 1969 (by source)",
+  "color": "rose",
+  "photo": null,
+  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with both troughs filled (₹3 and ₹3.50 by source, ₹13), the quarters and the painted question. Not the 163 Short's '₹3 vs ₹13' coins. Stage 4 compared (a) this frame (14.3 s) and (b) the finale's landed composition (449.0 s) at 540 px wide and chose (a): bigger type, one clear contrast, nothing mid-move, no '?'"
+ },
+ "currency": "INR (lakh / crore)",
+ "scenes": [
+  {
+   "say": "In nineteen sixty-nine, a washing powder made at home was sold door to door in Ahmedabad for about three rupees a kilo.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Some accounts say three and a half rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The cheapest brand on the market cost thirteen rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Roughly a quarter of the price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How do you sell that cheap, and stay in business?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Adjusted with the World Bank's consumer price index for India, that kilo comes to about one hundred and sixty to one hundred and eighty-six rupees, in the rupees of twenty twenty-five.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In November twenty twenty-six, a kilo of mass-market powder was reported at ninety-three rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So in real terms, the cheap kilo of nineteen sixty-nine cost nearly twice as much.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Different products, and fifty-seven years apart.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The price was not the trick. The cost was.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The giant it faced had every advantage. Its answer came from the challenger's own playbook.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then a washing-powder maker ended up with a soda ash works in a California desert. Why?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And did cheap win in the end?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, the market it walked into.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Hindustan Lever, Unilever's Indian arm, launched Surf in nineteen fifty-nine.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nirma's own history says that in the nineteen sixties and seventies, the market had only a premium segment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Very few players, it says, and dominated by multinationals.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "India's first standard for detergent powder, in nineteen sixty-eight, covered mainly spray-dried powder from large-scale makers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That meant big plants, with tall spray towers.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From nineteen sixty-eight to nineteen seventy-four, Hindustan Lever's own chronology records an informal price control on soap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A Darden School case series from two thousand four calls the buyers Nirma went on to reach a previously ignored market segment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen sixty-nine, a chemistry graduate in a Gujarat government job began mixing his own.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "His name was Kursunbhai Patel. He worked in the state's Department of Mining and Geology.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "As Business Today tells it, he sold fifteen to twenty packets a day from his bicycle, on the way to work.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each packet, The Better India reports, came with a money-back guarantee.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How was it so cheap? Nirma's own answer: an indigenous process, packaging and low-profiled marketing.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two business writers, Prahalad and Hart, credited a new formulation and a low-cost manufacturing process.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The pack: plain plastic pouches, as Outlook magazine described them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The selling: an ad agency gave it a jingle, first aired in the late nineteen seventies: Washing powder Nirma.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The process: in nineteen seventy-eight, India's standard added a separate grade for dry-mixed powder, beside spray-dried.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And in nineteen eighty-one, the Gujarat High Court accepted that powder made without powered machinery was exempt from excise duty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The case was brought by Nirma Chemical Works and others: a legal exemption, upheld in court, under the rules of the day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Many hands built it: the workers who mixed and packed, and the shopkeepers who stocked a plain pouch.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the nineteen eighties, the giant had noticed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A business-school case study says Nirma overtook the long-time market leader, Hindustan Lever.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In Prahalad and Hart's account, Lever, in typical multinational fashion, initially dismissed Nirma's strategy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A Darden School case series tells of a Lever project code-named sting.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then, in the nineteen eighties, by its own account, Hindustan Lever launched Wheel.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Wheel was made for washing in rivers and public water, with less oil to water in the mix.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its production and distribution were decentralised.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And Lever's teams changed the cost structure of the detergent business to reach a low price.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The giant did not just cut a price. It rebuilt its costs.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By the late nineteen nineties, Outlook put Nirma at forty percent of detergents and washing powder.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A few years later, Prahalad and Hart cited thirty-eight percent each.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Different measures, and only two dated snapshots. But the gap had closed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Wheel lasted: Hindustan Unilever's website says it is trusted by over one hundred and sixty-seven million Indian households.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nirma's answer to the answer was to make its own ingredients.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First the range grew: a detergent cake in nineteen eighty-seven, and bathing soap by nineteen ninety, Nirma's timeline says.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In April nineteen ninety-four, Nirma's shares were listed on the stock exchange.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "By nineteen ninety-seven, Outlook reported, it sold over seven lakh tonnes of detergent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, Kursunbhai Patel told the magazine: I had backward integration in mind from day one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Backward integration means making your own raw materials.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Two of them were L-A-B, linear alkyl benzene, and soda ash, or sodium carbonate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In nineteen ninety-seven, its engineers set up an L-A-B plant at Alindra in eighteen months.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And at Kalatalav, a soda ash works with its own salt pans.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Soda ash is made from salt and limestone.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In two thousand five, it bought a soda ash maker at Porbandar.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At first, Nirma says, the plants supplied its own powder. Later they sold to others, including its competitors.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The company's website gives its soda ash capacity as four thousand tonnes a day.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then it went looking for soda ash abroad, and for something bigger than soap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In December two thousand seven, it bought Searles Valley Minerals, in California.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Natural soda ash and boron, three plants and a thirty-mile railway. The price was not disclosed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In March twenty twelve, Nirma's shares were delisted. It was a private company again.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty fourteen came its first cement plant, at Nimbol: two point three million tonnes a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty sixteen, it agreed to buy Lafarge's Indian cement business, about eleven million tonnes a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The enterprise value was about one point four billion dollars: roughly nine thousand four hundred crore rupees at that year's average rate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Renamed Nuvoco Vistas and held by the founder's own company, it was listed in August twenty twenty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In twenty twenty-four, Nirma also bought control of a maker of pharmaceutical ingredients.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nuvoco reported twenty-seven million tonnes a year of cement capacity in the year to March twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then came Nirma's annual report of the twenty-eighth of May, twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In the year to March twenty twenty-six, the whole group's revenue was twelve thousand and five crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Indian company on its own made seven thousand and ninety-one crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Soda ash brought in two thousand five hundred and twenty crore rupees. Soaps and detergents: one thousand, eight hundred and forty-six crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The ingredient had overtaken the powder.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So did cheap win?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not simply. The giant copied the model and caught up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nirma's annual report of May twenty twenty-six says its economy focus exposes it to competition from unorganised players.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cheap has cheaper rivals.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The American bet: in the year to March twenty twenty-six, Nirma wrote down five hundred and thirty-three crore rupees on its US investment.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That year, the US business turned over two thousand, three hundred and seventy-one crore rupees, with a loss of two hundred and eleven crore.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In July to September twenty twenty-six, it set aside three hundred and forty-six crore rupees more, against a guarantee for its US subsidiary's loan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The company's reasons: an earthquake, COVID, California's regulations, and trade uncertainty.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is the picture as of the November twenty twenty-six results.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cheap powder has other costs: the Indian Institute of Science has urged cutting the phosphates that detergents add to lakes.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In April twenty twenty-six, Nirma's board proposed a demerger. In August twenty twenty-six, it withdrew it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its reason, in its own words: a change in business priorities.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what can be taken from it? Not advice: four observations.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A low price lasts only while the cost is low: the process, the pack, the route to the buyer.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A big rival can copy a price. Nirma's second defence was owning its raw materials.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same integration that protects a company at home can lose money abroad.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And every famous number needs its source and its date, like the price of that first kilo.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifty-seven years after that first kilo, a mass-market kilo was reported at ninety-three rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And soda ash, the powder's own ingredient, outsold the powder.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Cheap was never only a price. It was a cost, kept low.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/searles_mineral_facility_trona.jpg"
+   }
+  }
+ ]
+}

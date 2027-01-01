@@ -143,19 +143,41 @@ chapter's revealing move: pushed in on the report, pull-back to the pans): the a
 COMPUTED shares; the soda ash heap outgrows the powder heap; THE INGREDIENT OUTSELLS THE POWDER. 5F (75): answer C: OWNING ITS RAW
 MATERIALS (tick); plate D lights; NEXT: VI.
 
-**VI · WHAT CHEAP COSTS** (76-91; row 6, y 15,000, LEFT). Answers loop D; honest limits in a factual tone (no "fall" or
-"scandal"). 6A (76-78): the two dated share cards again (38% EACH, c.2001); the 2026 report line on a RECREATION card ("... exposes
-it to competition from unorganized players", 28 May 2026). 6B (79-83): the US bill as pans drained: ₹533 CR WRITTEN DOWN · FY2025-26;
-TURNOVER ₹2,371 CR · LOSS ₹211 CR · FY2025-26 (AOC-1); + ₹346 CR PROVIDED · JUL-SEP 2026 · RESULTS OF 5 NOV 2026 (≈ ₹879 CR IN TWO
-PERIODS · COMPUTED); the company's words (RECREATION: earthquake 2019, COVID, California regulation, trade uncertainty); AS OF THE
-NOVEMBER 2026 RESULTS. 6C (84-86): IISc · MARCH 2017 · PHOSPHATE BUILDERS AND LAKES · GENERAL, NOT ABOUT NIRMA'S FORMULA; DEMERGER ·
-APPROVED 15 APR 2026 · WITHDRAWN 25 AUG 2026 · "CHANGE IN BUSINESS PRIORITIES". 6D (87-91): NOT ADVICE · FOUR OBSERVATIONS: four tin
-plates lit one per line (PROCESS · PACK · ROUTE / OWNING THE RAW MATERIALS / THE SAME INTEGRATION, ABROAD / SOURCE AND DATE); a tick
-on loop D. `F.EDUCATION` in the world for the end screen.
+**VI · WHAT CHEAP COSTS** (BUILT, stage 4; lines 76-91; row 6, y 15,000, LEFT: 6A at x 27,000 ... 6F at 0). Answers loop D;
+honest limits in a factual tone (no "fall", "failure", "scandal"). Station types vary (cards + pouches, pans + plates, pans + a
+card, a diagram, a file + a card, tin plates). 6A (76-78) THE GIANT CAUGHT UP · c.2001: III's two dated share cards set down again
+(40% · 1997 · OUTLOOK; 38% EACH · c.2001 · PRAHALAD & HART; "?" until "giant" / "caught"), a rose ≠, DIFFERENT MEASURES / TWO
+SNAPSHOTS, NOT A LINE; the Board's Report on a RECREATION card (R12, 28 May 2026: "... exposes it to competition from unorganized
+players."); seven small plain unbranded pouches drop into dashed spots on "unorganised" (UNORGANISED PLAYERS · GENERIC PACKS · NO
+BRAND); EVEN CHEAPER RIVALS stencilled on "rivals". 6B (79-80) THE US BILL · IN PANS: 1 PAN = ₹100 CRORE / HERE A PAN HOLDS A
+CHARGE, NOT SALES; 5.33 of six pans fill rose and are struck on "thirty-three": ₹533 CR WRITTEN DOWN · FY2025-26 · 5.33 PANS · ON
+THE US HOLDING · STANDALONE · ANNUAL REPORT, 28 MAY 2026; V's photo P01 again with its credit (which US business), SEARLES VALLEY
+MINERALS · US SUBSIDIARY; line 80: two separate plates, never one axis: TURNOVER ₹2,371 CR and LOSS ₹211 CR (AFTER TAX ·
+FY2025-26 · AOC-1). 6C (81-83) JUL-SEP 2026 · THE REASONS GIVEN: nine pans, the FY26 5.33 pale and struck, 3.46 more fill rose on
+"forty-six": + ₹346 CR SET ASIDE · JUL-SEP 2026 · PROVIDED AGAINST A LOAN GUARANTEE · RESULTS OF 5 NOV 2026; ≈ ₹879 CR IN TWO
+PERIODS · ₹533 + ₹346 CR · COMPUTED on "guarantee" (the 8.79 pans rimmed rose); the company's reasons on a RECREATION card (R13, its
+words), marked on "earthquake", "COVID", "California's", "trade"; DATED · RESULTS OF 5 NOV 2026 stamped on "November". 6D (84)
+OTHER COSTS · PHOSPHATES IN WATER: a GENERIC drain-and-pond diagram (a plain pouch tips powder into a drain, grey water into a pond;
+foam and algal patches spread on "lakes"; NO particular lake): PHOSPHATE 'BUILDERS', FOAM · ALGAL BLOOM; IISc · ENVIS REPORT 108 ·
+MARCH 2017 · T.V. RAMACHANDRA AND COLLEAGUES · THE REPORT: RESTRICT PHOSPHATE-BASED DETERGENTS; a rose stamp GENERAL · NOT ABOUT
+NIRMA'S FORMULA. 6E (85-86) 2026 · A SCHEME, THEN NOT: a plain file NIRMA LTD · SCHEME OF DEMERGER / ALL OPERATING BUSINESSES /
+PROPOSED 15 APR 2026 / WITHDRAWN 25 AUG 2026 (each landing on its "twenty-six"); WITHDRAWN stamped on "withdrew"; R14 ("... in view of
+the change in business priorities") marked on "priorities". 6F (87-91) WHAT IT SHOWS · OBSERVATIONS: NOT ADVICE stencilled on
+"advice"; four tin plates, two by two, lit one per line (1 LOW PRICE, LOW COST: / PROCESS · PACK · ROUTE; 2 PRICES CAN BE COPIED; /
+OWNING THE RAW MATERIALS; 3 INTEGRATION: A SHIELD / AT HOME, A RISK ABROAD; 4 A SOURCE AND A DATE / ₹3 OR ₹3.50 · BY SOURCE); QUESTION
+D · ANSWERED: a NEW small plate D · CHEAP: DID IT LAST? · NOT SIMPLY (rose tick) · CHEAPER RIVALS · A US WRITE-DOWN; FOR EDUCATION
+ONLY · NOT FINANCIAL ADVICE painted in the world; NEXT: THE KILOS, AGAIN and the arrow out LEFT. The board's legend card (over U6 and
+the left of 6F) is left out.
 
-**FINALE** (92-94, the last 16 s = the end screen): U6's payoff, then ONE lift-off to an end composition LEFT of 54 %: 1A's two
-kilos return BIG (₹3 / ₹3.50 by source, ₹13) on their true-scale axis, joined by the ₹93 kilo (WHEEL 1 KG MRP · AS REPORTED 10 NOV
-2026) and a soda ash heap beside the powder heap (SODA ASH ₹2,520 CR > SOAPS AND DETERGENTS ₹1,846 CR · STANDALONE · FY2025-26):
-key values about **56 px cap height** at 1080p (L043's 30 px finale was sent back); the whole salt works small behind; FOR EDUCATION
-ONLY · NOT FINANCIAL ADVICE in the world. **The end screen**: nothing fixed in the right 40 % for the last 16 s; closing text left of
-about 54 %.
+**FINALE** (BUILT, stage 4; 92-94, the last 16 s = the end screen): U6's payoff (override: CLOSED · VI · WHAT CHEAP COSTS / CHEAPER
+RIVALS · A US WRITE-DOWN · A WITHDRAWN DEMERGER / ANSWER D: NOT SIMPLY) painted off frame from E(91) - 1.6, read about a second as
+the camera lands; then ONE lift-off (1.2 s, log zoom about a fixed point) to the end framing: the WHOLE salt works small at the
+bottom left (x 100-500 px, y 620-795 px at 1080p), a white enamel tin sheet above it (x 96-1,036, y 66-614) in three parts: 1A's
+two troughs BIG on 1A's own axis (₹0-14, nominal 1969 rupees): ₹3 (NIRMA'S SITE · OUTLOOK, 2017) and ₹3.50 (OUTLOOK, 1997 ·
+BUSINESS TODAY) BY SOURCE on "first", ₹13 (CHEAPEST BRAND · 1969) on "kilo"; on its OWN plate (never on the 1969 axis) a plain white
+pouch and ₹93 on "ninety-three": WHEEL 1 KG MRP · AS REPORTED 10 NOV 2026 · 2026 RUPEES · NOT ADJUSTED · NOT THE SAME PRODUCT OR
+PACK · 1969'S KILO ≈ 2× THIS / IN REAL TERMS · COMPUTED (two rows: the subject and direction on screen); the powder heap grows on "powder's" (> SOAPS + DETERGENTS ₹1,846 CR), the soda ash heap
+grows past it on "outsold" (SODA ASH ₹2,520 CR; areas to scale) · STANDALONE · FY2025-26 · ANNUAL REPORT, 28 MAY 2026. Key figures
+56 px caps, labels 20+ px caps (asserted); the closing rows right of the works from E(92) + 0.2: FOR EDUCATION ONLY / NOT FINANCIAL
+ADVICE / EVERY FIGURE / DATED AND SOURCED (24 / 22 px caps, 63-72 % of the height). Everything left of 54 % (asserted); the right
+40 % is the plain dry earth for the whole end screen. A slow 0.6 % push-in to the end.

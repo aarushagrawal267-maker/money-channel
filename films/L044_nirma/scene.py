@@ -166,7 +166,10 @@ def build_film(doc):
     for ch in range(1, NROW + 1):
         ux, uy = ulabel_xy(ch)
         kick, line, acc = payoff[ch]
-        t_h = t1(ch) - 0.20 if ch < NROW else ctx.t_final
+        # (stage 4, continuity) painted from E(last) - 1.60 while the camera is still on station F (the board off frame),
+        # so all three lines and the underline are whole before the camera turns to it (it lands at E + 0.55): no figure
+        # is ever seen typed letter by letter (stages 1-3 painted from E - 0.20: the third line was still being written)
+        t_h = t1(ch) - 1.60 if ch < NROW else ctx.t_final
         ctx.marks[ch] = film.add(PayoffBoard(ux, uy, t_h, kick, line, acc))
         ctx.marks[ch].tack = film.add(Flash(ux, uy - 80, PLATE_W - 120, PLATE_H - 120, t1(ch) + 1.00 if ch < NROW else t_h + 0.8,
                                             flash=0.12, shake=False))

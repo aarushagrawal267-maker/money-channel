@@ -71,3 +71,28 @@ Stage 3 (1 Jan 2027 UTC, chapters IV-V):
   clear44.py           (changed in stage 3) also counts items.PanGrid (its box) and items.CementBags (the rows of bags) as bars
   insert_block44_s4.py a TEMPLATE for stage 4 (STAGE3_MD5 = facts.py's md5 after stage 3, markers STAGE-4 BLOCK, reads
                        facts/stage4_block.py)
+
+Stage 4 (1 Jan 2027 UTC, chapter VI, the finale, continuity, sound, render, upload files):
+  facts/stage4_block.py  the STAGE-4 BLOCK of facts.py (every on-screen string of VI and the finale, asserted; U6's
+                       PAYOFF_OVERRIDE; RECREATION lines R12-R14 by _q2); insert with insert_block44_s4.py (STAGE3_MD5 =
+                       4612a10a4470b556ac3fb92d0063c58c; re-running replaces the block)
+  heroes44_s4.py       hero / typed of lines 76-94 from facts.py (asserts the voice fields of all 94 lines against
+                       script_voiced.json); then make_beats.py (0 warnings)
+  ucheck44.py          is each U board off frame while its payoff is painted, and when is it whole in frame? (PROJECT)
+  camdump44.py         the camera + light of every frame f0..f1 of one build as .npy (frames rendered before a chapter was built
+                       stay valid if two dumps match: stage 4 compared frames 0-10,623: max difference 0)
+  cuekinds44.py        which item classes cue which sounds, and how often (to write finale.py's VOICE table)
+  seeksheet44.py       seek-based frames (-ss before -i) from a long render on one sheet; KEEP=1 keeps the full frames
+  word_mask44.py, mix_check44.py, endcheck44.py, rechunk44.py   L043's word_mask35 / mix_check35 / endcheck35 / rechunk43
+                       (same usage): per-word voice vs score + effects in 1-4 kHz; Whisper medium.en on the final mix line by
+                       line; the end screen's right 40 %; re-render named chunks and splice them into out/final.mp4
+  desc_measure44.py    the description as pipeline/upload.py build_body builds it with the chapters (run from pipeline/)
+  make_meta44.py       (changed in stage 4) the chapter at line 79 retitled ("US write-down, phosphates and a withdrawn demerger"),
+                       line 76's "What cheap costs: cheaper rivals"; the description dated for the air date (the US business
+                       named with its FY2025-26 turnover and loss, the demerger proposed / withdrawn, IISc general, the
+                       recreations / maps / sound note); the thumbnail note (stage 4 chose 1A at 14.3 s)
+  In the film folder (stage 4): render_final.py (31 fixed chunks, a cut at frame 10,624), make_sfx.py, make_score.py,
+  mix_final.py, burn_captions_end.py (L043's methods, this film's sounds, score and end-screen centre 29.5 %).
+  (review fix, 1 Jan 2027) facts/stage4_block.py: S7_REAL is a pair ("1969'S KILO ≈ 2× THIS", "IN REAL TERMS · COMPUTED"), asserted
+                       with the ratio's direction; heroes44_s4.py joins both rows into line 92's typed; finale.py draws them as two
+                       rows (the heaps, sheet, works and closing rows 20 px lower); c029-c030 re-rendered with rechunk44.py

@@ -51,23 +51,27 @@ DESC = (
     "And what did it cost?\n\n"
     "Notes on the figures:\n"
     "- The twist is COMPUTED with the World Bank's consumer price index for India (1969 to 2025, prices x53.3): the ₹3 to "
-    "₹3.50 kilo of 1969 is about ₹160 to ₹186 in 2025 rupees, nearly twice the ₹93 reported for a 1 kg pack of Wheel on 10 "
-    "Nov 2026. Different products and packs; CPI to 2025 only.\n"
+    "₹3.50 kilo of 1969 is about ₹160 to ₹186 in 2025 rupees, nearly twice the ₹93 MRP of a 1 kg pack of Wheel as "
+    "reported on 10 Nov 2026. Different products and packs; CPI to 2025 only.\n"
     "- Nirma Ltd, FY2025-26 (annual report of 28 May 2026): consolidated revenue ₹12,005 crore (the group, incl. the US "
     "business and pharma); standalone (the India company) ₹7,091 crore, of which soda ash ₹2,520 crore and soaps and "
     "detergents ₹1,846 crore. US charges: ₹533 crore written down (FY2025-26) and ₹346 crore provided in Jul-Sep 2026 "
-    "(results of 5 Nov 2026). A demerger was approved on 15 Apr 2026 and withdrawn on 25 Aug 2026.\n"
+    "(results of 5 Nov 2026), on its US business, Searles Valley Minerals (Trona, California; bought Dec 2007), whose own "
+    "FY2025-26 turnover was ₹2,371 crore with a loss of ₹211 crore; causes in the company's words. The board proposed a "
+    "demerger on 15 Apr 2026 and withdrew it on 25 Aug 2026 ('change in business priorities').\n"
     "- Market shares are dated snapshots from different measures (Outlook, Oct 1997: 40%; Prahalad and Hart, Jan 2002: "
     "38% each), never one line. Wheel: launched 'in the 1980s' (HUL). Nuvoco: 27 million tonnes a year in FY2025-26 "
     "(reported 12 Oct 2026). Website capacities are the company's own undated figures (read 31 Dec 2026).\n"
-    "- Also computed: shares of price and revenue, ratios, and ~₹9,400 crore for Lafarge India's ~$1.4 billion enterprise "
-    "value (2016 average rate).\n\n"
+    "- IISc (Mar 2017) on detergent phosphates and lakes is a general finding, not about Nirma's formula.\n"
+    "- Also computed: shares of price and revenue, ratios, ~₹879 crore for the two US charges together, and ~₹9,400 crore "
+    "for Lafarge India's ~$1.4 billion enterprise value (2016 average rate).\n"
+    "- Documents shown on screen are recreations drawn for this video; quoted words are from the originals. Maps: "
+    "Natural Earth (public domain) via world-atlas (ISC).\n\n"
     "Sources (short): Nirma Ltd website and annual report 2025-26 (28 May 2026); half-year results (5 Nov 2026); Nuvoco "
     "DRHP (May 2021); BIS IS 4955 (2001); Supreme Court (17 Sep 1991) citing the 1981 Gujarat High Court case; World Bank "
     "CPI (Dec 2026); HUL chronology, Wheel page, FY26 results (30 Apr 2026); Prahalad and Hart (Jan 2002); INSEAD (Dec 2002) "
     "and Darden (Sep 2004) case abstracts; Outlook (1997, 2017); Business Today; The Better India (2019); afaqs (Dec 2025); "
-    "LafargeHolcim (Jul 2016); Daily Jagran/PTI and BW Retail World (10 Nov 2026); IISc (Mar 2017). Full list with links "
-    "in meta.json.\n\n"
+    "LafargeHolcim (Jul 2016); Daily Jagran/PTI and BW Retail World (10 Nov 2026); IISc (Mar 2017).\n\n"
     "For education only. Not financial advice.\n\n"
     "#Nirma #BusinessCaseStudy #IndianBusiness #SodaAsh #NirmaSuccessStory"
 )
@@ -76,7 +80,8 @@ CHAPTERS = [("Nirma's 1969 kilo: ₹3 or ₹3.50 vs ₹13, in real terms", 1), (
             ("How it was cheaper: pack, selling, process, rules", 26), ("The giant's answer: Wheel", 35),
             ("Market share: two dated snapshots", 43), ("Making the ingredients: LAB and soda ash", 48),
             ("Soda ash in California", 61), ("Cement: Nimbol, Lafarge India, Nuvoco", 64),
-            ("FY2025-26: soda ash outsells the powder", 70), ("What cheap costs", 76), ("The US bill", 79),
+            ("FY2025-26: soda ash outsells the powder", 70), ("What cheap costs: cheaper rivals", 76),
+            ("US write-down, phosphates and a withdrawn demerger", 79),
             ("Four observations, not advice", 87), ("Back to the first kilo", 92)]
 LOC = {
     "es": dict(title="Nirma: de una bicicleta a la ceniza de sosa y el cemento",
@@ -143,14 +148,15 @@ meta = {
              "Every 'today' figure dated on screen; CONSOLIDATED / STANDALONE labelled; the voice dates every results figure "
              "and never says today / now / currently / this year / latest (Nirma's Oct-Dec 2026 results may land about 11 Feb "
              "2027)."),
-    "photos": "See photos.json: no photograph in chapter I (the film is drawn); three RECREATION cards in chapter I (R1 Nirma's "
-              "website line, R2 the IS 4955 foreword, R3 the Darden case abstract). P01 (Searles Valley Minerals, Trona) is a lead "
-              "for chapter V if a later stage can fetch it with its licence.",
+    "photos": "See photos.json: one photograph, P01 (a Searles Valley Minerals facility, Trona, California; Mds08011, CC BY 4.0, "
+              "Wikimedia Commons), shown in 5A and again in 6B with its credit on screen; fourteen RECREATION cards R1-R14 (real "
+              "words only); everything else drawn in code.",
     "thumbnail": {"big": "CHEAP — AND STILL IN BUSINESS?", "line": "₹3–₹3.50 vs ₹13 a kilo, 1969 (by source)",
                   "color": "rose", "photo": None,
                   "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with both "
                           "troughs filled (₹3 and ₹3.50 by source, ₹13), the quarters and the painted question. Not the 163 "
-                          "Short's '₹3 vs ₹13' coins. Stage 4 picks the frame on the render and LOOKS at the png"},
+                          "Short's '₹3 vs ₹13' coins. Stage 4 compared (a) this frame (14.3 s) and (b) the finale's landed composition "
+                          "(449.0 s) at 540 px wide and chose (a): bigger type, one clear contrast, nothing mid-move, no '?'"},
     "thumb_t": meta_old.get("thumb_t", round(seg[5]["end"] - 0.4, 1)),
     "chapters": [{"title": t, "line": l} for (t, l) in CHAPTERS],
     "end_screen": {"start": es0, "end": round(es0 + 16.0, 3), "after_line": 91,
