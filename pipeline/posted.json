@@ -3510,5 +3510,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "L041_home_loan",
+    "video_id": "doGogoIKWYo",
+    "url": "https://youtu.be/doGogoIKWYo",
+    "title": "Home Loan EMI Explained: Why ₹50 Lakh Costs ₹1.04 Crore",
+    "uploaded_at": "2027-01-01T03:03:37Z",
+    "publish_at": "2027-02-08T18:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

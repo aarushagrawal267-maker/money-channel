@@ -54,7 +54,7 @@
   "tag": "ILLUSTRATION · 20 YEARS · 8.5%",
   "color": "society green",
   "photo": null,
-  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with WHY DOES ₹50 LAKH / COST ₹1.04 CRORE?, the two bars on one scale with the red-oxide interest block and ₹54.1 LAKH landed. Stage 4 picks the frame on the render and LOOKS at the png"
+  "note": "the real thumbnail is the film's own hook frame at thumb_t 21.3 s (tools/film_thumb.py, from out/final.mp4): station 1A with WHY DOES ₹50 LAKH / COST ₹1.04 CRORE?, the two bars on one scale with the red-oxide ₹54.1 LAKH INTEREST block, ₹54.1 LAKH > ₹50 LAKH and the ₹43,391 tread, everything landed and still. Chosen in stage 4 on the render over 1B's ₹52.1 / ₹35.0 LAKH (29.2 s) and 1D's 82% INTEREST (68.5 s), compared at 540 px"
  },
  "currency": "INR (lakh / crore)",
  "scenes": [
