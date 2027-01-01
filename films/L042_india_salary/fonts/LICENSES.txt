@@ -1,0 +1,18 @@
+L042_india_salary fonts (all from the google/fonts repository, fetched 1 Jan 2027 UTC, static files as published there). All SIL
+Open Font License 1.1 (the OFL texts are in the same google/fonts folders: ofl/kanit/OFL.txt, ofl/amiko/OFL.txt, ofl/karma/OFL.txt),
+except hand.ttf (Apache License 2.0). None of these families was used by an earlier film (checked against films/*/fonts/LICENSES.txt).
+fig.ttf:    Kanit Bold, Copyright 2020 The Kanit Project Authors (https://github.com/cadsondemak/kanit),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/kanit/Kanit-Bold.ttf
+            (hero figures painted on the platform, sign numerals; caps 0.644 em; has ₹ ≈ × · – → ½ ≠ ÷ ≤)
+head.ttf:   Kanit SemiBold, same family and licence, .../ofl/kanit/Kanit-SemiBold.ttf (headings, boards, the hook)
+cond.ttf:   Amiko Regular, Copyright (c) 2012, Impallari Type (www.impallari.com),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/amiko/Amiko-Regular.ttf (notes; caps 0.696 em; ₹ ≈ × · – ½ ≠; NO →)
+condb.ttf:  Amiko Bold, same family and licence, .../ofl/amiko/Amiko-Bold.ttf (labels, source lines, slips)
+label.ttf:  Amiko Bold (as condb)
+labelm.ttf: Amiko Regular (as cond)
+serif.ttf:  Karma Regular, Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com),
+            https://raw.githubusercontent.com/google/fonts/main/ofl/karma/Karma-Regular.ttf
+            (printed card tickets, RECREATION cards; caps 0.677 em; ₹ ≈ × · – ½ ≠; NO →)
+serifb.ttf: Karma SemiBold, same family and licence, .../ofl/karma/Karma-SemiBold.ttf
+hand.ttf:   Homemade Apple, Apache License 2.0, https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf
+            (copied from films/L041_home_loan/fonts; not used by this film's items)

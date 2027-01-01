@@ -1,0 +1,863 @@
+{
+  "total_duration": 461.828,
+  "lead_in": 0.4,
+  "tail_out": 5.364,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T1_hook_three_worlds",
+      "caption": "India's official average salary: \u20b922,699 a month.",
+      "vo": "India's official average salary: twenty-two thousand, six hundred and ninety-nine rupees a month.",
+      "start": 0.4,
+      "end": 4.535,
+      "duration": 4.135
+    },
+    {
+      "id": 2,
+      "scene": "T1_hook_three_worlds",
+      "caption": "It comes from the latest annual Periodic Labour Force Survey: January to December 2025, released in March 2026.",
+      "vo": "It comes from the latest annual Periodic Labour Force Survey: January to December twenty twenty-five, released in March twenty twenty-six.",
+      "start": 4.935,
+      "end": 11.731,
+      "duration": 6.797
+    },
+    {
+      "id": 3,
+      "scene": "T1_hook_three_worlds",
+      "caption": "But picture India's workers as a hundred people.",
+      "vo": "But picture India's workers as a hundred people.",
+      "start": 12.181,
+      "end": 14.148,
+      "duration": 1.966
+    },
+    {
+      "id": 4,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Fewer than one in four of them has a regular wage or salaried job.",
+      "vo": "Fewer than one in four of them has a regular wage or salaried job.",
+      "start": 14.498,
+      "end": 17.582,
+      "duration": 3.084
+    },
+    {
+      "id": 5,
+      "scene": "T1_hook_three_worlds",
+      "caption": "That average is theirs alone.",
+      "vo": "That average is theirs alone.",
+      "start": 17.982,
+      "end": 19.809,
+      "duration": 1.827
+    },
+    {
+      "id": 6,
+      "scene": "T1_hook_three_worlds",
+      "caption": "So what do the other three in four earn, and why can't they share one chart?",
+      "vo": "So what do the other three in four earn, and why can't they share one chart?",
+      "start": 20.509,
+      "end": 24.387,
+      "duration": 3.878
+    },
+    {
+      "id": 7,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Even among the salaried, is the average typical?",
+      "vo": "Even among the salaried, is the average typical?",
+      "start": 24.787,
+      "end": 27.392,
+      "duration": 2.604
+    },
+    {
+      "id": 8,
+      "scene": "T1_hook_three_worlds",
+      "caption": "And pay rose every year. But did it beat prices?",
+      "vo": "And pay rose every year. But did it beat prices?",
+      "start": 27.792,
+      "end": 30.37,
+      "duration": 2.578
+    },
+    {
+      "id": 9,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Start with the three worlds of work.",
+      "vo": "Start with the three worlds of work.",
+      "start": 31.27,
+      "end": 32.841,
+      "duration": 1.571
+    },
+    {
+      "id": 10,
+      "scene": "T1_hook_three_worlds",
+      "caption": "On average in 2025, about 61.6 crore people aged fifteen and over were working: some 616 million.",
+      "vo": "On average in twenty twenty-five, about sixty-one point six crore people aged fifteen and over were working: some six hundred and sixteen million.",
+      "start": 33.291,
+      "end": 40.589,
+      "duration": 7.298
+    },
+    {
+      "id": 11,
+      "scene": "T1_hook_three_worlds",
+      "caption": "So each of the hundred stands for about 62 lakh people.",
+      "vo": "So each of the hundred stands for about sixty-two lakh people.",
+      "start": 40.989,
+      "end": 44.23,
+      "duration": 3.241
+    },
+    {
+      "id": 12,
+      "scene": "T1_hook_three_worlds",
+      "caption": "The biggest world: fifty-six in a hundred are self-employed.",
+      "vo": "The biggest world: fifty-six in a hundred are self-employed.",
+      "start": 44.73,
+      "end": 47.61,
+      "duration": 2.88
+    },
+    {
+      "id": 13,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Most work on their own account or employ others; about sixteen in a hundred help, unpaid, in a family enterprise.",
+      "vo": "Most work on their own account or employ others; about sixteen in a hundred help, unpaid, in a family enterprise.",
+      "start": 47.96,
+      "end": 53.472,
+      "duration": 5.512
+    },
+    {
+      "id": 14,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Twenty in a hundred do casual labour, paid for the days they work.",
+      "vo": "Twenty in a hundred do casual labour, paid for the days they work.",
+      "start": 53.872,
+      "end": 57.369,
+      "duration": 3.497
+    },
+    {
+      "id": 15,
+      "scene": "T1_hook_three_worlds",
+      "caption": "And twenty-four have a regular wage or salary.",
+      "vo": "And twenty-four have a regular wage or salary.",
+      "start": 57.769,
+      "end": 60.115,
+      "duration": 2.346
+    },
+    {
+      "id": 16,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Each world measures its money differently.",
+      "vo": "Each world measures its money differently.",
+      "start": 60.715,
+      "end": 62.485,
+      "duration": 1.77
+    },
+    {
+      "id": 17,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Salaried workers report the last calendar month's pay: \u20b922,699, on average.",
+      "vo": "Salaried workers report the last calendar month's pay: twenty-two thousand, six hundred and ninety-nine rupees, on average.",
+      "start": 62.885,
+      "end": 68.182,
+      "duration": 5.297
+    },
+    {
+      "id": 18,
+      "scene": "T1_hook_three_worlds",
+      "caption": "The self-employed report gross earnings for the last thirty days: \u20b914,861.",
+      "vo": "The self-employed report gross earnings for the last thirty days: fourteen thousand, eight hundred and sixty-one rupees.",
+      "start": 68.582,
+      "end": 74.591,
+      "duration": 6.009
+    },
+    {
+      "id": 19,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Casual labourers report earnings per day worked: \u20b9453.",
+      "vo": "Casual labourers report earnings per day worked: four hundred and fifty-three rupees.",
+      "start": 74.991,
+      "end": 78.748,
+      "duration": 3.757
+    },
+    {
+      "id": 20,
+      "scene": "T1_hook_three_worlds",
+      "caption": "A month, thirty days of gross earnings, a single day.",
+      "vo": "A month, thirty days of gross earnings, a single day.",
+      "start": 79.298,
+      "end": 82.174,
+      "duration": 2.876
+    },
+    {
+      "id": 21,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Days worked vary, so a day's wage is not a month's pay.",
+      "vo": "Days worked vary, so a day's wage is not a month's pay.",
+      "start": 82.574,
+      "end": 85.815,
+      "duration": 3.241
+    },
+    {
+      "id": 22,
+      "scene": "T1_hook_three_worlds",
+      "caption": "These three can never be added, averaged, or put on one scale.",
+      "vo": "These three can never be added, averaged, or put on one scale.",
+      "start": 86.215,
+      "end": 89.512,
+      "duration": 3.297
+    },
+    {
+      "id": 23,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Place changes the mix: in cities, about forty-eight workers in a hundred are salaried; in villages, about fourteen.",
+      "vo": "Place changes the mix: in cities, about forty-eight workers in a hundred are salaried; in villages, about fourteen.",
+      "start": 90.112,
+      "end": 96.08,
+      "duration": 5.968
+    },
+    {
+      "id": 24,
+      "scene": "T1_hook_three_worlds",
+      "caption": "So the other three in four earn in other ways, by other measures.",
+      "vo": "So the other three in four earn in other ways, by other measures.",
+      "start": 96.53,
+      "end": 99.907,
+      "duration": 3.376
+    },
+    {
+      "id": 25,
+      "scene": "T1_hook_three_worlds",
+      "caption": "Now, inside the salaried world: how typical is its average?",
+      "vo": "Now, inside the salaried world: how typical is its average?",
+      "start": 100.307,
+      "end": 103.692,
+      "duration": 3.386
+    },
+    {
+      "id": 26,
+      "scene": "T2_average_typical",
+      "caption": "An average adds everyone up and divides, so a few big earners can pull it up.",
+      "vo": "An average adds everyone up and divides, so a few big earners can pull it up.",
+      "start": 106.492,
+      "end": 110.247,
+      "duration": 3.755
+    },
+    {
+      "id": 27,
+      "scene": "T2_average_typical",
+      "caption": "Split the salaried by job, and the group averages run from \u20b912,270 a month to \u20b950,408.",
+      "vo": "Split the salaried by job, and the group averages run from twelve thousand, two hundred and seventy rupees a month to fifty thousand, four hundred and eight.",
+      "start": 110.647,
+      "end": 117.717,
+      "duration": 7.07
+    },
+    {
+      "id": 28,
+      "scene": "T2_average_typical",
+      "caption": "Elementary occupations at the bottom, managers at the top: about four times apart.",
+      "vo": "Elementary occupations at the bottom, managers at the top: about four times apart.",
+      "start": 118.117,
+      "end": 122.672,
+      "duration": 4.555
+    },
+    {
+      "id": 29,
+      "scene": "T2_average_typical",
+      "caption": "Five of the nine groups sit below the overall average.",
+      "vo": "Five of the nine groups sit below the overall average.",
+      "start": 123.072,
+      "end": 125.591,
+      "duration": 2.519
+    },
+    {
+      "id": 30,
+      "scene": "T2_average_typical",
+      "caption": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
+      "vo": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
+      "start": 125.991,
+      "end": 130.603,
+      "duration": 4.613
+    },
+    {
+      "id": 31,
+      "scene": "T2_average_typical",
+      "caption": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
+      "vo": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
+      "start": 131.053,
+      "end": 135.476,
+      "duration": 4.423
+    },
+    {
+      "id": 32,
+      "scene": "T2_average_typical",
+      "caption": "For the middle, there is a research estimate: the World Inequality Lab's, for 2022-23.",
+      "vo": "For the middle, there is a research estimate: the World Inequality Lab's, for twenty twenty-two to twenty-three.",
+      "start": 135.976,
+      "end": 141.718,
+      "duration": 5.742
+    },
+    {
+      "id": 33,
+      "scene": "T2_average_typical",
+      "caption": "It measures income per adult, before tax: not salary.",
+      "vo": "It measures income per adult, before tax: not salary.",
+      "start": 142.118,
+      "end": 145.254,
+      "duration": 3.136
+    },
+    {
+      "id": 34,
+      "scene": "T2_average_typical",
+      "caption": "The average adult: about \u20b92.35 lakh a year.",
+      "vo": "The average adult: about two point three five lakh rupees a year.",
+      "start": 145.654,
+      "end": 148.925,
+      "duration": 3.271
+    },
+    {
+      "id": 35,
+      "scene": "T2_average_typical",
+      "caption": "The adult exactly in the middle, the median: about \u20b91.05 lakh.",
+      "vo": "The adult exactly in the middle, the median: about one point zero five lakh.",
+      "start": 149.325,
+      "end": 153.671,
+      "duration": 4.347
+    },
+    {
+      "id": 36,
+      "scene": "T2_average_typical",
+      "caption": "The average is more than twice the median.",
+      "vo": "The average is more than twice the median.",
+      "start": 154.071,
+      "end": 155.911,
+      "duration": 1.84
+    },
+    {
+      "id": 37,
+      "scene": "T2_average_typical",
+      "caption": "In the researchers' words, one would have to be at nearly the 90th percentile to earn the average income in India.",
+      "vo": "In the researchers' words, one would have to be at nearly the ninetieth percentile to earn the average income in India.",
+      "start": 156.361,
+      "end": 161.722,
+      "duration": 5.361
+    },
+    {
+      "id": 38,
+      "scene": "T2_average_typical",
+      "caption": "The top tenth of adults got 57.7% of national income; the bottom half, 15%.",
+      "vo": "The top tenth of adults got fifty-seven point seven percent of national income; the bottom half, fifteen percent.",
+      "start": 162.222,
+      "end": 167.893,
+      "duration": 5.67
+    },
+    {
+      "id": 39,
+      "scene": "T2_average_typical",
+      "caption": "So no, an average is not the typical earner: a few high figures lift it.",
+      "vo": "So no, an average is not the typical earner: a few high figures lift it.",
+      "start": 168.393,
+      "end": 172.381,
+      "duration": 3.988
+    },
+    {
+      "id": 40,
+      "scene": "T2_average_typical",
+      "caption": "And pay rose every year. Did it beat prices?",
+      "vo": "And pay rose every year. Did it beat prices?",
+      "start": 172.831,
+      "end": 175.401,
+      "duration": 2.57
+    },
+    {
+      "id": 41,
+      "scene": "T3_nominal_real",
+      "caption": "In 2022, the salaried average was \u20b919,316 a month.",
+      "vo": "In twenty twenty-two, the salaried average was nineteen thousand, three hundred and sixteen rupees a month.",
+      "start": 178.201,
+      "end": 183.025,
+      "duration": 4.824
+    },
+    {
+      "id": 42,
+      "scene": "T3_nominal_real",
+      "caption": "By 2024, it was \u20b921,455: up 11.1%.",
+      "vo": "By twenty twenty-four, it was twenty-one thousand, four hundred and fifty-five: up eleven point one percent.",
+      "start": 183.425,
+      "end": 188.06,
+      "duration": 4.635
+    },
+    {
+      "id": 43,
+      "scene": "T3_nominal_real",
+      "caption": "But prices, by the statistics ministry's consumer price index, rose 10.9%.",
+      "vo": "But prices, by the statistics ministry's consumer price index, rose ten point nine percent.",
+      "start": 188.46,
+      "end": 193.816,
+      "duration": 5.356
+    },
+    {
+      "id": 44,
+      "scene": "T3_nominal_real",
+      "caption": "So two years of raises bought about 0.2% more.",
+      "vo": "So two years of raises bought about zero point two percent more.",
+      "start": 194.216,
+      "end": 197.635,
+      "duration": 3.419
+    },
+    {
+      "id": 45,
+      "scene": "T3_nominal_real",
+      "caption": "Then 2025: pay up 5.8%, prices only 2.2%, with inflation as low as a quarter of one percent in October.",
+      "vo": "Then twenty twenty-five: pay up five point eight percent, prices only two point two percent, with inflation as low as a quarter of one percent in October.",
+      "start": 198.185,
+      "end": 205.967,
+      "duration": 7.782
+    },
+    {
+      "id": 46,
+      "scene": "T3_nominal_real",
+      "caption": "Real pay rose about 3.5% in that one year.",
+      "vo": "Real pay rose about three point five percent in that one year.",
+      "start": 206.367,
+      "end": 209.034,
+      "duration": 2.667
+    },
+    {
+      "id": 47,
+      "scene": "T3_nominal_real",
+      "caption": "But the survey's design changed in 2025, and the ministry says its results may not be strictly comparable.",
+      "vo": "But the survey's design changed in twenty twenty-five, and the ministry says its results may not be strictly comparable.",
+      "start": 209.434,
+      "end": 214.494,
+      "duration": 5.061
+    },
+    {
+      "id": 48,
+      "scene": "T3_nominal_real",
+      "caption": "In 2025 prices, that first \u20b919,316 is worth \u20b921,889: most of the rise was prices.",
+      "vo": "In twenty twenty-five prices, that first nineteen thousand, three hundred and sixteen is worth twenty-one thousand, eight hundred and eighty-nine rupees: most of the rise was prices.",
+      "start": 214.994,
+      "end": 222.98,
+      "duration": 7.986
+    },
+    {
+      "id": 49,
+      "scene": "T3_nominal_real",
+      "caption": "The older survey agrees, comparing the same three months six years apart.",
+      "vo": "The older survey agrees, comparing the same three months six years apart.",
+      "start": 223.48,
+      "end": 227.57,
+      "duration": 4.09
+    },
+    {
+      "id": 50,
+      "scene": "T3_nominal_real",
+      "caption": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
+      "vo": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
+      "start": 227.97,
+      "end": 232.149,
+      "duration": 4.178
+    },
+    {
+      "id": 51,
+      "scene": "T3_nominal_real",
+      "caption": "Casual daily wages rose about 22%, from a low base.",
+      "vo": "Casual daily wages rose about twenty-two percent, from a low base.",
+      "start": 232.549,
+      "end": 235.76,
+      "duration": 3.211
+    },
+    {
+      "id": 52,
+      "scene": "T3_nominal_real",
+      "caption": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
+      "vo": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
+      "start": 236.21,
+      "end": 242.032,
+      "duration": 5.822
+    },
+    {
+      "id": 53,
+      "scene": "T3_nominal_real",
+      "caption": "So did pay beat prices? Barely, until 2025.",
+      "vo": "So did pay beat prices? Barely, until twenty twenty-five.",
+      "start": 242.482,
+      "end": 245.544,
+      "duration": 3.062
+    },
+    {
+      "id": 54,
+      "scene": "T3_nominal_real",
+      "caption": "If the average barely moves, what does move one person's pay?",
+      "vo": "If the average barely moves, what does move one person's pay?",
+      "start": 245.994,
+      "end": 249.203,
+      "duration": 3.209
+    },
+    {
+      "id": 55,
+      "scene": "T4_what_moves",
+      "caption": "First, place. Salaried workers in cities averaged \u20b926,247 a month; in villages, \u20b917,841.",
+      "vo": "First, place. Salaried workers in cities averaged twenty-six thousand, two hundred and forty-seven rupees a month; in villages, seventeen thousand, eight hundred and forty-one.",
+      "start": 252.003,
+      "end": 261.156,
+      "duration": 9.154
+    },
+    {
+      "id": 56,
+      "scene": "T4_what_moves",
+      "caption": "About one and a half times as much.",
+      "vo": "About one and a half times as much.",
+      "start": 261.556,
+      "end": 263.202,
+      "duration": 1.646
+    },
+    {
+      "id": 57,
+      "scene": "T4_what_moves",
+      "caption": "Then the job: the group averages spanned about four times.",
+      "vo": "Then the job: the group averages spanned about four times.",
+      "start": 263.602,
+      "end": 266.719,
+      "duration": 3.117
+    },
+    {
+      "id": 58,
+      "scene": "T4_what_moves",
+      "caption": "Then gender. Women in salaried jobs averaged \u20b918,353; men, \u20b924,217.",
+      "vo": "Then gender. Women in salaried jobs averaged eighteen thousand, three hundred and fifty-three rupees; men, twenty-four thousand, two hundred and seventeen.",
+      "start": 267.169,
+      "end": 275.468,
+      "duration": 8.299
+    },
+    {
+      "id": 59,
+      "scene": "T4_what_moves",
+      "caption": "About \u20b976 for every \u20b9100: a gap between group averages, across different jobs, places and hours.",
+      "vo": "About seventy-six rupees for every hundred: a gap between group averages, across different jobs, places and hours.",
+      "start": 275.868,
+      "end": 282.335,
+      "duration": 6.466
+    },
+    {
+      "id": 60,
+      "scene": "T4_what_moves",
+      "caption": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
+      "vo": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
+      "start": 282.735,
+      "end": 287.379,
+      "duration": 4.645
+    },
+    {
+      "id": 61,
+      "scene": "T4_what_moves",
+      "caption": "So it does not show unequal pay for the same work.",
+      "vo": "So it does not show unequal pay for the same work.",
+      "start": 287.779,
+      "end": 290.383,
+      "duration": 2.604
+    },
+    {
+      "id": 62,
+      "scene": "T4_what_moves",
+      "caption": "Then paperwork. Among salaried employees outside farming in 2025, 58.2% had no written job contract.",
+      "vo": "Then paperwork. Among salaried employees outside farming in twenty twenty-five, fifty-eight point two percent had no written job contract.",
+      "start": 290.883,
+      "end": 297.028,
+      "duration": 6.145
+    },
+    {
+      "id": 63,
+      "scene": "T4_what_moves",
+      "caption": "47.3% were not eligible for paid leave, and 51.7% for any social security benefit.",
+      "vo": "Forty-seven point three percent were not eligible for paid leave, and fifty-one point seven percent for any social security benefit.",
+      "start": 297.428,
+      "end": 303.32,
+      "duration": 5.892
+    },
+    {
+      "id": 64,
+      "scene": "T4_what_moves",
+      "caption": "The rules are changing. The four Labour Codes, which took effect on 21 November 2025, require appointment letters.",
+      "vo": "The rules are changing. The four Labour Codes, which took effect on the twenty-first of November, twenty twenty-five, require appointment letters.",
+      "start": 303.82,
+      "end": 310.116,
+      "duration": 6.297
+    },
+    {
+      "id": 65,
+      "scene": "T4_what_moves",
+      "caption": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
+      "vo": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
+      "start": 310.516,
+      "end": 315.083,
+      "duration": 4.566
+    },
+    {
+      "id": 66,
+      "scene": "T4_what_moves",
+      "caption": "The old floor, \u20b9176 a day, was only advisory.",
+      "vo": "The old floor, a hundred and seventy-six rupees a day, was only advisory.",
+      "start": 315.483,
+      "end": 319.177,
+      "duration": 3.694
+    },
+    {
+      "id": 67,
+      "scene": "T4_what_moves",
+      "caption": "One more mirror: the income-tax returns people file.",
+      "vo": "One more mirror: the income-tax returns people file.",
+      "start": 319.627,
+      "end": 322.269,
+      "duration": 2.642
+    },
+    {
+      "id": 68,
+      "scene": "T5_tax_mirror",
+      "caption": "Most workers never file an income-tax return.",
+      "vo": "Most workers never file an income-tax return.",
+      "start": 325.069,
+      "end": 327.325,
+      "duration": 2.256
+    },
+    {
+      "id": 69,
+      "scene": "T5_tax_mirror",
+      "caption": "In one official breakdown, a few years old, individuals filed 6.37 crore returns.",
+      "vo": "In one official breakdown, a few years old, individuals filed six point three seven crore returns.",
+      "start": 327.725,
+      "end": 332.58,
+      "duration": 4.855
+    },
+    {
+      "id": 70,
+      "scene": "T5_tax_mirror",
+      "caption": "That was about ninety percent more than eight years before.",
+      "vo": "That was about ninety percent more than eight years before.",
+      "start": 332.98,
+      "end": 335.553,
+      "duration": 2.573
+    },
+    {
+      "id": 71,
+      "scene": "T5_tax_mirror",
+      "caption": "More than half, 3.47 crore, declared gross total income of up to \u20b95 lakh a year.",
+      "vo": "More than half, three point four seven crore, declared gross total income of up to five lakh rupees a year.",
+      "start": 335.953,
+      "end": 341.069,
+      "duration": 5.116
+    },
+    {
+      "id": 72,
+      "scene": "T5_tax_mirror",
+      "caption": "And the department notes that people below the taxable limit may not be filing at all.",
+      "vo": "And the department notes that people below the taxable limit may not be filing at all.",
+      "start": 341.469,
+      "end": 344.752,
+      "duration": 3.282
+    },
+    {
+      "id": 73,
+      "scene": "T5_tax_mirror",
+      "caption": "The average declared was about \u20b97 lakh a year: a figure for filers only.",
+      "vo": "The average declared was about seven lakh rupees a year: a figure for filers only.",
+      "start": 345.202,
+      "end": 349.249,
+      "duration": 4.047
+    },
+    {
+      "id": 74,
+      "scene": "T5_tax_mirror",
+      "caption": "At the very top, in a later year, over 2.16 lakh people declared more than \u20b91 crore.",
+      "vo": "At the very top, in a later year, over two point one six lakh people declared more than one crore rupees.",
+      "start": 349.699,
+      "end": 355.175,
+      "duration": 5.476
+    },
+    {
+      "id": 75,
+      "scene": "T5_tax_mirror",
+      "caption": "Then the tax line, under the rules for the tax years 2025-26 and 2026-27.",
+      "vo": "Then the tax line, under the rules for the tax years twenty twenty-five to twenty-six and twenty twenty-six to twenty-seven.",
+      "start": 355.675,
+      "end": 361.063,
+      "duration": 5.389
+    },
+    {
+      "id": 76,
+      "scene": "T5_tax_mirror",
+      "caption": "In the new regime, no income tax is due up to \u20b912 lakh a year.",
+      "vo": "In the new regime, no income tax is due up to twelve lakh rupees a year.",
+      "start": 361.413,
+      "end": 365.179,
+      "duration": 3.766
+    },
+    {
+      "id": 77,
+      "scene": "T5_tax_mirror",
+      "caption": "That's \u20b91 lakh a month: more than four times the salaried average.",
+      "vo": "That is one lakh rupees a month: more than four times the salaried average.",
+      "start": 365.579,
+      "end": 369.122,
+      "duration": 3.542
+    },
+    {
+      "id": 78,
+      "scene": "T5_tax_mirror",
+      "caption": "So tax data mirrors the people who file, not the typical worker.",
+      "vo": "So tax data mirrors the people who file, not the typical worker.",
+      "start": 369.572,
+      "end": 373.024,
+      "duration": 3.452
+    },
+    {
+      "id": 79,
+      "scene": "T5_tax_mirror",
+      "caption": "So what can one person honestly take from all this?",
+      "vo": "So what can one person honestly take from all this?",
+      "start": 373.474,
+      "end": 376.106,
+      "duration": 2.632
+    },
+    {
+      "id": 80,
+      "scene": "T6_questions",
+      "caption": "Not advice: five questions to ask of any average salary, and three habits.",
+      "vo": "Not advice: five questions to ask of any average salary, and three habits.",
+      "start": 378.906,
+      "end": 383.034,
+      "duration": 4.127
+    },
+    {
+      "id": 81,
+      "scene": "T6_questions",
+      "caption": "First, whose average is it? Salaried, self-employed, or casual?",
+      "vo": "First, whose average is it? Salaried, self-employed, or casual?",
+      "start": 383.484,
+      "end": 386.719,
+      "duration": 3.236
+    },
+    {
+      "id": 82,
+      "scene": "T6_questions",
+      "caption": "The salaried average covers fewer than one in four workers.",
+      "vo": "The salaried average covers fewer than one in four workers.",
+      "start": 387.069,
+      "end": 389.852,
+      "duration": 2.783
+    },
+    {
+      "id": 83,
+      "scene": "T6_questions",
+      "caption": "Second, which measure? A month's pay, thirty days of gross earnings, or a single day?",
+      "vo": "Second, which measure? A month's pay, thirty days of gross earnings, or a single day?",
+      "start": 390.302,
+      "end": 395.082,
+      "duration": 4.78
+    },
+    {
+      "id": 84,
+      "scene": "T6_questions",
+      "caption": "Third, an average or a median? For adult incomes, the average was more than twice the median.",
+      "vo": "Third, an average or a median? For adult incomes, the average was more than twice the median.",
+      "start": 395.482,
+      "end": 400.535,
+      "duration": 5.053
+    },
+    {
+      "id": 85,
+      "scene": "T6_questions",
+      "caption": "Fourth, whose numbers? An official survey, a research estimate, or tax returns most workers never file?",
+      "vo": "Fourth, whose numbers? An official survey, a research estimate, or tax returns most workers never file?",
+      "start": 400.935,
+      "end": 406.495,
+      "duration": 5.56
+    },
+    {
+      "id": 86,
+      "scene": "T6_questions",
+      "caption": "Fifth, which year? And is it before prices, or after?",
+      "vo": "Fifth, which year? And is it before prices, or after?",
+      "start": 406.895,
+      "end": 410.461,
+      "duration": 3.566
+    },
+    {
+      "id": 87,
+      "scene": "T6_questions",
+      "caption": "Then three habits. Comparing pay with the same kind of work, in the same place, not with a headline.",
+      "vo": "Then three habits. Comparing pay with the same kind of work, in the same place, not with a headline.",
+      "start": 411.011,
+      "end": 415.978,
+      "duration": 4.966
+    },
+    {
+      "id": 88,
+      "scene": "T6_questions",
+      "caption": "Counting the paperwork as part of the pay: a written contract, paid leave, a pension, health cover.",
+      "vo": "Counting the paperwork as part of the pay: a written contract, paid leave, a pension, health cover.",
+      "start": 416.378,
+      "end": 421.386,
+      "duration": 5.008
+    },
+    {
+      "id": 89,
+      "scene": "T6_questions",
+      "caption": "Outside farming, more than half of salaried employees had no written contract.",
+      "vo": "Outside farming, more than half of salaried employees had no written contract.",
+      "start": 421.786,
+      "end": 425.425,
+      "duration": 3.64
+    },
+    {
+      "id": 90,
+      "scene": "T6_questions",
+      "caption": "And once a year, checking pay against the consumer price index.",
+      "vo": "And once a year, checking pay against the consumer price index.",
+      "start": 425.875,
+      "end": 429.303,
+      "duration": 3.428
+    },
+    {
+      "id": 91,
+      "scene": "T6_questions",
+      "caption": "A raise smaller than the rise in prices is a fall in real terms.",
+      "vo": "A raise smaller than the rise in prices is a fall in real terms.",
+      "start": 429.653,
+      "end": 432.745,
+      "duration": 3.092
+    },
+    {
+      "id": 92,
+      "scene": "T6_questions",
+      "caption": "All of this is for learning only; the survey's numbers are self-reported, sampled, and dated.",
+      "vo": "All of this is for learning only; the survey's numbers are self-reported, sampled, and dated.",
+      "start": 433.195,
+      "end": 437.676,
+      "duration": 4.481
+    },
+    {
+      "id": 93,
+      "scene": "T6_questions",
+      "caption": "\u20b922,699 a month is a true number, for fewer than one in four.",
+      "vo": "Twenty-two thousand, six hundred and ninety-nine rupees a month is a true number, for fewer than one in four.",
+      "start": 440.676,
+      "end": 445.778,
+      "duration": 5.102
+    },
+    {
+      "id": 94,
+      "scene": "T6_questions",
+      "caption": "Beside it stand \u20b914,861 gross in thirty days, and \u20b9453 a day worked.",
+      "vo": "Beside it stand fourteen thousand, eight hundred and sixty-one gross in thirty days, and four hundred and fifty-three a day worked.",
+      "start": 446.228,
+      "end": 451.388,
+      "duration": 5.16
+    },
+    {
+      "id": 95,
+      "scene": "T6_questions",
+      "caption": "A hundred workers, three worlds of work, and one number never described them all.",
+      "vo": "A hundred workers, three worlds of work, and one number never described them all.",
+      "start": 451.888,
+      "end": 456.464,
+      "duration": 4.576
+    }
+  ]
+}

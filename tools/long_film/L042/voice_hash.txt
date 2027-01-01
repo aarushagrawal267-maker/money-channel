@@ -1,0 +1,9 @@
+735aca062484079e553a4d09869e531b  audio/takes/T1_hook_three_worlds.wav
+ed6f6749a719559f58e3c6b562d06951  audio/takes/T2_average_typical.wav
+eb292a7c31c3d12827360a78f2116c47  audio/takes/T3_nominal_real.wav
+6a682dd73566ec52ffb40390babeb924  audio/takes/T4_what_moves.wav
+ad6c732440db058f95c6c6dfc8f9ca3a  audio/takes/T5_tax_mirror.wav
+976e8b68c11ee71cba5508333f9ad924  audio/takes/T6_questions.wav
+0ae5044d74671331f4e839a49e5bbf68  audio/narration.m4a
+9f9a4ce5a64c44d1d6bf2ae2906be422  audio/timing.json
+6588271784221a3a02188287e5be1e9f  audio/words.json

@@ -1,0 +1,808 @@
+{
+ "title": "Average Salary in India: ₹22,699 a Month. Who Earns It?",
+ "takes": [
+  {
+   "take": "T1_hook_three_worlds",
+   "lines": [
+    {
+     "id": 1,
+     "text": "India's official average salary: ₹22,699 a month.",
+     "spoken": "India's official average salary: twenty-two thousand, six hundred and ninety-nine rupees a month.",
+     "hero": "1A frame 0: the yellow station-board block ₹22,699 / A MONTH beside a 10 x 10 grid of painted boarding squares, one unlit figure in each",
+     "typed": "₹22,699 · A MONTH · AVERAGE SALARY · REGULAR WAGE/SALARIED EMPLOYEES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "It comes from the latest annual Periodic Labour Force Survey: January to December 2025, released in March 2026.",
+     "spoken": "It comes from the latest annual Periodic Labour Force Survey: January to December twenty twenty-five, released in March twenty twenty-six.",
+     "hero": "1A: the dated source under the tag, underlined yellow on 'Periodic'",
+     "typed": "PLFS 2025 · JAN-DEC 2025 · RELEASED 27 MAR 2026",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "But picture India's workers as a hundred people.",
+     "spoken": "But picture India's workers as a hundred people.",
+     "hero": "1A: a wave passes over the hundred figures",
+     "typed": "100 WORKERS · 1 FIGURE EACH",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "Fewer than one in four of them has a regular wage or salaried job.",
+     "spoken": "Fewer than one in four of them has a regular wage or salaried job.",
+     "hero": "1A: 24 figures fill blue (the salaried); 23.6% OF WORKERS lands",
+     "typed": "23.6% OF WORKERS · 24 OF 100 FIGURES · ROUNDED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "That average is theirs alone.",
+     "spoken": "That average is theirs alone.",
+     "hero": "1A: the yellow block slides and shrinks to sit beside the 24 only (a yellow bracket); a '?' on every unlit figure",
+     "typed": "THE SALARIED 24 ONLY",
+     "gap_after": 0.7
+    },
+    {
+     "id": 6,
+     "text": "So what do the other three in four earn, and why can't they share one chart?",
+     "spoken": "So what do the other three in four earn, and why can't they share one chart?",
+     "hero": "1B: a teak ticket rack; card ticket A lights (the open question)",
+     "typed": "A · NOT SALARIED · WHAT DO THEY EARN?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Even among the salaried, is the average typical?",
+     "spoken": "Even among the salaried, is the average typical?",
+     "hero": "1B: ticket B lights",
+     "typed": "B · THE SALARIED · TYPICAL, OR LIFTED?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "And pay rose every year. But did it beat prices?",
+     "spoken": "And pay rose every year. But did it beat prices?",
+     "hero": "1B: ticket C lights",
+     "typed": "C · YEARLY RAISES · REAL, AFTER PRICES?",
+     "gap_after": 0.9
+    },
+    {
+     "id": 9,
+     "text": "Start with the three worlds of work.",
+     "spoken": "Start with the three worlds of work.",
+     "hero": "1B: the hand-off to 1C",
+     "typed": "NEXT: WHO WORKS, AND HOW",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "On average in 2025, about 61.6 crore people aged fifteen and over were working: some 616 million.",
+     "spoken": "On average in twenty twenty-five, about sixty-one point six crore people aged fifteen and over were working: some six hundred and sixteen million.",
+     "hero": "1C: 61.6 CRORE lands on a yellow block; workers aged 15+, usual status, 2025 average; ≈ 616 million",
+     "typed": "61.6 CRORE · WORKERS · AGED 15+ · USUAL STATUS · 2025 AVERAGE · ≈ 616 MILLION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "So each of the hundred stands for about 62 lakh people.",
+     "spoken": "So each of the hundred stands for about sixty-two lakh people.",
+     "hero": "1C: the unit label (a manila label)",
+     "typed": "1 FIGURE = 1 IN 100 WORKERS · ≈ 62 LAKH PEOPLE EACH · 61.6 CRORE ÷ 100 · COMPUTED",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "The biggest world: fifty-six in a hundred are self-employed.",
+     "spoken": "The biggest world: fifty-six in a hundred are self-employed.",
+     "hero": "1C: the self-employed lane fills with 56 terracotta figures (true to scale); 56 IN 100",
+     "typed": "SELF-EMPLOYED · 56.2% · 56 IN 100",
+     "gap_after": 0.35
+    },
+    {
+     "id": 13,
+     "text": "Most work on their own account or employ others; about sixteen in a hundred help, unpaid, in a family enterprise.",
+     "spoken": "Most work on their own account or employ others; about sixteen in a hundred help, unpaid, in a family enterprise.",
+     "hero": "1C: the lane's last 16 turn paler (unpaid family helpers), bracketed",
+     "typed": "OWN ACCOUNT, EMPLOYERS · 40.5% · UNPAID FAMILY HELPERS · 15.6%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "Twenty in a hundred do casual labour, paid for the days they work.",
+     "spoken": "Twenty in a hundred do casual labour, paid for the days they work.",
+     "hero": "1C: the casual lane fills with 20 green figures",
+     "typed": "CASUAL LABOUR · 20.2% · 20",
+     "gap_after": 0.4
+    },
+    {
+     "id": 15,
+     "text": "And twenty-four have a regular wage or salary.",
+     "spoken": "And twenty-four have a regular wage or salary.",
+     "hero": "1C: the salaried lane fills with 24 blue figures",
+     "typed": "REGULAR WAGE/SALARIED · 23.6% · 24",
+     "gap_after": 0.6
+    },
+    {
+     "id": 16,
+     "text": "Each world measures its money differently.",
+     "spoken": "Each world measures its money differently.",
+     "hero": "1D: three panels, three objects: a calendar month page, a 30-day strip with a cash tin, one day sheet",
+     "typed": "EACH WORLD, ITS OWN UNIT",
+     "gap_after": 0.4
+    },
+    {
+     "id": 17,
+     "text": "Salaried workers report the last calendar month's pay: ₹22,699, on average.",
+     "spoken": "Salaried workers report the last calendar month's pay: twenty-two thousand, six hundred and ninety-nine rupees, on average.",
+     "hero": "1D: the month page fills blue; ₹22,699 lands on a yellow block",
+     "typed": "₹ / MONTH · ₹22,699 · PRECEDING CALENDAR MONTH",
+     "gap_after": 0.4
+    },
+    {
+     "id": 18,
+     "text": "The self-employed report gross earnings for the last thirty days: ₹14,861.",
+     "spoken": "The self-employed report gross earnings for the last thirty days: fourteen thousand, eight hundred and sixty-one rupees.",
+     "hero": "1D: the 30-day strip fills terracotta; ₹14,861 lands",
+     "typed": "₹ GROSS / 30 DAYS · ₹14,861 · ZERO OR NOT REPORTED LEFT OUT",
+     "gap_after": 0.4
+    },
+    {
+     "id": 19,
+     "text": "Casual labourers report earnings per day worked: ₹453.",
+     "spoken": "Casual labourers report earnings per day worked: four hundred and fifty-three rupees.",
+     "hero": "1D: the day sheet fills green; ₹453 lands (the revised table)",
+     "typed": "₹ / DAY WORKED · ₹453 · REVISED TABLE, 29 MAY 2026",
+     "gap_after": 0.55
+    },
+    {
+     "id": 20,
+     "text": "A month, thirty days of gross earnings, a single day.",
+     "spoken": "A month, thirty days of gross earnings, a single day.",
+     "hero": "1E: three scale dials, each with its own unit on its face, swing one by one",
+     "typed": "1 MONTH · 30 DAYS · 1 DAY",
+     "gap_after": 0.4
+    },
+    {
+     "id": 21,
+     "text": "Days worked vary, so a day's wage is not a month's pay.",
+     "spoken": "Days worked vary, so a day's wage is not a month's pay.",
+     "hero": "1E: the day's wage times an unknown number of days",
+     "typed": "₹453 × ? DAYS = NOT KNOWN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 22,
+     "text": "These three can never be added, averaged, or put on one scale.",
+     "spoken": "These three can never be added, averaged, or put on one scale.",
+     "hero": "1E: the '+' signs between the dials are struck; three refusals light",
+     "typed": "NO SUM · NO AVERAGE · NO SHARED SCALE",
+     "gap_after": 0.6
+    },
+    {
+     "id": 23,
+     "text": "Place changes the mix: in cities, about forty-eight workers in a hundred are salaried; in villages, about fourteen.",
+     "spoken": "Place changes the mix: in cities, about forty-eight workers in a hundred are salaried; in villages, about fourteen.",
+     "hero": "1F: two small 10 x 10 grids: cities 48 lit blue, villages 14",
+     "typed": "CITIES (URBAN) · 48 IN 100 · 47.6% SALARIED · VILLAGES (RURAL) · 14 IN 100 · 14.1% SALARIED",
+     "gap_after": 0.45
+    },
+    {
+     "id": 24,
+     "text": "So the other three in four earn in other ways, by other measures.",
+     "spoken": "So the other three in four earn in other ways, by other measures.",
+     "hero": "1F: a NEW ticket A is punched (answer A)",
+     "typed": "A · ANSWERED · 3 WORLDS · 3 UNITS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 25,
+     "text": "Now, inside the salaried world: how typical is its average?",
+     "spoken": "Now, inside the salaried world: how typical is its average?",
+     "hero": "1F: the hand-off; the yellow arrow out RIGHT",
+     "typed": "NEXT: II · AVERAGE VS TYPICAL",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T2_average_typical",
+   "lines": [
+    {
+     "id": 26,
+     "text": "An average adds everyone up and divides, so a few big earners can pull it up.",
+     "spoken": "An average adds everyone up and divides, so a few big earners can pull it up.",
+     "hero": "PLAN 2A: an ILLUSTRATION of how an average works: ten figures with bars, one tall bar lifts the dashed average line",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 27,
+     "text": "Split the salaried by job, and the group averages run from ₹12,270 a month to ₹50,408.",
+     "spoken": "Split the salaried by job, and the group averages run from twelve thousand, two hundred and seventy rupees a month to fifty thousand, four hundred and eight.",
+     "hero": "PLAN 2B: nine job-group bars on one scale (Table 51), ₹12,270 to ₹50,408; the dashed yellow line at ₹22,699",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "Elementary occupations at the bottom, managers at the top: about four times apart.",
+     "spoken": "Elementary occupations at the bottom, managers at the top: about four times apart.",
+     "hero": "PLAN 2B: elementary occupations at the bottom, managers at the top: ≈ 4.1× bracket (COMPUTED)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 29,
+     "text": "Five of the nine groups sit below the overall average.",
+     "spoken": "Five of the nine groups sit below the overall average.",
+     "hero": "PLAN 2B: the 5 groups below the line ringed: 5 OF 9",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 30,
+     "text": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
+     "spoken": "These are self-reported, and the survey warns they may be subject to high sampling fluctuations.",
+     "hero": "PLAN 2B: RecCard: 'Estimates may be subject to high sampling fluctuations.' (RECREATION) + SELF-REPORTED",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 31,
+     "text": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
+     "spoken": "And the statistics ministry publishes averages, not medians: the earner in the middle.",
+     "hero": "PLAN 2C: NO MEDIAN PUBLISHED (the statistics ministry publishes averages)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 32,
+     "text": "For the middle, there is a research estimate: the World Inequality Lab's, for 2022-23.",
+     "spoken": "For the middle, there is a research estimate: the World Inequality Lab's, for twenty twenty-two to twenty-three.",
+     "hero": "PLAN 2C: WORLD INEQUALITY LAB · 2022-23 · PUBLISHED MAR 2024 · RESEARCH ESTIMATE",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 33,
+     "text": "It measures income per adult, before tax: not salary.",
+     "spoken": "It measures income per adult, before tax: not salary.",
+     "hero": "PLAN 2C: INCOME PER ADULT, BEFORE TAX · NOT SALARY",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 34,
+     "text": "The average adult: about ₹2.35 lakh a year.",
+     "spoken": "The average adult: about two point three five lakh rupees a year.",
+     "hero": "PLAN 2D: the queue of 100 adults sorted by income; the AVERAGE ≈ ₹2.35 LAKH A YEAR",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 35,
+     "text": "The adult exactly in the middle, the median: about ₹1.05 lakh.",
+     "spoken": "The adult exactly in the middle, the median: about one point zero five lakh.",
+     "hero": "PLAN 2D: the marker at no. 50: THE MEDIAN ≈ ₹1.05 LAKH",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 36,
+     "text": "The average is more than twice the median.",
+     "spoken": "The average is more than twice the median.",
+     "hero": "PLAN 2D: bars on one axis: MORE THAN 2× (COMPUTED 2.2)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 37,
+     "text": "In the researchers' words, one would have to be at nearly the 90th percentile to earn the average income in India.",
+     "spoken": "In the researchers' words, one would have to be at nearly the ninetieth percentile to earn the average income in India.",
+     "hero": "PLAN 2E: RecCard: 'one would have to be at nearly the 90th percentile to earn the average income in India' (WIL, MAR 2024)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 38,
+     "text": "The top tenth of adults got 57.7% of national income; the bottom half, 15%.",
+     "spoken": "The top tenth of adults got fifty-seven point seven percent of national income; the bottom half, fifteen percent.",
+     "hero": "PLAN 2E: 100-cell bar 15 / 27.3 / 57.7 (bottom 50 / middle 40 / top 10); WIR 2026: 58% in 2024",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 39,
+     "text": "So no, an average is not the typical earner: a few high figures lift it.",
+     "spoken": "So no, an average is not the typical earner: a few high figures lift it.",
+     "hero": "PLAN 2F: answer B: a NEW ticket B punched (B · ANSWERED · AVERAGE ≠ TYPICAL)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 40,
+     "text": "And pay rose every year. Did it beat prices?",
+     "spoken": "And pay rose every year. Did it beat prices?",
+     "hero": "PLAN 2F: NEXT: III · NOMINAL VS REAL; arrow out LEFT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T3_nominal_real",
+   "lines": [
+    {
+     "id": 41,
+     "text": "In 2022, the salaried average was ₹19,316 a month.",
+     "spoken": "In twenty twenty-two, the salaried average was nineteen thousand, three hundred and sixteen rupees a month.",
+     "hero": "PLAN 3A: the salaried-average line from 2022 = 100: ₹19,316 (2022)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 42,
+     "text": "By 2024, it was ₹21,455: up 11.1%.",
+     "spoken": "By twenty twenty-four, it was twenty-one thousand, four hundred and fifty-five: up eleven point one percent.",
+     "hero": "PLAN 3A: ₹21,455 (2024): +11.1%",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 43,
+     "text": "But prices, by the statistics ministry's consumer price index, rose 10.9%.",
+     "spoken": "But prices, by the statistics ministry's consumer price index, rose ten point nine percent.",
+     "hero": "PLAN 3B: the CPI line (calendar averages): +10.9% (MOSPI CPI · 2012 = 100)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 44,
+     "text": "So two years of raises bought about 0.2% more.",
+     "spoken": "So two years of raises bought about zero point two percent more.",
+     "hero": "PLAN 3B: the lines lie on top of each other: REAL +0.2% (COMPUTED)",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 45,
+     "text": "Then 2025: pay up 5.8%, prices only 2.2%, with inflation as low as a quarter of one percent in October.",
+     "spoken": "Then twenty twenty-five: pay up five point eight percent, prices only two point two percent, with inflation as low as a quarter of one percent in October.",
+     "hero": "PLAN 3C: 2025: pay +5.8%, prices +2.2%; OCT 2025: 0.25%",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 46,
+     "text": "Real pay rose about 3.5% in that one year.",
+     "spoken": "Real pay rose about three point five percent in that one year.",
+     "hero": "PLAN 3C: REAL +3.5% in 2025 (COMPUTED)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 47,
+     "text": "But the survey's design changed in 2025, and the ministry says its results may not be strictly comparable.",
+     "spoken": "But the survey's design changed in twenty twenty-five, and the ministry says its results may not be strictly comparable.",
+     "hero": "PLAN 3C: the 2025 segment marked: NEW SURVEY DESIGN · MAY NOT BE STRICTLY COMPARABLE",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 48,
+     "text": "In 2025 prices, that first ₹19,316 is worth ₹21,889: most of the rise was prices.",
+     "spoken": "In twenty twenty-five prices, that first nineteen thousand, three hundred and sixteen is worth twenty-one thousand, eight hundred and eighty-nine rupees: most of the rise was prices.",
+     "hero": "PLAN 3D: ₹19,316 in 2025 prices = ₹21,889 (COMPUTED) vs ₹22,699: three bars, the price part shaded",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 49,
+     "text": "The older survey agrees, comparing the same three months six years apart.",
+     "spoken": "The older survey agrees, comparing the same three months six years apart.",
+     "hero": "PLAN 3E: six years on: JUL-SEP 2017 vs JUL-SEP 2023 (old design; rural and urban separately)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
+     "spoken": "After prices, salaried pay was roughly flat, and self-employed earnings slipped a little.",
+     "hero": "PLAN 3E: salaried urban +1.7% / rural +0.4% (roughly flat); self-employed −4.1% / −1.7% (COMPUTED, own CPI)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 51,
+     "text": "Casual daily wages rose about 22%, from a low base.",
+     "spoken": "Casual daily wages rose about twenty-two percent, from a low base.",
+     "hero": "PLAN 3E: casual +21.7% / +22.4% (₹294 → ₹497, ₹232 → ₹387 a day)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 52,
+     "text": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
+     "spoken": "A report with the International Labour Organization found real wages of regular workers either remained stagnant or declined.",
+     "hero": "PLAN 3E: RecCard: IHD-ILO India Employment Report 2024 on 2012-22 (RECREATION)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 53,
+     "text": "So did pay beat prices? Barely, until 2025.",
+     "spoken": "So did pay beat prices? Barely, until twenty twenty-five.",
+     "hero": "PLAN 3F: answer C: a NEW ticket C punched (C · ANSWERED · BARELY, UNTIL 2025)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 54,
+     "text": "If the average barely moves, what does move one person's pay?",
+     "spoken": "If the average barely moves, what does move one person's pay?",
+     "hero": "PLAN 3F: NEXT: IV · WHAT MOVES EARNINGS; arrow out RIGHT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T4_what_moves",
+   "lines": [
+    {
+     "id": 55,
+     "text": "First, place. Salaried workers in cities averaged ₹26,247 a month; in villages, ₹17,841.",
+     "spoken": "First, place. Salaried workers in cities averaged twenty-six thousand, two hundred and forty-seven rupees a month; in villages, seventeen thousand, eight hundred and forty-one.",
+     "hero": "PLAN 4A: URBAN ₹26,247 vs RURAL ₹17,841 (salaried averages, one scale)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 56,
+     "text": "About one and a half times as much.",
+     "spoken": "About one and a half times as much.",
+     "hero": "PLAN 4A: ≈ 1.5× (COMPUTED 1.47)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 57,
+     "text": "Then the job: the group averages spanned about four times.",
+     "spoken": "Then the job: the group averages spanned about four times.",
+     "hero": "PLAN 4B: 2B's job bars, small: ≈ 4×",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "Then gender. Women in salaried jobs averaged ₹18,353; men, ₹24,217.",
+     "spoken": "Then gender. Women in salaried jobs averaged eighteen thousand, three hundred and fifty-three rupees; men, twenty-four thousand, two hundred and seventeen.",
+     "hero": "PLAN 4C: women ₹18,353 vs men ₹24,217 (salaried averages, one scale)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 59,
+     "text": "About ₹76 for every ₹100: a gap between group averages, across different jobs, places and hours.",
+     "spoken": "About seventy-six rupees for every hundred: a gap between group averages, across different jobs, places and hours.",
+     "hero": "PLAN 4C: ≈ ₹76 PER ₹100 (COMPUTED) · GROUP AVERAGES · DIFFERENT JOBS, PLACES, HOURS",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 60,
+     "text": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
+     "spoken": "Salaried men reported about eight more hours of work a week; per hour, the gap is roughly ten percent.",
+     "hero": "PLAN 4C: hours a week 50.8 vs 42.9; per hour roughly 90 per 100 (COMPUTED, rough)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 61,
+     "text": "So it does not show unequal pay for the same work.",
+     "spoken": "So it does not show unequal pay for the same work.",
+     "hero": "PLAN 4C: NOT 'EQUAL WORK, LESS PAY'",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 62,
+     "text": "Then paperwork. Among salaried employees outside farming in 2025, 58.2% had no written job contract.",
+     "spoken": "Then paperwork. Among salaried employees outside farming in twenty twenty-five, fifty-eight point two percent had no written job contract.",
+     "hero": "PLAN 4D: three 100-cell squares (non-farm salaried, 2025): 58.2 no written contract",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 63,
+     "text": "47.3% were not eligible for paid leave, and 51.7% for any social security benefit.",
+     "spoken": "Forty-seven point three percent were not eligible for paid leave, and fifty-one point seven percent for any social security benefit.",
+     "hero": "PLAN 4D: 47.3 no paid leave, 51.7 no social security (ghost 2024 with the comparability caution)",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 64,
+     "text": "The rules are changing. The four Labour Codes, which took effect on 21 November 2025, require appointment letters.",
+     "spoken": "The rules are changing. The four Labour Codes, which took effect on the twenty-first of November, twenty twenty-five, require appointment letters.",
+     "hero": "PLAN 4E: a generic appointment letter (ILLUSTRATION); CODE ON WAGES · IN FORCE 21 NOV 2025",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
+     "spoken": "The Code on Wages also requires a national floor wage; later rules set the method for fixing it.",
+     "hero": "PLAN 4E: the floor wage: FLOOR-WAGE METHOD · RULES OF 8 MAY 2026 (no amount)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 66,
+     "text": "The old floor, ₹176 a day, was only advisory.",
+     "spoken": "The old floor, a hundred and seventy-six rupees a day, was only advisory.",
+     "hero": "PLAN 4E: ₹176 A DAY · NON-STATUTORY · AS STATED MARCH 2021",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 67,
+     "text": "One more mirror: the income-tax returns people file.",
+     "spoken": "One more mirror: the income-tax returns people file.",
+     "hero": "PLAN 4F: NEXT: V · THE TAX MIRROR; arrow out LEFT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T5_tax_mirror",
+   "lines": [
+    {
+     "id": 68,
+     "text": "Most workers never file an income-tax return.",
+     "spoken": "Most workers never file an income-tax return.",
+     "hero": "PLAN 5A: MOST WORKERS NEVER FILE (no share computed)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 69,
+     "text": "In one official breakdown, a few years old, individuals filed 6.37 crore returns.",
+     "spoken": "In one official breakdown, a few years old, individuals filed six point three seven crore returns.",
+     "hero": "PLAN 5B: 6.37 CRORE INDIVIDUAL RETURNS · INCOME TAX DEPT · AY 2021-22 · RELEASED OCT 2023",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 70,
+     "text": "That was about ninety percent more than eight years before.",
+     "spoken": "That was about ninety percent more than eight years before.",
+     "hero": "PLAN 5B: ≈ +90% SINCE AY 2013-14 (3.36 crore)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 71,
+     "text": "More than half, 3.47 crore, declared gross total income of up to ₹5 lakh a year.",
+     "spoken": "More than half, three point four seven crore, declared gross total income of up to five lakh rupees a year.",
+     "hero": "PLAN 5B: split bar: 3.47 CRORE UP TO ₹5 LAKH GROSS TOTAL INCOME (54.5%)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 72,
+     "text": "And the department notes that people below the taxable limit may not be filing at all.",
+     "spoken": "And the department notes that people below the taxable limit may not be filing at all.",
+     "hero": "PLAN 5B: RecCard: the department's caveat (RECREATION)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 73,
+     "text": "The average declared was about ₹7 lakh a year: a figure for filers only.",
+     "spoken": "The average declared was about seven lakh rupees a year: a figure for filers only.",
+     "hero": "PLAN 5C: AVERAGE DECLARED ≈ ₹7 LAKH · FILERS ONLY",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 74,
+     "text": "At the very top, in a later year, over 2.16 lakh people declared more than ₹1 crore.",
+     "spoken": "At the very top, in a later year, over two point one six lakh people declared more than one crore rupees.",
+     "hero": "PLAN 5C: OVER 2.16 LAKH ABOVE ₹1 CRORE · AY 2023-24 · TO 31 DEC 2023",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 75,
+     "text": "Then the tax line, under the rules for the tax years 2025-26 and 2026-27.",
+     "spoken": "Then the tax line, under the rules for the tax years twenty twenty-five to twenty-six and twenty twenty-six to twenty-seven.",
+     "hero": "PLAN 5D: TAX YEARS 2025-26 AND 2026-27 · NEW REGIME",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 76,
+     "text": "In the new regime, no income tax is due up to ₹12 lakh a year.",
+     "spoken": "In the new regime, no income tax is due up to twelve lakh rupees a year.",
+     "hero": "PLAN 5D: ₹12 LAKH A YEAR: no income tax (new regime)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 77,
+     "text": "That's ₹1 lakh a month: more than four times the salaried average.",
+     "spoken": "That is one lakh rupees a month: more than four times the salaried average.",
+     "hero": "PLAN 5D: ₹1,00,000 a month vs ₹22,699: ≈ 4.4× (COMPUTED; earnings vs taxable income)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 78,
+     "text": "So tax data mirrors the people who file, not the typical worker.",
+     "spoken": "So tax data mirrors the people who file, not the typical worker.",
+     "hero": "PLAN 5E: tax data mirrors the filers",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 79,
+     "text": "So what can one person honestly take from all this?",
+     "spoken": "So what can one person honestly take from all this?",
+     "hero": "PLAN 5F: NEXT: VI · QUESTIONS TO ASK; arrow out RIGHT",
+     "typed": "",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T6_questions",
+   "lines": [
+    {
+     "id": 80,
+     "text": "Not advice: five questions to ask of any average salary, and three habits.",
+     "spoken": "Not advice: five questions to ask of any average salary, and three habits.",
+     "hero": "PLAN 6A: FIVE QUESTIONS, THREE HABITS · NOT ADVICE · FOR EDUCATION ONLY",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 81,
+     "text": "First, whose average is it? Salaried, self-employed, or casual?",
+     "spoken": "First, whose average is it? Salaried, self-employed, or casual?",
+     "hero": "PLAN 6A: Q1 WHOSE? the three lanes; P01 (a market in India, CC BY 2.0) as the self-employed world",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 82,
+     "text": "The salaried average covers fewer than one in four workers.",
+     "spoken": "The salaried average covers fewer than one in four workers.",
+     "hero": "PLAN 6A: the salaried lane: 23.6%",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 83,
+     "text": "Second, which measure? A month's pay, thirty days of gross earnings, or a single day?",
+     "spoken": "Second, which measure? A month's pay, thirty days of gross earnings, or a single day?",
+     "hero": "PLAN 6B: Q2 WHICH MEASURE? 1D's three objects",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 84,
+     "text": "Third, an average or a median? For adult incomes, the average was more than twice the median.",
+     "spoken": "Third, an average or a median? For adult incomes, the average was more than twice the median.",
+     "hero": "PLAN 6C: Q3 AVERAGE OR MEDIAN? 2D's queue markers (2.2×)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 85,
+     "text": "Fourth, whose numbers? An official survey, a research estimate, or tax returns most workers never file?",
+     "spoken": "Fourth, whose numbers? An official survey, a research estimate, or tax returns most workers never file?",
+     "hero": "PLAN 6D: Q4 OFFICIAL SURVEY · RESEARCH ESTIMATE · TAX RETURNS",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "Fifth, which year? And is it before prices, or after?",
+     "spoken": "Fifth, which year? And is it before prices, or after?",
+     "hero": "PLAN 6D: Q5 WHICH YEAR? BEFORE OR AFTER PRICES? 3B's lines",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 87,
+     "text": "Then three habits. Comparing pay with the same kind of work, in the same place, not with a headline.",
+     "spoken": "Then three habits. Comparing pay with the same kind of work, in the same place, not with a headline.",
+     "hero": "PLAN 6E: habit 1: the same kind of work, the same place (not a headline)",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 88,
+     "text": "Counting the paperwork as part of the pay: a written contract, paid leave, a pension, health cover.",
+     "spoken": "Counting the paperwork as part of the pay: a written contract, paid leave, a pension, health cover.",
+     "hero": "PLAN 6E: habit 2: the paperwork as part of the pay: contract, paid leave, pension, health cover",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 89,
+     "text": "Outside farming, more than half of salaried employees had no written contract.",
+     "spoken": "Outside farming, more than half of salaried employees had no written contract.",
+     "hero": "PLAN 6E: MORE THAN HALF: NO WRITTEN CONTRACT (58.2%, non-farm salaried, 2025)",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 90,
+     "text": "And once a year, checking pay against the consumer price index.",
+     "spoken": "And once a year, checking pay against the consumer price index.",
+     "hero": "PLAN 6F: habit 3: once a year, pay against the consumer price index",
+     "typed": "",
+     "gap_after": 0.35
+    },
+    {
+     "id": 91,
+     "text": "A raise smaller than the rise in prices is a fall in real terms.",
+     "spoken": "A raise smaller than the rise in prices is a fall in real terms.",
+     "hero": "PLAN 6F: a raise below inflation = a fall in real terms",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 92,
+     "text": "All of this is for learning only; the survey's numbers are self-reported, sampled, and dated.",
+     "spoken": "All of this is for learning only; the survey's numbers are self-reported, sampled, and dated.",
+     "hero": "PLAN 6F: the data: self-reported, sampled, dated; arrow out LEFT (the 3.0 s gap is the lift-off)",
+     "typed": "",
+     "gap_after": 3.0
+    },
+    {
+     "id": 93,
+     "text": "₹22,699 a month is a true number, for fewer than one in four.",
+     "spoken": "Twenty-two thousand, six hundred and ninety-nine rupees a month is a true number, for fewer than one in four.",
+     "hero": "PLAN finale: the 100-figure grid returns: 24 blue ₹22,699 / MONTH",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 94,
+     "text": "Beside it stand ₹14,861 gross in thirty days, and ₹453 a day worked.",
+     "spoken": "Beside it stand fourteen thousand, eight hundred and sixty-one gross in thirty days, and four hundred and fifty-three a day worked.",
+     "hero": "PLAN finale: 56 terracotta ₹14,861 GROSS / 30 DAYS; 20 green ₹453 / DAY WORKED",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 95,
+     "text": "A hundred workers, three worlds of work, and one number never described them all.",
+     "spoken": "A hundred workers, three worlds of work, and one number never described them all.",
+     "hero": "PLAN finale: every figure lit in its own colour and unit; no sum (end screen: the right 40 % free)",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NO NEW RESEARCH: every fact, figure, date and quote is from pipeline/specs/L042_india_salary_research.py and L042_india_salary_sources.md (built 31 Dec 2026); facts.py holds the research file's MODEL BLOCK verbatim and asserts every on-screen and spoken figure (FILM BLOCK). SECOND-hand items (the unofficial Rs 15,000 median, CBDT range counts after AY 2021-22, the Rs 178 floor, the first-edition casual wages) are left out.",
+  "PLFS 2025 [PLFS-AR-2025] [PIB-PLFS-2025] (January-December 2025, released 27 Mar 2026; the file online is the revised edition of 29 May 2026): worker shares in usual status 56.2 / 23.6 / 20.2 (self-employed 40.5 own-account + employers, 15.6 unpaid helpers); 61.6 crore workers aged 15+ (PIB); salaried Rs 22,699 a month (preceding calendar month; Statement 11), self-employed Rs 14,861 gross in the last 30 days (Statement 13), casual Rs 453 per day worked (Statement 12, REVISED); urban 47.6% / rural 14.1% salaried. COMPUTED: 61.6 crore / 100 = 61.6 lakh per figure ('about 62 lakh'); 56 + 24 + 20 = 100 figures (rounded); 48 and 14 of 100 (rounded).",
+  "II (PLAN): Table 51 (2025): managers Rs 50,408 ... elementary occupations Rs 12,270 (4.1x, COMPUTED); 5 of 9 groups below Rs 22,699; note 'Estimates may be subject to high sampling fluctuations.' WIL 2022-23 [WIL-2024] (pre-tax income per adult, research estimate, Mar 2024): average Rs 2,34,551, median Rs 1,05,413 (2.2x), top 10% 57.7%, bottom 50% 15.0%; quote 'one would have to be at nearly the 90th percentile to earn the average income in India.' WIR 2026: top 10% 58% in 2024.",
+  "III (PLAN): salaried 19,316 (2022) / 20,408 / 21,455 / 22,699 (2025); CPI calendar averages 172.15 / 181.88 / 190.88 / 195.08 (MoSPI API, 2012 = 100). COMPUTED: 2022-24 pay +11.1%, prices +10.9%, real +0.2%; 2024-25 pay +5.8%, prices +2.2%, real +3.5% (Oct 2025 inflation 0.25%); 2022's Rs 19,316 = Rs 21,889 in 2025 prices. 2025 'may not be strictly comparable'. Six years, Jul-Sep 2017 vs 2023, own CPI: regular urban +1.7 / rural +0.4, self -4.1 / -1.7, casual +21.7 / +22.4 (real). ILO/IHD: 'real wages of regular workers either remained stagnant or declined' (2012-22).",
+  "IV (PLAN): urban Rs 26,247 vs rural Rs 17,841 (1.47x); women Rs 18,353 vs men Rs 24,217 (0.76); hours 50.8 vs 42.9 a week (7.9 more; PIB); per hour ~0.90 (COMPUTED, rough). Non-farm salaried 2025: 58.2% no written contract, 47.3% not eligible for paid leave, 51.7% not eligible for any social security benefit (Statement 10). Labour Codes effective 21 Nov 2025 [PIB-CODES-2025]: appointment letters; a statutory national floor wage; central rules 8 May 2026 set the method, no amount [PRS-WAGES-2026]; the old non-statutory floor Rs 176 a day (as stated 17 Mar 2021) [PIB-NFLMW-2021].",
+  "V (PLAN): 6.37 crore individual returns, AY 2021-22 (3.36 crore in AY 2013-14: +90%); 3.47 crore with gross total income up to Rs 5 lakh (54.5%); caveat 'This range of income includes individuals having income below taxable limit who may not be filing returns.'; average gross total income about Rs 7 lakh [PIB-ITR-2023, 26 Oct 2023]. Over 2.16 lakh declared above Rs 1 crore, AY 2023-24 to 31 Dec 2023 [PTI-RS-2024]. No income tax up to Rs 12 lakh (new regime) from FY 2025-26 [PIB-BUDGET-2025]: Rs 1 lakh a month = 4.4x the salaried average (COMPUTED).",
+  "VI (PLAN): questions and habits only (no instructions; no employer, course, app or platform); 'more than twice' (WIL 2.2x); 'more than half ... no written contract' (58.2%); a raise below the rise in prices is a fall in real terms (definition).",
+  "DATE RULE / TIME_SENSITIVE: the voice never says today / now / currently / this year about a tax rule or an earnings figure (Union Budget 2027-28 due ~1 Feb 2027, nine days before airing): 'the latest annual ... January to December 2025, released in March 2026'; 'under the rules for the tax years 2025-26 and 2026-27'. Never 'July 2024 to June 2025'. Screen: SRC_PLFS, SRC_WIL, SRC_ITR, SRC_CRORE, SRC_TAX, SRC_CODES, SRC_RULES, SRC_NFLMW.",
+  "CARE: no advice as instructions; no politics (no minister, party, credit or blame; PIB praise lines not quoted); no shaming; every measure labelled and never mixed; average vs median said each time; COMPUTED labels; the gender gap as group averages across different jobs, places and hours; data quality said once (line 30).",
+  "Chronology lint: after take 1 the years in `text` only move forward (II 2022; III 2022, 2024, 2025; IV 2025; V 2025, 2026). The ITR years (AY 2021-22, AY 2023-24), the Labour Codes' rules (8 May 2026) and the six-year quarters (2017, 2023) are ON SCREEN only; the voice says 'a few years old', 'in a later year', 'later rules', 'six years apart'.",
+  "Pronunciation test (name_test42.py, small.en + medium.en, beam 5): Periodic Labour Force Survey, lakh, crore (Whisper writes 'core'), casual labour, self-employed, sampling fluctuations, statistics ministry, medians, World Inequality Lab, ninetieth percentile, consumer price index, International Labour Organization, Code on Wages, gross total income, tax years heard right; 'in force' was heard 'in four' (re-worded: 'which took effect on'); 'Through 2025' was heard 'To 2025' (re-worded: 'On average in 2025'). PLFS, MoSPI, ITR, CPI, NCO, CWS, ps+ss are not said."
+ ]
+}

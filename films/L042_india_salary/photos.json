@@ -1,0 +1,30 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A market in India (a lane of produce stalls; no place claimed)",
+   "kind": "photo",
+   "file": "P01_india_vegetable_market.jpg",
+   "asset": "india_vegetable_market",
+   "credit": "shankar s.",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/77742560@N06/7637716258",
+   "license_ok": true,
+   "crop": [
+    0.17,
+    0.14,
+    0.8,
+    1.0
+   ],
+   "used": "PLAN (stage 4): 6A (chapter VI, lines 80-82: Q1 WHOSE?) as the self-employed world: engine.Print('P01', ..., pin=False, sfx=False) with a credit line beside it 'PHOTO: SHANKAR S. · CC BY 2.0' / 'A MARKET IN INDIA' (no place claimed). Looked at (1 Jan 2027): a lane of produce stalls; people small or from behind; a shop sign top right; the crop 0.17,0.14,0.80,1.0 cuts the two nearest people and the sign. Not placed in chapter I.",
+   "label": "A MARKET IN INDIA"
+  }
+ ],
+ "recreations": [],
+ "photo_leads_not_fetched": [
+  "Commons leads in the research's PHOTOS (Science City Kolkata 1994 workers, CC BY 3.0; Construction_workers_(2018), CC BY-SA 4.0; Manufacturing_of_Corrugated_Paper, CC BY-SA 4.0; Chandni Chowk 2015, CC BY 2.0): not fetched in stage 1 (Wikimedia / Openverse throttle this machine; the film is drawn). A later stage may fetch one with tools/fetch_photo.py (CC BY / CC0 / PD only) and LOOK at it first (no identifiable private person as the subject, no child at work, no logo).",
+  "Not to be presented as India: assets/photos/office_workers_desks.jpg (Vilnius), construction_worker_welding.jpg (not shown to be in India); avoid infosys_pyramid_bangalore.jpg (implies an employer)."
+ ]
+}

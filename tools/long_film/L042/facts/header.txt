@@ -1,0 +1,27 @@
+L042_india_salary facts: AVERAGE SALARY IN INDIA: ₹22,699 A MONTH. WHO EARNS IT? (16:9 long film, 1920x1080; airs Wed 10
+Feb 2027, 23:30 IST). Pillar: earn_more. Currency INR (lakh / crore). India audience first; global viewers welcome.
+
+THIS FILE = (1) the research file's docstring VERBATIM (every source tag: [PLFS-AR-2025], [PIB-PLFS-2025], [WIL-2024],
+[PIB-ITR-2023], [PIB-CODES-2025] ...), then (2) THE MODEL BLOCK: pipeline/specs/L042_india_salary_research.py lines 185-653 copied
+VERBATIM (SURVEY_2025, REGULAR_MONTHLY, SELF_EMPLOYED_30D, CASUAL_DAILY (the REVISED table; CASUAL_FIRST_EDITION is superseded and
+never shown), SHARES_USUAL, CONDITIONS, OCCUPATION_REGULAR_2025, WIL_2022_23, ITR, CRORE_PLUS_FILERS, ZERO_TAX_LIMIT, CPI, CODE_ON_WAGES,
+every derived value, TRUE_SCALE, every assert, TITLE_IDEA / TITLE_ALTERNATES, TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS).
+LATER STAGES NEVER CHANGE IT. Then (3) the stage-1 FILM BLOCK: every on-screen string and spoken figure of the film, computed from
+the MODEL BLOCK and asserted (no new research). Later stages add their own blocks at the END (above the "later stages" line) with
+insert_block42_sN.py, and never re-run assemble_facts42.py. `python3 films/L042_india_salary/facts.py` re-runs every assert.
+
+CARE (short form; the full text is the MODEL BLOCK's CARE / LEFT_OUT): NO ADVICE AS INSTRUCTIONS (no "switch jobs", "learn X",
+"negotiate", "move to a city"; no employer, course, college, app, job portal or platform named; the closing offers questions and
+habits only; EDUCATION line through the film). NO POLITICS ("the government", "the statistics ministry", "the Income Tax
+Department" with dates; no minister or party; no credit or blame; PIB praise lines never quoted). NO SHAMING (low earners, casual
+or unpaid family workers, women, any state, caste, religion or occupation: gaps are data with source and year; no state rankings).
+EVERY MEASURE LABELLED, NEVER MIXED IN ONE LINE (three units, three panels: salaried = wage/salary for the PRECEDING CALENDAR MONTH;
+self-employed = GROSS earnings in the LAST 30 DAYS; casual = earnings PER DAY WORKED (other than public works); worker shares =
+usual status; WIL = income per ADULT per YEAR, before tax, a research estimate, not salary; ITR = returns filed, most workers never
+file; average vs median said every time; nominal unless "in 2025 prices"). COMPARABILITY: 2025 estimates "may not be strictly
+comparable" (new sample design); the clean like-for-like span is 2022 -> 2024. THE GENDER GAP HONESTLY (group averages across
+different jobs, places and hours, not "equal work, less pay"; hours context). COMPUTED labels on every derived figure. DATA
+QUALITY said once (self-reported; "may be subject to high sampling fluctuations"). THE DATE RULE: every "today" figure carries its
+date and source ON SCREEN (SRC_PLFS, SRC_WIL, SRC_ITR, SRC_CRORE, SRC_CODES, SRC_RULES, SRC_NFLMW, SRC_TAX); the VOICE never says
+"today / now / currently / this year" about a tax rule or an earnings figure (the Union Budget 2027-28 is due about 1 Feb 2027,
+nine days before airing).
