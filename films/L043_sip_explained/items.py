@@ -68,6 +68,11 @@ Stage 3 (chapters IV-V, 1 Jan 2027 UTC; new items only, appended at the end: cha
     Dot           a filled dot that pops in (a marked data point)
     CutSteps      the staircase again, its timber steps sawn down from the 2018 caps to the 2026 caps (a vermilion cut line)
     FlatBar       a flat horizontal bar rolled out (a rate a year on one linear scale from 0: 4.6% vs CPI ≈ 5.9%)
+Stage 4 (chapter VI and the finale, 1 Jan 2027 UTC; new items only, appended at the end: chapters I-V draw exactly as before):
+    Scaled        draws another item scaled (laid out in local px, placed in the world): the finale's big bins and grains keep
+                  their close-up detail in the whole-world view
+    CarryOut      VI's sale: sacks from the stack carried out one by one (a dashed outline stays where each stood)
+    BoxMark       a vermilion chalk box drawn round a rectangle (a lit pair of bars)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -2796,3 +2801,97 @@ class CutSteps(CapSteps):
                 P = skia.Rect.MakeLTRB(x0 + ins, yo, x1 - ins, yn).makeOffset(60 * e, 90 * e)
                 self._block(c, P, a * (1 - u), k, x0)
             c.drawLine(x0 + ins, yn if u > 0 else yo, x1 - ins, yn if u > 0 else yo, paint(FINK if u <= 0 else ACC, a, stroke=9))
+
+
+# ====================================================================== stage 4 (chapter VI and the finale, 1 Jan 2027 UTC)
+
+class Scaled(Item):
+    """(stage 4) Draws another item scaled by s: the child is laid out in its own (local) world px around (px, py), and that
+    point lands on (wx, wy). The finale draws 1A's bins and 4A's grains BIG in the whole-world view this way, so their timber,
+    sacking, grains and strokes keep their close-up detail (the child sees a zoom of s x the camera's). Add the Scaled, not the
+    child."""
+
+    def __init__(self, child, px, py, wx, wy, s, z=None):
+        super().__init__(child.t_in, child.t_out, z if z is not None else child.z, child.sfx)
+        self.child, self.px, self.py, self.wx, self.wy, self.s = child, px, py, wx, wy, s
+
+    def visible(self, t):
+        return self.child.visible(t)
+
+    def cues(self):
+        return self.child.cues()
+
+    def _m(self):
+        m = skia.Matrix.Translate(self.wx, self.wy)
+        m.preScale(self.s, self.s)
+        m.preTranslate(-self.px, -self.py)
+        return m
+
+    def bounds(self, res):
+        b = self.child.bounds(res)
+        return None if b is None else self._m().mapRect(b)
+
+    def draw(self, c, res, t):
+        c.save(); c.concat(self._m())
+        self.child.draw(c, res, t)
+        c.restore()
+
+
+class CarryOut(Item):
+    """(stage 4) VI's sale: sacks standing in a stack (spots = [(x, y)]) are carried out one after another from t0 (gap apart),
+    each sliding by (dx, dy) over dur and fading as it goes; a dashed chalk outline stays where each stood (the units sold).
+    Before t0 they stand like the rest of the stack (w x h, as SackRow's)."""
+    z = 31
+
+    def __init__(self, spots, w, h, t_in, t0, dx, dy=0.0, dur=0.9, gap=0.12, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.spots, self.w, self.h, self.t0, self.dx, self.dy, self.dur, self.gap = list(spots), w, h, t0, dx, dy, dur, gap
+
+    def bounds(self, res):
+        xs = [p[0] for p in self.spots]; ys = [p[1] for p in self.spots]
+        return skia.Rect.MakeLTRB(min(xs) + min(0, self.dx) - self.w, min(ys) + min(0, self.dy) - self.h,
+                                  max(xs) + max(0, self.dx) + self.w, max(ys) + max(0, self.dy) + self.h)
+
+    def cues(self):
+        return [("thud", self.t0, 0.2, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a0 = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a0 <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        for i, (x, y) in enumerate(self.spots):
+            u = ramp(t, self.t0 + self.gap * i, self.dur)
+            if u > 0:                                      # the empty spot it leaves (a dashed chalk outline)
+                sp_ = paint(FINK, 0.45 * a0 * clamp(u * 3), stroke=8)
+                sp_.setPathEffect(skia.DashPathEffect.Make([34.0, 24.0], 0))
+                c.drawRoundRect(skia.Rect.MakeXYWH(x - self.w * 0.45, y - self.h * 0.45, self.w * 0.9, self.h * 0.9), 40, 40, sp_)
+            if u >= 1:
+                continue
+            e = ease_in_out(u)
+            draw_sack(c, x + self.dx * e, y + self.dy * e - 30 * math.sin(math.pi * u), self.w, self.h, a0 * (1 - u ** 3), 1.0,
+                      (_hash(i * 3.1 + 7) - 0.5) * 8 + 6 * e, _hash(i * 1.7 + 3), 0.0, k)
+
+
+class BoxMark(Item):
+    """(stage 4) a vermilion chalk box drawn round a rectangle at t_in (a lit pair of bars, a chosen column)"""
+    z = 57
+
+    def __init__(self, x0, y0, x1, y1, t_in, width=10.0, rgb=ACC, dur=0.4, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.r, self.wd, self.rgb, self.dur = (x0, y0, x1, y1), width, rgb, dur
+
+    def bounds(self, res):
+        x0, y0, x1, y1 = self.r
+        return skia.Rect.MakeLTRB(x0 - 100, y0 - 100, x1 + 100, y1 + 100)
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur)); a = self.fade(t)
+        if u <= 0 or a <= 0:
+            return
+        x0, y0, x1, y1 = self.r
+        per = 2 * ((x1 - x0) + (y1 - y0))
+        path = skia.Path(); path.addRect(skia.Rect.MakeLTRB(x0, y0, x1, y1))
+        p = paint(self.rgb, a, stroke=self.wd); p.setStrokeJoin(skia.Paint.kRound_Join)
+        p.setPathEffect(skia.DashPathEffect.Make([per * u + 0.01, per + 1.0], 0))
+        c.drawPath(path, p)

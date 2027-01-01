@@ -351,11 +351,13 @@ def build(film, doc, ctx):
         add(Rule((sb.xc(k), YZ + 50), (sb.xc(k), YZ + 70), tF, dur=0.01, width=6, rgb=FMUTE))
     txt(F.S4F_AXIS, AXF, y - 470, 72, tF, rgb=FMUTE)
     xl = sb.xc(F.S4F_LOST[0])
-    add(Ring(xl, YZ + 20, 70, t65l - 0.05, width=12, rgb=ACC, ry=90, dur=0.4))
+    add(Ring(xl, YZ - 10, 70, t65l - 0.05, width=12, rgb=ACC, ry=70, dur=0.4))     # (review) clear of the "2015" label
     LXF = x + 330
-    land(LXF, y + 480, 84, F.S4F_ONE[0], t65o, q_from=L(65) + 0.3, rgb=ACC, font="head")
-    txt(F.S4F_ONE[1] + " · " + F.S4F_ONE[2], LXF, y + 570, 72, t65e, rgb=FINK)
-    txt(F.S4F_ONE[3], LXF, y + 655, 72, t65m, rgb=FINK, font="head")
+    # (stage 4 review) the block sits under the year labels, 24 px (53 world px) clear of them and of the bars
+    land(LXF, y + 535, 84, F.S4F_ONE[0], t65o, q_from=L(65) + 0.3, rgb=ACC, font="head")
+    txt(F.S4F_ONE[1] + " · " + F.S4F_ONE[2], LXF, y + 622, 72, t65e, rgb=FINK)
+    txt(F.S4F_ONE[3], LXF, y + 706, 72, t65m, rgb=FINK, font="head")
+    assert (y + 535 - 84 * 0.705) - (YZ + 120) >= 53
     add(Rule((xb0 - 8, y - 597), (xb1 + 8, y - 595), t66c - 0.05, dur=0.4, width=10, rgb=ACC))
     txt(F.S4F_NEXT, x - 1400, y + 690, 80, t66i, rgb=ACC, font="head")
     add(Arrow((x - 1440, y + 662), (x - 1800, y + 662), E(66) - 0.55, dur=0.35, width=16, head=60, rgb=ACC))

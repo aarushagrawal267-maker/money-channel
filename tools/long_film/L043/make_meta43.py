@@ -49,23 +49,28 @@ DESC = (
     "the start of each month, annual rate / 12). The averaging example uses made-up prices (₹10 to ₹25).\n"
     "- Also computed: the per-account average (about ₹3,200 a month; accounts, not people), ratios, the lump sum vs SIP count "
     "(223 of 319 past twelve-month windows, with waiting cash earning nothing) and the one-point cost gap.\n"
-    "- Dated: SIP data for November 2026 (AMFI, released 10 Dec 2026); SEBI (Mutual Funds) Regulations, 2026, in force 1 Apr "
-    "2026 (expense caps cut); the direct vs regular gap is SEBI data for FY 2021-22 (published May 2023); tax under the law in "
-    "force in December 2026, rates since 23 Jul 2024, before surcharge and cess. A Union Budget can change tax rules.\n\n"
+    "- The latest decade (Jan 2017 - Dec 2026) made 11.8% a year (past index, computed). AMFI's October 2026 count: 59.12 lakh "
+    "SIPs discontinued or completed vs 50.68 lakh new (three failed instalments in a row count as a stop; completed tenures are "
+    "included; no reasons are recorded). The timing-gap studies (Morningstar about 1.2 points a year, FAJ about 0.1) use US "
+    "data and disagree.\n"
+    "- Dated: SIP data for November 2026 (AMFI, released 10 Dec 2026); expense-ratio caps in force since 1 Apr 2026 (SEBI "
+    "(Mutual Funds) Regulations, 2026); the direct vs regular gap is SEBI data for FY 2021-22 (published May 2023); tax: rates "
+    "since 23 Jul 2024, the law as it stood in Dec 2026, before surcharge and cess; a Union Budget can change it.\n\n"
     "Sources (short): NSE Indices (Nifty 50 TRI historical data; factsheet, 31 Dec 2026); AMFI (SIP data, Nov 2026; monthly "
     "note; Mutual Funds Sahi Hai calculators); SEBI (Mutual Funds) Regulations, 2026; SEBI Master Circular (20 Mar 2026); SEBI "
     "TER consultation paper (18 May 2023); SEBI Annual Report 2025-26; Income-tax Act, 2025 (ICAI, Apr 2026); CBDT FAQs (PIB, 24 "
-    "Jul 2024); MoSPI CPI; FINRA (19 May 2026); Morningstar, Mind the Gap 2026 (US); Financial Analysts Journal (12 May 2026).\n\n"
+    "Jul 2024); MoSPI CPI; FINRA (19 May 2026); Morningstar, Mind the Gap 2026 (US data, decade to Dec 2025; 5 Aug 2026); "
+    "Financial Analysts Journal (US data, 12 May 2026).\n\n"
     "For education only. Not financial advice. No fund, AMC, app or platform is named or recommended.\n\n"
     "#SIP #MutualFunds #SIPExplained #Nifty50 #PersonalFinanceIndia"
 )
-CHAPTERS = [("SIP explained: ₹15 lakh or ₹41 lakh", 1), ("Three open questions", 8), ("What an SIP is", 12),
-            ("NAV and the 3 pm cut-off", 14), ("Where the money sits: the trust", 18), ("SIP money in India, Nov 2026", 22),
+CHAPTERS = [("SIP explained: ₹15 lakh or ₹41 lakh", 1), ("Three open questions", 8),
+            ("What an SIP is: units, NAV, 3 pm cut-off", 12), ("Where the money sits: the trust", 18), ("SIP money in India, Nov 2026", 22),
             ("Rupee-cost averaging, honestly", 25), ("The real 2008 unit path", 34), ("Lump sum vs SIP", 36),
             ("The maths of time: 10, 20, 30 years", 41), ("Starting later, and a 5% step-up", 46),
             ("All 211 ten-year windows", 54), ("2008, and the March 2020 end", 58), ("Expense ratios: direct vs regular", 67),
-            ("Tax on equity fund gains", 74), ("Stopping a SIP is not selling", 78), ("Habits and questions", 87),
-            ("Recap: one decade never describes them all", 94)]
+            ("Tax on equity fund gains", 74), ("The latest decade, SIP stops, and stopping vs selling", 78),
+            ("Habits and questions, not advice", 87), ("Recap: ₹40.8 lakh vs ₹15.2 lakh, and 211 windows", 94)]
 LOC = {
     "es": dict(title="¿Cómo funciona un SIP? ₹10.000 al mes: ₹15 o ₹41 lakh",
                summary="Cómo funciona de verdad un SIP (plan de inversión sistemática) en un fondo indio: los mismos ₹10.000 al "
@@ -126,7 +131,7 @@ meta = {
              "April 2026', the direct vs regular gap dated FY 2021-22, no judgement of distributors. Nominal vs real. No politics. "
              "Every 'today' figure dated on screen; the voice never says today / now / currently / this year / this month about "
              "a figure or rule (AMFI's January 2027 data lands 9-11 Feb 2027; the Union Budget 2027-28 is due about 1 Feb 2027)."),
-    "photos": "See photos.json (stage 1: P01 Dalal Street, planned for IV; R1 AMFI's definition in 1C).",
+    "photos": "See photos.json: no photograph on screen (P01, Dalal Street, was planned but left out: the film is drawn); four RECREATION cards R1-R4 (AMFI's definition, FINRA, AMFI's calculator disclaimer, AMFI's SIP-table footnote).",
     "thumbnail": {"big": "₹15 LAKH OR ₹41 LAKH", "line": "Same ₹10,000 a month, ten years", "tag": F.A_TAG,
                   "color": "vermilion", "photo": None,
                   "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with both "
@@ -164,5 +169,7 @@ print("description bytes (before credits/chapters):", len(DESC.encode()), "| as 
 print("loc titles:", {k: len(v["title"]) for k, v in LOC.items()})
 lens = [b - a for a, b in zip(starts, starts[1:] + [int(tim["total_duration"])])]
 print("\n".join(f"{r}   ({n} s)" for r, n in zip(rows, lens)))
-assert min(lens) >= 10, lens
+assert min(lens) >= 11 and starts[0] == 0 and len(rows) >= 3, lens
+import re as _re
+assert not _re.search(r"\b(now|today|current|currently|this year)\b", DESC, _re.I), "undated word in the description"
 assert len(DESC.encode()) < 3600 and len(d.encode()) <= 4700

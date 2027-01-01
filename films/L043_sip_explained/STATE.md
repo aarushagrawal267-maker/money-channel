@@ -1,11 +1,17 @@
 # L043_sip_explained: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (REAL HISTORY, lines 54-66) and V (COSTS AND TAX, lines
+STATE: FINISHED (stage 4 done, 1 Jan 2027 UTC). Stage 4 built chapter VI (STAYING POWER, lines 78-93: `chapters/ch06.py`) and the
+finale (`chapters/finale.py`, lines 94-96, with the film's cue list), the sound (`make_sfx.py`: THE GODOWN AT DUSK's effects;
+`make_score.py`: a code-made score; `mix_final.py`), the full 1080p render (`render_final.py`: `out/final.mp4`, 7:53.6) with burned
+captions (`burn_captions_end.py`: `out/final_captions.mp4`, `out/captions.srt`), the review, the thumbnail (`thumb_t` 21.0) and the
+upload files (`tools/film_spec.py`). See "Done (stage 4)". Nothing is uploaded, scheduled, committed or pushed (the owner's job: see
+"Remaining checklist").
+
+STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (REAL HISTORY, lines 54-66) and V (COSTS AND TAX, lines
 67-77) to the standard of I-III: `chapters/ch04.py`, `chapters/ch05.py`, a STAGE-3 BLOCK in facts.py (md5 after stage 3: see
 "Checked (stage 3)" = stage 4's protected base), new items at the END of items.py (chapters I-III pixel-identical), hero / typed of
 lines 54-77, answer A (4D) and answer C (5C), contact sheets, strips, 720p drafts, checks. P01 is NOT placed (4A has no room: see
-"Unsure (stage 3)"). See "Done (stage 3)" and "What stage 4 must know (from stage 3)". Nothing is uploaded, scheduled, committed
-or pushed.
+"Unsure (stage 3)"). See "Done (stage 3)" and "What stage 4 must know (from stage 3)".
 
 STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (AVERAGING, HONESTLY, lines 25-40) and III (THE MATHS OF TIME,
 lines 41-53) to chapter I's standard: `chapters/ch02.py`, `chapters/ch03.py`, a STAGE-2 BLOCK in facts.py (md5 after stage 2:
@@ -128,6 +134,189 @@ the units it buys**; money PUT IN is jute (one band a year in a bin), the GAIN i
 48): red chalk / stencil red. Type: Kadwa Bold (fig / head), Yantramanav (cond / condm / condb / label), Vesper Libre (serif:
 RECREATION cards), Dekko (hand: chalked prices). New for the channel (checked against `films/*/STATE.md` and
 `pipeline/briefs/looks_used.txt`: no godown, mandi, grain or sack world before; 163's jute sack was one prop).
+
+## Done (stage 4, 1 Jan 2027 UTC): chapter VI, the finale, continuity, sound and score, the full render and review, thumbnail, upload files
+
+Files stage 4 added or changed (git untouched; the owner commits): `chapters/ch06.py`, `chapters/finale.py` (new; the finale holds
+`_sound`, the film's whole cue list, built when `render.py --cues` asks for it), `render_final.py`, `make_sfx.py`, `make_score.py`,
+`mix_final.py`, `burn_captions_end.py` (new; L042's methods, this film's sounds, score and settings), `sfx_cues.json` /
+`sfx_cues_final.json`, `audio/score.wav`, `audio/sfx.wav` (24-bit), `audio/mix_music.wav` (the ducked score stem), `audio/mix.m4a`
+(all derived; rebuilt by the commands below), `facts.py` (a **STAGE-4 BLOCK** above the "later stages" line, written by
+`insert_block43_s4.py`: everything outside it is byte-identical to stage 3's facts.py, md5 796fa0fe...; **md5 after stage 4: b2f894d751179f40d5225aa18217c90b** (after the review fixes); every assert passes), `items.py` (a stage-4 section at the END, listed in its docstring:
+`Scaled`, `CarryOut`, `BoxMark`; nothing above it changed; md5 4e16536c...), `script.json` (hero / typed of lines 78-96 by
+`heroes43_s4.py`; id / text / spoken / gap_after of all 96 lines asserted unchanged; compared with stage 3's script.json only lines
+78-96 differ; fact_notes untouched), `beats.md` (0 warnings), `photos.json` (P01 moved to `not_used`; the `photos` list is empty;
+R4 added), `credits.md` (rewritten from the film), `meta.json` (by `make_meta43.py`: chapters merged and re-titled, the description
+dated; `thumb_t` 21.0 kept), `LAYOUT.md` (VI and the finale as built), this file. **The voice files are unchanged** (md5 of
+`audio/takes/*.wav`, `narration.m4a`, `timing.json`, `words.json` equal to `tools/long_film/L043/voice_hash.txt`; narration.m4a
+a3eae4e7...). scene.py (89c4476d...) and chapters 1-5 untouched. Chapter 6 and the finale were built in a scratch copy
+(`scratchpad/L043/s4/dev/L043_sip_explained`; audio / assets / fonts symlinked) while chapters 1-5 rendered.
+
+### What chapter 6 contains (`chapters/ch06.py`, VI · STAYING POWER, lines 78-93; row 6, y 15,000, LEFT, 6A at x 27,000 ... 6F at 0)
+- **6A (78-79) THE MOST RECENT TEN YEARS** (PAST + SRC_TRI top right): JAN 2017 – DEC 2026 lit on "December"; the decade's bin (30 px
+  per lakh from ₹0): jute to ₹12 lakh as the voice names the decade (the red chalk line, ₹12 LAKH IN), wheat to **₹22.1 LAKH** (VALUED
+  31 DEC 2026 / COMPUTED) and **XIRR 11.8% A YEAR** on "eleven" ("?" before); beside it the index's month-end closes Jan 2017 - Dec
+  2026 plus the four dated days (14 Jan / 23 Mar 2020, 2 Jan / 30 Mar 2026) chalked point by point from 0 (years 2017 .. 2026), the
+  two lows dotted and ringed on "falls" and dated under the bin: **−38% · 14 JAN – 23 MAR 2020**, **−15% · 2 JAN – 30 MAR 2026**
+  (HIGH TO LOW, BY DAY · COMPUTED; no cause). Line 79: SIP MONEY IN EACH FINANCIAL YEAR: ten jute bars FY 2016-17 .. FY 2025-26 on
+  one scale from the floor (43,921 and 3,49,589 printed at the ends; ₹ CRORE · TEN FULL YEARS · ONE SCALE / AMFI · SIP PAGE · READ 31
+  DEC 2026), rolled up on "table"; FY 2020-21 boxed vermilion on "fell", **FY 2020-21: −4.0%** on "once" (THE ONLY YEAR BELOW / THE
+  ONE BEFORE · COMPUTED); **INDEX +72.5%** on "seventy-two" (31 MAR 2020 – 31 MAR 2021 / NIFTY 50 TRI · COMPUTED). No cause for either.
+- **6B (80-82) NEW SIPS · SIPS ENDED** (EACH MONTH, APR – NOV 2026 · LAKH ACCOUNTS): eight pairs of chalk bars on one scale from 0
+  (7 px per lakh; no colour for the gap), rolled up on "October"; OCT lit and the October pair boxed vermilion; **ENDED: 59.12 LAKH**
+  on "fifty-nine", **NEW SIPS: 50.68 LAKH** on "fifty" (nth=1: "fifty" is inside "fifty-nine"); a vermilion arrow under SEP and **SEP
+  2026: INDEX −6.0%** on "September" (NIFTY 50 TRI · 31 AUG 2026 – 30 SEP 2026 · COMPUTED: the fall the voice dates, from the
+  month-end closes; no cause); LEFT BAR: NEW SIPS REGISTERED / RIGHT BAR: DISCONTINUED OR TENURE COMPLETED. Line 81: **R4**, AMFI's
+  column and footnote on a RECREATION card (header AMFI · SIP TABLE · FOOTNOTE; Vesper 68, wrapped by `wrap_words`), the "3
+  consecutive instalments" line marked on "three", the "tenure completed" line on "includes". Line 82: **NO REASONS RECORDED** on
+  "reasons" (THE TABLE COUNTS STOPS, NOT WHY); AMFI · SIP PAGE · READ 31 DEC 2026. Nobody is blamed; no reason is given.
+- **6C (83-84) STOP ≠ SALE** (the ≠ and SALE lit on "selling"): the saver's stack (2 rows of 7 sacks; 5F's vermilion "?" on its
+  last sack until "stay"); on "stopping" a vermilion chalk line snaps and STOPPED: / NO NEW SACKS lights over three empty chalked
+  slots a row beyond it; **THE STACK STAYS** / EVERY UNIT STILL HELD on "stay" (the stack rimmed vermilion); line 84: on "only" the
+  four left sacks are carried out of the stack (`CarryOut`: dashed outlines stay where they stood), A SALE: SACKS GO OUT, and **THE
+  RESULT IS FIXED ONLY AT A SALE** on "locked"; 1 SACK = ONE MONTH'S ₹10,000.
+- **6D (85-86) THE TIMING GAP · TWO US STUDIES** (INVESTORS' RETURN VS THEIR FUNDS' RETURN on "timing"): two rate bars on one scale
+  from 0 (1,500 px per point; ticks 0.0 .. 1.5; PERCENTAGE POINTS PER YEAR · ONE SCALE FROM 0): MORNINGSTAR · MIND THE GAP 2026 / US
+  FUNDS · DECADE TO DEC 2025 lit on "Morningstar", **≈ 1.2 POINTS** on "two" (PER YEAR · INVESTORS 8.7%, FUNDS 9.9%); FAJ STUDY · 12
+  MAY 2026 / SAME US DATA, RE-MEASURED on "study", **0.10 POINT** on "zero" (PER YEAR, BY ITS COUNT); **DISPUTED** stencilled vermilion
+  from "size" (clean on "disputed"). Both US; never India data; "Financial Analysts Journal" is never typed (line 86 says it).
+- **6E (87-92) NOT ADVICE** stencilled on "advice", HABITS, AS QUESTIONS on "habits"; five portrait clerk's slates laid out pale (no
+  figures), each lit on its line's first word with a vermilion tick while the light walks along them: 1 KNOWING / A SACK BUYS / UNITS,
+  NOT / A RETURN; 2 READING / WHAT RATE / WAS ASSUMED?; 3 ASKING / WHAT COST / EACH YEAR? / WHAT TAX?; 4 DECIDING / BEFORE A FALL: /
+  WHAT WOULD / IT MEAN?; 5 CHECKING / STOP OR SALE? / UNITS KEPT / OR SOLD? (gerunds and questions; no slate types three words of any
+  line 87-92: rule443 clean).
+- **6F (93)**: AND OF EVERY FIGURE:; **WHICH DATES?** stencilled from "number" (clean on "which", pinned 1.2 s before the turn); 1A's
+  two windows on manila sack tags (OCT 2000 – SEP 2010 / APR 2010 – MAR 2020) lit on "which"; **F.EDUCATION** chalked in the world
+  (FOR EDUCATION ONLY · NOT FINANCIAL ADVICE) with 1 SACK = ONE MONTH'S ₹10,000; the vermilion arrow out LEFT; Veil at E(93) + 0.1.
+
+### The finale (`chapters/finale.py`)
+- U6's payoff is the STAGE-4 override (CLOSED · VI · STAYING POWER / STOP ≠ SALE · THE UNITS STAY / HABITS, NOT ORDERS · WHICH
+  DATES?: stage 1's typed line 83's and 87's words), chalked from E(93) - 1.0 while off frame, so it is whole as the camera lands
+  (E + 0.50) and reads for about a second (held to E + 1.35), then **ONE lift-off** (16 keys, log zoom, smoothstep, about a fixed
+  point, 1.2 s) to the whole godown at `ctx.Z_END`, centred at `ctx.END_AT` (6.5-53.5 % across, 19.5-56 % down). Every station's
+  small type fades from t_go + 0.25 (Txt / Num get a t_out; other items through `items.type_fade`; U6's at t_go + 0.7); the veils lift;
+  the board's legend card (over U6) is left out. The frame-fixed disclaimer ends at the finale's start (asserted gone before the end
+  screen).
+- **The end framing and the tally slate** (revised after the coordinator's review): the lift-off lands on a framing of its own (the
+  godown 604 × 265 px at 1080p, x 308-912, y 410-675, centred under the slate; `ctx.Z_END`'s 902-px godown left no room for big
+  values); a tally slate above it (x 100-1,120 px, y 60-405; `Scaled(Slate)`) carries **1A's two bins, BIG** (`Scaled(GrainBin +
+  ChalkLine)`: 60 px wide, the ₹40.8 lakh bin 252 px tall, one linear scale) at the two ends of **4A's 211-grain histogram**
+  (`Scaled(GrainTokens)` with `F.S7_TOKENS` = S4A_TOKENS: 20 one-point columns 4% .. 23%, 6 grains a row, about 8 px each): the worst
+  window's single grain at the left end under the ₹15.2 lakh bin, the best's at the right end under the ₹40.8 lakh bin. Each figure
+  sits at its bin's top: **₹40.8 LAKH** (56 px caps, right, high) with OCT 2000 – SEP 2010 under it, **₹15.2 LAKH** (56 px caps,
+  left, lower) with APR 2010 – MAR 2020 above it (24 px caps). Line 94: the jute rises in both to ₹12 lakh (the red chalk line) by
+  the second "same", the wheat to ₹40.8 lakh on "forty" and ₹15.2 lakh on "fifteen"; the figures land then ("?" before). The bottom
+  row under the grains: **211** (36 px caps, vermilion, on "eleven") WINDOWS · **PAST · INDEX, NOT A FUND** (for both bins). Line 95:
+  the 211 grains drop in start order from "two" to just after "eleven". Line 96: no new figure. 1B's three slates ticked vermilion
+  in the world (silent). From E(94) + 0.2 the closing rows, centred under the godown at 66.3 / 69.6 / 72.9 %: FOR EDUCATION ONLY ·
+  NOT FINANCIAL ADVICE (25 px caps) / EVERY FIGURE DATED AND SOURCED / PAST RESULTS, NOT A PROMISE (24 px caps). Everything ends
+  left of 58.5 % (asserted at the landing and the end zoom; the slate's right edge 1,126 px with its frame); gaps of 24 px between
+  the slate's labels asserted. A slow 1.2 % push-in to the end; fade-out 0.6 s. The end captions are centred under the godown (31.8 %).
+
+### Sound
+- Effects (`finale._sound` re-voices the items' own cues by item class (`VOICE`) and adds placed cues; `make_sfx.py` synthesises THE
+  GODOWN AT DUSK and writes `audio/sfx.wav` (24-bit PCM) and `sfx_cues_final.json`): **226 cues** (243 built, 17 left out below
+  0.012 by the word guard at **10 dB**): godown 47 (the godown at dusk under the whole film from the end of line 1: a low room tone
+  40-300 Hz, a faint draught 150-800 Hz, now and then a lantern's creak only in the pauses; 12 s segments every 10 s), chalk 62 (chalk
+  on slate: slates lit, ticks, payoffs, brackets, stencils), pour 34 (grain poured into bins), air 32 (camera glides; the lift-off),
+  sack 14 (a jute sack set down on dunnage), scoop 12 (heaps), paper 8 (cards, tags), scale 5 (the platform scale's iron beam settling
+  and poise sliding at each turn), snap 4 (the red chalk line), tick 3 (small iron weights), creak 2 (a hurricane lantern, in two
+  turns), knock 1 (timber blocks), lock 1 (the padlock, once, in the pause before line 19), **bird 1** (a far evening bird, once,
+  in line 93's gap as the camera lifts off). The hook (line 1) is the voice alone; no hits in the end screen; one of a kind per gap;
+  0.12 s between hits; no hit on a line's first word; hits nudged into the gaps between words; no cash register, coins, siren, voices
+  or crowd.
+- Score (`make_score.py`, made in code): **"a godown at dusk": slow harp-like arpeggios (Karplus-Strong with a long decay, a soft
+  finger, a wooden soundboard, under 2.8 kHz), a breathy low-whistle-like melody for the still moments (a sine with faint partials
+  and breath noise, under 2 kHz), a bowed double-bass-like pedal under each chapter turn (on the next chapter's root), and a soft low
+  hand-drum thump on beat 1 like a sack set down, in A major at 74 bpm**: I curious and warm (A - E/G# - F#m7 - Dmaj7, the arpeggio up
+  and back, the thump), II (D - A/C# - Bm7 - E7sus4), III thoughtful (F#m7 - Dmaj7 - A - E, half the notes, the whistle, a softer
+  thump), **IV turns to F-sharp minor with fewer notes** (F#m - D - Bm7 - C#sus4: three notes a bar, no thump, the whistle low, same
+  level), V steady (A - D/A - E/G# - A), VI calm and practical (Dmaj7 - E - C#m7 - F#m7; the whistle for the habits from line 87); the
+  finale: Dmaj7 under the lift-off (held 8 dB down: no swell), Bm9 on "forty", E7sus4 on "eleven", **Amaj9 on "all"** (468.15 s): a slow
+  harp roll, a low A, the whistle's C#, 4 dB lower after the voice, faded with the picture. Low-passed at 3 kHz (energy above 4 kHz
+  1.6e-8 of the total); 8 dB pre-duck, −20 dB above 650 Hz under every word, soft words −12 dB, no new attack in the 0.45 s before a
+  line. Not L025-L042's instruments, keys or tempi.
+- Mix (`mix_final.py`: the skill's mix_soundtrack.py imported unedited, limiter at 0.78; `--music audio/score.wav --music-db -6
+  --sfx-db -8 --duck-ratio 3 --duck-threshold 0.03 --music-level 0.07 --music-eq-dip 4 --stems`) -> **−15.0 LUFS integrated, true
+  peak −2.0 dBTP, LRA 2.2**; the ducked score stem −38.1 LUFS (felt, not followed); the track fades to silence over the last 3 s.
+  Per word (`word_mask35.py`, voice vs score + effects in 1-4 kHz): **0 of 1,457 words under 10 dB** (the closest 10.2 dB, line 70's
+  first word).
+- Whisper medium.en (beam 5; soundfile -> numpy) on the final mix, line by line (`mix_check35.py`,
+  `scratchpad/L043/s4/mix_check.json`): mean 0.973 (the scorer counts number formats, "ANFI" for AMFI, "U.S." and "enforced" as misses), 75 of 96 lines at 0.97 or more; **every line hears the same in the mix as in the bare voice except 19, 21 and 77**, one consonant each: 19 "holds his property" (the voice's own slip: medium heard it in the bare voice in stage 1), 21 "keeps the asset safe", 77 "The mats and the costs"; no effect sits under those words and every word keeps 10+ dB over score + effects (the score is low-passed at 3 kHz, so it cannot cover "th" or a final "s"). The lines stage 1 asked for, on the final mix: **18** "Under SEBI's rules, enforced since April 2026" (= the bare voice, accepted in stage 1; the captions read "in force"), **22** "ANFI data released on the 10th of December, 2026" (= the bare voice; the captions read "AMFI"), **66** "But these are index figures. A real fund takes its costs first." (exact). No word is masked by the effects or the score.
+
+### Continuity pass
+- The three open questions stay answered the same way (NEW slates ticked in 2C, 4D and 5C; 1B's three ticked in the whole-world view);
+  5F's "?" sack is picked up in 6C (the saver's stack); 1C's unit (1 SACK = ONE MONTH'S ₹10,000) returns in 6C and 6F; 1F's November
+  bars return as VI's yearly bars (6A); 4A's grains and 1A's two bins return in the finale; 1A's two windows return on 6F's tags.
+  Every U payoff and J numeral reads on the render (U1-U6 whole as the camera lands; J2-J6 lit). U1-U5 keep stage 1's drafts, U6
+  the STAGE-4 override.
+- **Fixed in the continuity pass (render)**: U1-U5's third line was still being chalked until E + 0.95 (0.15 s before each glide
+  left): the finale now starts U1-U5 at E(last) - 0.70 (the slate is off frame then), so each payoff is whole as the camera lands
+  (E + 0.55); the five turn chunks (c007, c012, c016, c021, c025) were re-rendered and checked on the render (`scratchpad/L043/s4/
+  turns2.jpg`). 6D's DISPUTED was still being sprayed as the camera left (now from "size": clean 0.8 s before the move) and 6F's WHICH
+  DATES? was clean only 0.4 s (now from "number": clean 1.2 s before the turn; the tags lit on "which"); c029 / c030 re-rendered.
+- **Fixed after the coordinator's review** (two re-render passes by `rechunk43.py`: c026, c027, c028, c030, c031 re-rendered and
+  spliced into out/final.mp4 without touching the rest): **6A** the line chart's axis label ran into the FY bar chart (its end sat on
+  the FY baseline above FY 2016-17), 43,921 sat over the second bar's top and near the chart's 2026 tick, and NIFTY 50 TRI ·
+  COMPUTED touched the FY 2022-23 bar: the axis label is now INDEX · MONTH-END CLOSES, the FY chart moved right (pitch 124), the
+  callouts moved up 70 world px, 43,921 stands right-aligned over its bar, the decade bin rose 40 px clear of the fall rows (all 24+
+  px at 1080p, asserted in ch06.py); 6B's two October rows 25 px further apart. **The finale**: the values were 30 px caps (about 40
+  px tall): now 56 px caps (about 75 px tall) with bins of 252 / 94 px, on a taller slate over a smaller godown (above). The new
+  **`clear43.py`** check (text vs text across groups, text vs bars, text vs long chart lines; 24 px) catches the 6A clashes that
+  checks43 missed and reports **0 findings over 381-474 s** now.
+- **Fixed after the coordinator's second review** (clear43 over 0-381 s; chunks c015, c016, c020, c021 re-rendered by
+  `rechunk43.py`): **4F** 1 OF 271 BELOW 0% sat on the "2015" tick label: the block (the figure and its two lines) moved under the
+  year labels, 24+ px clear (asserted), and the ring round the one bar below 0% was lifted clear of "2015"; **3E** "₹0" sat 4 px from
+  20 YEARS · 10%: the axis helper's new `zero_dy` lifts 3E's "₹0" 10 world px and the label moved 16 world px down (now about 16 px
+  apart); the note under it moved with it. chapters/ch03.py (e0c595d0153927119fbaaabd6cfb470b) and ch04.py (e8d71a58a52d566c04f51404458fc2ff) changed only there; facts.py untouched. The
+  other clear43 findings in 0-381 s are labels set beside their own bins (deliberate) and pre-existing near-misses (23 px).
+- The cut: `camcmp43.py` (camera and focus identical for frames 0-11,488 between the stage-3 placeholder build, kept in
+  `scratchpad/L043/s4/ph/`, and the real one) and `pixcmp43.py` (frames at 0, 21, 88, 205, 262, 340, 381.2, 382.9 s pixel-identical),
+  so chapters 1-5 were rendered while chapter 6 was built.
+
+### Render and review
+- `render_final.py` (detached with `nohup setsid`): 32 chunks of ~440-460 frames, a fixed cut at frame 11,489 (382.97 s, the 5 -> 6
+  turn's mid-point), 1920x1080, crf 18. Chapters 1-5's 26 chunks in 2,566 s on 3 workers (while chapter 6 was built); the 6 chunks
+  of chapter 6 and the finale in 618 s; the two fix passes (c029-c030: 296 s; c007 / c012 / c016 / c021 / c025: 811 s); joined
+  losslessly and muxed with `audio/mix.m4a` -> **`out/final.mp4`: 14,208 frames, 473.6 s (7:53.6), 1920x1080, 30 fps, 1.46 GB**.
+- Reviewed on the render (seek-based frames): `out/review_sheet24.jpg` (24 evenly spaced frames), `out/review_stations.jpg` (1A at
+  frame 0 and landed, 1B, 1C, 1E, 2B, 2C, 2E, 3B, 3D, 4A, 4C, 4D, 4E, 5A, 5C, 5D, 6A-6F, U6), `out/review_turns.jpg` (U1-U5, J2-J6,
+  U6, the lift-off, the landing), `out/review_end.jpg` (the end window, captions burned), `out/review_captions.jpg`. **End screen
+  measured** (`endcheck35.py`, the right 40 %, full height, every 0.5 s from 457.59 s): only the dark: the largest local edge 5.4 luminance levels on both `out/final.mp4` and `out/final_captions.mp4` (after the review fixes) (grain; type gives 100+), mean luminance 11-12; the end captions stay left of 58 %. checks43 over 381-474 s: **0
+  findings** (and clear43: 0); rule443 1-96: only the accepted RECREATION quotes (12, 13, 52); make_beats: 0 warnings; facts.py: every assert passes;
+  voice md5s OK.
+- Captions: `burn_captions_end.py` (the skill's highlighter style, imported unedited; end-screen chunks centred under the godown at
+  30 % and kept left of 58 %; a figure never split from its unit; names never split: Financial Analysts Journal, consumer price index,
+  Nifty 50 (TRI), Union Budget) -> **`out/final_captions.mp4`** (1.28 GB, 14,208 frames, 715-896 s on 3 workers; burned again after each fix pass, the burner's parts deleted; end-screen captions centred under the godown at 31.8 %); `out/captions.srt` (223 cues; the text is script.json's: AMFI,
+  SEBI, NAV, SIP / SIPs, "in force" (18), "in trust" (19), "a real fund" (66), "one point more" (73), ₹ with lakh / crore, FY 2020-21,
+  2026; whatever Whisper hears). `tools/noise_scan.py out/final_captions.mp4`: **0 / 1894**.
+
+- md5 after stage 4 (final, after the review fixes): facts.py b2f894d751179f40d5225aa18217c90b, items.py 4e16536cc2ffc4f6ed6f4cb66942b88c, script.json eb4a6093ad7b2024cb0b53bef4444525, chapters/ch06.py 11a4336e84d5200a034443d95306930a, chapters/finale.py d805281435264ebf84f0d77b343977ab; scene.py 89c4476d333301e4f5d0334eb3e14627 and chapters 1-5 unchanged; narration.m4a a3eae4e78ed413e344c456e0940da02b (unchanged).
+
+### Thumbnail and pipeline
+- Compared at 540 px wide (`scratchpad/L043/s4/thumbcmp.jpg`): (a) 1A at **21.0 s** (everything landed and still: both bins, ₹40.8
+  LAKH / ₹15.2 LAKH with their XIRRs, the red chalk line ₹12 LAKH PUT IN, BOTH, 2.7× with COMPUTED · 40.8 ÷ 15.2, the slate PAST ·
+  10 YEARS · INDEX, NOT A FUND with its dated source and conventions; before the frame-fixed disclaimer fades in) and (b) the
+  finale's whole-world view at 466.5 s (the slate's figures about 9 px caps at phone size; two thirds of the frame dark). `tools/
+  film_thumb.py` takes a long film's frame as is (no tighter framing). **Chosen: (a) at `thumb_t` 21.0**: the title's contrast in big
+  type (₹40.8 LAKH vs ₹15.2 LAKH, the same ₹12 lakh in), the PAST · INDEX, NOT A FUND label readable; no person, no logo.
+- `python3 tools/film_spec.py films/L043_sip_explained` -> `pipeline/specs/L043_sip_explained.json` (96 spoken scenes, **no photo scene**: photos.json's `photos` list is empty, so `pipeline/upload.py` adds no photo credit and needs no `assets/photos/*.json`; the recreations line is in the description), `output/L043_sip_explained.mp4` (re-encoded crf 21 from the captioned master: 738 MB, 14,208 frames, 473.6 s), `output/L043_sip_explained_thumb.png` (1324 × 745, 1.77 MB < 2 MB; looked at, at 540 px: no "?", nothing mid-move), `output/L043_sip_explained_chapters.txt`: **17 chapters, the first at 0:00, the shortest 11 s**: 0:00 SIP explained: ₹15 lakh or ₹41 lakh · 0:30 Three open questions · 0:45 What an SIP is: units, NAV, 3 pm cut-off (merged: it was 10 s) · 1:16 Where the money sits: the trust · 1:32 SIP money in India, Nov 2026 · 1:52 Rupee-cost averaging, honestly · 2:34 The real 2008 unit path · 2:45 Lump sum vs SIP · 3:10 The maths of time: 10, 20, 30 years · 3:34 Starting later, and a 5% step-up · 4:10 All 211 ten-year windows · 4:29 2008, and the March 2020 end · 5:17 Expense ratios: direct vs regular · 5:56 Tax on equity fund gains · 6:24 The latest decade, SIP stops, and stopping vs selling · 7:14 Habits and questions, not advice · 7:37 Recap: ₹40.8 lakh vs ₹15.2 lakh, and 211 windows. meta.json's description: a VI note added (the latest decade 11.8%, AMFI's October 2026 count with its definition, the two US studies disagreeing), the caps "in force since 1 Apr 2026", tax "rates since 23 Jul 2024, the law as it stood in Dec 2026 ... a Union Budget can change it", Morningstar and the FAJ dated and marked US data; every required item kept; no "now", "today", "current" or "this year" (asserted in make_meta43.py). Measured as `pipeline/upload.py` `build_body(spec, chapters=<chapters.txt>, privacy="private", publish_at="2027-02-12T18:00:00Z")` builds it (run from `pipeline/`; `desc_measure43.py`): **4,115 bytes** (the localized ones 1,015-4,558).
+- Disk: the 720p drafts `out/draft_ch0*.mp4` deleted at the start; the render chunks deleted once `out/final.mp4` and
+  `out/final_captions.mp4` existed and were reviewed (`out/final_chunks.json` keeps the plan; `render_final.py` re-renders all 32 to
+  join again); the burner's parts deleted. Kept: `out/final.mp4`, `out/final_captions.mp4`, `out/captions.srt` and the small review
+  files. No job left running.
+
+### Unsure (stage 4)
+- **The finale's end framing is its own** (the coordinator's review asked for values 1.6-2× bigger): the godown is 67 % of
+  `ctx.Z_END`'s size (604 px wide, centred under the slate at 31.8 %) so the slate above it can hold 56-px-caps figures; the six
+  aisles still read as rows; the right 40 % stays plain.
+- **PAST · INDEX, NOT A FUND** stands once under both bins (centred on the slate) rather than under each; each bin has its own dates.
+- **6A's ₹22.1 lakh** (the decade's value on 31 Dec 2026) and the two fall figures (−38%: 14 Jan - 23 Mar 2020; −15%: 2 Jan - 30 Mar
+  2026) and **6B's SEP 2026: INDEX −6.0%** and 6D's 8.7% / 9.9% are screen-only figures, all from the research (LATEST10, fall_2020,
+  fall_2026, tri_sep_2026, Morningstar's exact sentence), asserted in the STAGE-4 BLOCK; the falls are labelled HIGH TO LOW, BY DAY ·
+  COMPUTED, September's change COMPUTED from month-end closes. No cause is given for any of them.
+- **The score is quiet** (the ducked stem −38.1 LUFS in a −15 LUFS mix): chosen so every word keeps 10 dB over score + effects.
+- **P01 is not used** (no station had room; the film is drawn): photos.json keeps it under `not_used`; no credit is owed.
 
 ## Done (stage 3, 1 Jan 2027 UTC)
 
@@ -685,8 +874,8 @@ px per ₹1 lakh); jute = money put in (a band = one year's ₹1.2 lakh), wheat 
 | 3 III The maths of time | `chapters/ch03.py` | 41-53 | 190.62 | 247.44 | 56.8 s | 187 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV Real history | `chapters/ch04.py` | 54-66 | 250.24 | 314.82 | 64.6 s | 217 | row 4 (y 9,000), left | BUILT (stage 3) |
 | 5 V Costs and tax | `chapters/ch05.py` | 67-77 | 317.62 | 381.25 | 63.6 s | 211 | row 5 (y 12,000), right | BUILT (stage 3) |
-| 6 VI Staying power | `chapters/ch06.py` | 78-93 | 384.05 | 454.99 | 70.9 s | 226 | row 6 (y 15,000), left | placeholder (stage 4) |
-| Finale | `chapters/finale.py` | 94-96 | 457.99 | 469.08 | 11.1 s + 4.51 s tail (end 473.59) | 39 | U6, then the lift-off to the whole station | placeholder (stage 4) |
+| 6 VI Staying power | `chapters/ch06.py` | 78-93 | 384.05 | 454.99 | 70.9 s | 226 | row 6 (y 15,000), left | BUILT (stage 4) |
+| Finale | `chapters/finale.py` | 94-96 | 457.99 | 469.08 | 11.1 s + 4.51 s tail (end 473.59) | 39 | U6, then the lift-off to the whole godown | BUILT (stage 4) |
 
 Total 473.590 s (7:53.6), 1459 spoken words (1459 by split()), 96 lines; end screen 457.590-473.590
 lines 1-24: 336 words, 109.3 s
@@ -901,6 +1090,12 @@ t1,t2,...`; REF = a scratch copy with the previous items.py and ch01-03, symlink
 beside it), `facts/stage3_block.py`.
 Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.py md5 as the protected base, and `heroes43.py` as
 `heroes43_sN.py`.
+Stage 4 added (scratchpad and `tools/long_film/L043/`, README updated): `insert_block43_s4.py` (BASE_MD5 = 796fa0fe..., inserts
+`facts/stage4_block.py`; an optional argument names another facts.py), `heroes43_s4.py` (hero / typed of lines 78-96; asserts the voice
+fields; an optional argument names the film folder), `camcmp43.py` (camera identical before a cut), `word_mask35.py` (per-word masking
+of the mix stems), `mix_check35.py` (Whisper medium.en on the final mix), `clear43.py` (clearance between separate groups: text vs text, text vs bars, text vs long chart lines; `python3 clear43.py PROJECT T0 T1 [step] [px]`), `rechunk43.py` (re-render named chunks and splice them into out/final.mp4), `desc_measure43.py` (the description as upload.py builds it,
+run from pipeline/), `make_meta43.py` (updated: merged chapter, dated description), `facts/stage4_block.py`. In the film folder:
+`render_final.py`, `make_score.py`, `make_sfx.py`, `mix_final.py`, `burn_captions_end.py`.
 
 ## Known quirks and traps
 
@@ -945,12 +1140,15 @@ Later stages: copy it as `insert_block43_sN.py` with the previous stage's facts.
 - [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 54-77); answers A (4D) and C (5C); STAGE-3 BLOCK; items; heroes 54-77;
       contact sheets, strips, 720p drafts with frame sheets; checks43 247-384 s 0 findings; rule443 1-77 clean (quotes accepted);
       P01 NOT placed (no room at 4A; stage 4 may place it or drop its credit entry).
-- [ ] Stage 4 (note from stage 2): **every YouTube chapter must be at least 11 s**; "What an SIP is" (line 12 -> line 14) is only
-      about 10 s (0:44-0:54): merge it with the NAV chapter (e.g. "What an SIP is: units and NAV") in `make_meta43.py`, re-run it and
-      re-check the chapter list in meta.json.
-- [ ] Stage 4: chapter VI (`ch06.py`; lines 78-93), the finale (`finale.py`; lines 94-96: the two bins + the 211-window
-      histogram; the end screen), continuity, sound and score, the full render and captions, the thumbnail (`thumb_t`), the
-      pipeline files (`tools/film_spec.py`), credits.md final. Re-check AMFI's page on build day (newer data only changes screen
-      labels: the voice is dated) and the Budget 2027-28's capital-gains lines (if changed: a dated description note; the tax
-      passage is lines 74-76).
-
+- [x] Stage 4 (note from stage 2): every YouTube chapter at least 11 s: "What an SIP is" merged with the NAV chapter ("What an SIP is:
+      units, NAV, 3 pm cut-off") in `make_meta43.py`, re-run; 17 chapters, the shortest 11 s, the first at 0:00.
+- [x] Stage 4: chapter VI (`ch06.py`; lines 78-93), the finale (`finale.py`; lines 94-96), continuity, sound and score, the full
+      render and captions, the thumbnail (`thumb_t` 21.0), the pipeline files (`tools/film_spec.py`), credits.md final.
+- [ ] The owner: re-check AMFI's page before upload (AMFI's December 2026 / January 2027 data land about 8-12 Jan and 9-11 Feb 2027:
+      the voice and screen are dated "November 2026 · released 10 Dec 2026", so nothing is wrong, only older) and the Union Budget
+      2027-28's capital-gains lines (about 1 Feb 2027: if the rates change, add a dated note to the description; the tax passage is
+      lines 74-76, dated "rates since 23 Jul 2024, the law as it stood in Dec 2026").
+- [ ] The owner: commit the film (code, `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`,
+      `audio/voice_check*.json`, `fonts/`), `tools/long_film/L043/`, and add THE GODOWN AT DUSK (L043) to
+      `pipeline/briefs/looks_used.txt` (pipeline is read-only for film stages). `pipeline/specs/L043_sip_explained.json` and
+      `output/L043_sip_explained*` were written by `tools/film_spec.py`.

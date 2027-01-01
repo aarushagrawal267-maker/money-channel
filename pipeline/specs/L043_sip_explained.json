@@ -1,0 +1,638 @@
+{
+ "id": "L043_sip_explained",
+ "film": true,
+ "format": "long",
+ "title": "How Does SIP Work? ₹10,000 a Month: ₹15 Lakh or ₹41 Lakh",
+ "description": "How does SIP work? The same ₹10,000 a month put into India's Nifty 50 index for exactly ten years grew to about ₹40.8 lakh from October 2000 to September 2010, but to about ₹15.2 lakh from April 2010 to March 2020. ₹12 lakh went in both times. These are past index results, not a fund, before costs and tax. This SIP explained video shows how a systematic investment plan in a mutual fund actually works: units and NAV, the trust behind a fund, rupee-cost averaging (what it does and does not do), the maths of time, all 211 ten-year windows since 1999, expense ratios, direct vs regular plans, tax on gains, and why stopping a SIP is not selling.\n\nNotes on the figures:\n- Real windows are COMPUTED from NSE Indices' daily Nifty 50 Total Return Index to 31 Dec 2026: ₹10,000 on the first trading day of each month, valued at the last close; returns are XIRR, nominal, before fees, costs and tax. An index is not a fund. Best ten years: Oct 2000 - Sep 2010 (23.2% a year). Worst: Apr 2010 - Mar 2020 (4.6% a year, ending in the March 2020 crash, below CPI inflation of about 5.9% a year). Of 211 ten-year windows (Jul 1999 - Dec 2026) none lost money, the median made 13.5% a year and 5 made under 8%. One five-year window lost money.\n- Illustrations, not forecasts: an assumed steady 10% a year (8% and 12% shown), by AMFI's calculator method (payments at the start of each month, annual rate / 12). The averaging example uses made-up prices (₹10 to ₹25).\n- Also computed: the per-account average (about ₹3,200 a month; accounts, not people), ratios, the lump sum vs SIP count (223 of 319 past twelve-month windows, with waiting cash earning nothing) and the one-point cost gap.\n- The latest decade (Jan 2017 - Dec 2026) made 11.8% a year (past index, computed). AMFI's October 2026 count: 59.12 lakh SIPs discontinued or completed vs 50.68 lakh new (three failed instalments in a row count as a stop; completed tenures are included; no reasons are recorded). The timing-gap studies (Morningstar about 1.2 points a year, FAJ about 0.1) use US data and disagree.\n- Dated: SIP data for November 2026 (AMFI, released 10 Dec 2026); expense-ratio caps in force since 1 Apr 2026 (SEBI (Mutual Funds) Regulations, 2026); the direct vs regular gap is SEBI data for FY 2021-22 (published May 2023); tax: rates since 23 Jul 2024, the law as it stood in Dec 2026, before surcharge and cess; a Union Budget can change it.\n\nSources (short): NSE Indices (Nifty 50 TRI historical data; factsheet, 31 Dec 2026); AMFI (SIP data, Nov 2026; monthly note; Mutual Funds Sahi Hai calculators); SEBI (Mutual Funds) Regulations, 2026; SEBI Master Circular (20 Mar 2026); SEBI TER consultation paper (18 May 2023); SEBI Annual Report 2025-26; Income-tax Act, 2025 (ICAI, Apr 2026); CBDT FAQs (PIB, 24 Jul 2024); MoSPI CPI; FINRA (19 May 2026); Morningstar, Mind the Gap 2026 (US data, decade to Dec 2025; 5 Aug 2026); Financial Analysts Journal (US data, 12 May 2026).\n\nFor education only. Not financial advice. No fund, AMC, app or platform is named or recommended.\n\nDocuments shown are recreations drawn for this video; quoted words are from the originals.\n\n#SIP #MutualFunds #SIPExplained #Nifty50 #PersonalFinanceIndia",
+ "tags": [
+  "how does sip work",
+  "sip explained",
+  "what is sip",
+  "sip mutual fund",
+  "systematic investment plan",
+  "sip returns",
+  "nifty 50 sip returns",
+  "rupee cost averaging",
+  "lump sum vs sip",
+  "sip calculator",
+  "step up sip",
+  "expense ratio",
+  "direct vs regular mutual fund",
+  "mutual fund tax india",
+  "stop sip",
+  "personal finance india"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Cómo funciona un SIP? ₹10.000 al mes: ₹15 o ₹41 lakh",
+   "summary": "Cómo funciona de verdad un SIP (plan de inversión sistemática) en un fondo indio: los mismos ₹10.000 al mes en el índice Nifty 50 durante diez años dieron unos ₹40,8 lakh (oct 2000 - sep 2010) o ₹15,2 lakh (abr 2010 - mar 2020). Datos pasados del índice, no de un fondo, antes de costes e impuestos. Unidades y NAV, promediado, el tiempo, costes e impuestos, con fechas. Solo con fines educativos; no es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Como funciona o SIP? ₹10.000 por mês: ₹15 ou ₹41 lakh",
+   "summary": "Como um SIP (plano de investimento sistemático) num fundo indiano funciona de fato: os mesmos ₹10.000 por mês no índice Nifty 50 por dez anos viraram cerca de ₹40,8 lakh (out 2000 - set 2010) ou ₹15,2 lakh (abr 2010 - mar 2020). Dados passados do índice, não de um fundo, antes de custos e impostos. Cotas e NAV, média de custo, o tempo, custos e impostos, com datas. Apenas educativo; não é aconselhamento financeiro."
+  },
+  "hi": {
+   "title": "SIP कैसे काम करता है? ₹10,000 महीना: ₹15 लाख या ₹41 लाख",
+   "summary": "म्यूचुअल फ़ंड में SIP असल में कैसे काम करता है: Nifty 50 इंडेक्स में दस साल तक हर महीने वही ₹10,000 अक्टूबर 2000 - सितंबर 2010 में लगभग ₹40.8 लाख और अप्रैल 2010 - मार्च 2020 में लगभग ₹15.2 लाख बने। ये इंडेक्स के पुराने नतीजे हैं, किसी फ़ंड के नहीं, लागत और टैक्स से पहले। यूनिट और NAV, औसत लागत, समय का गणित, लागत और टैक्स, तारीख़ों के साथ। सिर्फ़ शिक्षा के लिए; यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Bagaimana SIP Bekerja? ₹10.000 Sebulan: ₹15 atau ₹41 Lakh",
+   "summary": "Cara kerja SIP (rencana investasi sistematis) di reksa dana India: ₹10.000 yang sama setiap bulan di indeks Nifty 50 selama sepuluh tahun menjadi sekitar ₹40,8 lakh (Okt 2000 - Sep 2010) atau ₹15,2 lakh (Apr 2010 - Mar 2020). Data indeks masa lalu, bukan reksa dana, sebelum biaya dan pajak. Unit dan NAV, rata-rata biaya, waktu, biaya dan pajak, dengan tanggal. Hanya untuk edukasi; bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Wie funktioniert SIP? ₹10.000 im Monat: ₹15 oder ₹41 Lakh",
+   "summary": "Wie ein SIP (Sparplan) in einem indischen Fonds wirklich funktioniert: dieselben ₹10.000 im Monat im Index Nifty 50 über zehn Jahre wurden zu etwa ₹40,8 Lakh (Okt 2000 - Sep 2010) oder ₹15,2 Lakh (Apr 2010 - Mär 2020). Vergangene Indexdaten, kein Fonds, vor Kosten und Steuern. Anteile und NAV, Durchschnittskosten, Zeit, Kosten und Steuern, mit Datum. Nur zur Bildung; keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Comment marche un SIP ? 10 000 ₹ par mois : 15 ou 41 lakhs",
+   "summary": "Comment fonctionne vraiment un SIP (plan d'investissement programmé) dans un fonds indien : les mêmes 10 000 ₹ par mois dans l'indice Nifty 50 pendant dix ans sont devenus environ 40,8 lakhs (oct. 2000 - sept. 2010) ou 15,2 lakhs (avr. 2010 - mars 2020). Données passées de l'indice, pas d'un fonds, avant frais et impôts. Parts et NAV, coût moyen, temps, frais et impôts, avec les dates. À but éducatif ; pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "₹15 LAKH OR ₹41 LAKH",
+  "line": "Same ₹10,000 a month, ten years",
+  "tag": "PAST · 10 YEARS · INDEX, NOT A FUND",
+  "color": "vermilion",
+  "photo": null,
+  "note": "the real thumbnail is the film's own hook frame at thumb_t (tools/film_thumb.py): station 1A with both bins risen (₹40.8 LAKH / ₹15.2 LAKH), the red chalk line at ₹12 LAKH PUT IN, BOTH, 2.7× and the slate PAST · 10 YEARS · INDEX, NOT A FUND (required on the thumbnail). Stage 4 picks the frame on the render and LOOKS at the png"
+ },
+ "currency": "INR (lakh / crore)",
+ "scenes": [
+  {
+   "say": "Ten thousand rupees a month into the Nifty fifty, India's top-fifty index, for exactly ten years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One saver started in October two thousand and ended with about forty point eight lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Another started in April twenty ten and ended with about fifteen point two lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Both put in twelve lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Same amount. Same index. Ten years each. Almost three times the money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "These are past results of the index itself: not any fund, and before fees or tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "They show how a systematic investment plan, or S-I-P, really works.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what did the second saver do wrong? Nothing. The answer is in the dates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "S-I-Ps are said to average out the market. They do, but not the way most people think.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And one cost compounds just as surely as the returns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "First, the machine itself.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The mutual-fund industry body, AMFI, defines an S-I-P as a fixed amount, invested at fixed intervals.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say once a month, from as little as five hundred rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Each instalment buys units at that day's N-A-V: the net asset value.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "SEBI's rules make the fund company work it out every day: net assets, divided by units outstanding.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In an equity fund, money that reaches the scheme's account by three in the afternoon gets that day's closing N-A-V.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So the same ten thousand rupees buys more units on a cheap day, and fewer on a dear one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Where does the money sit? Under SEBI's rules, in force since April twenty twenty-six, a mutual fund is a trust.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A trustee company holds its property in trust for the unit holders.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An asset management company, appointed by the trustee, runs the money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And a custodian keeps the assets safe.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In November twenty twenty-six, by AMFI data released on the tenth of December, twenty twenty-six, S-I-Ps brought in thirty-one thousand, nine hundred and sixty-five crore rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That came from about nine point nine nine crore accounts: roughly three thousand, two hundred rupees each.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So what happens to all those units when prices swing?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take five months, ten thousand rupees each, with the N-A-V at ten, twelve, fifteen, twenty and twenty-five rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At ten rupees, the money buys a thousand units. At twenty-five, just four hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In all, fifty thousand rupees buys three thousand, four hundred units.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So a unit cost fourteen point seven one rupees on average, while the average price was sixteen point four.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That is rupee cost averaging: more units when they are cheap.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Then run the same five prices backwards, from twenty-five rupees down to ten.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Again three thousand, four hundred units, at the same average cost.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But at ten rupees a unit, they are worth thirty-four thousand rupees, for fifty thousand put in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Averaging sets what a unit costs. The price on the day you value or sell sets the result.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the real index, rescaled to ten rupees near a market top, the first instalment bought a thousand units.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Eleven months later, after a crash, the same amount bought about two thousand, two hundred and seventy.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Does spreading money out beat putting it all in at once?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With the money already in hand, investing all at once did better in about seven of ten past twelve-month windows.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A US regulator's investor guide warns that spreading out often brings lower returns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But for money invested as it is earned, like a monthly salary, that comparison does not apply.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "If the timing of each rupee matters this much, what does time itself do?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Assume, for illustration only, a steady ten percent a year, by the industry body's calculator method.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Ten years of ten thousand a month: twelve lakh in, about twenty point seven lakh at the end.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty years: about seventy-six point six lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty years: about two point two eight crore. Three times the years, eleven times the money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The last ten years add more than the first twenty did, because growth earns growth.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start at thirty and stop at sixty: that is the two point two eight crore.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Start at thirty-five instead: about one point three four crore. Start at forty: about seventy-six point six lakh.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Catching up from forty would take nearly thirty thousand rupees a month.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Or raise the ten thousand by five percent every year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over twenty years, about thirty-nine point seven lakh goes in, and it grows to about one point zero eight crore.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "At eight or twelve percent instead, every one of these numbers moves.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The calculator page itself says it plainly: mutual funds do not have a fixed rate of return.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So nobody gets a steady rate. What did real years do?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Take every ten-year run of monthly instalments since July nineteen ninety-nine. There are two hundred and eleven of them.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Not one lost money. The middle one made thirteen point five percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But five made less than eight percent, and the dates decided which.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The best began in October two thousand, after a fall, and rode a boom: twenty-three point two percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Even a start in January two thousand eight, near the peak, turned one lakh rupees into about sixty-two thousand after ten instalments.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "After two years, it was up thirty-one percent. Over ten years, twelve point seven percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The worst began in April twenty ten and ended in March twenty twenty, inside a crash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "From the fourteenth of January to the twenty-third of March twenty twenty, the index fell thirty-eight percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Its four point six percent a year did not keep up with prices, which rose about five point nine percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That saver did nothing wrong. The last month did it.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twelve more instalments, to March twenty twenty-one, and it was worth twenty-seven point eight lakh, for thirteen point two lakh put in.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And over five years, one window did lose money, ending in the same crash.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But these are index figures. A real fund takes its costs first.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "SEBI caps what an equity fund may charge as its base expense ratio.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Up to two point one percent a year on its first five hundred crore of assets, falling in steps to zero point nine five percent above fifty thousand crore.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Brokerage, transaction costs and levies come on top, and an exit load can take up to three percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Direct plans pay no distributor commission, so they cost less.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In SEBI's data for twenty twenty-one to twenty-two, regular plans of equity funds cost about one point more a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Over twenty years, at an assumed ten percent against nine, that is seventy-six point six lakh against sixty-seven point three.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "On the real index over twenty years, one point more cost about nine point seven lakh rupees.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Tax is dated too: rates in place since the twenty-third of July twenty twenty-four, under the tax law in force in December twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Gains on units held up to twelve months: twenty percent. Held longer: twelve point five percent on gains above one point two five lakh a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Rules change: the cost caps were cut in April twenty twenty-six, and a Union Budget can change the tax.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The maths and the costs can be worked out. The hardest part is the investor.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The latest decade, to December twenty twenty-six, made eleven point eight percent a year, with falls along the way.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In AMFI's yearly table, S-I-P money fell just once: in the year the index jumped seventy-two point five percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "In October twenty twenty-six, after a September fall, fifty-nine point one two lakh S-I-Ps were discontinued or completed, against fifty point six eight lakh new.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The count treats three failed monthly instalments in a row as a stop, and includes plans that simply ran their course.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The data gives no reasons. People stop for many, from a lost job to a finished plan.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And stopping is not selling: the units already bought stay invested.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A loss or a gain is locked in only when units are sold.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "How much does bad timing cost? In US data, Morningstar puts the gap at one point two points a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A twenty twenty-six study in the Financial Analysts Journal puts it nearer zero point one. The size is disputed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So, not advice: habits and questions.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Knowing that an S-I-P buys units, not returns.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Reading the assumed rate behind every illustration.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Asking what a plan costs each year, and how its gains are taxed.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Deciding in advance what a fall would mean for you.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Checking whether a planned stop is a stop, or a sale.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And asking of any number: which dates?",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The same ten thousand rupees a month, the same index: forty point eight lakh, or fifteen point two.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Behind them stand two hundred and eleven ten-year runs, each with its own dates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "One decade never described all of them.",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

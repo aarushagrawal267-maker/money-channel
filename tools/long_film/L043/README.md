@@ -61,3 +61,23 @@ Stage 3 (1 Jan 2027 UTC):
   pixcmp43.py          chapters I-III pixel check: python3 pixcmp43.py REF_PROJECT NEW_PROJECT t1,t2,...  (REF = a scratch copy of
                        the film with the previous items.py and ch01-03 only, symlinked audio / fonts / assets / script.json / meta.json /
                        photos.json, and a _kit symlink beside its folder); prints the max pixel difference per time
+
+Stage 4 (1 Jan 2027 UTC):
+  insert_block43_s4.py BASE_MD5 = 796fa0fe558768346d32253505a72fe7 (stage 3's facts.py); puts facts/stage4_block.py between
+                       "# >>> STAGE-4 BLOCK BEGIN" / "# <<< STAGE-4 BLOCK END" above the "later stages" line (re-running replaces it;
+                       it strips only its own block; an optional argument names another facts.py, e.g. a scratch copy)
+  facts/stage4_block.py  the STAGE-4 BLOCK (every on-screen string of chapter VI and the finale, PAYOFF_OVERRIDE[6], asserts)
+  heroes43_s4.py       hero / typed of lines 78-96 (asserts id / text / spoken / gap_after against script_voiced.json; an optional
+                       argument names the film folder); then make_beats.py
+  camcmp43.py          camera + focus identical before a cut: python3 camcmp43.py PROJECT_A PROJECT_B CUT_FRAME (L042's camcmp42)
+  word_mask35.py       per-word masking check of the mix stems: python3 word_mask35.py PROJECT [music|sfx|both]
+  mix_check35.py       Whisper medium.en (beam 5, soundfile -> numpy) on the final mix, line by line: python3 mix_check35.py PROJECT OUT.json
+  make_meta43.py       (updated) the merged chapter "What an SIP is: units, NAV, 3 pm cut-off", VI's and the finale's chapter titles,
+                       the description's VI note and dated tax / caps / study wording; asserts every chapter >= 11 s and no
+                       "now / today / current / this year" in the description
+  The film folder also holds this stage's render_final.py, make_score.py, make_sfx.py, mix_final.py and burn_captions_end.py.
+  clear43.py           (review) clearance between separate groups, what checks43's OVER misses: text vs text (different anchors;
+                       24 px side by side / diagonal, 12 px stacked, 8 px on one baseline), text vs bars / bins (12 px), text vs long
+                       solid chart lines: python3 clear43.py PROJECT T0 T1 [step] [px]
+  rechunk43.py         (review) re-render named chunks of out/final_chunks.json and splice them losslessly into out/final.mp4 (the
+                       kept pieces are cut from the old final.mp4 at the chunk boundaries): python3 rechunk43.py PROJECT c026,c030 [workers]

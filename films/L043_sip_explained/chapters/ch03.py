@@ -78,7 +78,7 @@ def build(film, doc, ctx):
     def lakhs(v):
         return v / LK
 
-    def axis(ax, base, top_l, ticks, t_in, x1, labels_right=False, late=None):
+    def axis(ax, base, top_l, ticks, t_in, x1, labels_right=False, late=None, zero_dy=0.0):
         """a chalked ₹ axis from ₹0 (ticks in lakh, dashed grid lines behind the bins); late = (v, t): labels of ticks at v
         lakh or more appear at t (they sit in the top 7 % of the station's frame until the camera climbs)"""
         add(Rule((ax, base), (ax, base - top_l * PPL), t_in, dur=0.01, width=10, rgb=FMUTE))
@@ -91,10 +91,11 @@ def build(film, doc, ctx):
             if on_sacks:
                 w_ = tw(s, 72) + 60
                 add(Plate(ax - 30 - w_ / 2 + 30 if not labels_right else ax + 30 + w_ / 2 - 30, yy, w_, 110, tl))
+            dy = zero_dy if v == 0 else 0.0                  # (stage 4 review) 3E lifts its "₹0" clear of the bin's label
             if labels_right:
-                txt(s, ax + 30, yy + 26, 72, tl, rgb=FINK if on_sacks else FMUTE, align="left")
+                txt(s, ax + 30, yy + 26 + dy, 72, tl, rgb=FINK if on_sacks else FMUTE, align="left")
             else:
-                txt(s, ax - 30, yy + 26, 72, tl, rgb=FINK if on_sacks else FMUTE, align="right")
+                txt(s, ax - 30, yy + 26 + dy, 72, tl, rgb=FINK if on_sacks else FMUTE, align="right")
 
     G10, G20, G30 = lakhs(F.GRID[(F.MAIN, 10)]), lakhs(F.GRID[(F.MAIN, 20)]), lakhs(F.GRID[(F.MAIN, 30)])
     P10, P20, P30 = lakhs(F.PUT_IN[10]), lakhs(F.PUT_IN[20]), lakhs(F.PUT_IN[30])
@@ -263,15 +264,15 @@ def build(film, doc, ctx):
     t51e, t51t, t51m = W(51, "eight"), W(51, "twelve"), W(51, "moves")
     t52f = W(52, "fixed")
     XB5, BB5, AX5 = x - 1100, y + 560, x - 1370
-    axis(AX5, BB5, 103.0, [F.S3D_TICKS[0], F.S3D_TICKS[1]], tE, XB5 + 200)
+    axis(AX5, BB5, 103.0, [F.S3D_TICKS[0], F.S3D_TICKS[1]], tE, XB5 + 200, zero_dy=-10.0)
     gb5 = add(GrainBin(XB5, BB5, 360, PPL, 103.0, tE, bands=BAND, put=[(tE, P20)], total=[(tE, G20)], sfx=False))
     txt(F.S3E_MAIN[1], XB5 + 240, gb5.top_y(G20) + 30, 90, tE, rgb=FINK, font="fig")
     for (r_, lab, lv), tt in zip(F.S3E_GHOST, (t51e, t51t)):        # faint marks only: no rupee figure for 8% or 12%
         yy = gb5.top_y(lv)
         add(Rule((XB5 - 215, yy), (XB5 + 215, yy), tt, dur=0.3, width=9, rgb=FAINT, dash=(26, 18)))
         txt(lab, XB5 + 240, yy + 26, 72, tt, rgb=FAINT)
-    txt(F.S3E_MAIN[0], XB5, BB5 + 92, 80, tE, rgb=FINK, font="head", align="center")
-    txt(F.S3E_NOTE, XB5 - 230, BB5 + 178, 72, t51t + 0.2, rgb=FMUTE)
+    txt(F.S3E_MAIN[0], XB5, BB5 + 108, 80, tE, rgb=FINK, font="head", align="center")     # (review) 16+ px from "₹0"
+    txt(F.S3E_NOTE, XB5 - 230, BB5 + 188, 72, t51t + 0.2, rgb=FMUTE)
     ch_ = RecCard.need_h(len(F.S3E_CARD), size=76, hs=72)
     add(RecCard(x + 760, y + 60, 2100, ch_, tE, F.S3E_CARD, header=F.S3E_CARD_HEAD, footer=F.S3E_CARD_FOOT, size=76,
                 hi=[(0, t52f - 0.1), (1, t52f + 0.3)], align="left", rot=0.5))

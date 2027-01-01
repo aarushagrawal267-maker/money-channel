@@ -119,17 +119,21 @@ over 20 years (₹76.6 vs ₹67.3 lakh, ILLUS) and the real path minus 1% vs 2% 
 months; 12.5% above ₹1.25 lakh a year; optional ILLUSTRATION ₹3 lakh gain -> ₹21,875 before surcharge and cess). 5E (76): the
 old caps struck, the new chalked; A UNION BUDGET CAN CHANGE THE TAX. 5F (77): NEXT: VI.
 
-**VI · STAYING POWER** (78-93; row 6, y 15,000, LEFT). 6A (78-79): the latest decade bin (Jan 2017 - Dec 2026, 11.8%, PAST);
-yearly SIP money FY 2016-17 .. FY 2025-26 as jute bars, FY 2020-21's dip (-4.0%) lit beside the index's +72.5% (Apr 2020 - Mar
-2021); no cause given. 6B (80-82): new vs discontinued-or-completed SIPs, Apr-Nov 2026 pairs (`SIP_ACCOUNTS`), Oct 2026 lit
-(50.68 vs 59.12 lakh), the definition on a RECREATION card (AMFI's footnote: 3 failed consecutive instalments; includes tenure
-completed); `F.SRC_AMFI`. 6C (83-84): STOPPING IS NOT SELLING: new sacks stop arriving, the stacked sacks stay; a sale is sacks
-carried out (only then is a loss or gain locked in). 6D (85-86): the gap studies side by side, both US and dated (Morningstar
-1.2 points / FAJ 0.10), DISPUTED. 6E (87-92): habits and questions on slates (gerunds), each lit on its line. 6F (93): "which
-dates?" then the lift-off.
+**VI · STAYING POWER** (78-93; row 6, y 15,000, LEFT). BUILT in stage 4 (as built: STATE.md "What chapter 6 contains"): 6A the
+decade's bin (Jan 2017 - Dec 2026, ₹22.1 lakh, XIRR 11.8% A YEAR) beside the index's month-end closes over the same ten years with its
+two deep falls dotted and dated (no cause), and AMFI's SIP money in ten financial years as jute bars from ₹0 (FY 2020-21's −4.0%
+boxed, INDEX +72.5%); 6B eight pairs of chalk bars Apr - Nov 2026 (new vs discontinued or tenure completed), SEP 2026: INDEX −6.0%,
+October boxed (ENDED: 59.12 LAKH, NEW SIPS: 50.68 LAKH), AMFI's column and footnote on a RECREATION card (R4), NO REASONS RECORDED;
+6C STOP ≠ SALE (the stack stays, the slots beyond the vermilion line stay empty, four sacks carried out: THE RESULT IS FIXED ONLY AT
+A SALE); 6D the two US gap studies as rate bars from 0 (≈ 1.2 POINTS vs 0.10 POINT), DISPUTED; 6E NOT ADVICE and five habit slates
+(KNOWING / READING / ASKING / DECIDING / CHECKING, each with a question) lit one per line; 6F WHICH DATES?, 1A's two windows on sack
+tags, F.EDUCATION in the world, the arrow out LEFT.
 
-**FINALE** (94-96): the lift-off from U6 to the whole godown (placeholder in scene.py), then 1A's two bins come back big with
-the 211-window histogram behind them ("one decade never described all of them"). **The end screen** is the last 16 s
-(`meta.json end_screen`): nothing in the right 40 % of the frame then (no fixed overlay either: `ctx.disclaimer` ends at
-`ctx.t_final`); closing text left of about 54 %; key figures at 20 px caps or more (L042's finale grid was too small).
-Closing rows: FOR EDUCATION ONLY · NOT FINANCIAL ADVICE / EVERY FIGURE DATED AND SOURCED / PAST RESULTS, NOT A PROMISE.
+**FINALE** (94-96): BUILT in stage 4 (STATE.md "The finale"): U6's payoff (STAGE-4 override) reads as the camera lands, then ONE
+lift-off to an end framing of its own (revised after the review): a tally slate (x 100-1,120 px, y 60-405 at 1080p) over the whole
+godown (604 × 265 px, x 308-912, y 410-675, centred under the slate); every station's small type fades, the veils lift. On the slate
+1A's two bins stand BIG (60 px wide, 252 / 94 px tall) at the two ends of 4A's 211-grain histogram: ₹40.8 LAKH (56 px caps) high on
+the right with OCT 2000 – SEP 2010, ₹15.2 LAKH low on the left with APR 2010 – MAR 2020, the grains dropping in on "two" .. "eleven",
+211 WINDOWS · PAST · INDEX, NOT A FUND under them; 1B's three slates ticked in the world; the closing rows centred under the godown
+at 66-73 % (25 / 24 px caps). **The end screen** is the last 16 s (`meta.json end_screen`): nothing in the right 40 % (measured on
+the render).
