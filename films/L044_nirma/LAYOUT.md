@@ -112,27 +112,36 @@ PRAHALAD & HART (CITING INDIAINFOLINE); DIFFERENT MEASURES. 3E (46): HUL'S CLAIM
 DEC 2026 (and, if wanted, HUL · FY2025-26 · 30 APR 2026 ₹63,763 crore vs Nirma consolidated ₹12,005 crore as pans: WHOLE COMPANIES,
 NOT JUST DETERGENTS; screen only). 3F (47): a tick on loop B; NEXT: IV.
 
-**IV · MAKING THE INGREDIENTS** (48-60; row 4, y 9,000, LEFT). Answers loop C (part 1). 4A (48-50): Nirma's timeline: 1987
-DETERGENT CAKE · 1990 BATHING SOAP; LISTED · BSE 4 APR 1994 (a date only); two separate panels, never one axis: 15-20 PACKETS A DAY
-(1969, AS BUSINESS TODAY TELLS IT) and OVER 7 LAKH TONNES A YEAR (OUTLOOK, 1997). 4B (51-52): Karsanbhai Patel's only quote
-(RECREATION, OUTLOOK, 18 OCT 1997); BACKWARD INTEGRATION = MAKING YOUR OWN RAW MATERIALS. 4C (53-54): the supply chain laid on the
-salt: SALT + LIMESTONE → SODA ASH, LAB → POWDER (generic diagram); ALINDRA · LAB PLANT · 1997 · 18 MONTHS on a Gujarat map inset
-(plants: Kalatalav, Porbandar, Alindra, Mandali, Moraiya). 4D (55-57): KALATALAV · SODA ASH + SALT WORKS · 1997 (this world's own
-pans light up); PORBANDAR · 2005 · SAURASHTRA CHEMICALS. 4E (58-59): Nirma's words "including its competitors" (RECREATION); SODA
-ASH 4,000 TONNES A DAY · THE COMPANY SAYS · NIRMA.CO.IN · READ 31 DEC 2026 (LAB 125,000 TONNES A YEAR if wanted; separate panels).
-4F (60): NEXT: V.
+**IV · MAKING THE INGREDIENTS** (BUILT, stage 3; lines 48-60; row 4, y 9,000, LEFT: 4A at x 27,000 ... 4F at 0). Answers loop C
+(part 1). 4A (48-50): a year rail by the bund (1987 ... 1997, a tick a year; names above, years below): plain white cartons CAKE
+(1987) and SOAP (1990) drop on their words; LISTED · BSE · 4 APR 1994 stamped on "listed" (a DATE only); TWO PANELS · TWO UNITS ·
+NOT ONE SCALE, pale from arrival: 15–20 PACKETS EACH DAY · 1969 · AS TOLD BY BUSINESS TODAY (20 small pouches) and OVER 7 LAKH
+TONNES EACH YEAR · DETERGENT SOLD · 1997 · OUTLOOK, 18 OCT 1997 (a heap grows); a dashed rose line from 1997 up to it. 4B
+(51-52): his only quote on a RECREATION card that flips over on "had"; BACKWARD INTEGRATION / = OWNING THE INPUTS; a plain pouch,
+two pale heaps, rose arrows drawn BACKWARD. 4C (53-54): LAB (a plain drum) + SODA ASH (a heap) -> POWDER (a plain pouch), BOTH GO
+INTO ITS SOAPS + DETERGENTS · NIRMA LTD · ANNUAL REPORT, 28 MAY 2026; a Gujarat inset (Natural Earth coastline only; places
+approximate): ALINDRA · LAB PLANT · 1997 · BUILT IN 18 MONTHS; PLANT BUILDERS · GENERIC FIGURES. 4D (55-57, the chapter's revealing
+move: pushed in, then a pull-back): this world's own pans flood and crystallise (KALATALAV · SODA ASH + SALT WORKS · 1997 · THESE
+PANS: A GENERIC DRAWING); SALT + LIMESTONE → SODA ASH · THE GUJARAT ROUTE · GENERIC DIAGRAM (heaps and arrows); PORBANDAR · 2005 ·
+SAURASHTRA CHEMICALS (a plate set down). 4E (58-59): Nirma's words (RECREATION: "... including its competitors."); CAPTIVE USE <-
+SODA ASH -> OTHER MAKERS; 4,000 TONNES · EACH DAY · SODA ASH · THE COMPANY SAYS · NIRMA.CO.IN · READ 31 DEC 2026 (LAB 75,000 t/yr
+left out: SECOND). 4F (60): the inset again, three plants lit, a route leaving the coast (ABROAD?); plate C: HALF AN ANSWER: ITS
+OWN INPUTS; NEXT: V.
 
-**V · TWO COUNTRIES AND CEMENT** (61-75; row 5, y 12,000, RIGHT). Answers loop C (part 2); the payoff. 5A (61-62): a map
-Gujarat + Trona, California; SEARLES VALLEY MINERALS · 27 DEC 2007 · 3 PLANTS · A 30-MILE RAILWAY · TERMS NOT DISCLOSED; P01 (the
-Searles mineral facility photo, Mds08011, CC BY 4.0) IF a later stage can fetch it with its licence (Commons / Openverse refused or
-throttled on 1 Jan 2027; the film works without it). 5B (63): DELISTED · BSE / NSE 28 MAR 2012 (a date only). 5C (64-67, 69):
-cement capacity as separate labelled panels (never one axis with other units): NIMBOL 2014 · 2.3 MMTPA; LAFARGE INDIA · 2016 · ≈ 11
-MTPA · EV ≈ $1.4 BN ≈ ₹9,400 CRORE · COMPUTED · 2016 AVERAGE RATE; NUVOCO VISTAS · LISTED 23 AUG 2021 (a date only); 27 MMTPA ·
-NUVOCO · FY2025-26 (REPORTED 12 OCT 2026). 5D (68): PHARMA INGREDIENTS · 6 MAR 2024 · 74.87% (Alivus; never said aloud). 5E
-(70-74): NIRMA LTD · FY2025-26 · ANNUAL REPORT, 28 MAY 2026; ₹12,005 CRORE · CONSOLIDATED (the group, incl. US and pharma); ₹7,091
-CRORE · STANDALONE as a grid of 71 pans (1 PAN = ₹100 CRORE OF SALES A YEAR, stencilled), the pans fill by business: SODA ASH ₹2,520
-CR (36%) white, SOAPS AND DETERGENTS ₹1,846 CR (26%) kraft, LAB 16%, CAUSTIC SODA 10%, SALT 7%, OTHER ≈ 6% (COMPUTED; TRUE_SCALE's
-100% stacked bar); the soda ash heap outgrows the powder heap on "overtaken". 5F (75): a tick on loop C; NEXT: VI.
+**V · TWO COUNTRIES AND CEMENT** (BUILT, stage 3; lines 61-75; row 5, y 12,000, RIGHT). Answers loop C; the payoff. 5A (61-62): a
+route map (Natural Earth land only; ROUTE SCHEMATIC) from GUJARAT to TRONA, CALIFORNIA (SODA ASH, NATURAL · NOT FROM SALT +
+LIMESTONE); Nirma's 2007 timeline entry on a RECREATION card (it carries the company's name: rule 5); 27 DEC 2007 · 3 PLANTS ·
+ARGUS · TRONA · WESTEND · 30-MILE RAILWAY; TERMS NOT DISCLOSED (stamp); P01, the Searles Valley Minerals facility (Mds08011, CC BY
+4.0) with its credit tag. 5B (63): the listing file; DELISTED · 28 MAR 2012 (stamp); PRIVATE AGAIN. 5C (64-67): separate labelled
+cement panels, pale from arrival: NIMBOL · 2014 · 2.3 MMTPA (2.3 kraft bags; 1 BAG = 1 MMTPA), LAFARGE INDIA · 2016 · ≈ 11 MMTPA (11
+bags), NOW: NUVOCO VISTAS · RENAMED 2017 · OWNER: NIYOGI ENTERPRISE · THE FOUNDER'S COMPANY + LISTED · 23 AUG 2021 (stamp); EV ≈
+$1.4 BN -> ≈ ₹9,400 CRORE · $1.4 BN × ₹67.2 PER $ · COMPUTED · 2016 AVERAGE RATE. 5D (68-69): PHARMA INGREDIENTS · ALIVUS ·
+74.87% (a stake ring) · HELD SINCE 6 MAR 2024; generic drums; the third cement panel 27 MMTPA · NUVOCO · FY2025-26 (REPORTED 12
+OCT 2026) with 27 bags (the panel moved from 5C to 5D: the camera cannot return to 5C between lines 68 and 69). 5E (70-74, the
+chapter's revealing move: pushed in on the report, pull-back to the pans): the annual report file; ₹12,005 CRORE · CONSOLIDATED;
+₹7,091 CRORE · STANDALONE = 71 pans (1 PAN = ₹100 CRORE OF SALES A YEAR), filled column by column, true to scale; legend with
+COMPUTED shares; the soda ash heap outgrows the powder heap; THE INGREDIENT OUTSELLS THE POWDER. 5F (75): answer C: OWNING ITS RAW
+MATERIALS (tick); plate D lights; NEXT: VI.
 
 **VI · WHAT CHEAP COSTS** (76-91; row 6, y 15,000, LEFT). Answers loop D; honest limits in a factual tone (no "fall" or
 "scandal"). 6A (76-78): the two dated share cards again (38% EACH, c.2001); the 2026 report line on a RECREATION card ("... exposes

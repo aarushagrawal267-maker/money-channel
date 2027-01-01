@@ -1,6 +1,28 @@
 {
  "grade": "natural",
- "photos": [],
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A Searles Valley Minerals facility in Trona, California (22 May 2023): a desert soda ash works; cropped to the works (no sign or logo in the crop)",
+   "kind": "photo",
+   "file": "P01_searles_mineral_facility_trona.jpg",
+   "asset": "searles_mineral_facility_trona",
+   "credit": "Mds08011",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Searles_mineral_facility_Trona.jpg",
+   "license_ok": true,
+   "crop": [
+    0.05,
+    0.4,
+    0.7,
+    0.74
+   ],
+   "where": "5A (chapter V, lines 61-62): a print on the salt beside Nirma's 2007 timeline card, under the route map",
+   "credit_line": "PHOTO: MDS08011 · CC BY 4.0 / TRONA, CALIFORNIA, 22 MAY 2023 (a manila tag on the print's sky)",
+   "checked": "LOOKED AT on 1 Jan 2027: a Searles Valley Minerals facility in Trona (white plant buildings, desert hills, parked pick-ups, power lines); no person as the subject; two company signs (right of frame) are CROPPED OUT (crop 0.05-0.70 across, 0.40-0.74 down); fetched with its licence from the Commons API (extmetadata: CC BY 4.0, own work, 22 May 2023) in two tries; repo copy assets/photos/searles_mineral_facility_trona.jpg + .json"
+  }
+ ],
  "recreations": [
   {
    "id": "R1",
@@ -81,16 +103,45 @@
    "words": "“HLL, in typical MNC fashion, initially dismissed Nirma's strategy.”",
    "source": "[SB-2002] Prahalad and Hart, strategy+business, 10 Jan 2002 (READ*; QUOTES['hll_dismissed']): their EXACT words ('MNC'; the voice says 'multinational'); asserted by _q2",
    "marked": "'in typical MNC fashion' on 'typical', 'initially dismissed' on 'dismissed' (line 36)"
+  },
+  {
+   "id": "R9",
+   "where": "4B (chapter IV, line 51)",
+   "kind": "typed RECREATION card (items.CaseCard: face down, his name and TO OUTLOOK on its back, flips over on 'had'), no emblem, no likeness",
+   "header": "KARSANBHAI PATEL, TO OUTLOOK · 18 OCT 1997",
+   "footer": "RECREATION · REAL WORDS · OUTLOOK, 18 OCT 1997",
+   "words": "“I had backward integration in mind from day one.”",
+   "source": "[OUTLOOK-1997] Outlook (News Desk), 'Soap Wars Two', 18 Oct 1997 (READ*); QUOTES['backward_integration']; asserted word for word by _q2 (S4B_Q); Karsanbhai Patel's ONLY quote in the film",
+   "marked": "the line with 'backward' on 'backward' (line 51)"
+  },
+  {
+   "id": "R10",
+   "where": "4E (chapter IV, line 58)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · INDUSTRIAL PRODUCTS (WEBSITE)",
+   "footer": "RECREATION · NIRMA.CO.IN · READ 31 DEC 2026",
+   "words": "“In the beginning industrial products catered to captive consumption, however later on started serving other sectoral players including its competitors.”",
+   "source": "[NIRMA-WEB] Nirma Ltd website, industrial-products page, nirma.co.in, read 31 Dec 2026 (READ); QUOTES['captive']; asserted by _q2 (S4E_Q)",
+   "marked": "'captive consumption' on 'supplied', 'including its competitors' on 'competitors' (line 58)"
+  },
+  {
+   "id": "R11",
+   "where": "5A (chapter V, lines 61-62)",
+   "kind": "typed RECREATION card (items.RecCard, Sahitya), no emblem, no letterhead, no logo",
+   "header": "NIRMA LTD · OUR JOURNEY (WEBSITE) · 2007",
+   "footer": "RECREATION · NIRMA.CO.IN · READ 31 DEC 2026",
+   "words": "“Acquisition of Searles Valley Minerals Inc., US, with product portfolio like natural Soda ash and Boron”",
+   "source": "[NIRMA-JOURNEY] Nirma Ltd, 'Our Journey', nirma.co.in/our-journey/, read 31 Dec 2026 (READ), the 2007 entry; asserted by _q2 (S5A_Q). (It carries the company's name for line 61, whose three-word name may not be typed while spoken: rule 5)",
+   "marked": "'Searles Valley Minerals' on 'Searles' (line 61), 'natural Soda ash and Boron' on 'Natural' (line 62)"
   }
  ],
  "not_used": [
   {
-   "id": "P01 (lead only)",
-   "file": "Searles_mineral_facility_Trona.jpg",
-   "author": "Mds08011",
-   "licence": "CC BY 4.0",
-   "where": "a lead for chapter V",
-   "note": "not fetched on 1 Jan 2027: the Commons API answered 'too many requests' and Openverse did not answer; the film is drawn. A later stage may fetch it, LOOK at it, and add it with its credit json."
+   "id": "Searles_Valley_Minerals_and_Argus_Cogeneration_Plants.jpg",
+   "author": "AnonymousEditor95",
+   "licence": "CC BY-SA 4.0",
+   "where": "-",
+   "note": "second lead, not fetched (P01, CC BY 4.0, was enough)"
   }
  ]
 }

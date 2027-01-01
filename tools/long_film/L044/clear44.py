@@ -1,4 +1,4 @@
-"""(L044 copy of L043's clear43: Trough counted as a bar; L044 cap heights) Clearance check between separate groups (what checks43's OVER misses): python3 clear43.py PROJECT T0 T1 [step] [px]
+"""(L044 copy of L043's clear43: Trough counted as a bar; L044 cap heights; stage 3: PanGrid and CementBags counted as bars) Clearance check between separate groups (what checks43's OVER misses): python3 clear43.py PROJECT T0 T1 [step] [px]
 At every sampled hold time (as checks43), each visible text box is mapped to the 1920x1080 frame and checked for:
   NEAR  : two texts from different items whose anchors differ (different left, centre and right x: not lines of one block):
           side by side or diagonal closer than `px` (default 24) at 1080p; one above the other closer than px / 2 (a designed
@@ -68,6 +68,12 @@ def bars(t):
             out.append((it, it.x0, it.y - it.h / 2, it.x0 + it.length, it.y + it.h / 2))
         elif n == "Trough":                                                # (L044) the price troughs
             out.append((it, it.x - it.w / 2 - 30, it.top_y(it.inner) - 30, it.x + it.w / 2 + 30, it.base + 30))
+        elif n == "PanGrid":                                               # (L044 stage 3) the pan grid counts as a bar
+            x0, y0, x1, y1 = it.box()
+            out.append((it, x0 - 10, y0 - 10, x1 + 10, y1 + 10))
+        elif n == "CementBags" and t >= it.t_drop:                         # (L044 stage 3) the rows of bags
+            xs = [it.pos(i)[0] for i in range(it.nb)]; ys = [it.pos(i)[1] for i in range(it.nb)]
+            out.append((it, min(xs) - it.bw / 2, min(ys) - it.bh / 2, max(xs) + it.bw / 2, max(ys) + it.bh / 2))
         elif n == "GrainBin":
             out.append((it, it.x - it.w / 2 - 34, it.top_y(it.top_units) - 34, it.x + it.w / 2 + 34, it.base + 34))
         elif n == "PairBars":

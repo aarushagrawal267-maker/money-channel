@@ -59,6 +59,19 @@ Written for L044 (stage 2, chapters II-III; appended at the END, nothing above c
     draw_plant / PlantSplit   a factory pictogram that splits into small ones with dashed delivery lines (SCHEMATIC)
     CostStack     plain unlabelled teak blocks re-stacked wider and lower; a dashed rose line at the new top (NOT TO SCALE)
     DropPlate     a TinPlate set down (falls from a little above)
+Written for L044 (stage 3, chapters IV-V; appended at the END, nothing above changed):
+    load_maps / CoastMap   a coastline map on a tin sheet (maps44.json: Natural Earth land only, no borders): places with dots,
+                  labels lit per line, plant pictograms; a dashed rose route drawing on (IV's Gujarat insets, V's route map)
+    PanBeds       THIS world's own salt pans: beds marked out on the salt flood with brine and crystallise white; a rose line round
+    TintHeap      a PowderHeap of any material (white, grey limestone with rock lumps, kraft-tinted), a typed tag, a rose ring,
+                  pale=(alpha, t) laid out faint until t
+    Drum          a plain steel drum from above (no label) with a typed tag
+    PanGrid       THE PAN UNIT: n pans (float; the last part-filled), rows or columns (by="cols"), dug in a wave, segments
+                  filling in order TRUE TO SCALE (a shared pan split in proportion), a rose rim round a segment
+    CementBags    1 BAG = one unit: plain kraft bags set down one by one (the last cut to its fraction, a dashed outline)
+    StakeRing     a pale ring and a rose arc drawn to a fraction (an ownership stake, screen only)
+    MonthTicks    (spare) n small squares filled rose one after another (a span of months)
+    FileFolderLand a FileFolder whose rows with a figure land at once (no type-on through a part of a date)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -2484,4 +2497,614 @@ class DropPlate(TinPlate):
         s = 1.10 - 0.10 * u
         c.save(); c.translate(self.x, self.y); c.scale(s, s); c.translate(-self.x, -self.y - 60 * (1 - u))
         super().draw(c, res, t)
+        c.restore()
+
+
+# ====================================================================== stage 3 (chapters IV-V, 1 Jan 2027 UTC): new items only
+# (nothing above this line changed: chapters I-III draw exactly as before)
+
+_MAPS = {}
+
+
+def load_maps():
+    """(stage 3) maps44.json: coastline outlines (Natural Earth 1:50m LAND polygons, public domain; no borders), equirectangular
+    degrees; 'gujarat' (IV's insets) and 'route' (V's route map); places approximate"""
+    if not _MAPS:
+        import json
+        _MAPS.update(json.loads((HERE / "maps44.json").read_text()))
+    return _MAPS
+
+
+class CoastMap(Item):
+    """(stage 3) a coastline map painted on a white enamel tin sheet: LAND ONLY (no country or state borders), the sea pale brine,
+    the land salt-white, the coast inked. mapkey 'gujarat' | 'route' (maps44.json). (x, y) = the sheet's centre, w its width (the
+    height follows the map). places = [dict(key, lines=[(text, size, font, rgb)], dx, dy, align, lit_t, ghost=False,
+    plant=None (a factory pictogram's width: lit with the place), dot=True)]: a dot (grey, then rose at lit_t) and its label lines
+    (hidden until lit_t unless ghost). route = dict(a=key or (x, y), b=key or (x, y), t0, dur, bend, width): a dashed rose arc
+    drawing on, an arrowhead at its end."""
+    z = 37
+
+    def __init__(self, x, y, w, t_in, mapkey, places=(), route=None, pad=60.0, t_out=None, z=None, sfx=True,
+                 sea=(188, 208, 200), land=(247, 245, 239), coast_w=6.0, halo=14.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.halo = halo                                          # a paper-coloured knock-out behind every label row (world px)
+        self.m = load_maps()[mapkey]
+        l, t, r, b = self.m["box"]
+        self.k = (w - 2 * pad) / (r - l)
+        self.x, self.y, self.w, self.pad = x, y, w, pad
+        self.h = (b - t) * self.k + 2 * pad
+        self.places, self.route, self.sea, self.land, self.coast_w = list(places), route, sea, land, coast_w
+        self._path = None
+
+    def map_xy(self, px, py):
+        l, t, r, b = self.m["box"]
+        return self.x - self.w / 2 + self.pad + (px - l) * self.k, self.y - self.h / 2 + self.pad + (py - t) * self.k
+
+    def xy(self, key):
+        if isinstance(key, (tuple, list)) and len(key) == 2 and not isinstance(key[0], str):
+            return tuple(key)
+        return self.map_xy(*self.m["places"][key])
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.h, self.w * 2, self.h * 2)
+
+    def cues(self):
+        out = []
+        if self.sfx:
+            out += [("paint", p["lit_t"], 0.3, {}) for p in self.places if p.get("lit_t") and p["lit_t"] > self.t_in + 0.2]
+            if self.route:
+                out.append(("paint", self.route["t0"], 0.3, {}))
+        return out
+
+    def _land(self):
+        if self._path is None:
+            p = skia.Path()
+            for ring in self.m["rings"]:
+                pts = [self.map_xy(*q) for q in ring]
+                p.moveTo(*pts[0])
+                for q in pts[1:]:
+                    p.lineTo(*q)
+                p.close()
+            self._path = p
+        return self._path
+
+    def _label_rows(self, pl):
+        px, py = self.xy(pl["key"])
+        x0, y = px + pl.get("dx", 40), py + pl.get("dy", 0)
+        rows = []
+        for ln in pl.get("lines", ()):
+            s, size, font, rgb = ln[:4]
+            rows.append((s, size, font, rgb, x0, y, ln[4] if len(ln) > 4 else pl.get("lit_t")))
+            y += size * 1.18
+        return rows
+
+    def label_boxes(self, res):
+        """(stage 3) every label row's knock-out box (x0, y0, x1, y1) in world px, halo included: (text, box)"""
+        out = []
+        for pl in self.places:
+            al = pl.get("align", "left")
+            for (s, size, font, rgb, x0, y, lit) in self._label_rows(pl):
+                w = kit.text_width(res, s, size, font, 0.03)
+                lx = x0 if al == "left" else x0 - w if al == "right" else x0 - w / 2
+                cap = size * (0.688 if font in ("head", "fig") else 0.607)
+                h = self.halo
+                out.append((s, (lx - h, y - cap - h, lx + w + h, y + size * 0.12 + h)))
+        return out
+
+    def inner(self):
+        """the map's inner frame (x0, y0, x1, y1)"""
+        return (self.x - self.w / 2 + self.pad, self.y - self.h / 2 + self.pad, self.x + self.w / 2 - self.pad,
+                self.y + self.h / 2 - self.pad)
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        for pl in self.places:
+            al = pl.get("align", "left")
+            for (s, size, font, rgb, x0, y, lit) in self._label_rows(pl):
+                if t is not None and lit is not None and t < lit + 0.3 and not pl.get("ghost"):
+                    continue
+                w = kit.text_width(res, s, size, font, 0.03)
+                cx = x0 + w / 2 if al == "left" else x0 - w / 2 if al == "right" else x0
+                out.append((s, size, font, (cx, y)))
+        return out
+
+    def _arc(self):
+        r_ = self.route
+        (ax, ay), (bx, by) = self.xy(r_["a"]), self.xy(r_["b"])
+        d = math.hypot(bx - ax, by - ay)
+        mx, my = (ax + bx) / 2, (ay + by) / 2 - r_.get("bend", 0.25) * d
+        return [((1 - u) ** 2 * ax + 2 * (1 - u) * u * mx + u * u * bx, (1 - u) ** 2 * ay + 2 * (1 - u) * u * my + u * u * by)
+                for u in [i / 60 for i in range(61)]]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        drop(c, R.makeOutset(24, 24), 0.42 * a, 44, 20)
+        c.drawRRect(skia.RRect.MakeRectXY(R.makeOutset(26, 26), 30, 30), paint(TIN_EDGE, a))
+        c.save(); c.clipRRect(skia.RRect.MakeRectXY(R, 16, 16), skia.ClipOp.kIntersect, True)
+        if k > 0.05:
+            _fill_tex(c, R, tin_tex(), 1024.0, a, off=(R.left() + self.x * 0.37 % 512, R.top()))
+        else:
+            c.drawRect(R, paint(TIN, a))
+        c.restore()
+        M = R.makeInset(self.pad, self.pad)
+        c.drawRect(M, paint(self.sea, a))
+        c.save(); c.clipRect(M, skia.ClipOp.kIntersect, True)
+        path = self._land()
+        c.drawPath(path, paint(self.land, a))
+        pc = paint(INK, 0.85 * a, stroke=self.coast_w); pc.setStrokeJoin(skia.Paint.kRound_Join)
+        c.drawPath(path, pc)
+        c.restore()
+        c.drawRect(M, paint(INK, 0.7 * a, stroke=5))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.14), (0, 0, 0, 0.0), (80, 70, 60, 0.08)], None, a))
+        for (bx_, by_) in ((R.left() + 30, R.top() + 30), (R.right() - 30, R.top() + 30), (R.left() + 30, R.bottom() - 30),
+                           (R.right() - 30, R.bottom() - 30)):
+            c.drawCircle(bx_, by_, 12, paint((130, 132, 136), a))
+        # the route (under the dots)
+        if self.route:
+            r_ = self.route
+            u = ease_in_out(ramp(t, r_["t0"], r_.get("dur", 1.2)))
+            if u > 0:
+                pts = self._arc()
+                n = max(2, int(len(pts) * u))
+                p = skia.Path(); p.moveTo(*pts[0])
+                for q in pts[1:n]:
+                    p.lineTo(*q)
+                wd = r_.get("width", 14)
+                pp = paint(ACC, a, stroke=wd); pp.setStrokeCap(skia.Paint.kRound_Cap)
+                pp.setPathEffect(skia.DashPathEffect.Make([wd * 3.2, wd * 2.0], 0))
+                c.drawPath(p, pp)
+                (ex, ey), (qx, qy) = pts[n - 1], pts[max(0, n - 3)]
+                th = math.atan2(ey - qy, ex - qx); h = wd * 4.5
+                ah = skia.Path(); ah.moveTo(ex + math.cos(th) * h * 0.5, ey + math.sin(th) * h * 0.5)
+                ah.lineTo(ex + math.cos(th + 2.5) * h, ey + math.sin(th + 2.5) * h)
+                ah.lineTo(ex + math.cos(th - 2.5) * h, ey + math.sin(th - 2.5) * h); ah.close()
+                c.drawPath(ah, paint(ACC, a))
+        for pl in self.places:
+            px, py = self.xy(pl["key"])
+            lit = pl.get("lit_t")
+            v = 1.0 if lit is None else ramp(t, lit, 0.3)
+            if pl.get("plant"):
+                s = pl["plant"]
+                draw_plant(c, px + pl.get("plant_dx", 0), py - 34, s, a * (0.35 + 0.65 * v), _mix((196, 190, 180), INK, v))
+            if pl.get("dot", True):
+                r0 = pl.get("r", 24)
+                c.drawCircle(px + 4, py + 6, r0, paint(SH, 0.3 * a, blur=6))
+                c.drawCircle(px, py, r0, paint(_mix((170, 164, 156), ACC, v), a))
+                c.drawCircle(px, py, r0, paint(INK, 0.8 * a, stroke=5))
+                fl = (1 - ramp(t, lit, 0.7)) if lit is not None and t >= lit else 0.0
+                if fl > 0:
+                    c.drawCircle(px, py, r0 + 90 * (1 - fl), paint(ACC, 0.6 * fl, stroke=8))
+            al = pl.get("align", "left")
+            for (s, size, font, rgb, x0, y, lt) in self._label_rows(pl):
+                vl = 1.0 if lt is None else ramp(t, lt, 0.3)
+                ha = a * (1.0 if pl.get("ghost") else vl)
+                if self.halo and ha > 0 and res is not None:            # the knock-out: paper behind the letters
+                    w = kit.text_width(res, s, size, font, 0.03)
+                    lx = x0 if al == "left" else x0 - w if al == "right" else x0 - w / 2
+                    cap = size * (0.688 if font in ("head", "fig") else 0.607)
+                    hh_ = self.halo
+                    c.drawRoundRect(skia.Rect.MakeLTRB(lx - hh_, y - cap - hh_, lx + w + hh_, y + size * 0.12 + hh_), hh_, hh_,
+                                    paint(self.land, 0.94 * ha))
+                if pl.get("ghost"):
+                    draw_text(c, res, s, x0, y, size, font, _mix(GHOST, rgb, vl), a, 0.03, al)
+                elif vl > 0:
+                    draw_text(c, res, s, x0, y, size, font, rgb, a * vl, 0.03, al)
+
+
+class PanBeds(Item):
+    """(stage 3) THIS world's own salt pans, lit: a block of rectangular crystalliser beds marked out on the salt by low raked clay
+    ridges (laid out, faint, from t_in); from lit_t bed after bed floods with grey-green brine that sinks into a bright white crust
+    with glints; a rose line runs round the block. (x, y) = centre; cols x rows beds of bw x bh with gap."""
+    z = 31
+
+    def __init__(self, x, y, cols, rows, bw, bh, t_in, lit_t, gap=44.0, step=0.06, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cols, self.rows, self.bw, self.bh, self.lit_t, self.gap, self.step = x, y, cols, rows, bw, bh, lit_t, gap, step
+        self.W, self.H = cols * bw + (cols - 1) * gap, rows * bh + (rows - 1) * gap
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.W, self.y - self.H, self.W * 2, self.H * 2)
+
+    def cues(self):
+        return [("pour", self.lit_t, 0.3, {"dur": 1.2})] if self.sfx else []
+
+    def bed(self, i, j):
+        return skia.Rect.MakeXYWH(self.x - self.W / 2 + i * (self.bw + self.gap), self.y - self.H / 2 + j * (self.bh + self.gap),
+                                  self.bw, self.bh)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.4)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        O = skia.Rect.MakeXYWH(self.x - self.W / 2 - self.gap, self.y - self.H / 2 - self.gap, self.W + 2 * self.gap,
+                               self.H + 2 * self.gap)
+        c.drawRoundRect(O, 30, 30, paint(CLAY_LT, 0.55 * a, stroke=self.gap * 0.9))
+        n = 0
+        for j in range(self.rows):
+            for i in (range(self.cols) if j % 2 == 0 else range(self.cols - 1, -1, -1)):
+                R = self.bed(i, j)
+                ti = self.lit_t + self.step * n
+                n += 1
+                u, v = ramp(t, ti, 0.35), ramp(t, ti + 0.45, 0.7)
+                c.drawRoundRect(R.makeOutset(self.gap * 0.45, self.gap * 0.45), 18, 18, paint(CLAY_LT, 0.55 * a, stroke=self.gap * 0.55))
+                c.drawRoundRect(R, 12, 12, paint((226, 222, 212), 0.55 * a))
+                if u > 0:
+                    c.drawRoundRect(R, 12, 12, paint(BRINE_LT, 0.75 * a * u * (1 - 0.85 * v)))
+                if v > 0:
+                    c.drawRoundRect(R, 12, 12, paint(SALT_HI, a * v))
+                    if k > 0.05:
+                        c.save(); c.clipRect(R, skia.ClipOp.kIntersect, True)
+                        _fill_tex(c, R, salt_tex(), 600.0, 0.55 * a * v, off=(R.left(), R.top()))
+                        c.restore()
+                        for g in range(5):
+                            gx = R.left() + R.width() * _hash(i * 7.1 + j * 3.3 + g * 1.9)
+                            gy = R.top() + R.height() * _hash(i * 2.7 + j * 5.9 + g * 4.3)
+                            c.drawCircle(gx, gy, 7, paint((255, 255, 255), 0.9 * a * v))
+                c.drawRoundRect(R, 12, 12, paint(CLAY, 0.45 * a, stroke=6))
+        w = ease_out_cubic(ramp(t, self.lit_t + self.step * n * 0.6, 0.6))
+        if w > 0:
+            c.drawRoundRect(O.makeOutset(26, 26), 40, 40, paint(ACC, 0.9 * a * w, stroke=14))
+
+
+class TintHeap(PowderHeap):
+    """(stage 3) a PowderHeap of any material: rgb (white soda ash, pale salt, grey limestone with rock lumps when rocks=True,
+    kraft-tinted powder), a typed manila tag under it (tag lines, shown from tag_t, else with the heap), a rose ring at lit."""
+
+    def __init__(self, x, y, r, t_in, grow_t=None, dur=0.6, start_r=0.0, rgb=SALT_HI, rocks=False, tag=(), tag_size=78,
+                 tag_t=None, tag_dy=None, lit=None, pale=None, t_out=None, z=None, sfx=True):
+        super().__init__(x, y, r, t_in, grow_t, dur, start_r, t_out, z, sfx)
+        self.rgb, self.rocks, self.tag, self.tag_size, self.lit = rgb, rocks, tuple(tag), tag_size, lit
+        self.pale = pale                                          # (alpha, t): drawn faint (laid out) until t
+        self.tag_t = tag_t if tag_t is not None else t_in
+        self.tag_dy = tag_dy if tag_dy is not None else r * 1.05 + 20
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.8, self.y - self.r * 1.6, self.r * 3.6, self.r * 3.6 + self.tag_size * 3)
+
+    def _tag_rect(self, res):
+        tw_ = max([self.tag_size * 3] + [kit.text_width(res, s, self.tag_size, "condb", 0.03) + self.tag_size * 0.9 for s in self.tag])
+        return skia.Rect.MakeXYWH(self.x - tw_ / 2, self.y + self.tag_dy, tw_, self.tag_size * (0.55 + 1.15 * len(self.tag)))
+
+    def texts_for_check(self, res, t=None):
+        if not self.tag or (t is not None and t < self.tag_t + 0.2):
+            return []
+        T = self._tag_rect(res)
+        return [(s, self.tag_size, "condb", (self.x, T.top() + self.tag_size * (1.05 + 1.15 * i))) for i, s in enumerate(self.tag)]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.2)
+        rr = self.radius(t)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        a0 = a
+        if self.pale is not None:
+            a = a * (self.pale[0] + (1 - self.pale[0]) * ramp(t, self.pale[1], 0.3))
+        if rr > 2:
+            draw_heap(c, self.x, self.y, rr, a, k, self.rgb)
+            if sum(self.rgb) < 700:                               # a tinted heap (kraft, grey): the tint over the texture
+                c.drawCircle(self.x, self.y, rr, paint(self.rgb, 0.55 * a))
+                c.drawCircle(self.x, self.y, rr, _rgrad(self.x - rr * 0.35, self.y - rr * 0.35, rr * 1.35,
+                                                        [(255, 255, 255, 0.30 * a), (255, 255, 255, 0.0), (90, 70, 50, 0.30 * a)],
+                                                        [0.0, 0.45, 1.0]))
+            if self.rocks:
+                for j in range(16):
+                    ang, dd = _hash(j * 3.7 + 0.3) * 6.283, math.sqrt(_hash(j * 1.9 + 2.1)) * rr * 0.82
+                    lx, ly, ls = self.x + math.cos(ang) * dd, self.y + math.sin(ang) * dd, rr * (0.10 + 0.08 * _hash(j * 5.1))
+                    p = skia.Path()
+                    for q in range(6):
+                        th = q * 1.047 + _hash(j + q * 0.7)
+                        rq = ls * (0.75 + 0.5 * _hash(j * 2.3 + q))
+                        (p.moveTo if q == 0 else p.lineTo)(lx + math.cos(th) * rq, ly + math.sin(th) * rq)
+                    p.close()
+                    c.save(); c.translate(ls * 0.18, ls * 0.25); c.drawPath(p, paint(SH, 0.25 * a, blur=4)); c.restore()
+                    c.drawPath(p, paint(_mix(self.rgb, (120, 116, 108), 0.35 + 0.3 * _hash(j * 0.9)), a))
+                    c.drawPath(p, paint((96, 92, 86), 0.6 * a, stroke=3))
+        if self.lit is not None and t >= self.lit:
+            u = ease_out_cubic(ramp(t, self.lit, 0.4))
+            c.drawCircle(self.x, self.y, self.r * 1.12, paint(ACC, 0.9 * a * u, stroke=14))
+        if self.tag and res is not None and t >= self.tag_t:
+            ta = a0 * ramp(t, self.tag_t, 0.25)
+            T = self._tag_rect(res)
+            drop(c, T, 0.25 * ta, 10, 6)
+            c.drawRect(T, paint(CARD, ta))
+            c.drawRect(T.makeInset(6, 6), paint(CARD_SH, 0.8 * ta, stroke=2))
+            for i, s in enumerate(self.tag):
+                draw_text(c, res, s, self.x, T.top() + self.tag_size * (1.05 + 1.15 * i), self.tag_size, "condb", INK, ta, 0.03, "center")
+
+
+class Drum(Item):
+    """(stage 3) a plain steel drum seen from above (rolled rings, a bung; NO label or print) with a typed manila tag under it"""
+    z = 33
+
+    def __init__(self, x, y, r, t_in, tag=(), tag_size=78, tag_t=None, lit=None, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.tag, self.tag_size, self.lit = x, y, r, tuple(tag), tag_size, lit
+        self.tag_t = tag_t if tag_t is not None else t_in
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 2, self.y - self.r * 1.5, self.r * 4, self.r * 3 + self.tag_size * 3)
+
+    def _tag_rect(self, res):
+        tw_ = max([self.tag_size * 3] + [kit.text_width(res, s, self.tag_size, "condb", 0.03) + self.tag_size * 0.9 for s in self.tag])
+        return skia.Rect.MakeXYWH(self.x - tw_ / 2, self.y + self.r * 1.05 + 20, tw_, self.tag_size * (0.55 + 1.15 * len(self.tag)))
+
+    def texts_for_check(self, res, t=None):
+        if not self.tag or (t is not None and t < self.tag_t + 0.2):
+            return []
+        T = self._tag_rect(res)
+        return [(s, self.tag_size, "condb", (self.x, T.top() + self.tag_size * (1.05 + 1.15 * i))) for i, s in enumerate(self.tag)]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        c.drawCircle(x + r * 0.14, y + r * 0.18, r, paint(SH, 0.35 * a, blur=r * 0.08))
+        c.drawCircle(x, y, r, _rgrad(x - r * 0.3, y - r * 0.3, r * 1.3, [(206, 210, 214), (118, 124, 130)], None, a))
+        for rr_ in (r * 0.98, r * 0.70, r * 0.42):
+            c.drawCircle(x, y, rr_, paint((84, 90, 96), 0.8 * a, stroke=max(4.0, r * 0.04)))
+        c.drawCircle(x + r * 0.5, y - r * 0.28, r * 0.11, paint((70, 76, 80), a))
+        if self.lit is not None and t >= self.lit:
+            c.drawCircle(x, y, r * 1.15, paint(ACC, 0.9 * a * ease_out_cubic(ramp(t, self.lit, 0.4)), stroke=14))
+        if self.tag and res is not None and t >= self.tag_t:
+            ta = a * ramp(t, self.tag_t, 0.25)
+            T = self._tag_rect(res)
+            drop(c, T, 0.25 * ta, 10, 6)
+            c.drawRect(T, paint(CARD, ta))
+            c.drawRect(T.makeInset(6, 6), paint(CARD_SH, 0.8 * ta, stroke=2))
+            for i, s in enumerate(self.tag):
+                draw_text(c, res, s, x, T.top() + self.tag_size * (1.05 + 1.15 * i), self.tag_size, "condb", INK, ta, 0.03, "center")
+
+
+class PanGrid(Item):
+    """(stage 3) THE PAN UNIT: n pans (a float: the last pan is filled only to its fraction) in rows of `cols` (by="cols": columns
+    of `cols` pans, filled column by column, so each segment reads as a band), square pans of
+    side s at pitch p, each a small salt pan with a raked clay rim. Laid out as faint dashed squares from t_in; the rims are dug
+    in a wave from dig_t; segs = [(amount in pans, rgb, t_fill, dur)] fill the pans IN ORDER and TRUE TO SCALE (a pan shared by
+    two segments is split in proportion), each over dur, pan by pan; ring = [(seg index, t)] rims a segment's pans in rose.
+    (x, y) = the grid's top-left corner."""
+    z = 34
+
+    def __init__(self, x, y, n, cols, s, p, t_in, dig_t, segs=(), ring=(), by="rows", t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.cols, self.s, self.p, self.dig_t = x, y, n, cols, s, p, dig_t
+        self.segs, self.ring, self.by = list(segs), list(ring), by
+        self.npans = int(math.ceil(n - 1e-9))
+        self.rows = int(math.ceil(self.npans / cols))               # (by="cols": `cols` pans per column, `rows` columns)
+
+    def bounds(self, res):
+        nx, ny = (self.cols, self.rows) if self.by == "rows" else (self.rows, self.cols)
+        return skia.Rect.MakeXYWH(self.x - 200, self.y - 200, nx * self.p + 400, ny * self.p + 400)
+
+    def box(self):
+        """the grid's world box (x0, y0, x1, y1)"""
+        nx, ny = (self.cols, self.rows) if self.by == "rows" else (self.rows, self.cols)
+        return self.x, self.y, self.x + (nx - 1) * self.p + self.s, self.y + (ny - 1) * self.p + self.s
+
+    def cues(self):
+        out = [("paint", self.dig_t, 0.3, {})] if self.sfx else []
+        return out + [("pour", tf, 0.3, {"dur": d}) for (_a, _r, tf, d) in self.segs if self.sfx]
+
+    def pan(self, i):
+        col, row = (i % self.cols, i // self.cols) if self.by == "rows" else (i // self.cols, i % self.cols)
+        return skia.Rect.MakeXYWH(self.x + col * self.p, self.y + row * self.p, self.s, self.s)
+
+    def span(self, k):
+        a0 = sum(sg[0] for sg in self.segs[:k])
+        return a0, a0 + self.segs[k][0]
+
+    def seg_box(self, k):
+        """the world box of the pans segment k touches"""
+        a0, a1 = self.span(k)
+        rs = [self.pan(i) for i in range(int(a0), int(math.ceil(a1 - 1e-9)))]
+        return (min(r.left() for r in rs), min(r.top() for r in rs), max(r.right() for r in rs), max(r.bottom() for r in rs))
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        s = self.s
+        for i in range(self.npans):
+            R = self.pan(i)
+            d = ramp(t, self.dig_t + 0.010 * i, 0.3)
+            if d <= 0:
+                pd = paint((170, 162, 150), 0.45 * a, stroke=5); pd.setPathEffect(skia.DashPathEffect.Make([18.0, 14.0], 0))
+                c.drawRect(R, pd)
+                continue
+            drop(c, R.makeOutset(8, 8), 0.22 * a * d, 12, 6)
+            c.drawRect(R.makeOutset(10, 10), paint(CLAY_LT, a * d))
+            c.drawRect(R, paint((204, 206, 198), a * d))
+            c.drawRect(R, _vgrad(R.left(), R.top(), R.left(), R.bottom(), [(80, 90, 86, 0.18), (255, 255, 255, 0.0)], None, a * d))
+            cap = min(1.0, self.n - i)
+            for kk, (amt, rgb, tf, dur) in enumerate(self.segs):
+                a0, a1 = self.span(kk)
+                u = ramp(t, tf, dur)
+                if u <= 0:
+                    continue
+                hi = a0 + (a1 - a0) * u
+                o0, o1 = max(a0, i), min(hi, a1, i + cap)
+                if o1 <= o0 + 1e-6:
+                    continue
+                F_ = skia.Rect.MakeLTRB(R.left() + s * (o0 - i), R.top(), R.left() + s * (o1 - i), R.bottom())
+                c.drawRect(F_, paint(rgb, a))
+                if k > 0.05 and sum(rgb) > 690:
+                    c.save(); c.clipRect(F_, skia.ClipOp.kIntersect, True)
+                    _fill_tex(c, F_, powder_tex(), 160.0, 0.8 * a, off=(R.left(), R.top()))
+                    c.restore()
+                c.drawRect(F_, _vgrad(F_.left(), F_.top(), F_.right(), F_.bottom(), [(255, 255, 255, 0.25), (0, 0, 0, 0.0),
+                                                                                     (70, 60, 50, 0.16)], None, a))
+                if o0 > i + 1e-6:
+                    c.drawLine(F_.left(), F_.top(), F_.left(), F_.bottom(), paint(INK, 0.55 * a, stroke=3))
+            if cap < 1.0:
+                c.drawLine(R.left() + s * cap, R.top(), R.left() + s * cap, R.bottom(), paint(INK, 0.55 * a, stroke=4))
+            c.drawRect(R, paint(CLAY_DK, 0.75 * a * d, stroke=5))
+        for (kk, tr) in self.ring:
+            u = ease_out_cubic(ramp(t, tr, 0.45))
+            if u <= 0:
+                continue
+            a0, a1 = self.span(kk)
+            for i in range(int(a0), int(math.ceil(a1 - 1e-9))):
+                R = self.pan(i)
+                f0, f1 = max(a0, i) - i, min(a1, i + 1) - i
+                Q = skia.Rect.MakeLTRB(R.left() + s * f0, R.top(), R.left() + s * f1, R.bottom())
+                c.drawRect(Q.makeInset(-4, -4), paint(ACC, 0.95 * a * u, stroke=9))
+
+
+class CementBags(Item):
+    """(stage 3) 1 BAG = one unit (e.g. 1 MMTPA of cement capacity): n bags (a float: the last bag is cut to its fraction and the
+    rest of it shown as a dashed outline), plain kraft bags (no print, no logo) set down one by one from t_drop (step), in rows of
+    cols. (x, y) = the centre of the first bag; bags bw x bh at pitch px, py."""
+    z = 36
+
+    def __init__(self, x, y, n, t_in, t_drop, cols=9, bw=110, bh=140, px=130, py=160, step=0.05, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.t_drop, self.cols, self.bw, self.bh, self.px, self.py, self.step = \
+            x, y, n, t_drop, cols, bw, bh, px, py, step
+        self.nb = int(math.ceil(n - 1e-9))
+
+    def bounds(self, res):
+        rows = int(math.ceil(self.nb / self.cols))
+        return skia.Rect.MakeXYWH(self.x - self.bw * 2, self.y - self.bh * 2, self.cols * self.px + self.bw * 4, rows * self.py + self.bh * 4)
+
+    def cues(self):
+        return [("plate", self.t_drop, 0.3, {})] if self.sfx else []
+
+    def pos(self, i):
+        return self.x + (i % self.cols) * self.px, self.y + (i // self.cols) * self.py
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        k = abs(c.getTotalMatrix().getScaleX())
+        for i in range(self.nb):
+            bx, by = self.pos(i)
+            u = ease_out_cubic(ramp(t, self.t_drop + self.step * i, 0.22))
+            frac = min(1.0, self.n - i)
+            R = skia.Rect.MakeXYWH(bx - self.bw / 2, by - self.bh / 2, self.bw, self.bh)
+            if u <= 0:
+                pd = paint((176, 168, 156), 0.55 * a, stroke=4); pd.setPathEffect(skia.DashPathEffect.Make([14.0, 10.0], 0))
+                c.drawRoundRect(R, 10, 10, pd)
+                continue
+            s = 1.25 - 0.25 * u
+            c.save(); c.translate(bx, by); c.scale(s, s); c.translate(-bx, -by - 30 * (1 - u))
+            if frac < 1.0:
+                c.save(); c.clipRect(skia.Rect.MakeLTRB(R.left() - 20, R.top() - 20, R.left() + self.bw * frac, R.bottom() + 20),
+                                     skia.ClipOp.kIntersect, True)
+            draw_pack(c, None, bx, by, self.bw, self.bh, "kraft", a * u, 0.0, 0.0, k)
+            if frac < 1.0:
+                c.restore()
+                pd = paint(INK, 0.7 * a * u, stroke=4); pd.setPathEffect(skia.DashPathEffect.Make([12.0, 9.0], 0))
+                c.drawRoundRect(R, 10, 10, pd)
+                c.drawLine(R.left() + self.bw * frac, R.top(), R.left() + self.bw * frac, R.bottom(), paint(INK, 0.8 * a * u, stroke=5))
+            c.restore()
+
+
+class StakeRing(Item):
+    """(stage 3) a painted ring: a pale full circle, then a rose arc drawn on to frac of the circle at t_fill (a stake held: an
+    ownership share, screen only). (x, y) = centre."""
+    z = 40
+
+    def __init__(self, x, y, r, frac, t_in, t_fill, width=70.0, dur=0.6, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.r, self.frac, self.t_fill, self.wd, self.dur = x, y, r, frac, t_fill, width, dur
+
+    def bounds(self, res):
+        R = self.r + self.wd + 100
+        return skia.Rect.MakeXYWH(self.x - R, self.y - R, 2 * R, 2 * R)
+
+    def cues(self):
+        return [("paint", self.t_fill, 0.35, {})] if self.sfx else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        R = skia.Rect.MakeXYWH(self.x - self.r, self.y - self.r, 2 * self.r, 2 * self.r)
+        c.drawCircle(self.x + 10, self.y + 14, self.r, paint(SH, 0.18 * a, stroke=self.wd, blur=8))
+        c.drawCircle(self.x, self.y, self.r, paint((214, 208, 198), a, stroke=self.wd))
+        u = ease_in_out(ramp(t, self.t_fill, self.dur))
+        if u > 0:
+            p = skia.Path(); p.addArc(R, -90, 360.0 * self.frac * u)
+            c.drawPath(p, paint(ACC, a, stroke=self.wd))
+        c.drawCircle(self.x, self.y, self.r + self.wd / 2, paint(INK, 0.55 * a, stroke=4))
+        c.drawCircle(self.x, self.y, self.r - self.wd / 2, paint(INK, 0.55 * a, stroke=4))
+
+
+class MonthTicks(Item):
+    """(stage 3) n small painted squares in a row (e.g. 18 months: a picture of a span, not a count-up), filled rose one after
+    another from t_fill over dur. (x, y) = the row's left end, centre height; each square sq wide at pitch p."""
+    z = 40
+
+    def __init__(self, x, y, n, t_in, t_fill, sq=44.0, p=60.0, dur=0.6, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.n, self.t_fill, self.sq, self.p, self.dur = x, y, n, t_fill, sq, p, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 100, self.y - 200, self.n * self.p + 200, 400)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        for i in range(self.n):
+            R = skia.Rect.MakeXYWH(self.x + i * self.p, self.y - self.sq / 2, self.sq, self.sq)
+            v = ramp(t, self.t_fill + self.dur * i / max(1, self.n - 1), 0.12)
+            c.drawRect(R, paint(_mix((214, 208, 198), ACC, v), a))
+            c.drawRect(R, paint(INK, 0.6 * a, stroke=4))
+
+
+class FileFolderLand(FileFolder):
+    """(stage 3) a FileFolder whose rows that carry a figure (any digit) LAND at once at their lit time (no type-on: a date never
+    shows a part of itself, e.g. '28 MAR 201'); rows without a figure still type on. Same arguments as FileFolder."""
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeXYWH(self.x - self.w / 2, self.y - self.h / 2, self.w, self.h)
+        back = R.makeOffset(22, -26)
+        drop(c, R.makeOutset(10, 10), 0.36 * a, 40, 18)
+        c.drawRect(back, paint(CARD_SH, a))
+        tab = skia.Rect.MakeXYWH(R.left() + 60, R.top() - 90, 520, 110)
+        c.drawRoundRect(tab, 26, 26, paint(CARD, a))
+        c.drawRect(R, paint(CARD, a))
+        c.drawRect(R, _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.18), (0, 0, 0, 0.0), (110, 80, 40, 0.14)], None, a))
+        c.drawRect(R.makeInset(14, 14), paint(CARD_SH, 0.7 * a, stroke=4))
+        gx, gy = R.right() - 70, self.y
+        c.drawCircle(gx, gy, 22, paint((120, 100, 70), a, stroke=7))
+        tie = skia.Path(); tie.moveTo(gx, gy); tie.cubicTo(gx + 60, gy + 80, gx + 20, gy + 180, gx + 90, gy + 260)
+        c.drawPath(tie, paint((236, 232, 222), a, stroke=12))
+        c.drawPath(tie, paint((170, 160, 146), 0.6 * a, stroke=3))
+        L_, rows = self._lay()
+        c.drawRect(L_.makeOffset(6, 8), paint(SH, 0.12 * a, blur=6))
+        c.drawRect(L_, paint((250, 248, 242), a))
+        c.drawRect(L_.makeInset(12, 12), paint((206, 198, 184), 0.7 * a, stroke=3))
+        tx = L_.left() + self.pad - 40
+        for (k, s, size, font, rgb, lit_t, y) in rows:
+            if k == "H":
+                draw_text(c, res, s, tx, y, size, font, rgb, a, 0.06, "left")
+                c.drawLine(tx, y + 26, L_.right() - 50, y + 26, paint((196, 188, 176), a, stroke=4))
+                continue
+            figure = any(ch.isdigit() for ch in s)
+            if lit_t is None:
+                v = 1.0
+            elif figure:
+                v = 1.0 if t >= lit_t else 0.0
+            else:
+                v = ramp(t, lit_t, 0.35)
+            w = kit.text_width(res, s, size, font, 0.03) if res is not None else len(s) * size * 0.5
+            if v < 1:
+                c.drawRoundRect(skia.Rect.MakeXYWH(tx, y - size * 0.62, w * (1 - v), size * 0.50), 8, 8, paint((214, 208, 198), a))
+            if v > 0:
+                n = len(s) if figure else int(len(s) * v + 0.999)
+                draw_text(c, res, s[:n], tx, y, size, font, rgb, a, 0.03, "left")
         c.restore()

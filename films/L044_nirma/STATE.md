@@ -1,10 +1,16 @@
 # L044_nirma: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (`chapters/ch02.py`, lines 23-34) and III (`chapters/ch03.py`,
+STATE: STAGE 3 DONE (1 Jan 2027 UTC). Stage 3 built chapters IV (`chapters/ch04.py`, lines 48-60) and V (`chapters/ch05.py`,
+lines 61-75) to the standard of I-III: a STAGE-3 BLOCK in facts.py (every on-screen string of IV-V asserted; U5's payoff
+overridden), new items at the END of items.py (chapters I-III pixel-identical), `maps44.json` (Natural Earth coastlines), the photo
+P01 (Searles Valley Minerals facility, Trona; Mds08011, CC BY 4.0), hero / typed of lines 48-75 (make_beats 0 warnings), answer C
+(5F), contact sheets, strips, two 720p drafts with frames sheets, checks44 / clear44 / rule444 clean. See "Done (stage 3)" and "What
+stage 4 must know (from stage 3)". Chapter VI and the finale are still placeholders.
+STAGE 2 DONE (1 Jan 2027 UTC). Stage 2 built chapters II (`chapters/ch02.py`, lines 23-34) and III (`chapters/ch03.py`,
 lines 35-47) to chapter I's standard: a STAGE-2 BLOCK in facts.py (every on-screen string of II-III asserted; U3's payoff
 overridden), new items at the END of items.py (chapter I pixel-identical), hero / typed of lines 23-47 (make_beats 0 warnings),
 answers A (2F) and B (3F), probe sheets, strips, two 720p drafts with frames sheets, checks44 / clear44 / rule444 clean. See "Done
-(stage 2)" and "What stage 3 must know (from stage 2)". Chapters IV-VI and the finale are still placeholders.
+(stage 2)" and "What stage 3 must know (from stage 2)".
 STAGE 1 DONE (1 Jan 2027 UTC): the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the script (lint 0 warnings),
 the voice (Chatterbox; built, checked with small.en and medium.en; see "The voice"; FROZEN), meta.json, photos.json (no photograph;
 R1-R3 in chapter I), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I (with the hook) to the full
@@ -128,6 +134,198 @@ Cambay Bold (fig / head), Jaldi (cond / condb / label / labelm / hand), Sahitya 
 numerals, the painted question). A LIGHT look: dark ink on white salt; `film.fade_out = 0`; `Veil` (redraws the board), never
 `Shade`. New for the channel (checked against `films/*/STATE.md` and `pipeline/briefs/looks_used.txt`: no salt pan, brine or
 soda-ash world before; Short 163's sunny rooftop with cloth lines and coins is not echoed).
+
+## Done (stage 3, 1 Jan 2027 UTC)
+
+- `chapters/ch04.py` (IV · MAKING THE INGREDIENTS) and `chapters/ch05.py` (V · TWO COUNTRIES AND CEMENT), below. Hero / typed of
+  lines 48-75 (`heroes44_s3.py`: typed strings built from facts.py; RECREATION quotes described, not copied; id / text / spoken /
+  gap_after of all 94 lines asserted unchanged against `script_voiced.json`; fact_notes untouched); `make_beats.py`: **0 warnings**.
+  The frozen voice files' md5s re-checked OK (`md5sum -c ../../tools/long_film/L044/voice_hash.txt`).
+- **facts.py: a STAGE-3 BLOCK** (`insert_block44_s3.py` + `facts/stage3_block.py`, between `# >>> STAGE-3 BLOCK BEGIN` / `# <<<
+  STAGE-3 BLOCK END`, above the "later stages" line; the MODEL, FILM and STAGE-2 BLOCKS untouched: the script asserts everything
+  outside the block equals stage 2's md5 6f2cd811...). **md5 of facts.py after stage 3: 4612a10a4470b556ac3fb92d0063c58c** (= stage 4's protected base;
+  `insert_block44_s4.py` is READY with it). It holds every on-screen string of IV-V, computed and asserted (`S4A_*` .. `S4F_*`,
+  `S5A_*` .. `S5F_*`; RECREATION lines by `_q2`: the 1997 quote, "including its competitors", Nirma's 2007 timeline entry), the
+  pan segments `S5E_SEGS` (name, ₹ crore, pans = ₹ crore / 100, share COMPUTED; their sum asserted = 70.91 pans = ₹7,091 crore),
+  the EV conversion (`$1.4 BN × ₹67.2 PER $` = ≈ ₹9,400 CRORE, asserted against `lafarge_rs_crore`), and
+  `PAYOFF_OVERRIDE.update({5: ...})`: U5 = CLOSED · V · STANDALONE · ANNUAL REPORT, 28 MAY 2026 / SODA ASH ₹2,520 CR / SOAPS +
+  DETERGENTS ₹1,846 CR (stage 1's draft said "POWDER AND SOAP" and carried no report date). U4 keeps stage 1's draft. No figure is
+  typed by hand in the chapters.
+- `items.py`: new items at the END only (the docstring lists them): `load_maps` / `CoastMap`, `PanBeds`, `TintHeap`, `Drum`,
+  `PanGrid` (rows or columns, true-to-scale segments), `CementBags`, `StakeRing`, `MonthTicks` (spare), `FileFolderLand` (rows with a
+  figure land at once). `maps44.json` (new, in the film folder, commit it): coastlines from Natural Earth 1:50m LAND polygons
+  (public domain, via world-atlas@2, ISC), LAND ONLY (no border of any country or state is drawn), built by `map44.py`.
+  **Chapters I-III draw exactly as before**: frames at 0, 2.5, 14.5, 40, 85, 100, 130, 150, 175, 200, 214, 216.9, 218.0 s rendered
+  at 1080p from a scratch copy with stage 2's facts.py / items.py / script.json and from the stage-3 film are pixel-identical (max
+  difference 0; `pixdump44.py` / `pixcmp44.py`, re-run after the last items.py change). scene.py and ch01-ch03 unchanged.
+- **Photo P01** (5A): "Searles mineral facility Trona" by Mds08011, **CC BY 4.0**, Wikimedia Commons, 22 May 2023, fetched with
+  its licence from the Commons API (extmetadata) in two tries; LOOKED AT: plant buildings, desert hills, parked pick-ups, power
+  lines, no person as the subject; the two company signs at the right are CROPPED OUT (crop 0.05-0.70 across, 0.40-0.74 down);
+  repo copy `assets/photos/searles_mineral_facility_trona.jpg` + `.json` (the spec's file name, lower case like the others), film
+  copy `assets/photos/P01_searles_mineral_facility_trona.jpg`, prepped by `prep_assets.py` (grade natural); on screen with its credit
+  on a manila tag (PHOTO: MDS08011 · CC BY 4.0 / TRONA, CALIFORNIA, 22 MAY 2023). photos.json and credits.md updated.
+- `photos.json` `recreations` R9 (4B, the 1997 quote), R10 (4E, "including its competitors"), R11 (5A, Nirma's 2007 timeline entry);
+  `credits.md` (draft) updated: P01, the map data, R9-R11, the new drawn objects. `LAYOUT.md`: IV and V rewritten as built.
+- md5 after stage 3: facts.py 4612a10a4470b556ac3fb92d0063c58c, items.py 2559a26b5607cf7fd00000b05827a80f, chapters/ch04.py 6b609f1f37212cc928df264f9bfea9da, chapters/ch05.py 917b50062564302d1a9fbbf3bf7b101c,
+  script.json 228cf7a45887212f926869c7f11eb410, maps44.json 19b6cccb9096f3c976276f08309f2913; scene.py 50332534... and chapters 1-3 unchanged; narration.m4a
+  64239551baac39aab7d23f7fdf1e43c9 unchanged.
+
+### What chapter IV contains (`chapters/ch04.py`, row 4, y 9,000, running LEFT, 4A at x 27,000 ... 4F at 0)
+
+- **4A (48-50) 1987 – 1997 · A WIDER RANGE**: a year rail painted along the bottom of the pan by the bund (a tick a year; names
+  above, years below): a plain white carton (tag CAKE) drops at 1987 on "cake" (DETERGENT CAKE; 1987 turns rose on "eighty-seven"),
+  another (SOAP) at 1990 on "soap" (BATHING SOAP; 1990 on "ninety"); SOURCE: NIRMA'S TIMELINE (WEBSITE) on "timeline"; line 49: a
+  rose stamp **LISTED · BSE · 4 APR 1994** on "listed" (A DATE ONLY · NUVOCO DRHP, 2021; 1994 on "ninety-four"); line 50: TWO
+  SEPARATE PANELS, laid out pale ("?") from arrival, never one axis: **15–20** PACKETS EACH DAY · 1969 · AS TOLD BY BUSINESS TODAY
+  (II's figure, with its 20 small pouches: 15 solid, 5 outlined) and **OVER 7 LAKH** ("seven", nth=1) TONNES EACH YEAR ("tonnes") ·
+  DETERGENT SOLD · 1997 · OUTLOOK, 18 OCT 1997 (a heap grows on "tonnes"); a dashed rose line from 1997 up to it; TWO PANELS · TWO
+  UNITS · NOT ONE SCALE.
+- **4B (51-52) THE PLAN · IN HIS WORDS**: Karsanbhai Patel's ONLY quote on a RECREATION card lying face down (KARSANBHAI PATEL / TO
+  OUTLOOK on its back; no likeness) that flips on "had": “I had backward integration in mind from day one.” (KARSANBHAI PATEL, TO
+  OUTLOOK · 18 OCT 1997 / RECREATION · REAL WORDS · OUTLOOK, 18 OCT 1997), marked on "backward"; a plain pouch (POWDER) and two
+  pale heaps (its inputs); line 52: the heaps turn solid and rose arrows draw BACKWARD from the pouch to them on "Backward";
+  BACKWARD INTEGRATION painted and **= OWNING THE INPUTS** stencilled on "making" (rule 5: not "making your own raw materials").
+- **4C (53-54) TWO INPUTS · ONE POWDER**: a plain steel drum (tag LAB on "L-A-B") and a white heap (tag SODA ASH on "soda"), rose
+  arrows into a plain pouch (POWDER): BOTH GO INTO ITS SOAPS + DETERGENTS · NIRMA LTD · ANNUAL REPORT, 28 MAY 2026 (the report's
+  "integrated operations" line; "linear alkyl benzene" is spoken, never typed: rule 5); line 54: a Gujarat inset (coastline only,
+  places approximate): **ALINDRA** lights on its word with a plant pictogram and a dashed leader to its label block (LAB PLANT · 1997
+  · NIRMA'S TIMELINE / **BUILT IN 18 MONTHS** on "eighteen" / MAP: NATURAL EARTH · PLACES APPROXIMATE); three generic pictogram
+  figures ink on "engineers" (PLANT BUILDERS · GENERIC FIGURES: many hands, no likeness).
+- **4D (55-57) SALT PANS · SODA ASH, chapter IV's revealing move**: the camera arrives pushed in (zoom 1.22) on THIS world's own
+  pans: six beds marked out on the salt flood with brine and crystallise white, a rose line runs round them (KALATALAV / SODA ASH +
+  SALT WORKS · 1997 / NIRMA'S TIMELINE / THESE PANS: A GENERIC DRAWING); on line 56 it pulls back to the station: a salt heap (a
+  dashed rose line from the pans) and a grey limestone heap with rock lumps, rose arrows into a white soda ash heap: **SALT +
+  LIMESTONE → SODA ASH** (Jaldi, rose, on "limestone") · THE GUJARAT ROUTE · GENERIC DIAGRAM; line 57: a tin plate set down as the
+  camera lands, with a plant pictogram: PORBANDAR / **2005** ("five") / SAURASHTRA CHEMICALS / BOUGHT: MORE SODA ASH / NIRMA'S
+  TIMELINE / SEBI OPEN OFFER, JUL 2005. Visibly distinct from V's natural soda ash (pans and heaps vs a desert works photo; "THE
+  GUJARAT ROUTE" vs "SODA ASH, NATURAL · NOT FROM SALT + LIMESTONE").
+- **4E (58-59) FIRST ITSELF · THEN OTHERS**: Nirma's words on a RECREATION card (“In the beginning industrial products catered to
+  captive consumption, however later on started serving other sectoral players including its competitors.” · NIRMA LTD ·
+  INDUSTRIAL PRODUCTS (WEBSITE) · RECREATION · NIRMA.CO.IN · READ 31 DEC 2026), marked on "supplied" and "competitors"; a soda ash
+  heap in the middle: to a plain pouch on the left (CAPTIVE USE, rimmed rose on "supplied"), later to two plant pictograms on the right
+  (OTHER MAKERS on "others"; the second rimmed rose on "competitors"); line 59: the capacity plate (set down pale on arrival) lights:
+  **4,000 TONNES** ("four") · EACH DAY · SODA ASH · KALATALAV + PORBANDAR · THE COMPANY SAYS · UNDATED PAGE · NIRMA.CO.IN · READ 31
+  DEC 2026 (rule 5: EACH DAY, not "a day"; LAB 75,000 t/yr is SECOND: left out).
+- **4F (60) ITS OWN INPUTS · 1997 – 2005**: the Gujarat inset again, its three plants lit one after another (ALINDRA · LAB · 1997,
+  KALATALAV · SODA ASH · 1997, PORBANDAR · SODA ASH · 2005; PLACES APPROXIMATE), a dashed rose route leaving the coast westward on
+  "abroad" (ABROAD?); plate C (pale letter, lit lines): SODA ASH IN CALIFORNIA? · HALF AN ANSWER: · ITS OWN INPUTS · THE REST:
+  CHAPTER V; NEXT: V · TWO COUNTRIES AND CEMENT and the rose arrow out LEFT; Veil 0.30 at E(60) + 0.1; then scene.py's turn (U4,
+  stage 1's draft: CLOSED · IV · INGREDIENTS / LAB · SODA ASH · SALT PANS / ITS OWN RAW MATERIALS; the canal; J5).
+
+### What chapter V contains (`chapters/ch05.py`, row 5, y 12,000, running RIGHT, 5A at x 0 ... 5F at 27,000)
+
+- **5A (61-62) THE SECOND COUNTRY · 2007**: a route map on a tin sheet (Natural Earth land only; ROUTE SCHEMATIC / MAP: NATURAL
+  EARTH): a dashed rose route draws from GUJARAT over Asia and the Pacific to **TRONA, CALIFORNIA** through line 61 (the label on
+  "California"; SODA ASH, NATURAL / NOT FROM SALT + LIMESTONE on "Natural"); Nirma's own 2007 timeline entry on a RECREATION card
+  (R11: “Acquisition of Searles Valley Minerals Inc., US, with product portfolio like natural Soda ash and Boron”; it carries the
+  company's three-word name, which may not be typed while line 61 says it: rule 5), marked on "Searles" and "Natural"; a tin plate:
+  **27 DEC 2007** ("seven") · COMPLETED · NIRMA AR, AOC-1 · **3 PLANTS** ("three") · ARGUS · TRONA · WESTEND · **30-MILE RAILWAY**
+  ("thirty-mile"); a rose stamp **TERMS NOT DISCLOSED** on "disclosed" (no invented price); ONEINDIA, 27 NOV 2007 · PROGRESSIVE
+  RAILROADING, 11 DEC 2007; the photo P01 (the desert works) with its credit tag.
+- **5B (63) THE SHARES · DATES ONLY**: IV's listing file (NIRMA LTD · EQUITY SHARES · DATES ONLY: LISTED · BSE · 4 APR 1994);
+  **28 MAR 2012** lands on "twelve", DELISTED · BSE + NSE types on "delisted", a rose stamp DELISTED · 28 MAR 2012 lands; PRIVATE /
+  AGAIN, laid out ghost-pale, stencilled rose on "private"; NUVOCO DRHP, 2021 · NO PRICES SHOWN.
+- **5C (64-67) CEMENT · 2014 – 2021**, separate labelled panels (never one axis), pale ("?") from arrival, with the unit 1 BAG = 1
+  MMTPA · MILLION TONNES EACH YEAR (rule 5: not "a year"; MMTPA, as the research's glossary: MTPA means tonnes a year): NIMBOL ·
+  2014 · **2.3 MMTPA** ("three") · GREENFIELD PLANT with 2.3 plain kraft bags (the third cut to 0.3, a dashed outline) · NUVOCO DRHP
+  · CW, OCT 2026; LAFARGE INDIA · 2016 · **≈ 11 MMTPA** ("eleven") · 3 PLANTS + 2 GRINDING STATIONS with 11 bags · LAFARGEHOLCIM, 11
+  JUL 2016; line 66: **EV ≈ $1.4 BN** ("four") · EV = ENTERPRISE VALUE · LAFARGEHOLCIM, 11 JUL 2016 -> **≈ ₹9,400 CRORE** ("nine") ·
+  $1.4 BN × ₹67.2 PER $ · COMPUTED · 2016 AVERAGE RATE; line 67 (a rose arrow from the Lafarge panel): NOW: NUVOCO VISTAS ·
+  RENAMED 2017 · OWNER: NIYOGI ENTERPRISE · THE FOUNDER'S COMPANY · 2019-20 · NUVOCO DRHP, 2021 and a rose stamp **LISTED · 23 AUG
+  2021** on "listed" (a DATE only; BUSINESS TODAY, 23 AUG 2021).
+- **5D (68-69) PHARMA, 2024 · CEMENT, FY2025-26**: a painted ring fills rose to **74.87%** on "control" (A STAKE HELD; screen only,
+  no share talk): PHARMA INGREDIENTS · ALIVUS LIFE SCIENCES · FORMERLY GLENMARK LIFE SCIENCES · HELD SINCE 6 MAR 2024 · NIRMA AR
+  2025-26 (AOC-1); four plain drums (INGREDIENTS · GENERIC DRUMS); the third cement panel, separate and dated: **27 MMTPA**
+  ("twenty-seven") · NUVOCO · CEMENT · NUVOCO · FY2025-26 (REPORTED 12 OCT 2026) · 14 UNITS · FREE PRESS JOURNAL with 27 kraft
+  bags set down; HELD VIA THE FOUNDER'S COMPANY · 1 BAG = 1 MMTPA. (LAYOUT planned this panel at 5C; it sits at 5D because the camera
+  cannot go back to 5C between lines 68 and 69 and then whip 10,800 px to 5E.)
+- **5E (70-74) FY2025-26 · BY BUSINESS, chapter V's revealing move**: the camera arrives pushed in (zoom 1.12) on a plain annual
+  report file (NIRMA LTD · ANNUAL REPORT 2025-26 / BOARD'S REPORT DATED 28 MAY 2026, landing on "twenty-six") and the consolidated
+  plate (**₹12,005 CRORE** on "twelve" · CONSOLIDATED · FY2025-26 · THE GROUP, INCL. US AND PHARMA · ANNUAL REPORT, 28 MAY 2026); on
+  line 72 it pulls back while 71 small salt pans are dug in a wave: **₹7,091 CRORE** ("seven") · STANDALONE · FY2025-26 · THE INDIA
+  COMPANY = 71 PANS · ANNUAL REPORT, 28 MAY 2026, and **1 PAN = ₹100 CRORE OF SALES A YEAR** stencilled where first used; line 73:
+  the pans (4 deep, filled column by column, so each business is a band; 70 full pans + one 91% full) fill TRUE TO SCALE, a pan shared
+  by two businesses split in proportion: soda ash 25.2 pans white from "Soda" (**SODA ASH ₹2,520 CR · 36%** on "twenty"), soaps and
+  detergents 18.46 pans kraft from "Soaps" (**SOAPS + DETERGENTS ₹1,846 CR · 26%** on "forty-six"), then LAB 11.3 (grey), caustic
+  soda 6.92 (pale brine), salt 4.94, other 4.09 (LAB 16% · CAUSTIC SODA 10% · SALT 7% · OTHER ≈ 6% · SHARES: COMPUTED · STANDALONE);
+  line 74: the powder heap (kraft) is there, the soda ash heap (white, areas to scale) grows past it on "overtaken", the soda ash pans
+  rimmed rose, **THE INGREDIENT OUTSELLS THE POWDER** stencilled (rule 5), ₹2,520 CR > ₹1,846 CR · STANDALONE · FY2025-26 · HEAP
+  AREAS TO SCALE. Held about 1.0 s after the heap has grown (line 74 is 1.8 s; see Unsure).
+- **5F (75) QUESTION C · ANSWERED**: a NEW small tin plate C · SODA ASH IN CALIFORNIA? · **OWNING ITS RAW MATERIALS** (rose tick) ·
+  AT HOME, THEN ABROAD, landing as the camera arrives (L(75) - 0.2; the camera arrives at L(75) - 0.15 so the 1.26-s line gets about
+  1.6 s of answer before the turn); 1C's plate D (CHEAP: DID IT LAST?) lights on "cheap"; NEXT: VI · WHAT CHEAP COSTS and the rose
+  arrow out RIGHT; Veil 0.30 at E(75) + 0.1; then scene.py's turn (U5 with the override, the canal, J6, the VI placeholder).
+
+### Checked (stage 3; final code, final timing, words.json)
+
+- `out/contact_ch04.jpg` (a still per line + 222.2 cake, 228.3 stamp, 254.0 pushed in, 256.2 beds flooding, 257.6 pull-back,
+  267.6 others, 275.0 route) and `out/contact_ch05.jpg` (a still per line + 281.5 route drawing, 288.4 stamp, 318.9 ring, 331.0
+  push-in, 336.8 pull-back, 338.5 pans dug, 343.0 soda ash filled, 349.8 overtaken, 351.2 answer tick); `out/strips_ch04.jpg` (3F ->
+  U3 -> the canal -> J4 -> 4A; every station move; the 4D pull-back; 4F -> U4 -> J5 -> 5A) and `out/strips_ch05.jpg` (J5 -> 5A, every
+  move, the 5E pull-back, 5E -> 5F, 5F -> U5 -> J6 -> the 6A placeholder): the joins are clean; whips pass heaps, drums, baskets,
+  tarpaulins. 1080p frames (`scratchpad/L044/s3/hd/`, `hd2/`: 234.0, 239.3, 252.6, 256.7, 262.3, 272.9, 276.6, 288.7, 293.1,
+  316.4, 326.4, 331.0, 348.2, 350.5, 352.2): the map labels read (GUJARAT, ALINDRA, KALATALAV, PORBANDAR, ABROAD?, TRONA, CALIFORNIA;
+  no border drawn), the pans read as salt pans, the bags as plain kraft bags, the drums as plain drums, the photo as a desert works;
+  every card quote is word for word (asserted by `_q2`) with its source and date; every COMPUTED / CONSOLIDATED / STANDALONE / dated
+  label sits where its figure shows; **the pan grid counted**: soda ash 25.2 pans (6 full columns + 1 pan + 0.2), soaps and
+  detergents 18.46, LAB 11.3, caustic soda 6.92, salt 4.94, other 4.09 = 70.91 (71 pans, the last 91% full; the last column holds 3).
+- The 720p drafts with the voice **`out/draft_ch04.mp4`** (216.5-280.6 s, 1,923 frames, 259 s on 3 workers) and
+  **`out/draft_ch05.mp4`** (276.5-356.2 s, 2,391 frames, about 300 s; re-rendered after the two fixes below), frames before / after
+  11 + 20 landing words (`out/draft_ch04_frames.jpg`, `out/draft_ch05_frames.jpg`): "?" (or nothing) before each word, the figure at
+  once, never an in-between value (1987, 1990, 1994, 1997, OVER 7 LAKH, the card flip, ALINDRA, 18 MONTHS, 2005, 4,000 TONNES, 27
+  DEC 2007, 3 PLANTS, 30-MILE, 28 MAR 2012, 2.3, ≈ 11, $1.4 BN, ₹9,400, 23 AUG 2021, 74.87%, 27, ₹12,005, ₹7,091, ₹2,520, ₹1,846).
+- `checks44.py films/L044_nirma 217 356 0.25`: **0 findings**; `clear44.py films/L044_nirma 217 356 0.25` (24 px; now also counting
+  the pan grid and the bags as bars): **0 findings**; `rule444.py films/L044_nirma 1 75`: clean but for the accepted RECREATION quotes
+  (R1 17, R3 21, R4 26, R5 27, R6 32, R7 35, R8 36, R9 51, R10 58, R11 61-62); `make_beats.py`: **0 warnings**; `facts.py`: every
+  assert passes; voice md5s OK; chapters I-III pixel-identical.
+- **Fixed after the passes**: the brief's "no dashed outlines on arrival" (4A's panels, 4D's and 4E's plates first arrived as dashed
+  spots: now pale plates with "?" digits, set down as the camera lands); 4B's right half was empty during line 51 (the two inputs lie
+  pale from arrival); 4C's map labels collided (GUJARAT under Alindra's plant; a label block on the salt with a dashed leader now);
+  4D's long Kalatalav label ran under the soda ash heap (four rows), the route label was a cut ghost in the push-in frame (hidden
+  until its word), the arrows crossed the SALT / LIMESTONE tags (they start under the tags); 4E's flow read as plant -> plant (the
+  heap feeds the pouch on the left and the makers on the right); 4F's heading was under the map sheet (smaller map, lower); SMALL rows
+  (SEBI OPEN OFFER, THE COMPANY SAYS, COMPLETED · NIRMA AR, COMPUTED · 2016 AVERAGE RATE, FORMERLY GLENMARK LIFE SCIENCES, U5's kicker)
+  widened or reworded; the bags were drawn under their plates (z); 5A's photo tag covered half the photo (a small tag on the sky) and
+  its card ran past the 74 % line; Hawaii sat under SODA ASH, NATURAL (islands under 1.5° dropped from the route map); 5D's plate hid
+  the heading and its lower half was empty (drums); 5E's payoff ran off the frame (one line in Cambay), the kraft heap looked white
+  (tinted), the report file's date row was hidden (one row) and its header ran past the label; 5F's tick crossed the plate edge;
+  make_beats flagged "28 MAY 2026" typed and spoken in line 70 (BOARD'S REPORT DATED 28 MAY 2026); the legend swatches sat 12 px from
+  their labels (clear44 BAR). **In the V draft**: the file rows typed on letter by letter, so 28 MAR 2012 passed through "28 MAR 201"
+  (FileFolderLand: rows with a figure land whole; 5B and 5E), and 5B's right half was empty until "private" (PRIVATE AGAIN laid out
+  ghost-pale): the V draft was re-rendered.
+
+- **Fixed after the coordinator's review (1 Jan 2027)**: every map label now has a paper-coloured knock-out halo (`CoastMap(halo=14)`,
+  about 6 px at 1080p) and sits at least 9 px inside the map's inner frame (measured per label); 4F uses a closer Gujarat window
+  (`gujarat2` in maps44.json) with ABROAD? as a map label and PLACES APPROXIMATE moved to the bottom right; 5A's GUJARAT label moved
+  above its dot (it sat on the inner frame), TRONA's block lifted, the map note on one line at the top left (clear of the route);
+  TERMS NOT DISCLOSED is midway between the 27 DEC 2007 plate and the photo (flatter, size 80; the photo 45 world px lower), about
+  30 px clear of each; 5E's legend line has a swatch before LAB, CAUSTIC SODA, SALT and OTHER in their pans' colours (the " · "
+  separators replaced by the swatches; same words). Checks re-run: checks44 0, clear44 0 (217-356), rule444 1-75 clean but for the
+  accepted quotes, make_beats 0, chapters I-III pixel-identical; facts.py and script.json unchanged. The 720p drafts predate these
+  three layout fixes (stills: out/f0276.60.jpg, f0284.00.jpg, f0288.60.jpg, f0350.30.jpg; contact sheets re-rendered).
+
+### Unsure (stage 3)
+
+- **5C / 5D split**: LAYOUT planned Nuvoco's 27 MMTPA panel at 5C (64-67, 69); it is the third panel at 5D with pharma (68-69), next
+  to its source and dated; the three cement panels are still separate, labelled and dated, never one axis.
+- **Units**: the brief wrote "Lafarge India ≈ 11 MTPA"; the research's glossary defines MTPA as tonnes a year and MMTPA as million
+  tonnes a year, and LafargeHolcim's "around 11 million tonnes per annum" is 11 MMTPA: the screen says ≈ 11 MMTPA.
+- **"OWNER: NIYOGI ENTERPRISE · THE FOUNDER'S COMPANY · 2019-20"** and "HELD VIA THE FOUNDER'S COMPANY": from the DRHP (Niyogi bought
+  the shares from Nirma Ltd on 30 Apr 2019 and 7 Jan 2020); the screen does not say whether Nirma Ltd still holds any Nuvoco shares.
+- **"SODA ASH, NATURAL · NOT FROM SALT + LIMESTONE"** (5A) contrasts Nirma's own "natural Soda ash" with line 56's route; the research
+  does not describe SVM's process, so nothing more is claimed (not "mined").
+- **Generic pictures**: 4B's two input heaps, 4C's drum, 4E's plant pictograms, 5D's drums (INGREDIENTS · GENERIC DRUMS) are drawn
+  stand-ins, labelled GENERIC where they could be read as fact. 4D's pans are this world's (THESE PANS: A GENERIC DRAWING).
+- **Maps**: land polygons only (Natural Earth), so no border is drawn at all; places are approximate (my own placement of Alindra,
+  Kalatalav and Porbandar on the coast outline; Trona from the photo's GPS); the route is schematic (it bulges north over the
+  Pacific).
+- **5E's hold**: "overtaken" lands 0.9 s into line 74 and the camera leaves at E(74) (the gap before 75 is 0.6 s; 5F's answer needs
+  the 1.26-s line): the grown heap and the stencil are on screen about 1.0 s; stage 4 may judge it on the full render.
+- **FileFolder type-on** (stage 2's item, kept for I-III): 2A's row "NUVOCO DRHP, 2021 · BUSINESS TODAY" types on letter by letter
+  ("20", "202"...) at L(23) + 2.6 s; IV-V use FileFolderLand. Stage 4 may decide whether 2A needs it (it would change chapter II).
+- **The payoff boards type on letter by letter too** (scene.py's PayoffBoard): U5's "₹2,520 CR" / "₹1,846 CR" (and U1's "₹13", U3's
+  "38%") show partial figures for a few frames while the camera is still gliding in; stage 4's continuity pass (starting PayoffBoard
+  earlier, as stage 2 noted) would have them whole before the camera lands.
 
 ## Done (stage 2, 1 Jan 2027 UTC)
 
@@ -497,8 +695,8 @@ soda-ash world before; Short 163's sunny rooftop with cloth lines and coins is n
 | 1 I A premium-only market (with the hook) | `chapters/ch01.py` | 1-22 | 0.40 | 93.26 | 92.9 s | 289 | row 1 (y 0), right | BUILT (stage 1) |
 | 2 II Cheap by design | `chapters/ch02.py` | 23-34 | 96.06 | 156.48 | 60.4 s | 190 | row 2 (y 3,000), left | BUILT (stage 2) |
 | 3 III The giant's answer | `chapters/ch03.py` | 35-47 | 159.28 | 216.96 | 57.7 s | 172 | row 3 (y 6,000), right | BUILT (stage 2) |
-| 4 IV Making the ingredients | `chapters/ch04.py` | 48-60 | 219.76 | 276.90 | 57.1 s | 177 | row 4 (y 9,000), left | placeholder (stage 3) |
-| 5 V Two countries and cement | `chapters/ch05.py` | 61-75 | 279.70 | 352.41 | 72.7 s | 221 | row 5 (y 12,000), right | placeholder (stage 3) |
+| 4 IV Making the ingredients | `chapters/ch04.py` | 48-60 | 219.76 | 276.90 | 57.1 s | 177 | row 4 (y 9,000), left | BUILT (stage 3) |
+| 5 V Two countries and cement | `chapters/ch05.py` | 61-75 | 279.70 | 352.41 | 72.7 s | 221 | row 5 (y 12,000), right | BUILT (stage 3) |
 | 6 VI What cheap costs | `chapters/ch06.py` | 76-91 | 355.21 | 433.98 | 78.8 s | 247 | row 6 (y 15,000), left | placeholder (stage 4) |
 | Finale | `chapters/finale.py` | 92-94 | 436.98 | 449.26 | 12.3 s + 3.32 s tail (end 452.58) | 36 | U6, then the lift-off to the whole station | placeholder (stage 4) |
 
@@ -555,9 +753,10 @@ Word balance per stage: stage 1 (lines 1-22) 289 words / 92.9 s; stage 2 (23-47)
   (fig) 120-150; labels (head) 80-96; notes (Jaldi condb) **74-80** (72.4 is the 20 px floor; checks44 flags under); cards (Sahitya)
   76-84, headers and footers 74; pack tags 78. Measure long labels with `tw44.py` (Cambay and Biryani are WIDE). `TinPlate` shrinks a
   row to fit its width (watch SMALL).
-- **Photos**: none placed. If a later stage fetches the Searles lead (or another PHOTOS lead), LOOK at it, place it with
-  `engine.Print("P01", x, y, w, rot, t_in, pin=False, sfx=False)` on a tin sheet with a credit line (74+: "PHOTO: MDS08011 · CC BY 4.0 ·
-  TRONA, CALIFORNIA"), add it to photos.json and credits.md, and copy the pair to the repo's `assets/photos/` under the spec name.
+- **Photos**: P01 placed in 5A by stage 3 (Searles Valley Minerals facility, Trona; Mds08011, CC BY 4.0; cropped clear of the
+  signs; its credit on a manila tag on the print; photos.json, credits.md and the repo's assets/photos/ updated). Any further
+  photo: LOOK at it, place it with `engine.Print(key, x, y, w, rot, t_in, pin=False, sfx=False)` with a credit line (74+), add it
+  to photos.json and credits.md, copy the pair to the repo's `assets/photos/`, then `prep_assets.py --project films/L044_nirma`.
 - **Sound** (stage 4): items cue their own sounds (`Trough` "pour" (with a dur), `TinPlate` / `Rule(sfx=True)` / `Bracket` /
   `PayoffBoard` / `NumeralLit` "paint", `Stencil` "spray", `SprayTower` "paint" + "hiss", `MixingPan` "scrape", `Copies` "tick",
   `Flash` "stamp", `RecCard` "pencil", `Ping` "pop"): synthesise them for THE SALT WORKS AT NOON (powder poured into a wooden trough,
@@ -607,6 +806,42 @@ Word balance per stage: stage 1 (lines 1-22) 289 words / 92.9 s; stage 2 (23-47)
   lines 84-86 (IISc on phosphates, the demerger proposed and withdrawn): retitle it in `make_meta44.py` (e.g. "The US bill, phosphates
   and a withdrawn demerger") and re-run it, keeping every chapter at least 11 s. Also: U1-U3's third line is still being painted as
   the camera lands (see "Unsure (stage 2)"): start PayoffBoard earlier in stage 4's continuity pass.
+
+## What stage 4 must know (from stage 3)
+
+- **Protected base**: facts.py md5 after stage 3 = **4612a10a4470b556ac3fb92d0063c58c**. `insert_block44_s4.py` is READY (scratchpad and
+  `tools/long_film/L044/`): `STAGE3_MD5` set, markers `# >>> STAGE-4 BLOCK BEGIN` / `# <<< STAGE-4 BLOCK END`, it strips only its
+  own block and reads `facts/stage4_block.py` (dry-tested on a copy). Names already bound by stage 3 (scan before adding): `_fy`,
+  `_mm`, `_fx16`, `_other`, every `S4A_*` .. `S4F_*` and `S5A_*` .. `S5F_*` (no `S6*` yet); `PAYOFF_OVERRIDE` holds 3 (U3) and 5 (U5);
+  U4 / U6 are stage 1's drafts. `heroes44_s3.py` is the pattern for `heroes44_s4.py` (lines 76-94; `n == 19`); run make_beats after.
+- **Chapter VI starts at L(76) = 355.21** on 6A (x 27,000, y 15,000, travelling LEFT); V's last key is E(75) - 0.15 = 352.26 on 5F
+  (x 27,000, y 12,000); scene.py's turn (U5 with the override -> the canal -> J6) is unchanged. 5F's NEXT reads NEXT: VI · WHAT
+  CHEAP COSTS and 1C's plate D is lit there (answer D in 6D, as planned).
+- **Items ready for VI and the finale** (items.py END): `PanGrid` (VI's US bill as pans: ₹533 crore = 5.33 pans, ₹346 crore =
+  3.46 pans; `segs` fill in order, true to scale; `by="cols"` makes bands; the bill is a charge, not sales: say what a pan stands for
+  there, e.g. "1 PAN = ₹100 CRORE"), `TintHeap` (the finale's soda ash heap beside
+  the powder heap: white / kraft-tinted, areas to scale as in 5E: r ∝ √value), `CoastMap` (`route` map: Trona; `gujarat`), `Drum`,
+  `CementBags`, `StakeRing`, `FileFolderLand` (use it, not FileFolder, for any row with a date or figure), `TickMark` (answer D).
+- **Callbacks set up in IV-V**: 5E's grid and heaps (soda ash ₹2,520 CR > soaps + detergents ₹1,846 CR, STANDALONE, FY2025-26,
+  ANNUAL REPORT, 28 MAY 2026) for line 93 and the finale; 5A's route / Trona and P01 for VI's US bill (6B); 4D's pans (this world) for
+  the finale's whole-world view; 1C's plate D is lit at 5F.
+- **Photo**: P01 is placed (5A) with its credit; `credits.md` lists it (CC BY 4.0, Mds08011). The credit must also reach the video
+  description (tools/fetch_photo.py's docstring says upload.py adds the credit from the photo's .json; stage 4 should check how
+  the film's pipeline files name the photo: repo asset `assets/photos/searles_mineral_facility_trona.json`, short credit "Photo:
+  Mds08011 / CC BY 4.0 (Wikimedia Commons)"). The map-data credit (Natural Earth, public domain) is in credits.md.
+- **Still for stage 4 (carried from stage 2)**: U1-U5's third line is still being painted as the camera lands, and PayoffBoard types
+  figures on letter by letter (see "Unsure (stage 3)"): start PayoffBoard earlier in scene.py (L043 used E - 0.70) so every payoff is
+  whole before the camera arrives; retitle the YouTube chapter at line 79 ("The US bill", `meta.json` `chapters`) in `make_meta44.py`
+  (it also holds lines 84-86), keeping every chapter at least 11 s.
+- **Rule 5 traps met in IV-V** (for VI): three-word names spoken in a line cannot be typed while it is spoken (Searles Valley
+  Minerals went on Nirma's own RECREATION card); dates spoken word for word ("28 May 2026") trip make_beats (BOARD'S REPORT DATED
+  ...); "a day" / "a year" after a number (EACH DAY / EACH YEAR); "its own powder", "first cement plant", "linear alkyl benzene",
+  "natural soda ash", "made from salt" all avoided on screen. W() traps: "seven" inside "ninety-seven" (line 50: nth=1), "rupees" twice
+  in 73 (nth=1), "twenty" in 73 is the right one.
+- **Layout lessons from IV-V**: TinPlate auto-shrinks long rows under the 20 px floor (pad 56-80 on plates of 1,000-1,200 or split the
+  row); Cambay's figures are old-style (a "7" sits lower than the capitals: OVER 7 LAKH); a RecCard's footer must end above y + 759
+  (need_h for 3 lines at 80 is 665); CementBags / PanGrid must be z 41 over a TinPlate (z 38); a tinted TintHeap needs rgb sum < 700
+  for the tint to show; place map labels over clear land or sea (the 1:50m coast runs through long labels).
 
 ## How a chapter is written
 
@@ -690,7 +925,7 @@ between two splices in one take), `medium_check44.py`, `freeze44.sh` (voice_hash
 BLOCK; inserted by `insert_block44_s2.py`, STAGE1_MD5 set), `heroes44_s2.py` (hero / typed of lines 23-47; asserts the voice fields
 of all 94 lines), `pixdump44.py` + `pixcmp44.py` (dump 1080p frames of a build as .npy / compare two dumps: the chapter I
 pixel-identical check), `insert_block44_s3.py` (a TEMPLATE for stage 3: STAGE2_MD5 = facts.py's md5 after stage 2, markers STAGE-3
-BLOCK, reads `facts/stage3_block.py`). All in both places; the README lists them.
+BLOCK, reads `facts/stage3_block.py`). Stage 3 wrote: `facts/stage3_block.py` (the STAGE-3 BLOCK; inserted by `insert_block44_s3.py`), `heroes44_s3.py` (hero / typed of lines 48-75), `map44.py` (maps44.json from Natural Earth land-50m via world-atlas@2), `hdframes44.py` (1080p frames of one build), `insert_block44_s4.py` (a TEMPLATE for stage 4: STAGE3_MD5 set, markers STAGE-4 BLOCK, reads `facts/stage4_block.py`); it changed `clear44.py` (PanGrid and CementBags count as bars). All in both places; the README lists them.
 
 ## Known quirks and traps
 
@@ -722,6 +957,8 @@ BLOCK, reads `facts/stage3_block.py`). All in both places; the README lists them
   another stage shared the CPUs for the first minutes. Whisper medium on all 94 line clips about 20 min.
 - `tools/film_build.sh ... voice` without `KEEP_TAKES=1` would re-voice everything (the voice would change): never run it.
 - Wikimedia's API answered "too many requests" and Openverse did not answer (1 Jan 2027): the film is drawn.
+- (stage 3) The Commons API answered on 1 Jan 2027 (evening): P01 was fetched with its licence (extmetadata) through the thumb.wikimedia.org 3840 px rendition (upload.wikimedia.org's thumb path returned an error page). cdn.jsdelivr.net is reachable (world-atlas). `maps44.json` is read by items.load_maps() (cached per process).
+- (stage 3) render.py leaves `out/chunks/`: deleted after the drafts. A render worker reloads every film module per chunk: stage 3 stopped one V draft, fixed, and re-rendered rather than edit during a render.
 
 ## Remaining checklist
 
@@ -735,7 +972,9 @@ BLOCK, reads `facts/stage3_block.py`). All in both places; the README lists them
 - [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 23-47); answers A (2F) and B (3F); STAGE-2 BLOCK; heroes 23-47; R4-R8
       in photos.json and credits.md; probe sheets, strips, 720p drafts + frames sheets; checks44 / clear44 / rule444 / make_beats clean;
       chapter I pixel-identical.
-- [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-75); answer C (5F); the pan grid; STAGE-3 BLOCK; heroes 48-75.
+- [x] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-75); answer C (5F); the pan grid; STAGE-3 BLOCK; heroes 48-75; P01
+      placed with its credit; maps44.json; R9-R11; contact sheets, strips, 720p drafts + frames sheets; checks44 / clear44 / rule444 /
+      make_beats clean; chapters I-III pixel-identical.
 - [ ] Stage 4: chapter VI (`ch06.py`; lines 76-91), the finale (`finale.py`; lines 92-94), continuity, sound and score, the full render
       and captions, the thumbnail, the pipeline files, credits.md final.
 - [ ] The owner: re-check Nirma's results page before upload (Q3 FY27 results may land about 11 Feb 2027: the voice and screen are dated

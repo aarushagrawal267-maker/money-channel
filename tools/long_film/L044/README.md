@@ -57,3 +57,17 @@ Stage 2 (1 Jan 2027 UTC, chapters II-III):
   pixdump44.py + pixcmp44.py   dump 1080p frames of a build as .npy / compare two dumps (chapter I pixel-identical check:
                        a scratch copy with stage 1's facts.py, items.py, scene.py, ch01.py, a _kit symlink beside it)
   insert_block44_s3.py a TEMPLATE for stage 3 (protected base = facts.py md5 after stage 2; markers STAGE-3 BLOCK)
+
+Stage 3 (1 Jan 2027 UTC, chapters IV-V):
+  facts/stage3_block.py  the STAGE-3 BLOCK of facts.py (every on-screen string of IV-V, asserted; U5's PAYOFF_OVERRIDE); insert
+                       with insert_block44_s3.py (STAGE2_MD5 = 6f2cd8112f09c491118b399e4c12f729; re-running replaces the block)
+  heroes44_s3.py       hero / typed of lines 48-75 from facts.py (asserts the voice fields of all 94 lines against
+                       script_voiced.json); then make_beats.py (0 warnings)
+  map44.py             builds films/L044_nirma/maps44.json (coastlines for IV's Gujarat insets and V's route map) from Natural
+                       Earth 1:50m LAND polygons (public domain) via world-atlas@2 land-50m.json (ISC; download it once with
+                       curl -s -o land-50m.json https://cdn.jsdelivr.net/npm/world-atlas@2/land-50m.json); land only, no borders;
+                       places approximate (Trona: the Commons photo's GPS); the route map drops islands under 1.5 degrees
+  hdframes44.py        full 1920x1080 frames as JPEGs from one build (1080p close-ups): python3 hdframes44.py PROJECT OUTDIR t1,t2
+  clear44.py           (changed in stage 3) also counts items.PanGrid (its box) and items.CementBags (the rows of bags) as bars
+  insert_block44_s4.py a TEMPLATE for stage 4 (STAGE3_MD5 = facts.py's md5 after stage 3, markers STAGE-4 BLOCK, reads
+                       facts/stage4_block.py)
