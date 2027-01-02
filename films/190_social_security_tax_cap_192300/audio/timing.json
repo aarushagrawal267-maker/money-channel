@@ -1,0 +1,98 @@
+{
+  "total_duration": 39.55,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "In 2027, Social Security tax stops at $192,300 of earnings.",
+      "vo": "In twenty twenty-seven, Social Security tax stops at one hundred ninety-two thousand, three hundred dollars of earnings.",
+      "start": 0.3,
+      "end": 5.689,
+      "duration": 5.389
+    },
+    {
+      "id": 2,
+      "scene": "T02_rate",
+      "caption": "The Social Security rate for employees is 6.2% of pay.",
+      "vo": "The Social Security rate for employees is six point two percent of pay.",
+      "start": 5.989,
+      "end": 9.073,
+      "duration": 3.084
+    },
+    {
+      "id": 3,
+      "scene": "T02_rate",
+      "caption": "So the most an employee pays is $11,922.60.",
+      "vo": "So the most an employee pays is eleven thousand, nine hundred twenty-two dollars and sixty cents.",
+      "start": 9.323,
+      "end": 13.906,
+      "duration": 4.583
+    },
+    {
+      "id": 4,
+      "scene": "T03_example",
+      "caption": "Example: a $1 million salary, in equal weekly paychecks.",
+      "vo": "Example: a one-million-dollar salary, in equal weekly paychecks.",
+      "start": 14.256,
+      "end": 17.948,
+      "duration": 3.693
+    },
+    {
+      "id": 5,
+      "scene": "T03_example",
+      "caption": "That salary passes $192,300 in about ten weeks.",
+      "vo": "That salary passes one hundred ninety-two thousand, three hundred dollars in about ten weeks.",
+      "start": 18.198,
+      "end": 21.907,
+      "duration": 3.709
+    },
+    {
+      "id": 6,
+      "scene": "T03_example",
+      "caption": "For the other 42 weeks, no Social Security tax comes out.",
+      "vo": "For the other forty-two weeks, no Social Security tax comes out.",
+      "start": 22.157,
+      "end": 25.179,
+      "duration": 3.022
+    },
+    {
+      "id": 7,
+      "scene": "T04_medicare",
+      "caption": "Medicare tax has no limit: 1.45% of every dollar.",
+      "vo": "Medicare tax has no limit: one point four five percent of every dollar.",
+      "start": 25.479,
+      "end": 28.809,
+      "duration": 3.33
+    },
+    {
+      "id": 8,
+      "scene": "T04_medicare",
+      "caption": "Above $200,000, employers withhold an extra 0.9% for Medicare.",
+      "vo": "Above two hundred thousand dollars, employers withhold an extra zero point nine percent for Medicare.",
+      "start": 29.059,
+      "end": 33.544,
+      "duration": 4.486
+    },
+    {
+      "id": 9,
+      "scene": "T05_lesson",
+      "caption": "Payroll tax is not one flat rate.",
+      "vo": "Payroll tax is not one flat rate.",
+      "start": 33.844,
+      "end": 35.831,
+      "duration": 1.987
+    },
+    {
+      "id": 10,
+      "scene": "T05_lesson",
+      "caption": "Read your pay stub, and find the Social Security line.",
+      "vo": "Read your pay stub, and find the Social Security line.",
+      "start": 36.081,
+      "end": 38.35,
+      "duration": 2.269
+    }
+  ]
+}
