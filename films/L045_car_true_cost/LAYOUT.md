@@ -87,21 +87,27 @@ UNDATED · READ 1 JAN 2027) · 3C a second measure (44: iSeeCars 41.8% LOST peel
 unrolls on "range") · 3F per month
 (47: 1A's $773 white tape, 1B's tag B lit, NEXT: IV · THE LOAN).
 
-### IV · THE LOAN (lines 48-61, row 4, LEFT) — PLAN for stage 3
-4A (48-49) Experian Q3 2026: $43,898 · 6.36% · 69 months (the formula once: payment = P × r / (1 − (1 + r)^−n), r = APR / 12).
-4B (50-52) term shares (three 100% stacked tapes Q3 2024 / 2025 / 2026, the >72-month slice 29.0% -> 35.5%) and 19 in 100 payments
-$1,000+ (a 10×10 grid of tape squares). 4C-4D (53-58) the grid 48 / 60 / 72 / 84 months, ILLUSTRATION (same rate every term):
-payment tapes shrink ($1,038 / $856 / $735 / $649, monthly axis) and interest tapes grow ($5,936 / $7,464 / $9,022 / $10,609, their own
-axis); $389 less a month, $4,673 more interest (answer B). 4E (59-60) value vs balance, ILLUSTRATION (`F.VALUE_VS_BALANCE`,
-`F.CUSHION`: year marks only, computed points, labelled "average price, average loan, average depreciation; no taxes or fees
-financed"). If $761 (the payment on the average loan) appears, say the average payment need not equal it. 4F (61) NEXT: V.
+### IV · THE LOAN (lines 48-61, row 4, LEFT) — BUILT (stage 3); see `chapters/ch04.py`'s docstring and STATE.md
+4A (48-49) the average loan on a long thermal slip: $43,898 / 6.36% / 69.3 MONTHS (Experian Q3 2026, released 3 Dec 2026); the
+formula ONCE in marker on masking tape · 4B (50-51) three dated 100% stacked term tapes in Experian's buckets (never a line): 35.5% /
+29.0% (31.1%, no word) longer than 72 months · 4C (52) a 10 × 10 TileGrid, 19.08 tiles orange: 19.1% · ≈ 1 IN 5 (new-vehicle LOAN
+payments of $1,000+) · 4D (53-58) the grid, ILLUSTRATION (same 6.36% rate every term; no fees or taxes financed): payments on the
+monthly tape measure (copy the row above, then SHRINK: $1,038 / $856 / $735 / $649), total interest on a steel rule (GROW: $5,936 /
+$7,464 / $9,022 / $10,609); −$389 A MONTH · COMPUTED; the 84-month excess boxed; answer B on tag B (INTEREST: +$4,673 · 84 VS 48
+MONTHS · ILLUSTRATION) + tick · 4E (59) value vs balance at YEAR MARKS ONLY (ILLUSTRATION · COMPUTED; five separate rows; cushions
++$4,161 .. +$8,404; the 48-month loan paid off by year 4); IV's revealing push-in on the cushions · 4F (60-61) SOLD OR TRADED
+EARLY?: a schematic with no figure; the car rolls away; a dashed SHORTFALL? block rolls onto a NEXT LOAN tape; NEXT: V.
 
-### V · THE BUDGET · USED OR NEW (lines 62-71, row 5, RIGHT) — PLAN for stage 3
-5A-5B (62-65) BLS 2025: a 100-cell grid of floor squares (housing 33.9, transportation 16.5, food 13.0 ...), $13,492 = $1,124 a
-month; all households, 1.9 vehicles; "one new car by AAA's measure ≈ a household's whole transport spend" after the explanation.
-5C-5F (66-70) used vs new, ILLUSTRATION (every assumption on a receipt): two stacked tapes from $0, the same parts: new $64,315 vs
-used $55,401 (depreciation $22,110 vs $12,798; interest $5,920 vs $6,316); the used repair block grows 1.5× ($59,800) and 2× ($64,199:
-level). Answer C. NEXT: VI.
+### V · THE BUDGET · USED OR NEW (lines 62-71, row 5, RIGHT) — BUILT (stage 3); see `chapters/ch05.py`'s docstring and STATE.md
+5A (62-63) EVERY $100 SPENT · 2025: a 10 × 10 TileGrid painted by category (BLS 2025: housing 33.9, transportation 16.5, food 13.0,
+personal insurance + pensions 12.4, healthcare 7.9, all other 16.3 COMPUTED); $13,492 A YEAR; ≈ $1,124 / MONTH (÷ 12 · COMPUTED);
+#2 AFTER HOUSING · 5B (64) what the average covers (explained before compared): BLS's $13,492 in its four parts; all households
+(consumer units), new and old vehicles; 1.9 VEHICLES PER HOUSEHOLD · 5C (65) AAA's one new car $12,863 beside BLS's household
+$13,492 on one yearly axis: ≈ 95% · COMPUTED; TWO DIFFERENT MEASURES · NOT A SUM · 5D (66-67) USED OR NEW · ILLUSTRATION: V's
+revealing pull-back from the two cars to six assumption receipts · 5E (68-71) 5-year totals: two StackTapes in II's six colours on a
+steel rule ($0-$70K): $64,315 vs $55,401; DEPRECIATION −$9,312 · INTEREST +$396; the used repair block grows × 1.5 ($59,800, gap
+$4,515 ≈ half) and × 2 ($64,199, LEVEL ($116)); answer C (CHEAPER HERE, BY LESS THAN IT LOOKS · IT DEPENDS ON REPAIRS ·
+ILLUSTRATION) + tick · 5F (71) 1B's three tags ticked; NEXT: VI · WHAT YOU CAN TAKE.
 
 ### VI · WHAT YOU CAN TAKE (lines 72-89, row 6, LEFT) — PLAN for stage 4
 AAA's own sentence on a RECREATION card (line 72); the figures move (KBB monthly); Census ACS 2025 69.8% / 3.8% (Trafficjam.jpg,

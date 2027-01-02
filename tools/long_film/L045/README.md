@@ -51,3 +51,16 @@ Stage 2 (2 Jan 2027 UTC; chapters II-III):
   insert_block45_s3.py READY for stage 3: STAGE2_MD5 = 9cd9bc5cca33e28ab22c9ffac96d329a (facts.py after stage 2, incl. the review fix), markers
                        "# >>> STAGE-3 BLOCK BEGIN (insert_block45_s3.py)" / "# <<< STAGE-3 BLOCK END", reads facts/stage3_block.py
                        (optional args FACTS BLOCK for a dry test; dry-tested on a copy, idempotent)
+
+Stage 3 (2 Jan 2027 UTC; chapters IV-V):
+  facts/stage3_block.py   the STAGE-3 BLOCK of facts.py (inserted by insert_block45_s3.py; every on-screen string of IV-V, asserted)
+  heroes45_s3.py       hero / typed of lines 48-71 as ch04.py / ch05.py build them (asserts the voice fields against
+                       script_voiced.json); then run make_beats.py (0 warnings)
+  landings45_s3.py     the landing moments of IV or V (before / after each figure's word) for frames.py, relative to a draft's
+                       start: python3 landings45_s3.py PROJECT 4|5 T0  -> two lines (times, labels)
+  clear45.py           CHANGED: TileGrid, SteelRule, StackTape and DashBlock (stage 3's items) count as bars
+  insert_block45_s4.py READY for stage 4: STAGE3_MD5 = 5df1a2b7327bcb21f7be824b7c1f3809 (facts.py after stage 3), markers
+                       "# >>> STAGE-4 BLOCK BEGIN (insert_block45_s4.py)" / "# <<< STAGE-4 BLOCK END", reads facts/stage4_block.py
+                       (optional args FACTS BLOCK for a dry test; dry-tested on a copy, idempotent)
+  (the chapter I-III pixel check of stage 3 used pixdump45.py / pixcmp45.py on the film itself: frames dumped BEFORE any stage-3
+  change, again after, compared; scratchpad/L045/s3/pix_before, pix_after)

@@ -1,4 +1,4 @@
-"""(L045 copy of L044's clear44: items.Tape (its unrolled length), the TapeMeasure blade and case, and CarTop count as bars; L045 cap heights) Clearance check between separate groups (what checks43's OVER misses): python3 clear43.py PROJECT T0 T1 [step] [px]
+"""(L045 copy of L044's clear44: items.Tape / StackTape / DashBlock (their unrolled length), TileGrid and SteelRule (stage 3), the TapeMeasure blade and case, and CarTop count as bars; L045 cap heights) Clearance check between separate groups (what checks43's OVER misses): python3 clear43.py PROJECT T0 T1 [step] [px]
 At every sampled hold time (as checks43), each visible text box is mapped to the 1920x1080 frame and checked for:
   NEAR  : two texts from different items whose anchors differ (different left, centre and right x: not lines of one block):
           side by side or diagonal closer than `px` (default 24) at 1080p; one above the other closer than px / 2 (a designed
@@ -62,7 +62,7 @@ def bars(t):
         if not it.visible(t) or t < it.t_in:
             continue
         n = type(it).__name__
-        if n == "Tape":                                                    # (L045) floor tape: its unrolled length
+        if n in ("Tape", "StackTape", "DashBlock"):                        # (L045) floor tape: its unrolled length (stage 3: stacks, blocks)
             R = it.bar_rect(t)
             if R.width() > 2:
                 out.append((it, R.left(), R.top(), R.right(), R.bottom()))
@@ -72,6 +72,14 @@ def bars(t):
             ev_ = _keyed(it.ext, t)
             out.append((it, it.x0 - 40, it.y - it.h / 2, it.x_at(ev_) + it.tail * ev_ / it.vmax, it.y + it.h / 2))
             out.append((it, it.x0 - 450, it.y - 190, it.x0 - 70, it.y + 190))
+            continue
+        if n == "TileGrid":                                                # (L045 stage 3) the 10 x 10 tile grids
+            x0, y0, x1, y1 = it.box()
+            out.append((it, x0, y0, x1, y1))
+            continue
+        if n == "SteelRule":                                               # (L045 stage 3) the steel rule (its own labels sit on it)
+            R = it.rect()
+            out.append((it, R.left(), R.top(), R.right(), R.bottom()))
             continue
         if n == "CarTop":                                                  # (L045) a generic car
             x_, y_, _a = it.pos(t)

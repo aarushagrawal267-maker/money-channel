@@ -399,63 +399,63 @@
      "id": 48,
      "text": "In the same third quarter, Experian's average new-car loan was $43,898.",
      "spoken": "In the same third quarter, Experian's average new-car loan was forty-three thousand, eight hundred ninety-eight dollars.",
-     "hero": "PLAN 4A: Experian's average new loan",
-     "typed": "EXPERIAN · Q3 2026 · $43,898",
+     "hero": "4A: Experian's average new loan on a long thermal loan slip (Q3 2026, released 3 Dec 2026); AMOUNT lands on 'forty-three'; the loan formula once, in marker on masking tape; a generic car",
+     "typed": "THE AVERAGE LOAN · EXPERIAN · Q3 2026 · NEW VEHICLES · AVERAGES · RELEASED 3 DEC 2026 · AMOUNT $43,898",
      "gap_after": 0.35
     },
     {
      "id": 49,
      "text": "At 6.36 percent, for about 69 months.",
      "spoken": "At six point three six percent, for about sixty-nine months.",
-     "hero": "PLAN 4A: the formula once",
-     "typed": "6.36% · 69.3 MONTHS · PAYMENT = P × r / (1 − (1 + r)^−n)",
+     "hero": "4A: RATE 6.36% on 'six', TERM 69.3 MONTHS on 'sixty-nine'; the formula and what its letters stand for",
+     "typed": "RATE · APR 6.36% · TERM 69.3 MONTHS · THE STANDARD LOAN FORMULA · PAYMENT =P × r ÷ (1 − (1 + r)^−n) · P = THE AMOUNT BORROWED · r = APR ÷ 12 · n = MONTHS",
      "gap_after": 0.4
     },
     {
      "id": 50,
      "text": "More than a third of new loans, 35.5 percent, ran longer than six years.",
      "spoken": "More than a third of new loans, thirty-five point five percent, ran longer than six years.",
-     "hero": "PLAN 4B: term shares",
-     "typed": "LONGER THAN 72 MONTHS · 35.5%",
+     "hero": "4B: three dated 100% stacked term tapes (Experian's buckets; never a line); Q3 2026 unrolls first, 35.5% on 'thirty-five'; the 73+ MONTHS column header on 'longer'",
+     "typed": "LOAN TERMS · NEW VEHICLES · Q3 2026 · 73+ MONTHS · 35.5% · % OF NEW-VEHICLE LOANS BY TERM · Q3 OF EACH YEAR · EACH ROW = 100%",
      "gap_after": 0.35
     },
     {
      "id": 51,
      "text": "Two years earlier, it was 29 percent.",
      "spoken": "Two years earlier, it was twenty-nine percent.",
-     "hero": "PLAN 4B",
-     "typed": "Q3 2024 · 29.0%",
+     "hero": "4B: Q3 2024 unrolls, 29.0% on 'twenty-nine'; Q3 2025 (31.1%, no word) follows",
+     "typed": "Q3 2024 · 29.0% · Q3 2025 · 31.1%",
      "gap_after": 0.4
     },
     {
      "id": 52,
      "text": "And about one in five new-car loan payments was $1,000 or more.",
      "spoken": "And about one in five new-car loan payments was one thousand dollars or more.",
-     "hero": "PLAN 4B: 19 of 100 squares",
-     "typed": "$1,000+ · 19 IN 100",
+     "hero": "4C: a 10 x 10 grid of floor-tape tiles, 19.08 painted orange on 'one in five'; 19.1% on 'five'; the $1,000+ note on 'thousand'",
+     "typed": "PAYMENT SIZE · NEW LOANS · 19.1% · ≈ 1 IN 5 · EXPERIAN · Q3 2026 · NEW-VEHICLE LOAN PAYMENTS OF $1,000+ · 1 SQUARE = 1% OF PAYMENTS · LOANS ONLY, NOT LEASES",
      "gap_after": 0.45
     },
     {
      "id": 53,
      "text": "Take that average loan, at one rate for every term. An illustration: real rates vary.",
      "spoken": "Take that average loan, at one rate for every term. An illustration: real rates vary.",
-     "hero": "PLAN 4C: the same loan, one rate",
-     "typed": "ILLUSTRATION · SAME RATE, EVERY TERM",
+     "hero": "4D: the loan grid laid out (PER MONTH on the monthly tape measure; TOTAL INTEREST · WHOLE LOAN on a steel rule; four terms); the ILLUSTRATION stamp on 'illustration'; tag B waits with its question",
+     "typed": "PER MONTH · 1 TAPE SEGMENT = $100 A MONTH · TOTAL INTEREST · WHOLE LOAN · ILLUSTRATION · SAME 6.36% RATE, EVERY TERM · ACTUAL RATES DIFFER · NO FEES OR TAXES FINANCED · SMALLER PAYMENT, BIGGER WHAT?",
      "gap_after": 0.4
     },
     {
      "id": 54,
      "text": "Over 48 months, it's $1,038 a month, and $5,936 in interest.",
      "spoken": "Over forty-eight months, it's one thousand thirty-eight dollars a month, and five thousand, nine hundred thirty-six in interest.",
-     "hero": "PLAN 4C: 48 months",
-     "typed": "48 MO · $1,038 · $5,936",
+     "hero": "4D: 48 MO: the payment tape lands $1,038 on 'one', the interest tape $5,936 on 'five'; then the 60-month row (no word): its payment copies the row above and SHRINKS to $856, its interest GROWS to $7,464",
+     "typed": "48 MO · $1,038 · $5,936 · 60 MO · $856 · $7,464",
      "gap_after": 0.35
     },
     {
      "id": 55,
      "text": "Over 72 months, $735 a month, and $9,022 in interest.",
      "spoken": "Over seventy-two months, seven hundred thirty-five dollars a month, and nine thousand, twenty-two in interest.",
-     "hero": "PLAN 4C: 72 months",
+     "hero": "4D: 72 MO: the payment shrinks to $735 on 'seven' (2nd), the interest grows to $9,022 on 'nine'",
      "typed": "72 MO · $735 · $9,022",
      "gap_after": 0.35
     },
@@ -463,48 +463,48 @@
      "id": 56,
      "text": "Over 84 months, $649 a month: $389 less than on 48.",
      "spoken": "Over eighty-four months, six hundred forty-nine dollars a month: three hundred eighty-nine less than on forty-eight.",
-     "hero": "PLAN 4C: 84 months",
-     "typed": "84 MO · $649 · −$389",
+     "hero": "4D: 84 MO: the payment shrinks to $649 on 'six'; a dashed line at $1,038 and a bracket, -$389 A MONTH · COMPUTED on 'three'",
+     "typed": "84 MO · $649 · −$389 A MONTH · COMPUTED",
      "gap_after": 0.35
     },
     {
      "id": 57,
      "text": "But $10,609 in interest: $4,673 more.",
      "spoken": "But ten thousand, six hundred nine dollars in interest: four thousand, six hundred seventy-three more.",
-     "hero": "PLAN 4D: answer B ticked",
-     "typed": "$10,609 · +$4,673 INTEREST",
+     "hero": "4D: the 84-month interest grows to $10,609 on 'ten'; its excess over 48 months boxed on 'four'; ANSWER B: tag B lit (INTEREST: +$4,673) with an orange tick",
+     "typed": "$10,609 · INTEREST: +$4,673 · 84 VS 48 MONTHS · ILLUSTRATION",
      "gap_after": 0.45
     },
     {
      "id": 58,
      "text": "A smaller payment. A bigger total.",
      "spoken": "A smaller payment. A bigger total.",
-     "hero": "PLAN 4D",
-     "typed": "SMALLER PAYMENT · BIGGER TOTAL",
+     "hero": "4D: the 84-month payment boxed on 'smaller', the 84-month interest on 'bigger'",
+     "typed": "84 MO · TOTAL INTEREST · WHOLE LOAN",
      "gap_after": 0.5
     },
     {
      "id": 59,
      "text": "Meanwhile, the car loses value. On the long loan, its worth stays only a little above what's owed, for years.",
      "spoken": "Meanwhile, the car loses value. On the long loan, its worth stays only a little above what's owed, for years.",
-     "hero": "PLAN 4E: value vs balance, ILLUSTRATION",
-     "typed": "VALUE · OWED · ILLUSTRATION",
+     "hero": "4E: value vs loan balance at YEAR MARKS ONLY (ILLUSTRATION): value tapes on 'loses', owed (84 months) on 'long', the 48-month balance after; the cushions boxed on 'little' and written on 'owed'; the revealing push-in on the cushions",
+     "typed": "VALUE VS LOAN BALANCE · +$4,161 · +$3,510 · +$3,729 · +$5,352 · +$8,404 · VALUE · OWED · 84-MONTH LOAN · OWED · 48-MONTH LOAN · ILLUSTRATION · COMPUTED · YEAR MARKS ONLY · AVERAGE PRICE AND LOAN · KBB AVERAGE DEPRECIATION · NO TAXES OR FEES FINANCED · +$ = VALUE − OWED (84 MO)",
      "gap_after": 0.4
     },
     {
      "id": 60,
      "text": "Sell or trade it early, and any shortfall can roll into the next loan.",
      "spoken": "Sell or trade it early, and any shortfall can roll into the next loan.",
-     "hero": "PLAN 4E",
-     "typed": "SHORTFALL → NEXT LOAN",
+     "hero": "4F: a schematic with no figure: the car rolls away on 'trade'; a dashed SHORTFALL? block on 'shortfall' rolls onto a NEXT LOAN tape on 'roll'; the next loan unrolls on 'next' as another car rolls in",
+     "typed": "SOLD OR TRADED EARLY? · STILL OWED · WHAT THE CAR FETCHES · SHORTFALL? · NEXT LOAN · IF THE CAR FETCHES LESS THAN IS STILL OWED · A POSSIBILITY, NOT AN AVERAGE · NOT TO SCALE",
      "gap_after": 0.45
     },
     {
      "id": 61,
      "text": "So where does all of this sit in a household budget?",
      "spoken": "So where does all of this sit in a household budget?",
-     "hero": "PLAN 4F: NEXT: V",
-     "typed": "NEXT: V",
+     "hero": "4F: NEXT and the arrow out LEFT",
+     "typed": "NEXT: V · THE BUDGET · USED OR NEW",
      "gap_after": 2.8
     }
    ]
@@ -516,80 +516,80 @@
      "id": 62,
      "text": "In 2025, transportation took 16.5 percent of the average US household's spending, the Bureau of Labor Statistics found.",
      "spoken": "In twenty twenty-five, transportation took sixteen point five percent of the average US household's spending, the Bureau of Labor Statistics found.",
-     "hero": "PLAN 5A: BLS 2025 grid",
-     "typed": "BLS · 2025 · TRANSPORTATION 16.5%",
+     "hero": "5A: a 10 x 10 floor-tape grid of household spending (BLS 2025): transportation painted on 'transportation', 16.5% on 'sixteen'; the other categories after 'spending'; the BLS receipt (consumer units)",
+     "typed": "EVERY $100 SPENT · 2025 · HOUSING 33.9% · TRANSPORTATION 16.5% · FOOD 13.0% · PERSONAL INSURANCE + PENSIONS 12.4% · HEALTHCARE 7.9% · ALL OTHER · COMPUTED 16.3% · 1 SQUARE = 1% OF SPENDING",
      "gap_after": 0.4
     },
     {
      "id": 63,
      "text": "That's $13,492 a year, about $1,124 a month: second only to housing.",
      "spoken": "That's thirteen thousand, four hundred ninety-two dollars a year, about one thousand, one hundred twenty-four a month: second only to housing.",
-     "hero": "PLAN 5A",
-     "typed": "$13,492 / YR · $1,124 / MO · HOUSING 33.9%",
+     "hero": "5A: $13,492 A YEAR on 'thirteen', ≈ $1,124 A MONTH (COMPUTED) on 'one', #2 AFTER HOUSING on 'second'; the housing tiles ringed on 'housing'",
+     "typed": "$13,492 · A YEAR · TRANSPORTATION · ≈ $1,124 / MONTH · $13,492 ÷ 12 · COMPUTED · #2 AFTER HOUSING",
      "gap_after": 0.4
     },
     {
      "id": 64,
      "text": "That average spans every household, new cars and old, with 1.9 vehicles each.",
      "spoken": "That average spans every household, new cars and old, with one point nine vehicles each.",
-     "hero": "PLAN 5B",
-     "typed": "ALL HOUSEHOLDS · 1.9 VEHICLES",
+     "hero": "5B (explained before compared): BLS's household transportation tape in its four parts; ALL HOUSEHOLDS on 'every'; a newer car rolls in on 'new', an older one on 'old'; 1.9 VEHICLES on 'one'",
+     "typed": "WHAT THE AVERAGE COVERS · BLS · 2025 · A HOUSEHOLD'S TRANSPORTATION · $13,492 · VEHICLE PURCHASES $5,023 · GASOLINE + OTHER FUELS $2,503 · OTHER VEHICLE EXPENSES $4,765 · PUBLIC + OTHER TRANSPORTATION $1,199 · ALL HOUSEHOLDS (CONSUMER UNITS) · NEW AND OLD VEHICLES · 1.9 VEHICLES PER HOUSEHOLD · 89% HAVE ONE OR MORE",
      "gap_after": 0.4
     },
     {
      "id": 65,
      "text": "So one new car, by AAA's measure, costs about as much as the average household spends on all its transport.",
      "spoken": "So one new car, by Triple A's measure, costs about as much as the average household spends on all its transport.",
-     "hero": "PLAN 5B",
-     "typed": "AAA'S ONE NEW CAR ≈ 95% OF IT",
+     "hero": "5C: AAA's one new car ($12,863, orange) unrolls beside BLS's household ($13,492) on one yearly axis, landing on 'Triple'; ≈ 95% (COMPUTED) on 'about'; TWO DIFFERENT MEASURES · NOT A SUM on 'average'",
+     "typed": "ONE CAR · ONE HOUSEHOLD · 1 TAPE SEGMENT = $1,000 A YEAR · AAA 2026 · NEW CAR $12,863 · BLS 2025 · HOUSEHOLD $13,492 · NEW CAR · 5 YEARS · 75,000 MILES · ≈ 95% · $12,863 ÷ $13,492 · COMPUTED · TWO DIFFERENT MEASURES · NOT A SUM",
      "gap_after": 0.5
     },
     {
      "id": 66,
      "text": "Then, the used-car question. An illustration, with every assumption on screen.",
      "spoken": "Then, the used-car question. An illustration, with every assumption on screen.",
-     "hero": "PLAN 5C: used vs new, ILLUSTRATION",
-     "typed": "ILLUSTRATION · ASSUMPTIONS ON SCREEN",
+     "hero": "5D: USED OR NEW · ILLUSTRATION: two generic cars (the new one tagged with AAA's average MSRP) and every assumption on its own thermal receipt",
+     "typed": "USED OR NEW · ILLUSTRATION · NEW · AAA 2026 · AVERAGE MSRP $39,376 · VALUE, YEARS 6-8: KBB'S YEAR-5 PACE CONTINUED · ASSUMED · USED LOAN: 11.16% EXPERIAN · Q3 2026 5 YEARS · 15% DOWN · INSURANCE, FUEL, LICENSE + TAXES: SAME · ASSUMED · REPAIRS: AAA'S NEW-CAR FIGURE × 1, 1.5, 2 · ASSUMED",
      "gap_after": 0.35
     },
     {
      "id": 67,
      "text": "The same type of car, bought three years old, then kept five years and 75,000 miles.",
      "spoken": "The same type of car, bought three years old, then kept five years and seventy-five thousand miles.",
-     "hero": "PLAN 5C",
-     "typed": "3 YEARS OLD · 5 YEARS · 75,000 MILES",
+     "hero": "5D: the 3-year-old car's tag on 'three' (its receipt boxed); the 5 years / 75,000 miles receipt boxed on 'five'",
+     "typed": "3 YEARS OLD · SAME CAR TYPE · USED: 3 YEARS OLD 61% OF NEW LEFT (KBB) × $39,376 AAA MSRP = $24,019 · COMPUTED · BOTH: 5 YEARS, 75,000 MILES NEW = AAA 2026",
      "gap_after": 0.4
     },
     {
      "id": 68,
      "text": "New, on AAA's numbers: $64,315 over those five years.",
      "spoken": "New, on Triple A's numbers: sixty-four thousand, three hundred fifteen dollars over those five years.",
-     "hero": "PLAN 5D",
-     "typed": "NEW · $64,315",
+     "hero": "5E: two stacked 5-year tapes from $0 in II's six colours (F.PART_ORDER) beside the two cars; NEW unrolls to $64,315 on 'sixty-four' ($22,110 depreciation and $5,920 interest written on their blocks)",
+     "typed": "5-YEAR TOTALS · 1 TAPE SEGMENT = $5,000 · OVER 5 YEARS · NEW · AAA 2026 · $64,315 · $22,110 · $5,920 · BOTH: 5 YEARS · 75,000 MILES · NEW = AAA 2026",
      "gap_after": 0.35
     },
     {
      "id": 69,
      "text": "Used: $55,401. About $9,300 less depreciation, but $396 more interest, at the used-car rate.",
      "spoken": "Used: fifty-five thousand, four hundred one. About nine thousand, three hundred less depreciation, but three hundred ninety-six more interest, at the used-car rate.",
-     "hero": "PLAN 5D",
-     "typed": "USED · $55,401 · −$9,312 · +$396",
+     "hero": "5E: 3 YEARS OLD unrolls to $55,401 on 'fifty-five'; both depreciation blocks boxed on 'nine', both interest blocks on 'three' (2nd); the gap bracketed",
+     "typed": "3 YEARS OLD · $55,401 · $12,798 · $6,316 · DEPRECIATION −$9,312 · INTEREST +$396 · COMPUTED · GAP $8,914 · COMPUTED",
      "gap_after": 0.4
     },
     {
      "id": 70,
      "text": "If its repairs run 50 percent higher, the gap halves. If they double, it's gone.",
      "spoken": "If its repairs run fifty percent higher, the gap halves. If they double, it's gone.",
-     "hero": "PLAN 5E: answer C ticked",
-     "typed": "REPAIRS 1.5× · 2× · GAP GONE",
+     "hero": "5E: the used car's repair block GROWS to x 1.5 from 'fifty' ($59,800; the gap halves on 'halves') and to x 2 from 'double' ($64,199; level on 'gone'); ANSWER C: tag C lit with an orange tick",
+     "typed": "$59,800 · REPAIRS × 1.5 · GAP $4,515 ≈ HALF · $64,199 · REPAIRS × 2 · LEVEL ($116) · USED: REALLY CHEAPER? · CHEAPER HERE, BY LESS THAN IT LOOKS · IT DEPENDS ON REPAIRS · ILLUSTRATION",
      "gap_after": 0.45
     },
     {
      "id": 71,
      "text": "So what can anyone honestly take from all this?",
      "spoken": "So what can anyone honestly take from all this?",
-     "hero": "PLAN 5F: NEXT: VI",
-     "typed": "NEXT: VI",
+     "hero": "5E holds answer C, then 5F: 1B's three questions, each answered and ticked; NEXT and the arrow out RIGHT",
+     "typed": "A ✓ · B ✓ · C ✓ · NEXT: VI · WHAT YOU CAN TAKE",
      "gap_after": 2.8
     }
    ]

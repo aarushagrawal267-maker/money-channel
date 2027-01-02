@@ -48,6 +48,12 @@ Added by stage 2 (chapters II-III; at the END of this file, chapter I unchanged)
     SmallTag      a small manila tag on a string (an answered question with its letter; a trade-in tag tied to a mirror)
     Marker        a short upright strip of floor tape (a marker on an axis), drawn on
     PeelTape      a strip of floor tape peeled off from the right until nothing is left (the hook's orange tape comes off the bill)
+Added by stage 3 (chapters IV-V; at the END of this file, chapters I-III unchanged):
+    TileGrid      a 10 x 10 grid of floor-tape tiles (1 tile = 1 %), chalk squares painted in by category; split tiles true to the share
+    SteelRule     a steel rule printed in dollars: a SECOND, different axis with no case (IV's total interest, V's 5-year totals)
+    StackTape     stacked floor tape whose parts' LENGTHS change over time (a block that grows pushes the later ones along)
+    FormulaStrip  a formula in marker on masking tape, with a raised exponent run (IV's loan formula, once)
+    DashBlock     a dashed safety-orange block with a label and no figure, which can move (IV's possible shortfall)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -1903,3 +1909,293 @@ class PeelTape(Tape):
             cl = skia.Rect.MakeLTRB(xe - 10, y0 - 22, xe + 70, y1 + 22)
             c.drawRect(cl.makeOffset(18, 16), paint(SH, 0.3 * a, blur=10))
             c.drawRect(cl, paint(_shade(self.rgb, 1.12), a))
+
+
+# ====================================================================== stage 3 (chapters IV-V): more objects that move and change
+# (added at the END; chapters I-III draw exactly as before)
+class TileGrid(Item):
+    """A square grid of floor-tape tiles, 1 tile = 1 % (chalk-line squares laid out from t_in), painted in by category in reading
+    order (left -> right, top -> bottom). A category that ends part-way through a tile fills only that share of it (the tile is
+    split), so the grid is true to the figures. parts=[dict(n=share in tiles, rgb, t=paint start, dur=sweep, hi_t=None)]: hi_t
+    draws an orange outline round that category's tiles. (x, y) = top-left; cell = tile side; gap between tiles."""
+    z = 34
+
+    def __init__(self, x, y, cell, gap, t_in, parts, cols=10, rows=10, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.cell, self.gap, self.cols, self.rows = x, y, cell, gap, cols, rows
+        self.parts = [dict(p) for p in parts]
+
+    def box(self):
+        return (self.x, self.y, self.x + self.cols * self.cell + (self.cols - 1) * self.gap,
+                self.y + self.rows * self.cell + (self.rows - 1) * self.gap)
+
+    def bounds(self, res):
+        x0, y0, x1, y1 = self.box()
+        return skia.Rect.MakeLTRB(x0 - 200, y0 - 200, x1 + 200, y1 + 200)
+
+    def cell_rect(self, k):
+        r, q = divmod(k, self.cols)
+        x = self.x + q * (self.cell + self.gap)
+        y = self.y + r * (self.cell + self.gap)
+        return skia.Rect.MakeXYWH(x, y, self.cell, self.cell)
+
+    def cues(self):
+        return [("tape", p["t"], 0.35, {"dur": p.get("dur", 0.6)}) for p in self.parts if self.sfx and p.get("t") and p["t"] > 0.05]
+
+    def spans(self):
+        out, a = [], 0.0
+        for p in self.parts:
+            out.append((a, a + p["n"], p))
+            a += p["n"]
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        n = self.cols * self.rows
+        chalk = paint((236, 232, 222), 0.75 * a, stroke=5)
+        for k in range(n):
+            R = self.cell_rect(k)
+            c.drawRect(R, paint((150, 146, 138), 0.10 * a))
+            c.drawRect(R.makeInset(3, 3), chalk)
+        for (s0, s1, p) in self.spans():
+            u = ease_in_out(ramp(t, p["t"], p.get("dur", 0.6))) if p.get("t") is not None else 0.0
+            if u <= 0:
+                continue
+            e = s0 + (s1 - s0) * u                                      # painted up to here (in tiles)
+            rgb = p["rgb"]
+            for k in range(int(math.floor(s0)), int(math.ceil(e))):
+                f0, f1 = max(s0, k) - k, min(e, k + 1) - k
+                if f1 <= f0 + 1e-6 or k >= n:
+                    continue
+                R = self.cell_rect(k)
+                Q = skia.Rect.MakeLTRB(R.left() + R.width() * f0, R.top(), R.left() + R.width() * f1, R.bottom())
+                c.drawRect(Q.makeOffset(4, 5), paint(SH, 0.20 * a, blur=4))
+                c.drawRect(Q, paint(rgb, a))
+                c.drawRect(Q, _vgrad(0, Q.top(), 0, Q.bottom(), [(255, 255, 255, 0.20), (255, 255, 255, 0.0), (0, 0, 0, 0.10)], None, a))
+            hi = p.get("hi_t")
+            if hi is not None and t >= hi:
+                v = ramp(t, hi, 0.35)
+                pulse = 1.0 + 0.8 * (1 - ramp(t, hi, 1.0)) ** 2
+                for k in range(int(math.floor(s0)), int(math.ceil(s1))):
+                    if k < n:
+                        R = self.cell_rect(k).makeOutset(self.gap * 0.5, self.gap * 0.5)
+                        c.drawRect(R, paint(ACC, 0.9 * a * v, stroke=7 * min(pulse, 1.5)))
+
+
+class SteelRule(Item):
+    """A steel rule lying on the concrete: a SECOND, different axis (no case, grey steel, black ticks), printed in dollars.
+    (x0, y) = its $0 point on the centre line; it is slid into place from the left at t_in. SteelRule(x0, y, ppu, vmax, t_in,
+    major, minor, label=lambda v: '$2,000', h=96, size=64)"""
+    z = 30
+
+    def __init__(self, x0, y, ppu, vmax, t_in, major=1000, minor=500, label=None, h=96, size=64, t_out=None, z=None, sfx=True,
+                 lead=110, tail=150):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x0, self.y, self.ppu, self.vmax, self.major, self.minor, self.h, self.size = x0, y, ppu, vmax, major, minor, h, size
+        self.label = label or (lambda v: f"${v:,.0f}")
+        self.lead, self.tail = lead, tail
+
+    def x_at(self, v):
+        return self.x0 + v * self.ppu
+
+    def rect(self):
+        return skia.Rect.MakeLTRB(self.x0 - self.lead, self.y - self.h / 2, self.x_at(self.vmax) + self.tail, self.y + self.h / 2)
+
+    def bounds(self, res):
+        return self.rect().makeOutset(300, 300)
+
+    def cues(self):
+        return [("slide", self.t_in, 0.35, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def texts_for_check(self, res, t=None):
+        out = []
+        v = 0
+        while v <= self.vmax + 1e-6:
+            s = self.label(v)
+            out.append((s, self.size, "condb", (self.x_at(v) + 14 + kit.text_width(res, s, self.size, "condb", 0.0) / 2,
+                                                self.y + self.size * 0.36 + self.h * 0.10)))
+            v += self.major
+        return out
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        off = (1 - ease_out_cubic(ramp(t, self.t_in, 0.45))) * -220
+        c.save(); c.translate(off, 0)
+        R = self.rect()
+        c.drawRect(R.makeOffset(12, 14), paint(SH, 0.32 * a, blur=9))
+        c.drawRect(R, paint((176, 182, 188), a))
+        c.drawRect(R, _vgrad(0, R.top(), 0, R.bottom(), [(255, 255, 255, 0.45), (255, 255, 255, 0.05), (60, 66, 72, 0.25)], None, a))
+        c.drawRect(R, paint((96, 102, 108), 0.9 * a, stroke=4))
+        c.drawCircle(R.left() + self.lead * 0.45, self.y, self.h * 0.16, paint((70, 74, 80), a))
+        tp = paint(INK, 0.9 * a, stroke=4)
+        v = 0.0
+        while v <= self.vmax + 1e-6:
+            xx = self.x_at(v)
+            big = abs((v / self.major) - round(v / self.major)) < 1e-6
+            c.drawLine(xx, R.top(), xx, R.top() + (self.h * 0.50 if big else self.h * 0.26), tp)
+            if big:
+                draw_text(c, res, self.label(v), xx + 14, self.y + self.size * 0.36 + self.h * 0.10, self.size, "condb", INK, a, 0.0, "left")
+            v += self.minor
+        c.restore()
+
+
+class StackTape(Tape):
+    """Floor tape laid as a STACK of parts whose lengths can change over time: parts=[dict(rgb, keys=[(t, length)], style=)]
+    (a part that grows pushes the later ones along: the repair block growing in V). unroll=[(t, v)] = how far the stack is
+    unrolled (never past its current total). Joints every seg dollars from $0, as Tape."""
+    z = 34
+
+    def __init__(self, x0, y, h, ppu, parts, t_in, unroll, seg=100.0, t_out=None, z=None, sfx=True, roll=True, lift=0.6):
+        self.kparts = [dict(p) for p in parts]
+        flat, v = [], 0.0
+        for p in self.kparts:
+            L_ = max(k[1] for k in p["keys"])
+            flat.append(dict(v0=v, v1=v + L_, rgb=p["rgb"]))
+            v += L_
+        super().__init__(x0, y, h, ppu, flat, t_in, unroll, seg, t_out, z, sfx, roll, lift)
+
+    def spans(self, t):
+        out, v = [], 0.0
+        for p in self.kparts:
+            L_ = _keyed(p["keys"], t)
+            d = dict(v0=v, v1=v + L_, rgb=p["rgb"])
+            if p.get("style"):
+                d["style"] = p["style"]
+            out.append(d)
+            v += L_
+        return out
+
+    def total(self, t):
+        return sum(_keyed(p["keys"], t) for p in self.kparts)
+
+    def value(self, t):
+        return min(_keyed(self.unroll, t), self.total(t))
+
+    def bar_rect(self, t=None):
+        v = self.total(1e9) if t is None else self.value(t)
+        return skia.Rect.MakeLTRB(self.x0, self.y - self.h / 2, self.x_at(v), self.y + self.h / 2)
+
+    def part_x(self, i, t):
+        s = self.spans(t)[i]
+        return self.x_at(s["v0"]), self.x_at(s["v1"])
+
+    def cues(self):
+        out = super().cues()
+        if self.sfx:
+            for p in self.kparts:
+                for (t0, v0), (t1, v1) in zip(p["keys"], p["keys"][1:]):
+                    if v1 > v0 + 1e-6 and t0 > 0.05:
+                        out.append(("tape", t0, 0.40, {"dur": max(0.2, t1 - t0)}))
+        return out
+
+    def draw(self, c, res, t):
+        keep = self.parts
+        self.parts = self.spans(t)
+        try:
+            super().draw(c, res, t)
+        finally:
+            self.parts = keep
+
+
+class FormulaStrip(Item):
+    """A formula in black marker on a strip of masking tape: runs=[(text, scale, dy)] written left to right on one baseline
+    (scale < 1 with dy < 0 raises a run: an exponent). (x, y) = baseline start. The strip and the writing appear at t_in."""
+    z = 52
+
+    def __init__(self, runs, x, y, size, t_in, font="hand", rgb=INK, rot=0.0, pad=44, t_out=None, z=None, sfx=False):
+        super().__init__(t_in, t_out, z, sfx)
+        self.runs, self.x, self.y, self.size, self.font, self.rgb, self.rot, self.pad = list(runs), x, y, size, font, rgb, rot, pad
+
+    def _layout(self, res):
+        out, xx = [], self.x
+        for (s, k, dy) in self.runs:
+            sz = self.size * k
+            w = kit.text_width(res, s, sz, self.font, 0.02)
+            out.append((s, sz, xx, self.y + dy, w))
+            xx += w + self.size * 0.30
+        return out, xx - self.size * 0.30
+
+    def width(self, res):
+        return self._layout(res)[1] - self.x
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 300, self.y - self.size * 2, self.width(res) + 600, self.size * 3)
+
+    def texts_for_check(self, res, t=None):
+        lay, _x1 = self._layout(res)
+        return [(s, sz, self.font, (xx + w / 2, yy)) for (s, sz, xx, yy, w) in lay]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        if a <= 0:
+            return
+        lay, x1 = self._layout(res)
+        c.save(); c.translate(self.x, self.y); c.rotate(self.rot); c.translate(-self.x, -self.y)
+        R = skia.Rect.MakeLTRB(self.x - self.pad, self.y - self.size * 1.10, x1 + self.pad, self.y + self.size * 0.38)
+        path = skia.Path()
+        path.moveTo(R.left(), R.top()); path.lineTo(R.right(), R.top())
+        for i in range(7):
+            path.lineTo(R.right() + (10 if i % 2 else -6), R.top() + R.height() * i / 6)
+        path.lineTo(R.left(), R.bottom())
+        for i in range(6, -1, -1):
+            path.lineTo(R.left() + (-10 if i % 2 else 6), R.top() + R.height() * i / 6)
+        path.close()
+        c.drawPath(_off(path, 8, 10), paint(SH, 0.16 * a, blur=6))
+        c.drawPath(path, paint(MASK, 0.96 * a))
+        c.drawPath(path, _vgrad(0, R.top(), 0, R.bottom(), [(255, 255, 255, 0.25), (0, 0, 0, 0.0), (120, 100, 60, 0.12)], None, a))
+        v = ramp(t, self.t_in + 0.1, 0.25)
+        for (s, sz, xx, yy, w) in lay:
+            draw_text(c, res, s, xx, yy, sz, self.font, self.rgb, a * v, 0.02, "left")
+        c.restore()
+
+
+class DashBlock(Item):
+    """A DASHED safety-orange block (a possible amount that has no figure) with a marker label inside; it can move along
+    path=[(t, x, y)] (its top-left corner; eased). bar_rect(t) for the clearance check."""
+    z = 56
+
+    def __init__(self, w, h, t_in, path, label="", size=66, rgb=ACC, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.w, self.h, self.path, self.label, self.size, self.rgb = w, h, path, label, size, rgb
+
+    def pos(self, t):
+        return _keyed([(p[0], p[1]) for p in self.path], t), _keyed([(p[0], p[2]) for p in self.path], t)
+
+    def bar_rect(self, t=None):
+        x, y = self.pos(self.t_in if t is None else t)
+        return skia.Rect.MakeXYWH(x, y, self.w, self.h)
+
+    def bounds(self, res):
+        xs = [p[1] for p in self.path]; ys = [p[2] for p in self.path]
+        return skia.Rect.MakeLTRB(min(xs) - 200, min(ys) - 200, max(xs) + self.w + 200, max(ys) + self.h + 200)
+
+    def cues(self):
+        out = [("marker", self.t_in, 0.35, {})] if (self.sfx and self.t_in > 0.05) else []
+        if self.sfx:
+            for a_, b_ in zip(self.path, self.path[1:]):
+                if (a_[1], a_[2]) != (b_[1], b_[2]) and a_[0] > 0.05:
+                    out.append(("tape", a_[0], 0.35, {"dur": b_[0] - a_[0]}))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        if not self.label:
+            return []
+        x, y = self.pos(self.t_in if t is None else t)
+        return [(self.label, self.size, "hand", (x + self.w / 2, y + self.h / 2 + self.size * 0.35))]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y = self.pos(t)
+        R = skia.Rect.MakeXYWH(x, y, self.w, self.h)
+        c.drawRect(R, paint(self.rgb, 0.16 * a))
+        dp = paint(self.rgb, a, stroke=10)
+        dp.setPathEffect(skia.DashPathEffect.Make([40, 24], 0))
+        c.drawRect(R.makeInset(5, 5), dp)
+        if self.label:
+            draw_text(c, res, self.label, x + self.w / 2, y + self.h / 2 + self.size * 0.35, self.size, "hand", ACC_DK, a, 0.02, "center")
