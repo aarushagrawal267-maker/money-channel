@@ -3565,5 +3565,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "192_news_gold_worst_year",
+    "video_id": "fmd-wcAWO3Q",
+    "url": "https://youtu.be/fmd-wcAWO3Q",
+    "title": "Why Did Gold Fall 17% in 2026? Worst Year Since 2013",
+    "uploaded_at": "2027-01-02T00:44:37Z",
+    "publish_at": "2027-01-03T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
