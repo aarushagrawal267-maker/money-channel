@@ -1,0 +1,11 @@
+Fonts used by 192_news_gold_worst_year (all free to use in video):
+head.ttf: Anton Regular (Copyright 2020 The Anton Project Authors, Vernon Adams), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf (copied from films/152; the inlaid headings and the hook question)
+fig.ttf: Archivo Black Regular (Copyright 2017 The Archivo Black Project Authors, Omnibus-Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/ArchivoBlack-Regular.ttf (copied from films/152; the inlaid figures, the weight's stamp)
+lab.ttf: Archivo Narrow, static instance wght=700 (fontTools varLib.instancer) (Copyright 2020 The Archivo Narrow Project Authors, Omnibus-Type), SIL Open Font License 1.1, of https://raw.githubusercontent.com/google/fonts/main/ofl/archivonarrow/ArchivoNarrow%5Bwght%5D.ttf (copied from films/152; labels, the rule's figures, the rate bars)
+labs.ttf: Archivo Narrow, static instance wght=600 (same source and licence) (copied from films/152; notes, credits, the fixed source / disclaimer lines)
+mono.ttf: IBM Plex Mono Medium (Copyright 2017 IBM Corp.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf (copied from films/156; the assay slip)
+serif.ttf: Source Serif 4, weight 400 / opsz 16 static instance (made with fontTools instancer from SourceSerif4[opsz,wght].ttf; Copyright 2014-2021 Adobe), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/SourceSerif4%5Bopsz,wght%5D.ttf (copied from films/156; the minutes recreation)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (installed by get_fonts.py; the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf

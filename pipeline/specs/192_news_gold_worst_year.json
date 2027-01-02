@@ -1,0 +1,143 @@
+{
+ "id": "192_news_gold_worst_year",
+ "film": true,
+ "format": "short",
+ "title": "Why Did Gold Fall 17% in 2026? Worst Year Since 2013",
+ "description": "Why did gold fall in 2026? Spot gold had its worst calendar year since 2013, down about 17% in US dollars: from $4,318 an ounce at the 31 Dec 2025 close to $3,577 at the 31 Dec 2026 close. The main reason reported is interest rates: the US Federal Reserve raised rates twice in 2026 (16 Sep and 9 Dec, to 4.00–4.25%), and gold pays no interest, so when a 10-year US Treasury yields about 5% (5.06% on 30 Dec 2026), holding gold means giving that up. A stronger dollar added to the pressure.\n\nWhat it means for you: the metal itself costs less than a year ago (in rupees about −15%, the international price converted, before duty and GST). Higher rates cut both ways: savings can earn more, and loans cost more (the US 30-year mortgage rate was 7.25% on 31 Dec 2026, 6.15% a year earlier). The Fed's minutes, released 30 Dec 2026, say \"almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate\": a judgement, not a promise.\n\nThe numbers (on screen, the bar is drawn to scale from $0):\n- Spot gold, US$ per ounce: $4,318 (31 Dec 2025 close) -> $3,577 (31 Dec 2026 close) = -17.16%, about 17%. 2013 was a worse year; 2026 was the worst since.\n- Fed target range: 3.50–3.75% at the end of 2025 -> 3.75–4.00% (16 Sep 2026) -> 4.00–4.25% (9 Dec 2026).\n- 10-year US Treasury yield 5.06% on 30 Dec 2026 (nominal). Fed broad dollar index +4.7%, 31 Dec 2025 to 24 Dec 2026.\n- Gold in rupees about −15%: World Gold Council price in INR, 30 Dec 2025 to 30 Dec 2026, before Indian duty and GST.\n\nSources:\n- World Gold Council, Goldhub 'Gold prices' (data read 1 Jan 2027; Dec 2026 window as of 1 Jan 2027): https://www.gold.org/goldhub/data/gold-prices\n- TexMetals, 'Precious Metals Market Update 12-31-2025', 31 Dec 2025: https://texmetals.com/all-news/precious-metals-market-update-12-31-2025\n- Bloomberg via Fortune, 'Gold and silver stumble at the end of best year since the 1970s', 31 Dec 2025: https://fortune.com/2025/12/31/gold-and-silver-stumble-at-the-end-of-best-year-since-the-1970s/\n- Reuters via Emirates 24|7, 'Gold heads for worst year since 2013 as rate hikes dim its shine', 31 Dec 2026: https://www.emirates247.com/business/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/9408\n- ABC News (GMA), Max Zahn, 'Gold prices have fallen 17% this year. Here's why.', 29 Dec 2026: https://goodmorningamerica.com/news/story/gold-prices-plunged-17-year-139232405\n- Federal Reserve, FOMC statement, 16 Sep 2026: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm\n- Federal Reserve, FOMC statement, 9 Dec 2026: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\n- Federal Reserve, Minutes of the FOMC, December 8-9, 2026 (released 30 Dec 2026): https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\n- FRED, St. Louis Fed (read 1 Jan 2027): DGS10 (10-year Treasury), DTWEXBGS (broad dollar index), DFEDTARL/DFEDTARU (Fed target range), MORTGAGE30US (Freddie Mac 30-year mortgage): https://fred.stlouisfed.org/\n\nPrices are year-end closes; gold trades again from 2 Jan 2027, so later prices will differ. Past prices don't predict future ones.\n\nPhotos: \"Gold Bars - City Museum of Melbourne\" by Brian Giesen (CC BY 2.0, https://www.flickr.com/photos/13658024@N00/3533411678); \"The Fed\" by pedrik (CC BY 2.0, https://www.flickr.com/photos/24388834@N04/27212720518). The assay bench, the bars, the rule, the slips and the minutes page (a recreation that quotes only the minutes' own words) are drawn for this video. Voice: Chatterbox (open voice model). Music: synthesised for this video. Not affiliated with or endorsed by the Federal Reserve or the World Gold Council.\n\nFor education only. Not financial advice.\n\n#gold #goldprice #interestrates #moneynews #economy",
+ "tags": [
+  "why did gold fall",
+  "gold price 2026",
+  "gold worst year since 2013",
+  "gold price fall",
+  "gold price news",
+  "gold down 17 percent",
+  "fed rate hike 2026",
+  "interest rates and gold",
+  "why gold pays no interest",
+  "gold vs bonds",
+  "gold price in rupees",
+  "strong dollar gold",
+  "money news",
+  "economy news"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Por qué cayó el oro un 17% en 2026? Peor año desde 2013",
+   "summary": "El oro al contado tuvo en 2026 su peor año desde 2013: bajó cerca de un 17% en dólares, de US$4.318 la onza (cierre del 31 dic 2025) a US$3.577 (cierre del 31 dic 2026). La razón principal: la Reserva Federal subió los tipos dos veces, hasta 4,00–4,25%, y el oro no paga intereses, mientras el bono a 10 años de EE. UU. rendía 5,06%. Un dólar más fuerte sumó presión. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Por que o ouro caiu 17% em 2026? Pior ano desde 2013",
+   "summary": "O ouro à vista teve em 2026 seu pior ano desde 2013: caiu cerca de 17% em dólares, de US$ 4.318 a onça (fechamento de 31 dez 2025) para US$ 3.577 (fechamento de 31 dez 2026). O principal motivo: o Fed subiu os juros duas vezes, para 4,00–4,25%, e o ouro não paga juros, enquanto o título de 10 anos dos EUA rendia 5,06%. Um dólar mais forte aumentou a pressão. Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "2026 में सोना 17% क्यों गिरा? 2013 के बाद सबसे बुरा साल",
+   "summary": "2026 सोने के लिए 2013 के बाद सबसे बुरा साल रहा: स्पॉट गोल्ड डॉलर में लगभग 17% गिरा, $4,318 प्रति औंस (31 दिसंबर 2025 का बंद भाव) से $3,577 (31 दिसंबर 2026 का बंद भाव) तक। मुख्य वजह ब्याज दरें: US Federal Reserve ने दो बार दरें बढ़ाकर 4.00–4.25% कीं, और सोना कोई ब्याज नहीं देता, जबकि 10 साल का US बॉन्ड 5.06% दे रहा था। रुपये में गिरावट लगभग 15% रही (ड्यूटी और GST से पहले)। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Kenapa Emas Turun 17% di 2026? Tahun Terburuk Sejak 2013",
+   "summary": "Emas spot mengalami tahun terburuk sejak 2013: turun sekitar 17% dalam dolar AS, dari $4.318 per ons (penutupan 31 Des 2025) ke $3.577 (penutupan 31 Des 2026). Alasan utamanya suku bunga: The Fed menaikkan suku bunga dua kali menjadi 4,00–4,25%, dan emas tidak memberi bunga, sementara obligasi AS 10 tahun memberi 5,06%. Dolar yang lebih kuat menambah tekanan. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Warum fiel Gold 2026 um 17%? Schlechtestes Jahr seit 2013",
+   "summary": "Gold hatte 2026 sein schlechtestes Kalenderjahr seit 2013: Der Spotpreis fiel in US-Dollar um etwa 17 %, von 4.318 $ je Unze (Schluss 31.12.2025) auf 3.577 $ (Schluss 31.12.2026). Hauptgrund laut Berichten: Die US-Notenbank Fed hob die Zinsen zweimal auf 4,00–4,25 % an, und Gold bringt keine Zinsen, während zehnjährige US-Staatsanleihen 5,06 % rentierten. Ein stärkerer Dollar verstärkte den Druck. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Pourquoi l'or a perdu 17 % en 2026 ? Pire année depuis 2013",
+   "summary": "L'or au comptant a connu en 2026 sa pire année depuis 2013 : environ -17 % en dollars, de 4 318 $ l'once (clôture du 31 déc. 2025) à 3 577 $ (clôture du 31 déc. 2026). Raison principale : la Réserve fédérale a relevé ses taux deux fois, à 4,00–4,25 %, et l'or ne rapporte aucun intérêt, alors que le bon du Trésor américain à 10 ans rapportait 5,06 %. Un dollar plus fort a accentué la pression. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "−17%",
+  "line": "gold's worst year since 2013",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Gold's worst year since twenty thirteen: down about seventeen percent in twenty twenty-six.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An ounce fell from about four thousand three hundred and twenty dollars to three thousand five hundred and seventy-seven.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Often called a safe haven, it still fell in a tense year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The main reason reported: interest rates.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The Fed raised them twice.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Gold pays no interest.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "When US ten-year bonds pay about five percent, holding gold means giving that up.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "A stronger dollar added to the pressure.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "For buyers, the metal itself costs less than a year ago.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Higher rates cut both ways: savings can earn more, and loans cost more.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fed minutes released December thirtieth: almost all officials judged further increases would likely be appropriate.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's the story of...",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/gold_bars_stack.jpg"
+   }
+  },
+  {
+   "say": "",
+   "visual": {
+    "type": "photo",
+    "file": "assets/photos/federal_reserve_eccles_building.jpg"
+   }
+  }
+ ]
+}

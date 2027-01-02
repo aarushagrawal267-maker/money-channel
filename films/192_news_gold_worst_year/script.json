@@ -1,0 +1,140 @@
+{
+ "title": "Why Did Gold Fall 17% in 2026? Worst Year Since 2013",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Gold's worst year since 2013: down about 17% in 2026.",
+     "spoken": "Gold's worst year since twenty thirteen: down about seventeen percent in twenty twenty-six.",
+     "hero": "frame 0, THE ASSAY BENCH AT DAWN: black soapstone bench from above, cool window light, the muffle furnace glow; MONEY NEWS; GOLD IN 2026; -17% inlaid in oxide red; WORST YEAR SINCE 2013; WHY DID THE SAFE HAVEN FALL?; spot gold, US$, 31 Dec 2025 to 31 Dec 2026 closes",
+     "typed": "MONEY NEWS · GOLD IN 2026 · −17% · WORST CALENDAR YEAR SINCE 2013 · WHY DID THE SAFE HAVEN FALL? · SPOT GOLD, US$ · 31 DEC 2025 TO 31 DEC 2026 CLOSES",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_fall",
+   "lines": [
+    {
+     "id": 2,
+     "text": "An ounce fell from about $4,320 to $3,577.",
+     "spoken": "An ounce fell from about four thousand three hundred and twenty dollars to three thousand five hundred and seventy-seven.",
+     "hero": "TRUE SCALE: one gold bar on a steel rule from $0 (ticks every $1,000), its length = $4,318 (31 Dec 2025 close); on 'three thousand' a saw cut at $3,577 (31 Dec 2026 close, World Gold Council) and the -17% slice slides off",
+     "typed": "ONE OUNCE OF GOLD · $4,318 · 31 DEC 2025 CLOSE · $3,577 · 31 DEC 2026 CLOSE · WORLD GOLD COUNCIL · −17% · SPOT, US$ PER OUNCE · TO SCALE FROM $0",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Often called a safe haven, it still fell in a tense year.",
+     "spoken": "Often called a safe haven, it still fell in a tense year.",
+     "hero": "a real photo of gold bars (Brian Giesen, CC BY 2.0) laid on the bench: OFTEN CALLED A SAFE HAVEN; YET IN 2026 IT FELL (oxide red)",
+     "typed": "THE METAL CALLED · A “SAFE HAVEN” · YET IN 2026 IT FELL",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_why",
+   "lines": [
+    {
+     "id": 4,
+     "text": "The main reason reported: interest rates.",
+     "spoken": "The main reason reported: interest rates.",
+     "hero": "a real photo of the Federal Reserve building (pedrik, CC BY 2.0): THE MAIN REASON REPORTED / INTEREST RATES",
+     "typed": "WHY IT FELL · INTEREST RATES · REUTERS, 31 DEC 2026 · ABC NEWS, 29 DEC 2026",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "The Fed raised them twice.",
+     "spoken": "The Fed raised them twice.",
+     "hero": "three steps of cupels: 3.50-3.75% (end of 2025), 3.75-4.00% (16 Sep 2026), 4.00-4.25% (9 Dec 2026); FED TARGET RANGE, TWO RISES OF 0.25 POINTS",
+     "typed": "END OF 2025 · 3.50–3.75% · 16 SEP 2026 · 3.75–4.00% · 9 DEC 2026 · 4.00–4.25% · FED TARGET RANGE · TWO RISES OF 0.25 POINTS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "Gold pays no interest.",
+     "spoken": "Gold pays no interest.",
+     "hero": "two crucibles side by side: GOLD PAYS 0% (an empty crucible)",
+     "typed": "GOLD PAYS · 0%",
+     "gap_after": 0.2
+    },
+    {
+     "id": 7,
+     "text": "When US 10-year bonds pay about 5%, holding gold means giving that up.",
+     "spoken": "When US ten-year bonds pay about five percent, holding gold means giving that up.",
+     "hero": "10-YEAR US TREASURY 5.06% (yield on 30 Dec 2026, nominal, FRED) in the other crucible; HOLDING GOLD MEANS GIVING THAT UP",
+     "typed": "10-YEAR US TREASURY · 5.06% · YIELD ON 30 DEC 2026 · NOMINAL · FRED · THE COST OF HOLDING GOLD",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "A stronger dollar added to the pressure.",
+     "spoken": "A stronger dollar added to the pressure.",
+     "hero": "A STRONGER DOLLAR +4.7% (Fed broad dollar index, 31 Dec 2025 to 24 Dec 2026), an arrow up",
+     "typed": "THE DOLLAR ROSE · +4.7% · FED BROAD DOLLAR INDEX · 31 DEC 2025 TO 24 DEC 2026",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_you",
+   "lines": [
+    {
+     "id": 9,
+     "text": "For buyers, the metal itself costs less than a year ago.",
+     "spoken": "For buyers, the metal itself costs less than a year ago.",
+     "hero": "an assay slip: THE METAL ITSELF COSTS LESS; IN RUPEES ABOUT -15% (international price converted, before duty and GST; World Gold Council, 30 Dec 2025 to 30 Dec 2026)",
+     "typed": "CHEAPER THAN A YEAR AGO · SPOT GOLD PER OUNCE · 31 DEC CLOSES · $4,318 · $3,577 · IN RUPEES ABOUT −15% · INTERNATIONAL PRICE CONVERTED, BEFORE DUTY AND GST · WORLD GOLD COUNCIL · 30 DEC 2025 TO 30 DEC 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Higher rates cut both ways: savings can earn more, and loans cost more.",
+     "spoken": "Higher rates cut both ways: savings can earn more, and loans cost more.",
+     "hero": "HIGHER RATES CUT BOTH WAYS: SAVINGS CAN EARN MORE (green) / LOANS COST MORE (red); US 30-YEAR MORTGAGE 7.25% (Freddie Mac, 31 Dec 2026; 6.15% a year earlier)",
+     "typed": "HIGHER RATES · SAVERS CAN EARN MORE · BORROWERS PAY MORE · US 30-YEAR MORTGAGE · 7.25% · FREDDIE MAC, 31 DEC 2026 · 6.15% A YEAR EARLIER",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_next",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Fed minutes released December 30: almost all officials judged further increases would likely be appropriate.",
+     "spoken": "Fed minutes released December thirtieth: almost all officials judged further increases would likely be appropriate.",
+     "hero": "the minutes of the 8-9 Dec 2026 meeting (a RECREATION quoting only their words), released 30 Dec 2026; the quote highlighted; A JUDGEMENT, NOT A PROMISE",
+     "typed": "FED MINUTES · RELEASED 30 DEC 2026 · MINUTES OF THE FEDERAL OPEN MARKET COMMITTEE · DECEMBER 8–9, 2026 · almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate · RECREATION · QUOTED WORDS FROM THE MINUTES · A JUDGEMENT, NOT A PROMISE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "That's the story of...",
+     "spoken": "That's the story of...",
+     "hero": "the camera glides back up the bench to the furnace and the frame-0 hook (-17%): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Worst year since 2013, down about 17% in 2026: spot gold, US$, 31 Dec 2025 close $4,318.11 (TexMetals, 'Precious Metals Market Update 12-31-2025', 31 Dec 2025: https://texmetals.com/all-news/precious-metals-market-update-12-31-2025; cross-check Bloomberg via Fortune, 'Gold and silver stumble at the end of best year since the 1970s', 31 Dec 2025: https://fortune.com/2025/12/31/gold-and-silver-stumble-at-the-end-of-best-year-since-the-1970s/, 'around $4,320') to 31 Dec 2026 close $3,577.17 (World Gold Council, Goldhub 'Gold prices' (data read 1 Jan 2027; Dec 2026 window as of 1 Jan 2027): https://www.gold.org/goldhub/data/gold-prices, raw chart JSON, value carried through 1 Jan 2027). (3,577.17 / 4,318.11 - 1) x 100 = -17.16% -> 'about 17%' (asserted). 'Worst since 2013': Reuters via Emirates 24|7, 'Gold heads for worst year since 2013 as rate hikes dim its shine', 31 Dec 2026: https://www.emirates247.com/business/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/9408 ('biggest annual decline since 2013'); on the WGC daily series the worst year of 2014-2025 was 2015 (-12.11%), and 2013 was worse (-27.33%): never 'worst ever'.",
+  "From about $4,320 to $3,577: on screen $4,318 labelled '31 DEC 2025 CLOSE' (TexMetals, 'Precious Metals Market Update 12-31-2025', 31 Dec 2025: https://texmetals.com/all-news/precious-metals-market-update-12-31-2025, '$4,318.11'; said 'about four thousand three hundred and twenty' after Bloomberg via Fortune, 'Gold and silver stumble at the end of best year since the 1970s', 31 Dec 2025: https://fortune.com/2025/12/31/gold-and-silver-stumble-at-the-end-of-best-year-since-the-1970s/, 'hovered around $4,320') and $3,577 labelled '31 DEC 2026 CLOSE · WORLD GOLD COUNCIL' (World Gold Council, Goldhub 'Gold prices' (data read 1 Jan 2027; Dec 2026 window as of 1 Jan 2027): https://www.gold.org/goldhub/data/gold-prices). Bar to scale from $0: the cut leaves 82.8% of the bar (3,577.17 / 4,318.11).",
+  "Often called a safe haven, it still fell in a tense year: framing (no figure). 'Safe haven' is the common description of gold; 'a tense year' stands in for the year's conflicts, kept general on purpose. It fell: line 1.",
+  "The main reason reported: interest rates: Reuters via Emirates 24|7, 'Gold heads for worst year since 2013 as rate hikes dim its shine', 31 Dec 2026: https://www.emirates247.com/business/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/9408 ('rate hikes dim its shine'); ABC News (GMA), Max Zahn, 'Gold prices have fallen 17% this year. Here's why.', 29 Dec 2026: https://goodmorningamerica.com/news/story/gold-prices-plunged-17-year-139232405 (rising interest rates; 'gold doesn't pay interest').",
+  "The Fed raised them twice: Federal Reserve, FOMC statement, 16 Sep 2026: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm ('raise the target range ... by 1/4 percentage point to 3-3/4 to 4 percent'); Federal Reserve, FOMC statement, 9 Dec 2026: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm ('... to 4 to 4-1/4 percent'); range held at 3-1/2 to 3-3/4 percent from 31 Dec 2025 (FRED DFEDTARL/DFEDTARU) until September. On screen 3.50–3.75% -> 3.75–4.00% -> 4.00–4.25%.",
+  "Gold pays no interest: ABC News (GMA), Max Zahn, 'Gold prices have fallen 17% this year. Here's why.', 29 Dec 2026: https://goodmorningamerica.com/news/story/gold-prices-plunged-17-year-139232405 (Campbell Harvey, Duke: 'gold doesn't pay interest'). On screen 0%.",
+  "US 10-year bonds about 5%: FRED DGS10 = 5.06% on 30 Dec 2026 (10-year Treasury constant maturity, Board H.15; nominal; 31 Dec not yet posted when read), FRED, St. Louis Fed: DGS10, DTWEXBGS, DFEDTARL/DFEDTARU, MORTGAGE30US (read 1 Jan 2027): https://fred.stlouisfed.org/. Labelled '10-YEAR US TREASURY · YIELD ON 30 DEC 2026 · NOMINAL · FRED'. 'Holding gold means giving that up': the opportunity cost (ABC News (GMA), Max Zahn, 'Gold prices have fallen 17% this year. Here's why.', 29 Dec 2026: https://goodmorningamerica.com/news/story/gold-prices-plunged-17-year-139232405).",
+  "A stronger dollar added to the pressure: FRED DTWEXBGS (Fed broad dollar index, H.10) 119.7456 on 31 Dec 2025 -> 125.3748 on 24 Dec 2026 (latest weekly value) = +4.70% -> '+4.7%'; Federal Reserve, Minutes of the FOMC, December 8-9, 2026 (released 30 Dec 2026): https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm ('the U.S. dollar appreciated'); Reuters via Emirates 24|7, 'Gold heads for worst year since 2013 as rate hikes dim its shine', 31 Dec 2026: https://www.emirates247.com/business/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/9408 (dollar strength).",
+  "The metal itself costs less than a year ago: the spot price at the 31 Dec 2026 close ($3,577) is below the 31 Dec 2025 close ($4,318) (line 2). Retail coins and jewellery were NOT checked, so not claimed. In rupees: WGC daily series in INR, 392,417 (30 Dec 2025) -> 333,254 (30 Dec 2026) = -15.08% -> 'about -15%', the international price converted, before Indian duty and GST (World Gold Council, Goldhub 'Gold prices' (data read 1 Jan 2027; Dec 2026 window as of 1 Jan 2027): https://www.gold.org/goldhub/data/gold-prices).",
+  "Higher rates cut both ways: savings can earn more, loans cost more: framing; on screen US 30-year fixed mortgage 7.25% on 31 Dec 2026, 6.15% on 31 Dec 2025 (Freddie Mac PMMS via FRED MORTGAGE30US, FRED, St. Louis Fed: DGS10, DTWEXBGS, DFEDTARL/DFEDTARU, MORTGAGE30US (read 1 Jan 2027): https://fred.stlouisfed.org/).",
+  "Fed minutes released December 30: Federal Reserve, Minutes of the FOMC, December 8-9, 2026 (released 30 Dec 2026): https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm: 'almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.' Quoted word for word on a recreation (labelled); spoken as 'officials'; a judgement, not a promise. Next decision 27 Jan 2027 (FOMC calendar), after airing: no forecast made.",
+  "That's the story of...: loops into line 1 ('Gold's worst year since 2013'). No new figure."
+ ]
+}

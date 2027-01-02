@@ -1,0 +1,35 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Gold bars on display at the City Museum of Melbourne (gold as a store of value, the 'safe haven')",
+   "kind": "photo",
+   "file": "P01_gold_bars_stack.jpg",
+   "asset": "gold_bars_stack",
+   "credit": "Brian Giesen",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/13658024@N00/3533411678",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "The Federal Reserve's Eccles Building in Washington (the Fed raised rates twice in 2026)",
+   "kind": "photo",
+   "file": "P02_federal_reserve_eccles_building.jpg",
+   "asset": "federal_reserve_eccles_building",
+   "credit": "pedrik",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/24388834@N04/27212720518",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  {
+   "id": "R01",
+   "what": "The first page of the Minutes of the FOMC, December 8-9, 2026 (released 30 Dec 2026): a recreation drawn in code; it quotes only the minutes' own words ('almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate'); the rest is grey rows; labelled RECREATION"
+  }
+ ]
+}

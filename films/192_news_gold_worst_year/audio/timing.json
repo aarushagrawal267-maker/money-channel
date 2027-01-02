@@ -1,0 +1,116 @@
+{
+  "total_duration": 40.349,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Gold's worst year since 2013: down about 17% in 2026.",
+      "vo": "Gold's worst year since twenty thirteen: down about seventeen percent in twenty twenty-six.",
+      "start": 0.3,
+      "end": 4.524,
+      "duration": 4.224
+    },
+    {
+      "id": 2,
+      "scene": "T02_fall",
+      "caption": "An ounce fell from about $4,320 to $3,577.",
+      "vo": "An ounce fell from about four thousand three hundred and twenty dollars to three thousand five hundred and seventy-seven.",
+      "start": 4.824,
+      "end": 10.016,
+      "duration": 5.193
+    },
+    {
+      "id": 3,
+      "scene": "T02_fall",
+      "caption": "Often called a safe haven, it still fell in a tense year.",
+      "vo": "Often called a safe haven, it still fell in a tense year.",
+      "start": 10.266,
+      "end": 12.886,
+      "duration": 2.619
+    },
+    {
+      "id": 4,
+      "scene": "T03_why",
+      "caption": "The main reason reported: interest rates.",
+      "vo": "The main reason reported: interest rates.",
+      "start": 13.236,
+      "end": 15.318,
+      "duration": 2.083
+    },
+    {
+      "id": 5,
+      "scene": "T03_why",
+      "caption": "The Fed raised them twice.",
+      "vo": "The Fed raised them twice.",
+      "start": 15.518,
+      "end": 16.777,
+      "duration": 1.259
+    },
+    {
+      "id": 6,
+      "scene": "T03_why",
+      "caption": "Gold pays no interest.",
+      "vo": "Gold pays no interest.",
+      "start": 17.077,
+      "end": 18.464,
+      "duration": 1.387
+    },
+    {
+      "id": 7,
+      "scene": "T03_why",
+      "caption": "When US 10-year bonds pay about 5%, holding gold means giving that up.",
+      "vo": "When US ten-year bonds pay about five percent, holding gold means giving that up.",
+      "start": 18.664,
+      "end": 22.394,
+      "duration": 3.73
+    },
+    {
+      "id": 8,
+      "scene": "T03_why",
+      "caption": "A stronger dollar added to the pressure.",
+      "vo": "A stronger dollar added to the pressure.",
+      "start": 22.644,
+      "end": 24.396,
+      "duration": 1.752
+    },
+    {
+      "id": 9,
+      "scene": "T04_you",
+      "caption": "For buyers, the metal itself costs less than a year ago.",
+      "vo": "For buyers, the metal itself costs less than a year ago.",
+      "start": 24.746,
+      "end": 27.449,
+      "duration": 2.703
+    },
+    {
+      "id": 10,
+      "scene": "T04_you",
+      "caption": "Higher rates cut both ways: savings can earn more, and loans cost more.",
+      "vo": "Higher rates cut both ways: savings can earn more, and loans cost more.",
+      "start": 27.699,
+      "end": 31.637,
+      "duration": 3.938
+    },
+    {
+      "id": 11,
+      "scene": "T05_next",
+      "caption": "Fed minutes released December 30: almost all officials judged further increases would likely be appropriate.",
+      "vo": "Fed minutes released December thirtieth: almost all officials judged further increases would likely be appropriate.",
+      "start": 31.987,
+      "end": 37.786,
+      "duration": 5.799
+    },
+    {
+      "id": 12,
+      "scene": "T05_next",
+      "caption": "That's the story of...",
+      "vo": "That's the story of...",
+      "start": 38.036,
+      "end": 39.149,
+      "duration": 1.113
+    }
+  ]
+}
