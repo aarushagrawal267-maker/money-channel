@@ -1,0 +1,107 @@
+{
+  "total_duration": 43.35,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "In 2022, Reliance reportedly paid \u20b922 crore for an old cola: Campa.",
+      "vo": "In twenty twenty-two, Reliance reportedly paid twenty-two crore rupees for an old cola: Campa.",
+      "start": 0.3,
+      "end": 5.409,
+      "duration": 5.109
+    },
+    {
+      "id": 2,
+      "scene": "T02_exit",
+      "caption": "It began in 1977, when Coca-Cola quit India rather than share its formula.",
+      "vo": "It began in nineteen seventy-seven, when Coca-Cola quit India rather than share its formula.",
+      "start": 5.709,
+      "end": 10.522,
+      "duration": 4.812
+    },
+    {
+      "id": 3,
+      "scene": "T02_exit",
+      "caption": "Campa, from Coke's old bottler, filled the gap.",
+      "vo": "Campa, from Coke's old bottler, filled the gap.",
+      "start": 10.772,
+      "end": 12.757,
+      "duration": 1.985
+    },
+    {
+      "id": 4,
+      "scene": "T03_return",
+      "caption": "In 1993, Coke returned and bought Thums Up and its sister brands.",
+      "vo": "In nineteen ninety-three, Coke returned and bought Thumbs Up and its sister brands.",
+      "start": 13.057,
+      "end": 17.277,
+      "duration": 4.22
+    },
+    {
+      "id": 5,
+      "scene": "T03_return",
+      "caption": "Campa faded away.",
+      "vo": "Campa faded away.",
+      "start": 17.527,
+      "end": 18.529,
+      "duration": 1.002
+    },
+    {
+      "id": 6,
+      "scene": "T04_relaunch",
+      "caption": "In 2023, Reliance relaunched it at low prices, through its huge distribution network.",
+      "vo": "In twenty twenty-three, Reliance relaunched it at low prices, through its huge distribution network.",
+      "start": 18.829,
+      "end": 23.392,
+      "duration": 4.563
+    },
+    {
+      "id": 7,
+      "scene": "T04_relaunch",
+      "caption": "The reported \u20b922 crore bought only the name; the new plants cost far more.",
+      "vo": "The reported twenty-two crore bought only the name; the new plants cost far more.",
+      "start": 23.642,
+      "end": 27.452,
+      "duration": 3.81
+    },
+    {
+      "id": 8,
+      "scene": "T05_twist",
+      "caption": "In the year to March 2026, gross sales of Campa topped \u20b94,700 crore.",
+      "vo": "In the year to March twenty twenty-six, gross sales of Campa topped four thousand seven hundred crore rupees.",
+      "start": 27.752,
+      "end": 33.134,
+      "duration": 5.381
+    },
+    {
+      "id": 9,
+      "scene": "T05_twist",
+      "caption": "That's sales, not profit.",
+      "vo": "That's sales, not profit.",
+      "start": 33.334,
+      "end": 35.08,
+      "duration": 1.746
+    },
+    {
+      "id": 10,
+      "scene": "T05_twist",
+      "caption": "Reliance calls it India's fourth-largest fizzy-drink brand.",
+      "vo": "Reliance calls it India's fourth-largest fizzy drink brand.",
+      "start": 35.33,
+      "end": 38.673,
+      "duration": 3.343
+    },
+    {
+      "id": 11,
+      "scene": "T06_lesson",
+      "caption": "Old brands live on in memory. Price and reach can wake them up.",
+      "vo": "Old brands live on in memory. Price and reach can wake them up.",
+      "start": 38.973,
+      "end": 42.15,
+      "duration": 3.178
+    }
+  ]
+}

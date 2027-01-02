@@ -1,0 +1,136 @@
+{
+ "title": "Campa Cola Comeback: ₹22 Crore Buy, ₹4,700 Crore Sales",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 2022, Reliance reportedly paid ₹22 crore for an old cola: Campa.",
+     "spoken": "In twenty twenty-two, Reliance reportedly paid twenty-two crore rupees for an old cola: Campa.",
+     "hero": "frame 0, THE CARROM BOARD AT NIGHT: a huge carrom board from straight above under a hanging bulb; printed in carrom black and red on the pale plywood: CAMPA COLA · 2022 / ₹22 CRORE (red) / REPORTED · PTI, AUG 2022 / WHY BUY A / FADED NAME?; the red queen, a plain coin, sits in the centre circle",
+     "typed": "CAMPA COLA · 2022 · ₹22 CRORE · REPORTED · PTI, AUG 2022 · WHY BUY A · FADED NAME?",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_exit",
+   "lines": [
+    {
+     "id": 2,
+     "text": "It began in 1977, when Coca-Cola quit India rather than share its formula.",
+     "spoken": "It began in nineteen seventy-seven, when Coca-Cola quit India rather than share its formula.",
+     "hero": "a whip to the top-left pocket: a black coin labelled COCA-COLA; 1977 prints big; on 'quit' the black coin slides along the corner arrow into the pocket (a trail wiped through the boric powder); LEFT INDIA; a score slip in pencil: THE TERMS: 60% OF ITS SHARES TO INDIANS, PLUS THE FORMULA · FERA RULES · PTI, JUN 2025",
+     "typed": "1977 · COCA-COLA · LEFT INDIA · THE TERMS: 60% OF ITS SHARES · TO INDIANS, PLUS THE FORMULA · FERA RULES · PTI, JUN 2025",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Campa, from Coke's old bottler, filled the gap.",
+     "spoken": "Campa, from Coke's old bottler, filled the gap.",
+     "hero": "the red queen glides up the diagonal from the centre into the empty spot the black coin left; CAMPA prints beside it; PURE DRINKS / COCA-COLA'S FORMER BOTTLER; slip LATE 1970S · OPEN MAGAZINE, SEP 2022",
+     "typed": "CAMPA · PURE DRINKS · COCA-COLA'S FORMER BOTTLER · LATE 1970S · OPEN MAGAZINE, SEP 2022",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_return",
+   "lines": [
+    {
+     "id": 4,
+     "text": "In 1993, Coke returned and bought Thums Up and its sister brands.",
+     "spoken": "In nineteen ninety-three, Coke returned and bought Thumbs Up and its sister brands.",
+     "hero": "across the top to the right-hand pocket: 1993 prints; three natural coins THUMS UP, LIMCA, GOLD SPOT; a black striker COCA-COLA IS BACK shoots from the baseline on 'returned' and the three coins drop into the pocket one after another on 'bought'; BOUGHT FROM PARLE; slip BUSINESS TODAY, DEC 2017",
+     "typed": "1993 · COCA-COLA · IS BACK · THUMS UP · LIMCA · GOLD SPOT · BOUGHT FROM PARLE · BUSINESS TODAY, DEC 2017",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "Campa faded away.",
+     "spoken": "Campa faded away.",
+     "hero": "back to the queen: it greys and dims under a film of powder; DELHI PLANT SHUT · 2000–01; slip BUSINESS TODAY, MAR 2023",
+     "typed": "DELHI PLANT SHUT · 2000–01 · BUSINESS TODAY, MAR 2023",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T04_relaunch",
+   "lines": [
+    {
+     "id": 6,
+     "text": "In 2023, Reliance relaunched it at low prices, through its huge distribution network.",
+     "spoken": "In twenty twenty-three, Reliance relaunched it at low prices, through its huge distribution network.",
+     "hero": "the queen, red again, slides back down the diagonal to the centre; RELAUNCHED · MAR 2023 / COLA · LEMON · ORANGE; a price slip 200 ML ₹10 (ENTRY PACK · DECCAN HERALD, MAR 2023); on 'distribution' four red routes run from the centre to the four sides of the board",
+     "typed": "RELAUNCHED · MAR 2023 · COLA · LEMON · ORANGE · 200 ML · ₹10 · ENTRY PACK · DECCAN HERALD, MAR 2023",
+     "gap_after": 0.25
+    },
+    {
+     "id": 7,
+     "text": "The reported ₹22 crore bought only the name; the new plants cost far more.",
+     "spoken": "The reported twenty-two crore bought only the name; the new plants cost far more.",
+     "hero": "up to the hook's ₹22 CRORE: a red pencil box and BRAND NAME ONLY; then GREENFIELD PLANTS IN 12 STATES (RELIANCE, APR 2026) with twelve small plant marks",
+     "typed": "₹22 CRORE · BRAND NAME ONLY · GREENFIELD PLANTS · IN 12 STATES · RELIANCE, APR 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T05_twist",
+   "lines": [
+    {
+     "id": 8,
+     "text": "In the year to March 2026, gross sales of Campa topped ₹4,700 crore.",
+     "spoken": "In the year to March twenty twenty-six, gross sales of Campa topped four thousand seven hundred crore rupees.",
+     "hero": "down to the bottom half, TO SCALE: ₹?,???+ CRORE printed as a placeholder; on 'four thousand' it lands as ₹4,700+ CRORE and 47 coins settle in an 8-wide grid (key: one coin = 1 COIN = ₹100 CRORE; slip COINS DRAWN TO SCALE); GROSS SALES · FY26; FY26 = APR 2025–MAR 2026; beside them the 2022 price as a 22% wedge of one coin (₹22 CRORE / THE NAME, 2022)",
+     "typed": "₹4,700+ CRORE · GROSS SALES · FY26 · 1 COIN = ₹100 CRORE · FY26 = APR 2025–MAR 2026 · RELIANCE · 24 APR 2026 · COINS DRAWN TO SCALE · ₹22 CRORE · THE NAME · REPORTED, 2022",
+     "gap_after": 0.2
+    },
+    {
+     "id": 9,
+     "text": "That's sales, not profit.",
+     "spoken": "That's sales, not profit.",
+     "hero": "a red rubber stamp NOT PROFIT slams across the coins",
+     "typed": "NOT PROFIT",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Reliance calls it India's fourth-largest fizzy-drink brand.",
+     "spoken": "Reliance calls it India's fourth-largest fizzy drink brand.",
+     "hero": "the queen with a big red 4TH; LARGEST CARBONATED SOFT DRINKS BRAND IN INDIA; RELIANCE SAYS · APR 2026",
+     "typed": "4TH · LARGEST CARBONATED · SOFT DRINKS BRAND IN INDIA · RELIANCE SAYS · APR 2026",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Old brands live on in memory. Price and reach can wake them up.",
+     "spoken": "Old brands live on in memory. Price and reach can wake them up.",
+     "hero": "the camera pulls back over the whole board: MEMORY + PRICE + REACH; then it glides home to the frame-0 hook (the loop into line 1)",
+     "typed": "MEMORY · + PRICE · + REACH",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Rs 22 crore, 2022, REPORTED: PTI in The Tribune, 'Reliance acquires soft drink brand Campa for Rs 22 crore' (August 31, 2022 (web: September 1, 2022)): https://www.tribuneindia.com/news/business/reliance-acquires-soft-drink-brand-campa-for-rs-22-crore-427417: 'has acquired the home-grown soft drink brand Campa from Delhi-based Pure Drinks Group, said sources. The deal is estimated to be around Rs 22 crore'. Not disclosed by Reliance: spoken 'reportedly', shown with 'REPORTED · PTI, AUG 2022'. Cross-check: Business Today, 'Campa Cola is back! Mukesh Ambani-led Reliance rolls out new Campa in 3 flavours' (March 10, 2023).",
+  "1977: PTI in The Tribune, 'Remembering Emergency: When Janata govt launched its own cola - Double Seven' (June 22, 2025): https://www.tribuneindia.com/news/india/remembering-emergency-when-janata-govt-launched-its-own-cola-double-seven/: the government wanted Coca-Cola 'to not just transfer 60 per cent of the shares of its Indian firm but also the formula for its concentrate to Indian shareholders. The company said it was agreeable to transferring a majority of the shares but not the formula ... The company exited the Indian market as the government denied a licence to import the Coke concentrate'; the rules were the Foreign Exchange Regulation Act. Open Magazine, 'Campa Cola: Fizzy Nostalgia' (September 2, 2022): https://openthemagazine.com/feature/campa-cola-fizzy-nostalgia: 'evicted from India in 1977 for refusing to divulge the secret formula behind Coke'. Atlas Obscura, 'When India Kicked Out Coca-Cola, Local Sodas Thrived' (February 15, 2019): FERA 'required many multinationals to hand over 60% of the equity in their local subsidiaries to Indian partners'. (60% to Indians leaves a 40% foreign stake: asserted in facts.py.) No politician named.",
+  "Campa from Coke's old bottler, late 1970s: Open Magazine, 'Campa Cola: Fizzy Nostalgia' (September 2, 2022): https://openthemagazine.com/feature/campa-cola-fizzy-nostalgia: 'Pure Drinks started by being Coca-Cola's local bottling partner in 1949'; 'Campa Cola emerged along with a number of soft drinks to fill the void left behind by Coca-Cola'; 'Campa Cola and Thums Up came to dominate the market through the late '70s and '80s' (not called the biggest). Atlas Obscura: 'Pure Drinks used its expansive distribution network to disseminate a new product, Campa Cola'.",
+  "1993 and the Parle brands: Business Today, 'At last, Coca Cola gives its due to desi Thums Up and Maaza' (December 15, 2017): 'the desi brands it bought over from the Chauhans of Parle back in 1993' (Thums Up, Maaza, Gold Spot, Citra, Limca). Business Today, 'Campa Cola is back! Mukesh Ambani-led Reliance rolls out new Campa in 3 flavours' (March 10, 2023): 'Coca-Cola acquired the three Parle brands [Thums Up, Gold Spot, Limca] on its re-entry'. PTI in The Tribune, 'Remembering Emergency: When Janata govt launched its own cola - Double Seven' (June 22, 2025): https://www.tribuneindia.com/news/india/remembering-emergency-when-janata-govt-launched-its-own-cola-double-seven/: 'Coca-Cola made a comeback in October 1993'. Deccan Herald, 'Gold Spot to make a comeback after 26 years as Coca-Cola plans re-launch' (November 23, 2026): Gold Spot bought 'as part of its purchase of Parle's beverage business in 1993'.",
+  "Campa faded: Business Today, 'Campa Cola is back! Mukesh Ambani-led Reliance rolls out new Campa in 3 flavours' (March 10, 2023): 'Campa started losing market share after Pepsi and Coca Cola entered the Indian market in the 1990s'; 'In 2000-2001, Campa Cola's bottling plant and offices in Delhi were shut'. Open Magazine, 'Campa Cola: Fizzy Nostalgia' (September 2, 2022): https://openthemagazine.com/feature/campa-cola-fizzy-nostalgia: 'Campa Cola's decline was swift'.",
+  "Relaunch 2023 at low prices: Business Today, 'Campa Cola is back! Mukesh Ambani-led Reliance rolls out new Campa in 3 flavours' (March 10, 2023): Reliance Consumer Products 're-launched the iconic beverage brand Campa' 'on Thursday' (9 Mar 2023): Campa Cola, Campa Lemon, Campa Orange. Deccan Herald, 'As Campa Cola returns, Coca-Cola cuts 200 ml bottle price by Rs 5' (March 16, 2023): 'Campa Cola's entry point too is their 200 ml polyethene terephthalate (PET) bottles priced at Rs 10'; Campa 'has its unit prices set considerably lower than its competitors including Coca-Cola and Pepsi'. Distribution: Business Today, 'Campa adds Rs 4,700 crore fizz to Reliance's consumer biz' (April 25, 2026): the CFO credits 'distribution depth', '5,000-plus distributors' (no number shown).",
+  "The name only; plants cost far more: Rs 22 crore bought the brand from Pure Drinks (PTI, above). Reliance Industries, 'Financial Results Presentation FY 2025-26 / Q4 FY 2025-26' (April 24, 2026): https://rilstaticasset.akamaized.net/sites/default/files/2026-04/FY2025-26_RIL_Analyst_Meeting.pdf, slide 33: 'addition of high speed bottling lines spanning across multiple greenfield plants in 12 states'. No spending figure is shown: Reliance states none. Backing for 'far more' (notes only): Outlook Business, 'Reliance to Up FMCG Game With Rs 8,000 Cr Capex Plan for Campa, Other Brands' (June 19, 2025): RCPL 'reportedly planning ... an investment plan ranging between Rs 6,000 and Rs 8,000 crore', '10-12 new greenfield and co-packing plants' (a plan, several brands).",
+  "Rs 4,700+ crore gross sales in FY26 (1 Apr 2025 - 31 Mar 2026): Reliance Industries, 'Financial Results Presentation FY 2025-26 / Q4 FY 2025-26' (April 24, 2026): https://rilstaticasset.akamaized.net/sites/default/files/2026-04/FY2025-26_RIL_Analyst_Meeting.pdf, slide 31: 'Campa brand has achieved Rs 4,700+ Cr gross sales in FY26'. Spoken 'topped'. GROSS SALES, not profit and not a return on the Rs 22 crore (the price of a name vs a year's sales). Cross-check: Business Today, 'Campa adds Rs 4,700 crore fizz to Reliance's consumer biz' (April 25, 2026). TO SCALE: 1 coin = Rs 100 crore: 47 coins = Rs 4,700 crore; Rs 22 crore = 0.22 coin (a 79.2 degree wedge) (asserted in facts.py).",
+  "Sales, not profit: the figure is gross sales (Reliance's words); Reliance does not give Campa's profit.",
+  "4th largest: Reliance Industries, 'Financial Results Presentation FY 2025-26 / Q4 FY 2025-26' (April 24, 2026): https://rilstaticasset.akamaized.net/sites/default/files/2026-04/FY2025-26_RIL_Analyst_Meeting.pdf, slide 31: 'making it India's 4th largest carbonated soft drinks brand with double digit market share in key markets'. Reliance's own claim: attributed ('Reliance calls it...', 'RELIANCE SAYS'). (The lead's 'producer' was Business Today's word; the primary says 'brand'.)",
+  "Lesson (the film's view, no number): a forgotten brand keeps its memory; low prices (DH, Mar 2023) and distribution (Business Today, Apr 2026) brought it back. Loops into line 1. Not financial advice."
+ ]
+}
