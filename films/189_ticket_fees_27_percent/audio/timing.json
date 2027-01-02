@@ -1,0 +1,107 @@
+{
+  "total_duration": 39.1,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Ticket fees were 27% of the ticket's price, on average.",
+      "vo": "Ticket fees were twenty-seven percent of the ticket's price, on average.",
+      "start": 0.3,
+      "end": 3.639,
+      "duration": 3.339
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "That's at original ticket sellers, in a 2018 US government study.",
+      "vo": "That's at original ticket sellers, in a twenty eighteen US government study.",
+      "start": 3.839,
+      "end": 6.909,
+      "duration": 3.07
+    },
+    {
+      "id": 3,
+      "scene": "T02_resale",
+      "caption": "On resale sites, fees averaged 31%.",
+      "vo": "On resale sites, fees averaged thirty-one percent.",
+      "start": 7.209,
+      "end": 9.783,
+      "duration": 2.574
+    },
+    {
+      "id": 4,
+      "scene": "T02_resale",
+      "caption": "Some resale sites topped 40%.",
+      "vo": "Some resale sites topped forty percent.",
+      "start": 10.033,
+      "end": 12.149,
+      "duration": 2.116
+    },
+    {
+      "id": 5,
+      "scene": "T02_resale",
+      "caption": "Some sites showed fees only after payment details went in.",
+      "vo": "Some sites showed fees only after payment details went in.",
+      "start": 12.449,
+      "end": 15.165,
+      "duration": 2.716
+    },
+    {
+      "id": 6,
+      "scene": "T03_who",
+      "caption": "Who gets the fees? Venues usually pick one ticket seller, and the two usually share them.",
+      "vo": "Who gets the fees? Venues usually pick one ticket seller, and the two usually share them.",
+      "start": 15.515,
+      "end": 19.732,
+      "duration": 4.217
+    },
+    {
+      "id": 7,
+      "scene": "T04_example",
+      "caption": "Example: at 27%, a $100 ticket costs $127.",
+      "vo": "Example: at twenty-seven percent, a hundred-dollar ticket costs a hundred and twenty-seven dollars.",
+      "start": 20.082,
+      "end": 25.074,
+      "duration": 4.992
+    },
+    {
+      "id": 8,
+      "scene": "T05_rule",
+      "caption": "Since May 2025, a federal rule makes ticket sellers show the total price up front.",
+      "vo": "Since May twenty twenty-five, a federal rule makes ticket sellers show the total price up front.",
+      "start": 25.424,
+      "end": 30.085,
+      "duration": 4.661
+    },
+    {
+      "id": 9,
+      "scene": "T05_rule",
+      "caption": "The total must stand out the most. The rule does not ban fees.",
+      "vo": "The total must stand out the most. The rule does not ban fees.",
+      "start": 30.335,
+      "end": 33.281,
+      "duration": 2.946
+    },
+    {
+      "id": 10,
+      "scene": "T06_lesson",
+      "caption": "So compare the all-in price at checkout.",
+      "vo": "So compare the all-in price at checkout.",
+      "start": 33.581,
+      "end": 35.467,
+      "duration": 1.886
+    },
+    {
+      "id": 11,
+      "scene": "T06_lesson",
+      "caption": "The first price you see may not be the price you pay.",
+      "vo": "The first price you see may not be the price you pay.",
+      "start": 35.717,
+      "end": 37.9,
+      "duration": 2.183
+    }
+  ]
+}

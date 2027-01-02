@@ -1,0 +1,8 @@
+Fonts used by 189_ticket_fees_27_percent (all free to use in video):
+poster.ttf: Anton Regular (Copyright 2020 The Anton Project Authors, https://github.com/googlefonts/AntonFont), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf (the poster words)
+wood.ttf: Alfa Slab One Regular (Copyright 2016 The Alfa Slab One Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/alfaslabone/AlfaSlabOne-Regular.ttf (the wood-type figures)
+snipe.ttf: Barlow Condensed SemiBold (Copyright 2017 The Barlow Project Authors, https://github.com/jpt/barlow), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf (small labels, the fixed source lines)
+snipem.ttf: Barlow Condensed Medium (same source and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Medium.ttf (not used on screen)
+snipeb.ttf: Barlow Condensed Bold (same source and licence), from https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf (small labels, first rows)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (installed by get_fonts.py; the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)

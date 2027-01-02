@@ -1,0 +1,36 @@
+{
+ "duration": 39.1,
+ "cues": [
+  {
+   "type": "whoosh",
+   "t": 6.82,
+   "gain": 0.14
+  },
+  {
+   "type": "whoosh",
+   "t": 12.287,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 15.353,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 19.72,
+   "gain": 0.14
+  },
+  {
+   "type": "whoosh",
+   "t": 25.153,
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "t": 33.32,
+   "gain": 0.24
+  }
+ ],
+ "room_tone": []
+}
