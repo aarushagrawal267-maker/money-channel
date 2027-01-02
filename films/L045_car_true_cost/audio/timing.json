@@ -1,0 +1,836 @@
+{
+  "total_duration": 458.285,
+  "lead_in": 0.4,
+  "tail_out": 6.918,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T1_hook_price",
+      "caption": "The average new-car loan payment: $773 a month.",
+      "vo": "The average new-car loan payment: seven hundred seventy-three dollars a month.",
+      "start": 0.4,
+      "end": 4.403,
+      "duration": 4.003
+    },
+    {
+      "id": 2,
+      "scene": "T1_hook_price",
+      "caption": "That's in the third quarter of 2026, according to Experian. It's the number most people shop by.",
+      "vo": "That's in the third quarter of twenty twenty-six, according to Experian. It's the number most people shop by.",
+      "start": 4.753,
+      "end": 9.574,
+      "duration": 4.821
+    },
+    {
+      "id": 3,
+      "scene": "T1_hook_price",
+      "caption": "Next to it: the full cost of owning and running an average new car.",
+      "vo": "Next to it: the full cost of owning and running an average new car.",
+      "start": 9.974,
+      "end": 13.137,
+      "duration": 3.163
+    },
+    {
+      "id": 4,
+      "scene": "T1_hook_price",
+      "caption": "AAA puts it at $1,072 a month.",
+      "vo": "Triple A puts it at one thousand seventy-two dollars a month.",
+      "start": 13.437,
+      "end": 15.9,
+      "duration": 2.464
+    },
+    {
+      "id": 5,
+      "scene": "T1_hook_price",
+      "caption": "That's from AAA's 2026 study, for a new car kept five years and driven 75,000 miles.",
+      "vo": "That's from Triple A's twenty twenty-six study, for a new car kept five years and driven seventy-five thousand miles.",
+      "start": 16.25,
+      "end": 22.043,
+      "duration": 5.793
+    },
+    {
+      "id": 6,
+      "scene": "T1_hook_price",
+      "caption": "They measure different things, so they're never added together.",
+      "vo": "They measure different things, so they're never added together.",
+      "start": 22.443,
+      "end": 24.937,
+      "duration": 2.494
+    },
+    {
+      "id": 7,
+      "scene": "T1_hook_price",
+      "caption": "But the full cost is almost 40 percent more than the payment.",
+      "vo": "But the full cost is almost forty percent more than the payment.",
+      "start": 25.287,
+      "end": 27.81,
+      "duration": 2.524
+    },
+    {
+      "id": 8,
+      "scene": "T1_hook_price",
+      "caption": "And about a third of it never arrives as a bill. No due date, no reminder.",
+      "vo": "And about a third of it never arrives as a bill. No due date, no reminder.",
+      "start": 28.21,
+      "end": 32.159,
+      "duration": 3.949
+    },
+    {
+      "id": 9,
+      "scene": "T1_hook_price",
+      "caption": "Stretching a loan makes the payment smaller. What does it make bigger?",
+      "vo": "Stretching a loan makes the payment smaller. What does it make bigger?",
+      "start": 32.709,
+      "end": 35.823,
+      "duration": 3.113
+    },
+    {
+      "id": 10,
+      "scene": "T1_hook_price",
+      "caption": "And is a used car really cheaper? The math is closer than most people think.",
+      "vo": "And is a used car really cheaper? The math is closer than most people think.",
+      "start": 36.273,
+      "end": 40.164,
+      "duration": 3.891
+    },
+    {
+      "id": 11,
+      "scene": "T1_hook_price",
+      "caption": "Every figure here is US data, with its date and its source.",
+      "vo": "Every figure here is US data, with its date and its source.",
+      "start": 40.664,
+      "end": 43.754,
+      "duration": 3.09
+    },
+    {
+      "id": 12,
+      "scene": "T1_hook_price",
+      "caption": "First, the price of getting in.",
+      "vo": "First, the price of getting in.",
+      "start": 44.154,
+      "end": 45.751,
+      "duration": 1.598
+    },
+    {
+      "id": 13,
+      "scene": "T1_hook_price",
+      "caption": "In November 2026, the average new vehicle sold for about $51,000, by Kelley Blue Book's figures.",
+      "vo": "In November twenty twenty-six, the average new vehicle sold for about fifty-one thousand dollars, by Kelley Blue Book's figures.",
+      "start": 46.301,
+      "end": 52.313,
+      "duration": 6.012
+    },
+    {
+      "id": 14,
+      "scene": "T1_hook_price",
+      "caption": "In December 2019, it was about $39,000.",
+      "vo": "In December twenty nineteen, it was about thirty-nine thousand.",
+      "start": 52.713,
+      "end": 55.107,
+      "duration": 2.394
+    },
+    {
+      "id": 15,
+      "scene": "T1_hook_price",
+      "caption": "By December 2021, about $47,000: a record at the time.",
+      "vo": "By December twenty twenty-one, about forty-seven thousand: a record at the time.",
+      "start": 55.407,
+      "end": 59.292,
+      "duration": 3.885
+    },
+    {
+      "id": 16,
+      "scene": "T1_hook_price",
+      "caption": "So since 2019, the price is up about 31 percent, in dollars.",
+      "vo": "So since twenty nineteen, the price is up about thirty-one percent, in dollars.",
+      "start": 59.642,
+      "end": 63.734,
+      "duration": 4.092
+    },
+    {
+      "id": 17,
+      "scene": "T1_hook_price",
+      "caption": "But prices in general rose about 31 percent too.",
+      "vo": "But prices in general rose about thirty-one percent too.",
+      "start": 64.084,
+      "end": 66.766,
+      "duration": 2.682
+    },
+    {
+      "id": 18,
+      "scene": "T1_hook_price",
+      "caption": "In November 2026 dollars, the 2019 average comes to about $51,000 as well.",
+      "vo": "In November twenty twenty-six dollars, the twenty nineteen average comes to about fifty-one thousand as well.",
+      "start": 67.166,
+      "end": 71.998,
+      "duration": 4.832
+    },
+    {
+      "id": 19,
+      "scene": "T1_hook_price",
+      "caption": "So after inflation, the price is about level with 2019, and about 10 percent below the 2021 peak.",
+      "vo": "So after inflation, the price is about level with twenty nineteen, and about ten percent below the twenty twenty-one peak.",
+      "start": 72.348,
+      "end": 77.798,
+      "duration": 5.449
+    },
+    {
+      "id": 20,
+      "scene": "T1_hook_price",
+      "caption": "What changed is how it's paid.",
+      "vo": "What changed is how it's paid.",
+      "start": 78.298,
+      "end": 79.956,
+      "duration": 1.658
+    },
+    {
+      "id": 21,
+      "scene": "T1_hook_price",
+      "caption": "Experian's average new-car payment was $553 in the third quarter of 2019. By 2026, it was up about 40 percent.",
+      "vo": "Experian's average new-car payment was five hundred fifty-three dollars in the third quarter of twenty nineteen. By twenty twenty-six, it was up about forty percent.",
+      "start": 80.306,
+      "end": 88.38,
+      "duration": 8.075
+    },
+    {
+      "id": 22,
+      "scene": "T1_hook_price",
+      "caption": "And used? In November 2026, the average used listing price was about $27,000, Cox Automotive reported.",
+      "vo": "And used? In November twenty twenty-six, the average used listing price was about twenty-seven thousand dollars, Cox Automotive reported.",
+      "start": 88.83,
+      "end": 95.083,
+      "duration": 6.253
+    },
+    {
+      "id": 23,
+      "scene": "T1_hook_price",
+      "caption": "So what does a car cost once it's in the driveway?",
+      "vo": "So what does a car cost once it's in the driveway?",
+      "start": 95.533,
+      "end": 97.788,
+      "duration": 2.254
+    },
+    {
+      "id": 24,
+      "scene": "T2_whole_bill",
+      "caption": "AAA's study adds up every part of owning a new car, year by year.",
+      "vo": "Triple A's study adds up every part of owning a new car, year by year.",
+      "start": 100.588,
+      "end": 104.115,
+      "duration": 3.527
+    },
+    {
+      "id": 25,
+      "scene": "T2_whole_bill",
+      "caption": "Insurance: $2,098, for full coverage and an experienced driver with no accidents.",
+      "vo": "Insurance: two thousand, ninety-eight dollars, for full coverage and an experienced driver with no accidents.",
+      "start": 104.515,
+      "end": 109.803,
+      "duration": 5.288
+    },
+    {
+      "id": 26,
+      "scene": "T2_whole_bill",
+      "caption": "Fuel: $2,598, with gas priced at $4.15 a gallon.",
+      "vo": "Fuel: two thousand, five hundred ninety-eight dollars, with gas priced at four dollars and fifteen cents a gallon.",
+      "start": 110.203,
+      "end": 115.549,
+      "duration": 5.346
+    },
+    {
+      "id": 27,
+      "scene": "T2_whole_bill",
+      "caption": "In November, regular gasoline averaged $3.82, says the Energy Information Administration.",
+      "vo": "In November, regular gasoline averaged three dollars and eighty-two cents, says the Energy Information Administration.",
+      "start": 115.899,
+      "end": 121.883,
+      "duration": 5.985
+    },
+    {
+      "id": 28,
+      "scene": "T2_whole_bill",
+      "caption": "Maintenance, repairs and tires: $1,760.",
+      "vo": "Maintenance, repairs and tires: one thousand, seven hundred sixty dollars.",
+      "start": 122.283,
+      "end": 126.484,
+      "duration": 4.2
+    },
+    {
+      "id": 29,
+      "scene": "T2_whole_bill",
+      "caption": "Interest on the loan: $1,184.",
+      "vo": "Interest on the loan: one thousand, one hundred eighty-four dollars.",
+      "start": 126.784,
+      "end": 130.091,
+      "duration": 3.307
+    },
+    {
+      "id": 30,
+      "scene": "T2_whole_bill",
+      "caption": "License, registration and taxes: $802.",
+      "vo": "License, registration and taxes: eight hundred two dollars.",
+      "start": 130.391,
+      "end": 133.16,
+      "duration": 2.77
+    },
+    {
+      "id": 31,
+      "scene": "T2_whole_bill",
+      "caption": "And one more block, the largest: $4,422, with no bill at all.",
+      "vo": "And one more block, the largest: four thousand, four hundred twenty-two dollars, with no bill at all.",
+      "start": 133.56,
+      "end": 138.332,
+      "duration": 4.772
+    },
+    {
+      "id": 32,
+      "scene": "T2_whole_bill",
+      "caption": "Altogether, $12,863 a year. That's about $35 a day, or 86 cents a mile.",
+      "vo": "Altogether, twelve thousand, eight hundred sixty-three dollars a year. That's about thirty-five dollars a day, or eighty-six cents a mile.",
+      "start": 138.782,
+      "end": 145.475,
+      "duration": 6.693
+    },
+    {
+      "id": 33,
+      "scene": "T2_whole_bill",
+      "caption": "It swings with the car: from $9,259 a year for a small sedan to $16,449 for a half-ton pickup.",
+      "vo": "It swings with the car: from nine thousand, two hundred fifty-nine dollars a year for a small sedan to sixteen thousand, four hundred forty-nine for a half-ton pickup.",
+      "start": 145.925,
+      "end": 153.756,
+      "duration": 7.83
+    },
+    {
+      "id": 34,
+      "scene": "T2_whole_bill",
+      "caption": "And with the miles: $10,992 at 10,000 miles a year, $14,799 at 20,000.",
+      "vo": "And with the miles: ten thousand, nine hundred ninety-two dollars at ten thousand miles a year, fourteen thousand, seven hundred ninety-nine at twenty thousand.",
+      "start": 154.156,
+      "end": 162.402,
+      "duration": 8.246
+    },
+    {
+      "id": 35,
+      "scene": "T2_whole_bill",
+      "caption": "Electric, gas or hybrid? For medium sedans, AAA put fuel at about $713 a year for electric, against $2,215 for gas.",
+      "vo": "Electric, gas or hybrid? For medium sedans, Triple A put fuel at about seven hundred thirteen dollars a year for electric, against two thousand, two hundred fifteen for gas.",
+      "start": 162.852,
+      "end": 170.968,
+      "duration": 8.115
+    },
+    {
+      "id": 36,
+      "scene": "T2_whole_bill",
+      "caption": "Yet the electric car's total was the highest: $13,662, against $10,582 for gas and $10,204 for a hybrid.",
+      "vo": "Yet the electric car's total was the highest: thirteen thousand, six hundred sixty-two dollars, against ten thousand, five hundred eighty-two for gas and ten thousand, two hundred four for a hybrid.",
+      "start": 171.368,
+      "end": 180.903,
+      "duration": 9.536
+    },
+    {
+      "id": 37,
+      "scene": "T2_whole_bill",
+      "caption": "The fuel saving was real. The biggest difference was another part: the block with no bill.",
+      "vo": "The fuel saving was real. The biggest difference was another part: the block with no bill.",
+      "start": 181.353,
+      "end": 185.65,
+      "duration": 4.296
+    },
+    {
+      "id": 38,
+      "scene": "T3_no_bill",
+      "caption": "It's depreciation: the gap between what a car cost and what it's worth when it goes.",
+      "vo": "It's depreciation: the gap between what a car cost and what it's worth when it goes.",
+      "start": 188.45,
+      "end": 192.501,
+      "duration": 4.052
+    },
+    {
+      "id": 39,
+      "scene": "T3_no_bill",
+      "caption": "AAA puts it at $4,422 a year: $22,110 over five years.",
+      "vo": "Triple A puts it at four thousand, four hundred twenty-two dollars a year: twenty-two thousand, one hundred ten over five years.",
+      "start": 192.901,
+      "end": 198.643,
+      "duration": 5.742
+    },
+    {
+      "id": 40,
+      "scene": "T3_no_bill",
+      "caption": "That's about a third of the total, the largest part.",
+      "vo": "That's about a third of the total, the largest part.",
+      "start": 199.043,
+      "end": 201.302,
+      "duration": 2.259
+    },
+    {
+      "id": 41,
+      "scene": "T3_no_bill",
+      "caption": "It never arrives as a bill. It's paid when the car is sold, traded or written off.",
+      "vo": "It never arrives as a bill. It's paid when the car is sold, traded or written off.",
+      "start": 201.702,
+      "end": 205.749,
+      "duration": 4.047
+    },
+    {
+      "id": 42,
+      "scene": "T3_no_bill",
+      "caption": "Kelley Blue Book's average table leaves 84 percent of the value after one year.",
+      "vo": "Kelley Blue Book's average table leaves eighty-four percent of the value after one year.",
+      "start": 206.249,
+      "end": 209.96,
+      "duration": 3.711
+    },
+    {
+      "id": 43,
+      "scene": "T3_no_bill",
+      "caption": "72 percent after two, 61 after three, and 45 after five.",
+      "vo": "Seventy-two percent after two, sixty-one after three, and forty-five after five.",
+      "start": 210.31,
+      "end": 214.947,
+      "duration": 4.638
+    },
+    {
+      "id": 44,
+      "scene": "T3_no_bill",
+      "caption": "Other measures differ. iSeeCars put the average loss after five years at 41.8 percent, from asking prices.",
+      "vo": "Other measures differ. Eye-See-Cars put the average loss after five years at forty-one point eight percent, from asking prices.",
+      "start": 215.397,
+      "end": 221.674,
+      "duration": 6.277
+    },
+    {
+      "id": 45,
+      "scene": "T3_no_bill",
+      "caption": "And by model, it ranged from 9.6 to 63.1 percent.",
+      "vo": "And by model, it ranged from nine point six to sixty-three point one percent.",
+      "start": 222.074,
+      "end": 225.953,
+      "duration": 3.879
+    },
+    {
+      "id": 46,
+      "scene": "T3_no_bill",
+      "caption": "So there's no single true number. There's a range, and it's wide.",
+      "vo": "So there's no single true number. There's a range, and it's wide.",
+      "start": 226.403,
+      "end": 229.697,
+      "duration": 3.294
+    },
+    {
+      "id": 47,
+      "scene": "T3_no_bill",
+      "caption": "And then there's the loan.",
+      "vo": "And then there's the loan.",
+      "start": 230.147,
+      "end": 231.165,
+      "duration": 1.018
+    },
+    {
+      "id": 48,
+      "scene": "T4_loan",
+      "caption": "In the same third quarter, Experian's average new-car loan was $43,898.",
+      "vo": "In the same third quarter, Experian's average new-car loan was forty-three thousand, eight hundred ninety-eight dollars.",
+      "start": 233.965,
+      "end": 239.103,
+      "duration": 5.139
+    },
+    {
+      "id": 49,
+      "scene": "T4_loan",
+      "caption": "At 6.36 percent, for about 69 months.",
+      "vo": "At six point three six percent, for about sixty-nine months.",
+      "start": 239.453,
+      "end": 242.4,
+      "duration": 2.947
+    },
+    {
+      "id": 50,
+      "scene": "T4_loan",
+      "caption": "More than a third of new loans, 35.5 percent, ran longer than six years.",
+      "vo": "More than a third of new loans, thirty-five point five percent, ran longer than six years.",
+      "start": 242.8,
+      "end": 247.08,
+      "duration": 4.279
+    },
+    {
+      "id": 51,
+      "scene": "T4_loan",
+      "caption": "Two years earlier, it was 29 percent.",
+      "vo": "Two years earlier, it was twenty-nine percent.",
+      "start": 247.43,
+      "end": 249.673,
+      "duration": 2.244
+    },
+    {
+      "id": 52,
+      "scene": "T4_loan",
+      "caption": "And about one in five new-car loan payments was $1,000 or more.",
+      "vo": "And about one in five new-car loan payments was one thousand dollars or more.",
+      "start": 250.073,
+      "end": 253.673,
+      "duration": 3.6
+    },
+    {
+      "id": 53,
+      "scene": "T4_loan",
+      "caption": "Take that average loan, at one rate for every term. An illustration: real rates vary.",
+      "vo": "Take that average loan, at one rate for every term. An illustration: real rates vary.",
+      "start": 254.123,
+      "end": 258.652,
+      "duration": 4.529
+    },
+    {
+      "id": 54,
+      "scene": "T4_loan",
+      "caption": "Over 48 months, it's $1,038 a month, and $5,936 in interest.",
+      "vo": "Over forty-eight months, it's one thousand thirty-eight dollars a month, and five thousand, nine hundred thirty-six in interest.",
+      "start": 259.052,
+      "end": 264.859,
+      "duration": 5.807
+    },
+    {
+      "id": 55,
+      "scene": "T4_loan",
+      "caption": "Over 72 months, $735 a month, and $9,022 in interest.",
+      "vo": "Over seventy-two months, seven hundred thirty-five dollars a month, and nine thousand, twenty-two in interest.",
+      "start": 265.209,
+      "end": 270.524,
+      "duration": 5.316
+    },
+    {
+      "id": 56,
+      "scene": "T4_loan",
+      "caption": "Over 84 months, $649 a month: $389 less than on 48.",
+      "vo": "Over eighty-four months, six hundred forty-nine dollars a month: three hundred eighty-nine less than on forty-eight.",
+      "start": 270.874,
+      "end": 275.98,
+      "duration": 5.106
+    },
+    {
+      "id": 57,
+      "scene": "T4_loan",
+      "caption": "But $10,609 in interest: $4,673 more.",
+      "vo": "But ten thousand, six hundred nine dollars in interest: four thousand, six hundred seventy-three more.",
+      "start": 276.33,
+      "end": 281.477,
+      "duration": 5.147
+    },
+    {
+      "id": 58,
+      "scene": "T4_loan",
+      "caption": "A smaller payment. A bigger total.",
+      "vo": "A smaller payment. A bigger total.",
+      "start": 281.927,
+      "end": 283.602,
+      "duration": 1.675
+    },
+    {
+      "id": 59,
+      "scene": "T4_loan",
+      "caption": "Meanwhile, the car loses value. On the long loan, its worth stays only a little above what's owed, for years.",
+      "vo": "Meanwhile, the car loses value. On the long loan, its worth stays only a little above what's owed, for years.",
+      "start": 284.102,
+      "end": 289.434,
+      "duration": 5.332
+    },
+    {
+      "id": 60,
+      "scene": "T4_loan",
+      "caption": "Sell or trade it early, and any shortfall can roll into the next loan.",
+      "vo": "Sell or trade it early, and any shortfall can roll into the next loan.",
+      "start": 289.834,
+      "end": 293.291,
+      "duration": 3.457
+    },
+    {
+      "id": 61,
+      "scene": "T4_loan",
+      "caption": "So where does all of this sit in a household budget?",
+      "vo": "So where does all of this sit in a household budget?",
+      "start": 293.741,
+      "end": 296.139,
+      "duration": 2.398
+    },
+    {
+      "id": 62,
+      "scene": "T5_budget_used",
+      "caption": "In 2025, transportation took 16.5 percent of the average US household's spending, the Bureau of Labor Statistics found.",
+      "vo": "In twenty twenty-five, transportation took sixteen point five percent of the average US household's spending, the Bureau of Labor Statistics found.",
+      "start": 298.939,
+      "end": 305.753,
+      "duration": 6.814
+    },
+    {
+      "id": 63,
+      "scene": "T5_budget_used",
+      "caption": "That's $13,492 a year, about $1,124 a month: second only to housing.",
+      "vo": "That's thirteen thousand, four hundred ninety-two dollars a year, about one thousand, one hundred twenty-four a month: second only to housing.",
+      "start": 306.153,
+      "end": 312.814,
+      "duration": 6.661
+    },
+    {
+      "id": 64,
+      "scene": "T5_budget_used",
+      "caption": "That average spans every household, new cars and old, with 1.9 vehicles each.",
+      "vo": "That average spans every household, new cars and old, with one point nine vehicles each.",
+      "start": 313.214,
+      "end": 318.409,
+      "duration": 5.195
+    },
+    {
+      "id": 65,
+      "scene": "T5_budget_used",
+      "caption": "So one new car, by AAA's measure, costs about as much as the average household spends on all its transport.",
+      "vo": "So one new car, by Triple A's measure, costs about as much as the average household spends on all its transport.",
+      "start": 318.809,
+      "end": 324.444,
+      "duration": 5.635
+    },
+    {
+      "id": 66,
+      "scene": "T5_budget_used",
+      "caption": "Then, the used-car question. An illustration, with every assumption on screen.",
+      "vo": "Then, the used-car question. An illustration, with every assumption on screen.",
+      "start": 324.944,
+      "end": 329.219,
+      "duration": 4.276
+    },
+    {
+      "id": 67,
+      "scene": "T5_budget_used",
+      "caption": "The same type of car, bought three years old, then kept five years and 75,000 miles.",
+      "vo": "The same type of car, bought three years old, then kept five years and seventy-five thousand miles.",
+      "start": 329.569,
+      "end": 334.315,
+      "duration": 4.746
+    },
+    {
+      "id": 68,
+      "scene": "T5_budget_used",
+      "caption": "New, on AAA's numbers: $64,315 over those five years.",
+      "vo": "New, on Triple A's numbers: sixty-four thousand, three hundred fifteen dollars over those five years.",
+      "start": 334.715,
+      "end": 340.183,
+      "duration": 5.468
+    },
+    {
+      "id": 69,
+      "scene": "T5_budget_used",
+      "caption": "Used: $55,401. About $9,300 less depreciation, but $396 more interest, at the used-car rate.",
+      "vo": "Used: fifty-five thousand, four hundred one. About nine thousand, three hundred less depreciation, but three hundred ninety-six more interest, at the used-car rate.",
+      "start": 340.533,
+      "end": 348.879,
+      "duration": 8.346
+    },
+    {
+      "id": 70,
+      "scene": "T5_budget_used",
+      "caption": "If its repairs run 50 percent higher, the gap halves. If they double, it's gone.",
+      "vo": "If its repairs run fifty percent higher, the gap halves. If they double, it's gone.",
+      "start": 349.279,
+      "end": 353.184,
+      "duration": 3.905
+    },
+    {
+      "id": 71,
+      "scene": "T5_budget_used",
+      "caption": "So what can anyone honestly take from all this?",
+      "vo": "So what can anyone honestly take from all this?",
+      "start": 353.634,
+      "end": 356.022,
+      "duration": 2.387
+    },
+    {
+      "id": 72,
+      "scene": "T6_take",
+      "caption": "First, the limits. These are averages, and AAA itself says actual driving costs vary.",
+      "vo": "First, the limits. These are averages, and Triple A itself says actual driving costs vary.",
+      "start": 358.822,
+      "end": 364.611,
+      "duration": 5.789
+    },
+    {
+      "id": 73,
+      "scene": "T6_take",
+      "caption": "The place, the driver, the model and the miles all move them.",
+      "vo": "The place, the driver, the model and the miles all move them.",
+      "start": 364.961,
+      "end": 368.514,
+      "duration": 3.554
+    },
+    {
+      "id": 74,
+      "scene": "T6_take",
+      "caption": "And the figures move. Kelley Blue Book publishes a new average price every month, so each figure here carries its date.",
+      "vo": "And the figures move. Kelley Blue Book publishes a new average price every month, so each figure here carries its date.",
+      "start": 368.914,
+      "end": 375.006,
+      "duration": 6.091
+    },
+    {
+      "id": 75,
+      "scene": "T6_take",
+      "caption": "And a car can earn its cost. In 2025, 69.8 percent of US workers drove alone to work.",
+      "vo": "And a car can earn its cost. In twenty twenty-five, sixty-nine point eight percent of US workers drove alone to work.",
+      "start": 375.456,
+      "end": 381.974,
+      "duration": 6.519
+    },
+    {
+      "id": 76,
+      "scene": "T6_take",
+      "caption": "3.8 percent took public transportation. For many, a car is part of how income gets earned.",
+      "vo": "Three point eight percent took public transportation. For many, a car is part of how income gets earned.",
+      "start": 382.324,
+      "end": 387.24,
+      "duration": 4.916
+    },
+    {
+      "id": 77,
+      "scene": "T6_take",
+      "caption": "Still, a cost gap adds up. Take the used-car gap from before: $149 a month.",
+      "vo": "Still, a cost gap adds up. Take the used-car gap from before: one hundred forty-nine dollars a month.",
+      "start": 387.69,
+      "end": 393.128,
+      "duration": 5.438
+    },
+    {
+      "id": 78,
+      "scene": "T6_take",
+      "caption": "Set aside for five years, it's $8,914 before any growth, or about $9,849 at an assumed 4 percent a year.",
+      "vo": "Set aside for five years, it's eight thousand, nine hundred fourteen dollars before any growth, or about nine thousand, eight hundred forty-nine at an assumed four percent a year.",
+      "start": 393.478,
+      "end": 401.32,
+      "duration": 7.841
+    },
+    {
+      "id": 79,
+      "scene": "T6_take",
+      "caption": "That's arithmetic, not a promise. Most of that pile is the money itself.",
+      "vo": "That's arithmetic, not a promise. Most of that pile is the money itself.",
+      "start": 401.67,
+      "end": 405.709,
+      "duration": 4.039
+    },
+    {
+      "id": 80,
+      "scene": "T6_take",
+      "caption": "Rules of thumb exist. A commonly cited one is called 20/4/10, and its versions differ.",
+      "vo": "Rules of thumb exist. A commonly cited one is called twenty slash four slash ten, and its versions differ.",
+      "start": 406.209,
+      "end": 412.242,
+      "duration": 6.033
+    },
+    {
+      "id": 81,
+      "scene": "T6_take",
+      "caption": "As an illustration on these averages, its payment-only version points to a gross income of about $116,000 a year.",
+      "vo": "As an illustration on these averages, its payment-only version points to a gross income of about one hundred sixteen thousand dollars a year.",
+      "start": 412.642,
+      "end": 419.178,
+      "duration": 6.536
+    },
+    {
+      "id": 82,
+      "scene": "T6_take",
+      "caption": "That's above the average household's income before taxes.",
+      "vo": "That's above the average household's income before taxes.",
+      "start": 419.578,
+      "end": 422.694,
+      "duration": 3.115
+    },
+    {
+      "id": 83,
+      "scene": "T6_take",
+      "caption": "So no rules here. Just questions worth asking.",
+      "vo": "So no rules here. Just questions worth asking.",
+      "start": 423.194,
+      "end": 425.66,
+      "duration": 2.466
+    },
+    {
+      "id": 84,
+      "scene": "T6_take",
+      "caption": "What's the total cost, not just the payment?",
+      "vo": "What's the total cost, not just the payment?",
+      "start": 426.11,
+      "end": 428.344,
+      "duration": 2.233
+    },
+    {
+      "id": 85,
+      "scene": "T6_take",
+      "caption": "What's the total interest at each loan length?",
+      "vo": "What's the total interest at each loan length?",
+      "start": 428.744,
+      "end": 430.673,
+      "duration": 1.93
+    },
+    {
+      "id": 86,
+      "scene": "T6_take",
+      "caption": "What will the car be worth when the loan ends?",
+      "vo": "What will the car be worth when the loan ends?",
+      "start": 431.073,
+      "end": 433.041,
+      "duration": 1.968
+    },
+    {
+      "id": 87,
+      "scene": "T6_take",
+      "caption": "What will insurance cost for this car and this driver?",
+      "vo": "What will insurance cost for this car and this driver?",
+      "start": 433.441,
+      "end": 435.822,
+      "duration": 2.38
+    },
+    {
+      "id": 88,
+      "scene": "T6_take",
+      "caption": "What do your own miles cost?",
+      "vo": "What do your own miles cost?",
+      "start": 436.222,
+      "end": 437.567,
+      "duration": 1.345
+    },
+    {
+      "id": 89,
+      "scene": "T6_take",
+      "caption": "And how long will you keep it?",
+      "vo": "And how long will you keep it?",
+      "start": 437.967,
+      "end": 439.685,
+      "duration": 1.718
+    },
+    {
+      "id": 90,
+      "scene": "T6_take",
+      "caption": "The payment people shop by was $773 a month.",
+      "vo": "The payment people shop by was seven hundred seventy-three dollars a month.",
+      "start": 442.685,
+      "end": 445.535,
+      "duration": 2.849
+    },
+    {
+      "id": 91,
+      "scene": "T6_take",
+      "caption": "The full cost was $1,072, in six parts.",
+      "vo": "The full cost was one thousand seventy-two dollars, in six parts.",
+      "start": 445.935,
+      "end": 449.384,
+      "duration": 3.449
+    },
+    {
+      "id": 92,
+      "scene": "T6_take",
+      "caption": "And the biggest part never sent a bill.",
+      "vo": "And the biggest part never sent a bill.",
+      "start": 449.834,
+      "end": 451.367,
+      "duration": 1.533
+    }
+  ]
+}

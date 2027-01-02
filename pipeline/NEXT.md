@@ -452,3 +452,4 @@
 - I changed the title (and all six translated titles) to say the ₹22 crore was REPORTED: "Campa Cola Comeback: Reported ₹22 Cr Buy, ₹4,700 Cr Sales".
 - Next: L045 car stage 1 (brief scratchpad/briefL045_1.txt). Shorts buffer now runs to Sun 24 Jan 18:30 IST; news Short 193 on Sat 9 Jan for Sun 10 Jan 22:30.
 - 2 Jan 2027 UTC: L045_car_true_cost STAGE 1 started (brief scratchpad/briefL045_1.txt). Voice rounds and dates the KBB price ('about fifty-one thousand dollars, November 2026'); screen shows the exact figure 'as first published'. Before air (~12 Feb): check KBB Jan 2027 release and Experian (Q4 due ~Mar).
+- 2 Jan 2027 UTC: L045_car_true_cost STAGE 1 DONE and reviewed (title "How Much Does a New Car Really Cost? $1,072 a Month"; look THE GARAGE FLOOR AT FOUR; 7:38, 1,355 words, 92 lines; voice frozen; ch I built; facts, rule 5 and description (2,989 bytes) checked). Stage 2 (ch II-III) next.

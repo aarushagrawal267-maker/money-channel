@@ -1,0 +1,33 @@
+{
+ "grade": "natural",
+ "photos": [],
+ "recreations": [],
+ "not_used": [
+  {
+   "id": "car_showroom_interior.jpg",
+   "author": "mercedes818",
+   "license": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/60008550@N08/8345921563",
+   "why": "LOOKED AT 2 Jan 2027 (repo copy assets/photos/car_showroom_interior.jpg): a branded dealership showroom; the car makers' models are identifiable heroes (badges, a roof box, a dealer plate frame at left). CARE: no brand, model or dealer as artwork. Not used."
+  },
+  {
+   "id": "car_lot_buy_here_pay_here.jpg / car_dealership_new_cars.jpg / gas_station_price_sign.jpg",
+   "why": "AVOID per the research PHOTOS section (lender type; dealer + logos; oil-company logo and a 2011 price)."
+  },
+  {
+   "id": "File:Trafficjam.jpg (Commons)",
+   "author": "U.S. Census Bureau",
+   "license": "public domain (PD-USGov-DOC-Census)",
+   "source": "https://commons.wikimedia.org/wiki/File:Trafficjam.jpg",
+   "why": "A LEAD for stage 4 (chapter VI, 'a car can earn its cost', line 75): generic traffic c. 2003, not 'today'; check and blur readable plates; not fetched in stage 1 (the film is drawn; Commons often answers 429 here)."
+  },
+  {
+   "id": "File:Unleaded_gasoline_pump.jpg (Commons)",
+   "author": "UnifiedFunctionality",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Unleaded_gasoline_pump.jpg",
+   "why": "A LEAD for stage 2 (chapter II, fuel, lines 26-27) if wanted: check that no brand shows; CC BY-SA: credit + same licence in credits.md. Not fetched in stage 1."
+  }
+ ],
+ "note": "Stage 1: no photograph (the film is drawn: tapes, tape measures, receipts, tags, a generic car). RECREATION cards: none in chapter I (later stages list theirs here as R1 ...; the planned one is AAA's own sentence in VI, line 72: 'Actual driving costs vary based on driving habits, location, operating conditions, and other factors.')."
+}

@@ -1,0 +1,27 @@
+L045_car_true_cost facts: HOW MUCH DOES A NEW CAR REALLY COST? $1,072 A MONTH (16:9 long film, 1920x1080; airs Wed 17 Feb 2027,
+23:30 IST = 18:00 UTC = 1 PM US Eastern). Pillar: financing_traps. Currency USD (nominal unless labelled "in November 2026
+dollars"). US audience first; the voice says once that every figure is US data.
+
+THIS FILE = (1) the research file's docstring VERBATIM (every source tag: [AAA-YDC-2026], [AAA-YDC-2026-FS], [AAA-YDC-2026-BR],
+[AAA-YDC-2025], [KBB-ATP-2026-11], [KBB-ATP-2019-12], [KBB-ATP-2021-12], [COX-USED-2026-11], [KBB-DEP], [ISEECARS-2026],
+[EXPERIAN-Q3-2026], [EXPERIAN-PR-2026-12-03], [FED-G19-2026-12], [BLS-CE-2025], [BLS-CPI-2026-11], [EIA-GAS], [CENSUS-ACS-2025],
+[SHORTS], SECOND: [EDMUNDS-Q3-2026], [EDMUNDS-NEGEQ-Q3-2026], [INS-OTHER], [RULE-20-4-10]), then (2) THE MODEL BLOCK:
+pipeline/specs/L045_car_true_cost_research.py lines 214-898 copied VERBATIM (every constant, payment(), balance_after(),
+interest_in_months(), fv_monthly(), the derived values, TRUE_SCALE, every assert, SHORT_068_111, TITLE_IDEA / TITLE_ALTERNATES,
+TIME_SENSITIVE, LEFT_OUT, CARE, STORY, PHOTOS). LATER STAGES NEVER CHANGE IT. Then (3) the stage-1 FILM BLOCK: the formatters, the
+honesty and dated labels, the units, the J / U boards, every on-screen string of chapter I, and an assert for every figure and
+rounding the VOICE says in all 92 lines, computed from the MODEL BLOCK (no new research). Later stages add their own blocks at the
+END (above the "later stages" line) with insert_block45_sN.py, and never re-run assemble_facts45.py.
+`python3 films/L045_car_true_cost/facts.py` re-runs every assert.
+
+CARE (short form; the full text is the MODEL BLOCK's CARE / LEFT_OUT): NO ADVICE AS INSTRUCTIONS (VI asks questions; "For education
+only. Not financial advice." on screen at the end and in the description). NO BRANDS, MODELS, DEALERS, LENDERS, INSURERS OR APPS
+(category averages only; sources named only as sources; drawn cars are generic, no badge, no grille, no readable plate). NO SHAMING.
+NO POLITICS (no cause for a price move: dates and figures only). AAA's $12,863 / $1,072 always with NEW CAR · 5 YEARS · 75,000
+MILES on screen, and its range. TWO BASKETS: AAA's MSRP $39,376 is never summed with KBB's $51,091. PAYMENT vs COST ARE NEVER
+ADDED. DEPRECIATION shown as a spread of measures. LOAN MATHS, USED vs NEW, SET-ASIDE and 20/4/10 are ILLUSTRATIONS with their
+assumptions. BLS vs AAA explained before compared. NOMINAL unless "in November 2026 dollars". No other countries, no conversions.
+THE DATE RULE: every "today" figure carries its date and source ON SCREEN (SRC_KBB, SRC_EXP, SRC_AAA, SRC_BLS, SRC_EIA, SRC_ACS,
+SRC_COX, SRC_CPI). TIME_SENSITIVE (the voice is frozen): KBB's price and Cox's used listing price are DATED and ROUNDED in the
+voice ("In November 2026 ... about $51,000"; "about $27,000"), exact on screen with "AS FIRST PUBLISHED"; the voice never says
+today / now / currently / this year / latest / right now about a figure, price, rate or rule.

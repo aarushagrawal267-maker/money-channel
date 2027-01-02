@@ -1,0 +1,9 @@
+568bd2d20195dcecb61b3f6605751085  audio/takes/T1_hook_price.wav
+de93365bf0bb48ba832fb10236061b91  audio/takes/T2_whole_bill.wav
+00d0cb6c3ea2dda151d3078a0d701748  audio/takes/T3_no_bill.wav
+59b659bada69b6eded93efbbe917c5be  audio/takes/T4_loan.wav
+0d949232962e000ef21a7c7553ef0832  audio/takes/T5_budget_used.wav
+b2daa8a3faf31872877093d07a347709  audio/takes/T6_take.wav
+fa199fba0777c48cd7f9a3046c1c49d4  audio/narration.m4a
+075aa1503050cd89341b4068032d161e  audio/timing.json
+93a289183dda11e57c163e3ef3071595  audio/words.json

@@ -1,0 +1,22 @@
+L045_car_true_cost fonts (all from the google/fonts repository, fetched 2 Jan 2027 UTC; variable fonts instanced to one static
+weight with fontTools.varLib.instancer). All SIL Open Font License 1.1 (the OFL texts are in the same google/fonts folders). None of
+these families was used by an earlier film (checked against films/*/fonts/LICENSES.txt on 2 Jan 2027).
+fig.ttf:     Staatliches Regular, Copyright 2018 The Staatliches Project Authors, https://raw.githubusercontent.com/google/fonts/main/ofl/staatliches/Staatliches-Regular.ttf
+             (hero figures; caps 0.696 em; NO →)
+head.ttf:    Stick No Bills, ExtraBold (wght 800) instance of StickNoBills[wght].ttf, Copyright 2021 The Stick No Bills Project Authors,
+             https://raw.githubusercontent.com/google/fonts/main/ofl/sticknobills/StickNoBills%5Bwght%5D.ttf (stencil headings; caps 0.700; NO →)
+display.ttf: Stick No Bills ExtraBold (as head): the J panels' numerals
+cond.ttf:    Hanken Grotesk, Medium (wght 500) instance of HankenGrotesk[wght].ttf, Copyright 2021 The Hanken Grotesk Project Authors,
+             https://raw.githubusercontent.com/google/fonts/main/ofl/hankengrotesk/HankenGrotesk%5Bwght%5D.ttf (caps 0.697; has → ≈ ÷ ×)
+labelm.ttf:  Hanken Grotesk Medium (as cond)
+condb.ttf:   Hanken Grotesk SemiBold (wght 600), same file and licence (notes, source lines)
+label.ttf:   Hanken Grotesk SemiBold (as condb)
+condx.ttf:   Hanken Grotesk ExtraBold (wght 800), same file and licence (the work tags' questions, computed labels)
+mono.ttf:    Sometype Mono, Medium (wght 500) instance of SometypeMono[wght].ttf, Copyright The Sometype Mono Project Authors,
+             https://raw.githubusercontent.com/google/fonts/main/ofl/sometypemono/SometypeMono%5Bwght%5D.ttf (receipts; caps 0.650)
+monob.ttf:   Sometype Mono Bold (wght 700), same file and licence
+hand.ttf:    Mansalva Regular, Copyright 2019 The Mansalva Project Authors, https://raw.githubusercontent.com/google/fonts/main/ofl/mansalva/Mansalva-Regular.ttf
+             (black marker on masking tape; caps 0.702)
+serif.ttf:   Old Standard TT Regular, Copyright 2006-2011 Alexey Kryukov, https://raw.githubusercontent.com/google/fonts/main/ofl/oldstandardtt/OldStandard-Regular.ttf
+             (RECREATION cards; caps 0.712)
+serifb.ttf:  Old Standard TT Bold, same family and licence, .../ofl/oldstandardtt/OldStandard-Bold.ttf

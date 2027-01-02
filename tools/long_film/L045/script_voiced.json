@@ -1,0 +1,781 @@
+{
+ "title": "How Much Does a New Car Really Cost? $1,072 a Month",
+ "takes": [
+  {
+   "take": "T1_hook_price",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The average new-car loan payment: $773 a month.",
+     "spoken": "The average new-car loan payment: seven hundred seventy-three dollars a month.",
+     "hero": "1A frame 0 (moving): a steel tape measure is pulled out along ONE linear axis ($0-$1,100 a month) as the camera pushes in; a roll of white floor tape unrolls to $773 on 'seven'",
+     "typed": "PER MONTH · 1 TAPE SEGMENT = $100 A MONTH · MONTHLY LOAN PAYMENT · $773",
+     "gap_after": 0.35
+    },
+    {
+     "id": 2,
+     "text": "That's in the third quarter of 2026, according to Experian. It's the number most people shop by.",
+     "spoken": "That's in the third quarter of twenty twenty-six, according to Experian. It's the number most people shop by.",
+     "hero": "1A: the Experian receipt lies beside the tapes",
+     "typed": "EXPERIAN · Q3 2026 · RELEASED · 3 DEC 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "Next to it: the full cost of owning and running an average new car.",
+     "spoken": "Next to it: the full cost of owning and running an average new car.",
+     "hero": "1A: the cost row: its label and an orange roll waiting at $0",
+     "typed": "ALL-IN COST · NEW CAR · $?,???",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "AAA puts it at $1,072 a month.",
+     "spoken": "Triple A puts it at one thousand seventy-two dollars a month.",
+     "hero": "1A: the orange tape unrolls to $1,072 on 'thousand' (1.39 times the white one, same scale); the AAA receipt",
+     "typed": "$1,072 · AAA · YOUR DRIVING · COSTS 2026 · 15 SEP 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 5,
+     "text": "That's from AAA's 2026 study, for a new car kept five years and driven 75,000 miles.",
+     "spoken": "That's from Triple A's twenty twenty-six study, for a new car kept five years and driven seventy-five thousand miles.",
+     "hero": "1A: the assumptions land on masking tape under the orange tape",
+     "typed": "NEW CAR · 5 YEARS · 75,000 MILES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "They measure different things, so they're never added together.",
+     "spoken": "They measure different things, so they're never added together.",
+     "hero": "1A: sprayed in orange under the chart",
+     "typed": "TWO DIFFERENT MEASURES · NOT A SUM",
+     "gap_after": 0.35
+    },
+    {
+     "id": 7,
+     "text": "But the full cost is almost 40 percent more than the payment.",
+     "spoken": "But the full cost is almost forty percent more than the payment.",
+     "hero": "1A: a dashed orange line drops from the end of the white tape to the orange one; a bracket over the extra stretch",
+     "typed": "≈ 1.39 × · $1,072 ÷ $773 · COMPUTED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "And about a third of it never arrives as a bill. No due date, no reminder.",
+     "spoken": "And about a third of it never arrives as a bill. No due date, no reminder.",
+     "hero": "1A: the last third of the orange tape is peeled away, leaving a dashed empty block",
+     "typed": "≈ 1/3 · NO BILL · 34% OF THE COST · WHAT IS IT?",
+     "gap_after": 0.55
+    },
+    {
+     "id": 9,
+     "text": "Stretching a loan makes the payment smaller. What does it make bigger?",
+     "spoken": "Stretching a loan makes the payment smaller. What does it make bigger?",
+     "hero": "1B: three manila work-order tags; A lit as the camera lands, B lit on 'bigger'",
+     "typed": "THREE QUESTIONS · A · THE COST WITH NO BILL? · B · SMALLER PAYMENT · BIGGER WHAT?",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "And is a used car really cheaper? The math is closer than most people think.",
+     "spoken": "And is a used car really cheaper? The math is closer than most people think.",
+     "hero": "1B: tag C lit on 'cheaper'",
+     "typed": "C · USED: REALLY CHEAPER? · ANSWER: CHAPTER V",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "Every figure here is US data, with its date and its source.",
+     "spoken": "Every figure here is US data, with its date and its source.",
+     "hero": "1B: sprayed under the tags",
+     "typed": "US DATA ONLY · EVERY FIGURE DATED · EVERY SOURCE SHOWN",
+     "gap_after": 0.4
+    },
+    {
+     "id": 12,
+     "text": "First, the price of getting in.",
+     "spoken": "First, the price of getting in.",
+     "hero": "1B: the hand-off on masking tape and an orange arrow out",
+     "typed": "NEXT: I · PRICES, 2019 – 2026",
+     "gap_after": 0.55
+    },
+    {
+     "id": 13,
+     "text": "In November 2026, the average new vehicle sold for about $51,000, by Kelley Blue Book's figures.",
+     "spoken": "In November twenty twenty-six, the average new vehicle sold for about fifty-one thousand dollars, by Kelley Blue Book's figures.",
+     "hero": "1C: a price tape measure ($0-$60K); the bottom slate tape unrolls to $51,091 on 'fifty' (NOV 2026, as first published)",
+     "typed": "THE PRICE OF ENTRY · NOV 2026 · $51,091 · KBB · AS FIRST PUBLISHED",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "In December 2019, it was about $39,000.",
+     "spoken": "In December twenty nineteen, it was about thirty-nine thousand.",
+     "hero": "1C: the top tape unrolls to $38,948 on 'thirty' (DEC 2019)",
+     "typed": "DEC 2019 · $38,948 · DEC 2019: 3 JAN 2020",
+     "gap_after": 0.3
+    },
+    {
+     "id": 15,
+     "text": "By December 2021, about $47,000: a record at the time.",
+     "spoken": "By December twenty twenty-one, about forty-seven thousand: a record at the time.",
+     "hero": "1C: the middle tape unrolls to $47,077 on 'forty' (DEC 2021)",
+     "typed": "DEC 2021 · $47,077 · THEN A RECORD",
+     "gap_after": 0.35
+    },
+    {
+     "id": 16,
+     "text": "So since 2019, the price is up about 31 percent, in dollars.",
+     "spoken": "So since twenty nineteen, the price is up about thirty-one percent, in dollars.",
+     "hero": "1C: a dashed line where 2019 ended; a bracket to where 2026 ends",
+     "typed": "+31% IN DOLLARS · COMPUTED",
+     "gap_after": 0.35
+    },
+    {
+     "id": 17,
+     "text": "But prices in general rose about 31 percent too.",
+     "spoken": "But prices in general rose about thirty-one percent too.",
+     "hero": "1D: the same three tapes on the same scale; the CPI-U label",
+     "typed": "IN NOV 2026 DOLLARS · ALL PRICES +31% · CPI-U, DEC 2019 → NOV 2026",
+     "gap_after": 0.4
+    },
+    {
+     "id": 18,
+     "text": "In November 2026 dollars, the 2019 average comes to about $51,000 as well.",
+     "spoken": "In November twenty twenty-six dollars, the twenty nineteen average comes to about fifty-one thousand as well.",
+     "hero": "1D: striped orange tape extends the 2019 tape to $50,932 on 'fifty'",
+     "typed": "$50,932 · SOLID = DOLLARS OF THE DAY · STRIPED = INFLATION ADDED",
+     "gap_after": 0.35
+    },
+    {
+     "id": 19,
+     "text": "So after inflation, the price is about level with 2019, and about 10 percent below the 2021 peak.",
+     "spoken": "So after inflation, the price is about level with twenty nineteen, and about ten percent below the twenty twenty-one peak.",
+     "hero": "1D: a dashed line at $51,091 through the rows; the 2021 tape extends to $56,742 on 'peak'",
+     "typed": "ABOUT LEVEL · +0.3% · $56,742 · ≈ 10% BELOW THE 2021 PEAK · -10.0% · COMPUTED · CPI-U, NOV 2026 DOLLARS",
+     "gap_after": 0.5
+    },
+    {
+     "id": 20,
+     "text": "What changed is how it's paid.",
+     "spoken": "What changed is how it's paid.",
+     "hero": "1E: the monthly tape measure again (same scale as 1A); two white rolls wait at $0",
+     "typed": "THE MONTHLY PAYMENT · Q3 2019 · Q3 2026",
+     "gap_after": 0.35
+    },
+    {
+     "id": 21,
+     "text": "Experian's average new-car payment was $553 in the third quarter of 2019. By 2026, it was up about 40 percent.",
+     "spoken": "Experian's average new-car payment was five hundred fifty-three dollars in the third quarter of twenty nineteen. By twenty twenty-six, it was up about forty percent.",
+     "hero": "1E: $553 on 'five', $773 on 'six'; a bracket over the extra stretch; +40% on 'forty'",
+     "typed": "$553 · $773 · +40% · COMPUTED · NOMINAL",
+     "gap_after": 0.45
+    },
+    {
+     "id": 22,
+     "text": "And used? In November 2026, the average used listing price was about $27,000, Cox Automotive reported.",
+     "spoken": "And used? In November twenty twenty-six, the average used listing price was about twenty-seven thousand dollars, Cox Automotive reported.",
+     "hero": "1F: the new price as a dashed outline; the used asking price unrolls to $26,955 on 'seven'",
+     "typed": "A USED CAR · NEW · $51,091 · KBB, NOV 2026 · USED · $26,955 · AVERAGE ASKING PRICE · COX AUTOMOTIVE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 23,
+     "text": "So what does a car cost once it's in the driveway?",
+     "spoken": "So what does a car cost once it's in the driveway?",
+     "hero": "1F: a generic car (no badge) rolls onto the floor on 'driveway'; the hand-off and an orange arrow out",
+     "typed": "NEXT: II · THE WHOLE BILL",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T2_whole_bill",
+   "lines": [
+    {
+     "id": 24,
+     "text": "AAA's study adds up every part of owning a new car, year by year.",
+     "spoken": "Triple A's study adds up every part of owning a new car, year by year.",
+     "hero": "PLAN 2A: the $1,072 tape comes back, re-laid in six colours as each part is named; AAA receipt",
+     "typed": "AAA 2026 · PER YEAR",
+     "gap_after": 0.4
+    },
+    {
+     "id": 25,
+     "text": "Insurance: $2,098, for full coverage and an experienced driver with no accidents.",
+     "spoken": "Insurance: two thousand, ninety-eight dollars, for full coverage and an experienced driver with no accidents.",
+     "hero": "PLAN 2A: the blue insurance tape lands; AAA's driver profile on a receipt",
+     "typed": "INSURANCE · $2,098 · FULL COVERAGE",
+     "gap_after": 0.4
+    },
+    {
+     "id": 26,
+     "text": "Fuel: $2,598, with gas priced at $4.15 a gallon.",
+     "spoken": "Fuel: two thousand, five hundred ninety-eight dollars, with gas priced at four dollars and fifteen cents a gallon.",
+     "hero": "PLAN 2A: the yellow fuel tape; AAA priced fuel at $4.15",
+     "typed": "FUEL · $2,598 · AAA: $4.152/GAL",
+     "gap_after": 0.35
+    },
+    {
+     "id": 27,
+     "text": "In November, regular gasoline averaged $3.82, says the Energy Information Administration.",
+     "spoken": "In November, regular gasoline averaged three dollars and eighty-two cents, says the Energy Information Administration.",
+     "hero": "PLAN 2A: an EIA receipt beside AAA's price",
+     "typed": "EIA · NOV 2026 · REGULAR · $3.82/GAL",
+     "gap_after": 0.4
+    },
+    {
+     "id": 28,
+     "text": "Maintenance, repairs and tires: $1,760.",
+     "spoken": "Maintenance, repairs and tires: one thousand, seven hundred sixty dollars.",
+     "hero": "PLAN 2B: the green tape",
+     "typed": "MAINTENANCE + TIRES · $1,760",
+     "gap_after": 0.3
+    },
+    {
+     "id": 29,
+     "text": "Interest on the loan: $1,184.",
+     "spoken": "Interest on the loan: one thousand, one hundred eighty-four dollars.",
+     "hero": "PLAN 2B: the violet tape",
+     "typed": "LOAN INTEREST · $1,184",
+     "gap_after": 0.3
+    },
+    {
+     "id": 30,
+     "text": "License, registration and taxes: $802.",
+     "spoken": "License, registration and taxes: eight hundred two dollars.",
+     "hero": "PLAN 2B: the teal tape",
+     "typed": "LICENSE + TAXES · $802",
+     "gap_after": 0.4
+    },
+    {
+     "id": 31,
+     "text": "And one more block, the largest: $4,422, with no bill at all.",
+     "spoken": "And one more block, the largest: four thousand, four hundred twenty-two dollars, with no bill at all.",
+     "hero": "PLAN 2C: the dashed block, no receipt",
+     "typed": "? · $4,422 · NO BILL",
+     "gap_after": 0.45
+    },
+    {
+     "id": 32,
+     "text": "Altogether, $12,863 a year. That's about $35 a day, or 86 cents a mile.",
+     "spoken": "Altogether, twelve thousand, eight hundred sixty-three dollars a year. That's about thirty-five dollars a day, or eighty-six cents a mile.",
+     "hero": "PLAN 2C: the total with its assumptions",
+     "typed": "$12,863 / YR · $35 / DAY · 86¢ / MI · NEW CAR · 5 YEARS · 75,000 MILES",
+     "gap_after": 0.45
+    },
+    {
+     "id": 33,
+     "text": "It swings with the car: from $9,259 a year for a small sedan to $16,449 for a half-ton pickup.",
+     "spoken": "It swings with the car: from nine thousand, two hundred fifty-nine dollars a year for a small sedan to sixteen thousand, four hundred forty-nine for a half-ton pickup.",
+     "hero": "PLAN 2D: seven category tapes true to scale",
+     "typed": "SMALL SEDAN $9,259 · HALF-TON PICKUP $16,449",
+     "gap_after": 0.4
+    },
+    {
+     "id": 34,
+     "text": "And with the miles: $10,992 at 10,000 miles a year, $14,799 at 20,000.",
+     "spoken": "And with the miles: ten thousand, nine hundred ninety-two dollars at ten thousand miles a year, fourteen thousand, seven hundred ninety-nine at twenty thousand.",
+     "hero": "PLAN 2E: three mileages",
+     "typed": "10K MI $10,992 · 15K MI $12,863 · 20K MI $14,799",
+     "gap_after": 0.45
+    },
+    {
+     "id": 35,
+     "text": "Electric, gas or hybrid? For medium sedans, AAA put fuel at about $713 a year for electric, against $2,215 for gas.",
+     "spoken": "Electric, gas or hybrid? For medium sedans, Triple A put fuel at about seven hundred thirteen dollars a year for electric, against two thousand, two hundred fifteen for gas.",
+     "hero": "PLAN 2F: medium sedans, fuel per year",
+     "typed": "MEDIUM SEDANS · ELECTRIC $712.50 · GAS $2,215 · HYBRID $1,436",
+     "gap_after": 0.4
+    },
+    {
+     "id": 36,
+     "text": "Yet the electric car's total was the highest: $13,662, against $10,582 for gas and $10,204 for a hybrid.",
+     "spoken": "Yet the electric car's total was the highest: thirteen thousand, six hundred sixty-two dollars, against ten thousand, five hundred eighty-two for gas and ten thousand, two hundred four for a hybrid.",
+     "hero": "PLAN 2F: the totals side by side within the category",
+     "typed": "$13,662 · $10,582 · $10,204 · AAA: NOT COMPARABLE WITH THE AVERAGE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 37,
+     "text": "The fuel saving was real. The biggest difference was another part: the block with no bill.",
+     "spoken": "The fuel saving was real. The biggest difference was another part: the block with no bill.",
+     "hero": "PLAN 2F: the depreciation part glows; NEXT: III",
+     "typed": "NEXT: III",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T3_no_bill",
+   "lines": [
+    {
+     "id": 38,
+     "text": "It's depreciation: the gap between what a car cost and what it's worth when it goes.",
+     "spoken": "It's depreciation: the gap between what a car cost and what it's worth when it goes.",
+     "hero": "PLAN 3A: the dashed block fills charcoal",
+     "typed": "DEPRECIATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 39,
+     "text": "AAA puts it at $4,422 a year: $22,110 over five years.",
+     "spoken": "Triple A puts it at four thousand, four hundred twenty-two dollars a year: twenty-two thousand, one hundred ten over five years.",
+     "hero": "PLAN 3A",
+     "typed": "$4,422 / YR · $22,110 · 5 YEARS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 40,
+     "text": "That's about a third of the total, the largest part.",
+     "spoken": "That's about a third of the total, the largest part.",
+     "hero": "PLAN 3A: answer A ticked",
+     "typed": "34% · BIGGEST PART",
+     "gap_after": 0.4
+    },
+    {
+     "id": 41,
+     "text": "It never arrives as a bill. It's paid when the car is sold, traded or written off.",
+     "spoken": "It never arrives as a bill. It's paid when the car is sold, traded or written off.",
+     "hero": "PLAN 3A: sold, traded, written off",
+     "typed": "NO BILL · PAID AT THE END",
+     "gap_after": 0.5
+    },
+    {
+     "id": 42,
+     "text": "Kelley Blue Book's average table leaves 84 percent of the value after one year.",
+     "spoken": "Kelley Blue Book's average table leaves eighty-four percent of the value after one year.",
+     "hero": "PLAN 3B: KBB's table as shrinking tapes",
+     "typed": "KBB · 84% LEFT AFTER YEAR 1",
+     "gap_after": 0.35
+    },
+    {
+     "id": 43,
+     "text": "72 percent after two, 61 after three, and 45 after five.",
+     "spoken": "Seventy-two percent after two, sixty-one after three, and forty-five after five.",
+     "hero": "PLAN 3B",
+     "typed": "72% · 61% · 45%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 44,
+     "text": "Other measures differ. iSeeCars put the average loss after five years at 41.8 percent, from asking prices.",
+     "spoken": "Other measures differ. Eye-See-Cars put the average loss after five years at forty-one point eight percent, from asking prices.",
+     "hero": "PLAN 3C: other measures",
+     "typed": "ISEECARS · 41.8% LOST · ASKING PRICES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 45,
+     "text": "And by model, it ranged from 9.6 to 63.1 percent.",
+     "spoken": "And by model, it ranged from nine point six to sixty-three point one percent.",
+     "hero": "PLAN 3C",
+     "typed": "9.6% – 63.1% BY MODEL",
+     "gap_after": 0.45
+    },
+    {
+     "id": 46,
+     "text": "So there's no single true number. There's a range, and it's wide.",
+     "spoken": "So there's no single true number. There's a range, and it's wide.",
+     "hero": "PLAN 3D: the spread",
+     "typed": "A SPREAD, NOT ONE TRUTH",
+     "gap_after": 0.45
+    },
+    {
+     "id": 47,
+     "text": "And then there's the loan.",
+     "spoken": "And then there's the loan.",
+     "hero": "PLAN 3F: NEXT: IV",
+     "typed": "NEXT: IV · THE LOAN",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T4_loan",
+   "lines": [
+    {
+     "id": 48,
+     "text": "In the same third quarter, Experian's average new-car loan was $43,898.",
+     "spoken": "In the same third quarter, Experian's average new-car loan was forty-three thousand, eight hundred ninety-eight dollars.",
+     "hero": "PLAN 4A: Experian's average new loan",
+     "typed": "EXPERIAN · Q3 2026 · $43,898",
+     "gap_after": 0.35
+    },
+    {
+     "id": 49,
+     "text": "At 6.36 percent, for about 69 months.",
+     "spoken": "At six point three six percent, for about sixty-nine months.",
+     "hero": "PLAN 4A: the formula once",
+     "typed": "6.36% · 69.3 MONTHS · PAYMENT = P × r / (1 − (1 + r)^−n)",
+     "gap_after": 0.4
+    },
+    {
+     "id": 50,
+     "text": "More than a third of new loans, 35.5 percent, ran longer than six years.",
+     "spoken": "More than a third of new loans, thirty-five point five percent, ran longer than six years.",
+     "hero": "PLAN 4B: term shares",
+     "typed": "LONGER THAN 72 MONTHS · 35.5%",
+     "gap_after": 0.35
+    },
+    {
+     "id": 51,
+     "text": "Two years earlier, it was 29 percent.",
+     "spoken": "Two years earlier, it was twenty-nine percent.",
+     "hero": "PLAN 4B",
+     "typed": "Q3 2024 · 29.0%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 52,
+     "text": "And about one in five new-car loan payments was $1,000 or more.",
+     "spoken": "And about one in five new-car loan payments was one thousand dollars or more.",
+     "hero": "PLAN 4B: 19 of 100 squares",
+     "typed": "$1,000+ · 19 IN 100",
+     "gap_after": 0.45
+    },
+    {
+     "id": 53,
+     "text": "Take that average loan, at one rate for every term. An illustration: real rates vary.",
+     "spoken": "Take that average loan, at one rate for every term. An illustration: real rates vary.",
+     "hero": "PLAN 4C: the same loan, one rate",
+     "typed": "ILLUSTRATION · SAME RATE, EVERY TERM",
+     "gap_after": 0.4
+    },
+    {
+     "id": 54,
+     "text": "Over 48 months, it's $1,038 a month, and $5,936 in interest.",
+     "spoken": "Over forty-eight months, it's one thousand thirty-eight dollars a month, and five thousand, nine hundred thirty-six in interest.",
+     "hero": "PLAN 4C: 48 months",
+     "typed": "48 MO · $1,038 · $5,936",
+     "gap_after": 0.35
+    },
+    {
+     "id": 55,
+     "text": "Over 72 months, $735 a month, and $9,022 in interest.",
+     "spoken": "Over seventy-two months, seven hundred thirty-five dollars a month, and nine thousand, twenty-two in interest.",
+     "hero": "PLAN 4C: 72 months",
+     "typed": "72 MO · $735 · $9,022",
+     "gap_after": 0.35
+    },
+    {
+     "id": 56,
+     "text": "Over 84 months, $649 a month: $389 less than on 48.",
+     "spoken": "Over eighty-four months, six hundred forty-nine dollars a month: three hundred eighty-nine less than on forty-eight.",
+     "hero": "PLAN 4C: 84 months",
+     "typed": "84 MO · $649 · −$389",
+     "gap_after": 0.35
+    },
+    {
+     "id": 57,
+     "text": "But $10,609 in interest: $4,673 more.",
+     "spoken": "But ten thousand, six hundred nine dollars in interest: four thousand, six hundred seventy-three more.",
+     "hero": "PLAN 4D: answer B ticked",
+     "typed": "$10,609 · +$4,673 INTEREST",
+     "gap_after": 0.45
+    },
+    {
+     "id": 58,
+     "text": "A smaller payment. A bigger total.",
+     "spoken": "A smaller payment. A bigger total.",
+     "hero": "PLAN 4D",
+     "typed": "SMALLER PAYMENT · BIGGER TOTAL",
+     "gap_after": 0.5
+    },
+    {
+     "id": 59,
+     "text": "Meanwhile, the car loses value. On the long loan, its worth stays only a little above what's owed, for years.",
+     "spoken": "Meanwhile, the car loses value. On the long loan, its worth stays only a little above what's owed, for years.",
+     "hero": "PLAN 4E: value vs balance, ILLUSTRATION",
+     "typed": "VALUE · OWED · ILLUSTRATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 60,
+     "text": "Sell or trade it early, and any shortfall can roll into the next loan.",
+     "spoken": "Sell or trade it early, and any shortfall can roll into the next loan.",
+     "hero": "PLAN 4E",
+     "typed": "SHORTFALL → NEXT LOAN",
+     "gap_after": 0.45
+    },
+    {
+     "id": 61,
+     "text": "So where does all of this sit in a household budget?",
+     "spoken": "So where does all of this sit in a household budget?",
+     "hero": "PLAN 4F: NEXT: V",
+     "typed": "NEXT: V",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T5_budget_used",
+   "lines": [
+    {
+     "id": 62,
+     "text": "In 2025, transportation took 16.5 percent of the average US household's spending, the Bureau of Labor Statistics found.",
+     "spoken": "In twenty twenty-five, transportation took sixteen point five percent of the average US household's spending, the Bureau of Labor Statistics found.",
+     "hero": "PLAN 5A: BLS 2025 grid",
+     "typed": "BLS · 2025 · TRANSPORTATION 16.5%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 63,
+     "text": "That's $13,492 a year, about $1,124 a month: second only to housing.",
+     "spoken": "That's thirteen thousand, four hundred ninety-two dollars a year, about one thousand, one hundred twenty-four a month: second only to housing.",
+     "hero": "PLAN 5A",
+     "typed": "$13,492 / YR · $1,124 / MO · HOUSING 33.9%",
+     "gap_after": 0.4
+    },
+    {
+     "id": 64,
+     "text": "That average spans every household, new cars and old, with 1.9 vehicles each.",
+     "spoken": "That average spans every household, new cars and old, with one point nine vehicles each.",
+     "hero": "PLAN 5B",
+     "typed": "ALL HOUSEHOLDS · 1.9 VEHICLES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 65,
+     "text": "So one new car, by AAA's measure, costs about as much as the average household spends on all its transport.",
+     "spoken": "So one new car, by Triple A's measure, costs about as much as the average household spends on all its transport.",
+     "hero": "PLAN 5B",
+     "typed": "AAA'S ONE NEW CAR ≈ 95% OF IT",
+     "gap_after": 0.5
+    },
+    {
+     "id": 66,
+     "text": "Then, the used-car question. An illustration, with every assumption on screen.",
+     "spoken": "Then, the used-car question. An illustration, with every assumption on screen.",
+     "hero": "PLAN 5C: used vs new, ILLUSTRATION",
+     "typed": "ILLUSTRATION · ASSUMPTIONS ON SCREEN",
+     "gap_after": 0.35
+    },
+    {
+     "id": 67,
+     "text": "The same type of car, bought three years old, then kept five years and 75,000 miles.",
+     "spoken": "The same type of car, bought three years old, then kept five years and seventy-five thousand miles.",
+     "hero": "PLAN 5C",
+     "typed": "3 YEARS OLD · 5 YEARS · 75,000 MILES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 68,
+     "text": "New, on AAA's numbers: $64,315 over those five years.",
+     "spoken": "New, on Triple A's numbers: sixty-four thousand, three hundred fifteen dollars over those five years.",
+     "hero": "PLAN 5D",
+     "typed": "NEW · $64,315",
+     "gap_after": 0.35
+    },
+    {
+     "id": 69,
+     "text": "Used: $55,401. About $9,300 less depreciation, but $396 more interest, at the used-car rate.",
+     "spoken": "Used: fifty-five thousand, four hundred one. About nine thousand, three hundred less depreciation, but three hundred ninety-six more interest, at the used-car rate.",
+     "hero": "PLAN 5D",
+     "typed": "USED · $55,401 · −$9,312 · +$396",
+     "gap_after": 0.4
+    },
+    {
+     "id": 70,
+     "text": "If its repairs run 50 percent higher, the gap halves. If they double, it's gone.",
+     "spoken": "If its repairs run fifty percent higher, the gap halves. If they double, it's gone.",
+     "hero": "PLAN 5E: answer C ticked",
+     "typed": "REPAIRS 1.5× · 2× · GAP GONE",
+     "gap_after": 0.45
+    },
+    {
+     "id": 71,
+     "text": "So what can anyone honestly take from all this?",
+     "spoken": "So what can anyone honestly take from all this?",
+     "hero": "PLAN 5F: NEXT: VI",
+     "typed": "NEXT: VI",
+     "gap_after": 2.8
+    }
+   ]
+  },
+  {
+   "take": "T6_take",
+   "lines": [
+    {
+     "id": 72,
+     "text": "First, the limits. These are averages, and AAA itself says actual driving costs vary.",
+     "spoken": "First, the limits. These are averages, and Triple A itself says actual driving costs vary.",
+     "hero": "PLAN 6A: AAA's own sentence on a RECREATION card",
+     "typed": "RECREATION · REAL WORDS",
+     "gap_after": 0.35
+    },
+    {
+     "id": 73,
+     "text": "The place, the driver, the model and the miles all move them.",
+     "spoken": "The place, the driver, the model and the miles all move them.",
+     "hero": "PLAN 6A",
+     "typed": "PLACE · DRIVER · MODEL · MILES",
+     "gap_after": 0.4
+    },
+    {
+     "id": 74,
+     "text": "And the figures move. Kelley Blue Book publishes a new average price every month, so each figure here carries its date.",
+     "spoken": "And the figures move. Kelley Blue Book publishes a new average price every month, so each figure here carries its date.",
+     "hero": "PLAN 6A",
+     "typed": "KBB · MONTHLY",
+     "gap_after": 0.45
+    },
+    {
+     "id": 75,
+     "text": "And a car can earn its cost. In 2025, 69.8 percent of US workers drove alone to work.",
+     "spoken": "And a car can earn its cost. In twenty twenty-five, sixty-nine point eight percent of US workers drove alone to work.",
+     "hero": "PLAN 6B: Census ACS 2025",
+     "typed": "CENSUS ACS · 2025 · 69.8%",
+     "gap_after": 0.35
+    },
+    {
+     "id": 76,
+     "text": "3.8 percent took public transportation. For many, a car is part of how income gets earned.",
+     "spoken": "Three point eight percent took public transportation. For many, a car is part of how income gets earned.",
+     "hero": "PLAN 6B",
+     "typed": "3.8%",
+     "gap_after": 0.45
+    },
+    {
+     "id": 77,
+     "text": "Still, a cost gap adds up. Take the used-car gap from before: $149 a month.",
+     "spoken": "Still, a cost gap adds up. Take the used-car gap from before: one hundred forty-nine dollars a month.",
+     "hero": "PLAN 6C: the set-aside piles",
+     "typed": "$149 / MO",
+     "gap_after": 0.35
+    },
+    {
+     "id": 78,
+     "text": "Set aside for five years, it's $8,914 before any growth, or about $9,849 at an assumed 4 percent a year.",
+     "spoken": "Set aside for five years, it's eight thousand, nine hundred fourteen dollars before any growth, or about nine thousand, eight hundred forty-nine at an assumed four percent a year.",
+     "hero": "PLAN 6C",
+     "typed": "0%: $8,914 · 4%: ≈ $9,849 · ASSUMED",
+     "gap_after": 0.35
+    },
+    {
+     "id": 79,
+     "text": "That's arithmetic, not a promise. Most of that pile is the money itself.",
+     "spoken": "That's arithmetic, not a promise. Most of that pile is the money itself.",
+     "hero": "PLAN 6C",
+     "typed": "ILLUSTRATION · NO FORECAST · NOT ADVICE",
+     "gap_after": 0.5
+    },
+    {
+     "id": 80,
+     "text": "Rules of thumb exist. A commonly cited one is called 20/4/10, and its versions differ.",
+     "spoken": "Rules of thumb exist. A commonly cited one is called twenty slash four slash ten, and its versions differ.",
+     "hero": "PLAN 6D: a commonly cited rule of thumb",
+     "typed": "20/4/10 · VERSIONS DIFFER",
+     "gap_after": 0.4
+    },
+    {
+     "id": 81,
+     "text": "As an illustration on these averages, its payment-only version points to a gross income of about $116,000 a year.",
+     "spoken": "As an illustration on these averages, its payment-only version points to a gross income of about one hundred sixteen thousand dollars a year.",
+     "hero": "PLAN 6D",
+     "typed": "≈ $116,000 · ILLUSTRATION",
+     "gap_after": 0.4
+    },
+    {
+     "id": 82,
+     "text": "That's above the average household's income before taxes.",
+     "spoken": "That's above the average household's income before taxes.",
+     "hero": "PLAN 6D",
+     "typed": "MEAN PRE-TAX INCOME $110,847 · BLS 2025",
+     "gap_after": 0.5
+    },
+    {
+     "id": 83,
+     "text": "So no rules here. Just questions worth asking.",
+     "spoken": "So no rules here. Just questions worth asking.",
+     "hero": "PLAN 6E: questions, not rules",
+     "typed": "QUESTIONS",
+     "gap_after": 0.45
+    },
+    {
+     "id": 84,
+     "text": "What's the total cost, not just the payment?",
+     "spoken": "What's the total cost, not just the payment?",
+     "hero": "PLAN 6E",
+     "typed": "TOTAL COST?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 85,
+     "text": "What's the total interest at each loan length?",
+     "spoken": "What's the total interest at each loan length?",
+     "hero": "PLAN 6E",
+     "typed": "TOTAL INTEREST?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 86,
+     "text": "What will the car be worth when the loan ends?",
+     "spoken": "What will the car be worth when the loan ends?",
+     "hero": "PLAN 6E",
+     "typed": "WORTH AT THE END?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 87,
+     "text": "What will insurance cost for this car and this driver?",
+     "spoken": "What will insurance cost for this car and this driver?",
+     "hero": "PLAN 6E",
+     "typed": "INSURANCE?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 88,
+     "text": "What do your own miles cost?",
+     "spoken": "What do your own miles cost?",
+     "hero": "PLAN 6E",
+     "typed": "YOUR MILES?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 89,
+     "text": "And how long will you keep it?",
+     "spoken": "And how long will you keep it?",
+     "hero": "PLAN 6F",
+     "typed": "HOW LONG?",
+     "gap_after": 3.0
+    },
+    {
+     "id": 90,
+     "text": "The payment people shop by was $773 a month.",
+     "spoken": "The payment people shop by was seven hundred seventy-three dollars a month.",
+     "hero": "PLAN finale: the hook's two tapes BIG",
+     "typed": "$773",
+     "gap_after": 0.4
+    },
+    {
+     "id": 91,
+     "text": "The full cost was $1,072, in six parts.",
+     "spoken": "The full cost was one thousand seventy-two dollars, in six parts.",
+     "hero": "PLAN finale: the $1,072 tape in six colours",
+     "typed": "$1,072 · SIX PARTS",
+     "gap_after": 0.45
+    },
+    {
+     "id": 92,
+     "text": "And the biggest part never sent a bill.",
+     "spoken": "And the biggest part never sent a bill.",
+     "hero": "PLAN finale: the depreciation block labelled; FOR EDUCATION ONLY",
+     "typed": "DEPRECIATION · FOR EDUCATION ONLY · NOT FINANCIAL ADVICE",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "NO NEW RESEARCH: every figure, date and quote comes from pipeline/specs/L045_car_true_cost_research.py and its sources.md (researched 1 Jan 2027); facts.py carries the research file's constants, functions, derived values and asserts VERBATIM (the MODEL BLOCK) and asserts every figure and rounding the voice says (the FILM BLOCK, line numbers in its comments).",
+  "TITLE: the research's TITLE_IDEA 'How Much Does a New Car Really Cost? $1,072 a Month' (51 characters): the searched question first (search = 35% of views, docs/analytics/2026-12-30.md), the gap paid by chapters II-III; $1,072 = AAA's $1,071.92 a month (Your Driving Costs 2026, released 15 Sep 2026: a new car, 5 years, 75,000 miles). Not one of the Shorts' titles (068/111, 031/102, 152).",
+  "HOOK: $773 = Experian's average new-car loan payment, Q3 2026 (State of the Automotive Finance Market, released 3 Dec 2026, slide 33). $1,072 = AAA's $12,863 a year / 12 = $1,071.92. Two different measures (the payment repays a loan; AAA's cost counts depreciation instead), never added. 1.39x = $1,071.92 / $773 (COMPUTED: 'almost forty percent more'). Depreciation = $4,422 of $12,863.50 = 34.4% ('about a third').",
+  "CHAPTER I: KBB ATP $51,091 (Nov 2026, Cox Automotive 9 Dec 2026; voice 'about fifty-one thousand', dated), $38,948 (Dec 2019, KBB 3 Jan 2020) and $47,077 (Dec 2021, KBB 11 Jan 2022), all as first published; +31.2% in dollars; CPI-U all items Dec 2019 256.974 -> Nov 2026 336.040 (+30.8%; BLS, read through the page tool): $50,932 and $56,742 in Nov 2026 dollars (COMPUTED); +0.3% and -10.0% after inflation. Experian average new payment Q3 2019 $553 -> Q3 2026 $773 (+39.8%, slide 34). Cox Automotive average used LISTING (asking) price $26,955, Nov 2026 (11 Dec 2026; voice 'about twenty-seven thousand', dated).",
+  "CHAPTERS II-VI (the plan; later stages build them): AAA's parts (insurance $2,098; fuel $2,598 = 17.32 cents x 15,000 at AAA's $4.152 a gallon; maintenance, repair, tires $1,759.50 = 11.73 cents x 15,000; finance $1,184; license, registration, taxes $802; depreciation $4,422); EIA regular gasoline Nov 2026 $3.820; AAA range $9,259-$16,449 and $10,992 / $14,799; AAA medium sedans EV / gas / hybrid; KBB depreciation table 84/72/61/52/45%; iSeeCars 41.8% (9.6-63.1%); Experian Q3 2026 loan $43,898 at 6.36% for 69.26 months, 35.47% over 72 months (29.04% in Q3 2024), 19.08% of new loan payments $1,000+; the LOAN_GRID (ILLUSTRATION, same rate every term): $1,038 / $856 / $735 / $649 and $5,936 / $7,464 / $9,022 / $10,609; BLS CE 2025: transportation 16.5%, $13,492, 1.9 vehicles; USED_5Y (ILLUSTRATION): $64,315 vs $55,401 / $59,800 / $64,199; Census ACS 2025 69.8% / 3.8%; GAP_SET_ASIDE (ILLUSTRATION, assumed 0% / 4%): $8,914 / $9,849; 20/4/10 payment-only income ~$116,000 vs the mean pre-tax income $110,847.",
+  "THE DATE RULE: every 'today' figure carries its date and source on screen (F.SRC_KBB, SRC_EXP, SRC_AAA, SRC_BLS, SRC_EIA, SRC_ACS, SRC_COX, SRC_CPI). TIME_SENSITIVE: KBB's price and Cox's used price are dated and ROUNDED in the voice; the screen has the exact figure 'AS FIRST PUBLISHED'. Chronology lint: after take 1 the only 4-digit years in `text` are 2025 (lines 62, 75).",
+  "LEFT OUT (research LEFT_OUT / CARE): Edmunds figures (SECOND) are not voiced; no brand, model, dealer, lender, insurer or app; no politics or causes for price moves; no 'loses 10% off the lot'; AAA 2026 vs 2025 not compared; no other countries.",
+  "PRONUNCIATION TEST (tools/long_film/L045/names.txt, names_test.log; Chatterbox + Whisper small.en / medium.en, beam 5): Triple A (heard AAA), Experian, Kelley Blue Book, Edmunds (medium 'Edmonds'), depreciation, amortization, sixty-nine months, per mile: right; 'iSeeCars' was heard 'Icy cars' / 'IC cars', 'Eye-See-Cars' was heard 'iSeeCars' by medium: spoken 'Eye-See-Cars'; 'twenty, four, ten' was heard '2410': spoken 'twenty slash four slash ten' (heard 20-4-10)."
+ ]
+}
