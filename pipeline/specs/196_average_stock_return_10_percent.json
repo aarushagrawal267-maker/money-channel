@@ -1,0 +1,130 @@
+{
+ "id": "196_average_stock_return_10_percent",
+ "film": true,
+ "format": "short",
+ "title": "Average Stock Market Return: 10%, but Rarely in One Year",
+ "description": "What is the average stock market return? From 1928 to 2025 the S&P 500, with dividends reinvested, compounded at about 10% a year (10.02%, before inflation), in the historical returns data kept by Aswath Damodaran at NYU Stern. But single years almost never land near that average: only 4 of those 98 years ended between 8% and 12% (1968, 1993, 2004 and 2016). 26 years lost money, and 36 gained more than 20%.\n\nThe lesson: an average return describes decades, not next year. Know the range behind it: from -43.8% (1931) to +52.6% (1954). Past returns don't predict future returns.\n\nThe numbers (S&P 500 total return with dividends, calendar years 1928-2025, nominal):\n- Compounded (geometric) average: 10.02% a year. $100 at the start of 1928 grew to about $1,157,009 by the end of 2025.\n- Simple (arithmetic) average of the 98 yearly returns: 11.85%. It is higher because ups and downs pull the compounded rate down.\n- Between 8.00% and 12.00%: 4 years. 1968 +10.81%, 1993 +9.97%, 2004 +10.74%, 2016 +11.77%. The nearest miss: 1959, +12.06%.\n- Below 0%: 26 years. Above 20%: 36 years. The other 32 years were between 0% and 8% (14) or 12% and 20% (18).\n- Wild years: 1928 +43.8%, 1931 -43.8%. Best year 1954 +52.6%, worst 1931.\n- Counts computed by us from the file's 98 yearly returns (1928-2025). Before 1957 the series uses the S&P 500's forerunner, S&P's 90-stock composite index (the S&P 500 launched on March 4, 1957). Damodaran usually adds the latest year in January; the file used here ends in 2025.\n- On screen, each bottle is one year, on the shelf of its return (4-point bands).\n\nSources:\n- Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded Jan 2, 2027)\n- Aswath Damodaran, NYU Stern, data page 'Historical Returns on Stocks, Bonds and Bills': https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\n- S&P Dow Jones Indices, 'Milestones timeline' (S&P 500 launched 4 Mar 1957; 90-stock index from 1926): https://www.spglobal.com/spdji/en/documents/additional-material/milestones-timeline.pdf\n\nEverything on screen (the cellar, the rack, the bottles, the signs and tags) is drawn for this video. No photographs.\n\nFor education only. Not financial advice.\n\n#StockMarket #Investing #SP500 #PersonalFinance #MoneyTips",
+ "tags": [
+  "average stock market return",
+  "average stock market return per year",
+  "s&p 500 average return",
+  "s&p 500 annual returns",
+  "stock market returns by year",
+  "historical stock market returns",
+  "average return of the stock market",
+  "10 percent return",
+  "compound annual return",
+  "damodaran",
+  "s&p 500 history",
+  "stock market",
+  "investing basics",
+  "personal finance",
+  "money tips"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Rentabilidad media de la bolsa: 10%, pero rara vez en un año",
+   "summary": "De 1928 a 2025, el S&P 500 con dividendos creció a un 10% anual compuesto (10,02%, antes de inflación), según los datos de Aswath Damodaran en NYU Stern. Pero solo 4 de esos 98 años terminaron entre el 8% y el 12%: 1968, 1993, 2004 y 2016. 26 años perdieron dinero y 36 ganaron más del 20%. Lección: un promedio describe décadas, no el próximo año; conoce el rango (de -43,8% en 1931 a +52,6% en 1954). Los rendimientos pasados no predicen los futuros. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "Retorno médio da bolsa: 10%, mas raramente em um ano só",
+   "summary": "De 1928 a 2025, o S&P 500 com dividendos rendeu 10% ao ano composto (10,02%, antes da inflação), segundo os dados de Aswath Damodaran na NYU Stern. Mas só 4 desses 98 anos terminaram entre 8% e 12%: 1968, 1993, 2004 e 2016. 26 anos perderam dinheiro e 36 ganharam mais de 20%. Lição: uma média descreve décadas, não o próximo ano; conheça a faixa (de -43,8% em 1931 a +52,6% em 1954). Retornos passados não preveem os futuros. Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "शेयर बाज़ार का औसत रिटर्न: 10%, पर एक साल में कभी-कभार",
+   "summary": "1928 से 2025 तक S&P 500 ने डिविडेंड समेत सालाना लगभग 10% चक्रवृद्धि रिटर्न दिया (10.02%, महंगाई से पहले), NYU Stern में Aswath Damodaran के आंकड़ों के अनुसार। पर 98 में से सिर्फ़ 4 साल 8% से 12% के बीच रहे: 1968, 1993, 2004 और 2016। 26 साल नुकसान में रहे और 36 साल 20% से ज़्यादा बढ़े। सबक: औसत दशकों को बताता है, अगले साल को नहीं; दायरा जानिए (1931 में -43.8% से 1954 में +52.6%)। पिछला रिटर्न भविष्य का संकेत नहीं है। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Rata-rata return pasar saham: 10%, tapi jarang dalam setahun",
+   "summary": "Dari 1928 sampai 2025, S&P 500 dengan dividen tumbuh sekitar 10% per tahun secara majemuk (10,02%, sebelum inflasi), menurut data Aswath Damodaran di NYU Stern. Tapi hanya 4 dari 98 tahun itu berakhir antara 8% dan 12%: 1968, 1993, 2004 dan 2016. 26 tahun merugi dan 36 tahun naik lebih dari 20%. Pelajaran: rata-rata menggambarkan puluhan tahun, bukan tahun depan; kenali rentangnya (dari -43,8% pada 1931 hingga +52,6% pada 1954). Return masa lalu tidak memprediksi masa depan. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Mittlere Aktienmarktrendite: 10 %, aber selten in einem Jahr",
+   "summary": "Von 1928 bis 2025 wuchs der S&P 500 mit Dividenden um rund 10 % pro Jahr (10,02 %, vor Inflation), laut den Daten von Aswath Damodaran an der NYU Stern. Doch nur 4 dieser 98 Jahre endeten zwischen 8 % und 12 %: 1968, 1993, 2004 und 2016. 26 Jahre brachten Verluste, 36 mehr als 20 %. Lektion: Ein Durchschnitt beschreibt Jahrzehnte, nicht das nächste Jahr; kenne die Spanne (von -43,8 % 1931 bis +52,6 % 1954). Vergangene Renditen sagen künftige nicht voraus. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Rendement moyen de la Bourse : 10 %, mais rarement en un an",
+   "summary": "De 1928 à 2025, le S&P 500 dividendes compris a progressé d'environ 10 % par an en composé (10,02 %, avant inflation), selon les données d'Aswath Damodaran à NYU Stern. Mais seules 4 de ces 98 années ont fini entre 8 % et 12 % : 1968, 1993, 2004 et 2016. 26 années ont perdu de l'argent et 36 ont gagné plus de 20 %. Leçon : une moyenne décrit des décennies, pas l'année prochaine ; connaissez la fourchette (de -43,8 % en 1931 à +52,6 % en 1954). Les rendements passés ne prédisent pas les futurs. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "10%",
+  "line": "Average stock market return",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "What do stocks return on average? You'll hear: about ten percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "NYU Stern's S and P five hundred data, nineteen twenty-eight to twenty twenty-five, agrees:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "With dividends, before inflation, it compounded at ten percent a year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "But look year by year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Only four of those ninety-eight years ended between eight and twelve percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Nineteen sixty-eight, nineteen ninety-three, two thousand four, and twenty sixteen.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Twenty-six years lost money.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Thirty-six gained more than twenty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "The average is real, but the years behind it are wild:",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "up forty-three point eight percent in nineteen twenty-eight, down forty-three point eight percent in nineteen thirty-one.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "An average describes decades, not next year.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So know the range behind the average.",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "title": "Average Stock Market Return: 10%, but Rarely in One Year",
+ "takes": [
+  {
+   "take": "T01_data",
+   "lines": [
+    {
+     "id": 1,
+     "text": "What do stocks return on average? You'll hear: about 10% a year.",
+     "spoken": "What do stocks return on average? You'll hear: about ten percent a year.",
+     "hero": "frame 0, THE CHALK CELLAR BY CANDLELIGHT: an oak plank branded S&P 500 · 1928-2025 / AVERAGE STOCK / MARKET RETURN? over a big oak barrel head branded 10% A YEAR, a cream tag COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION, a smaller plank HOW MANY YEARS CAME CLOSE?",
+     "typed": "S&P 500 · 1928–2025 · AVERAGE STOCK · MARKET RETURN? · 10% · A YEAR · COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION · HOW MANY YEARS CAME CLOSE?",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "NYU Stern's S&P 500 data, 1928 to 2025, agrees:",
+     "spoken": "NYU Stern's S and P five hundred data, nineteen twenty-eight to twenty twenty-five, agrees:",
+     "hero": "down to a wine crate end: NYU STERN brands on (tag ASWATH DAMODARAN · HISTRETSP.XLS · DATA TO 2025), then S&P 500 and 1928 TO 2025 on the words; tag S&P 500 · BEFORE 1957 ITS 90-STOCK FORERUNNER · DIVIDENDS INCLUDED",
+     "typed": "NYU STERN · ASWATH DAMODARAN · HISTRETSP.XLS · DATA TO 2025 · S&P 500 · 1928–2025 · S&P 500 · BEFORE 1957 ITS 90-STOCK FORERUNNER · DIVIDENDS INCLUDED",
+     "gap_after": 0.15
+    },
+    {
+     "id": 3,
+     "text": "With dividends, before inflation, it compounded at 10% a year.",
+     "spoken": "With dividends, before inflation, it compounded at ten percent a year.",
+     "hero": "the second crate end: WITH DIVIDENDS, BEFORE INFLATION brand on, then COMPOUNDED 10.0% A YEAR on 'ten'; small print SIMPLE AVERAGE OF THE 98 YEARS: 11.85%. UPS AND DOWNS PULL THE COMPOUNDED RATE LOWER.",
+     "typed": "WITH DIVIDENDS · BEFORE INFLATION · COMPOUNDED · 10.0% · A YEAR · SIMPLE AVERAGE OF THE 98 YEARS: 11.85%. · UPS AND DOWNS PULL THE COMPOUNDED RATE LOWER.",
+     "gap_after": 0.35
+    },
+    {
+     "id": 4,
+     "text": "But look year by year.",
+     "spoken": "But look year by year.",
+     "hero": "across to the rack, TO SCALE: a tall oak wine rack, 25 shelves of 4-point return bands (brass plates -44 TO -40% ... 52 TO 56%); 98 bottles slide in one by one, 1928 to 2025, each capsule stamped with its year (red wax for a loss, gold foil above 20%); header ONE BOTTLE = ONE YEAR",
+     "typed": "ONE BOTTLE = ONE YEAR · S&P 500 · 1928–2025 · 98 YEARS · EACH SHELF = A 4-POINT BAND OF RETURN · SHELF PLATES −44 TO −40% ... 52 TO 56%",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "Only 4 of those 98 years ended between 8% and 12%.",
+     "spoken": "Only four of those ninety-eight years ended between eight and twelve percent.",
+     "hero": "in on the 8 TO 12% shelf: its plate and four capsules light, a branded oak slat 4 OF 98 drops into the empty cubbies beside them on 'four'",
+     "typed": "4 OF 98",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "1968, 1993, 2004 and 2016.",
+     "spoken": "Nineteen sixty-eight, nineteen ninety-three, two thousand four, and twenty sixteen.",
+     "hero": "closer on the four bottles (the rest of the rack in shadow): each capsule lights on its year, the year stamped on it: 1968, 1993, 2004, 2016",
+     "typed": "(the years stamped on the four capsules)",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "26 years lost money.",
+     "spoken": "Twenty-six years lost money.",
+     "hero": "down the rack below the 0% rail: the 26 red-wax bottles glint; branded board 26 / YEARS BELOW 0%",
+     "typed": "26 · YEARS BELOW 0%",
+     "gap_after": 0.2
+    },
+    {
+     "id": 8,
+     "text": "36 gained more than 20%.",
+     "spoken": "Thirty-six gained more than twenty percent.",
+     "hero": "up above the +20% rail: the 36 gold-foil bottles glint; branded board 36 / YEARS ABOVE 20%",
+     "typed": "36 · YEARS ABOVE 20%",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "The average is real, but the years behind it are wild:",
+     "spoken": "The average is real, but the years behind it are wild:",
+     "hero": "back across to the frame-0 barrel head (10% A YEAR, its tag COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION): the average is real; on 'wild' the camera leaves for the top of the rack",
+     "typed": "(the hook's barrel head again)",
+     "gap_after": 0.15
+    },
+    {
+     "id": 10,
+     "text": "up 43.8% in 1928, down 43.8% in 1931.",
+     "spoken": "up forty-three point eight percent in nineteen twenty-eight, down forty-three point eight percent in nineteen thirty-one.",
+     "hero": "up to the 40 TO 44% shelf: a tag on the 1928 bottle +43.8%; then a whip down to the bottom shelf: a tag on the 1931 bottle −43.8%",
+     "typed": "1928 +43.8% · 1931 −43.8%",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T02_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "An average describes decades, not next year.",
+     "spoken": "An average describes decades, not next year.",
+     "hero": "across to an oak plank: THE 10.0% SUMS UP / 98 YEARS brand on, then NOT A FORECAST FOR NEXT YEAR",
+     "typed": "THE 10.0% SUMS UP · 98 YEARS · NOT A FORECAST FOR NEXT YEAR",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "So know the range behind the average.",
+     "spoken": "So know the range behind the average.",
+     "hero": "on the same plank: THE RANGE BEHIND 10.0% and −43.8% TO +52.6% brand on, a tag 1931 TO 1954 · WORST AND BEST YEAR, 1928-2025; then the camera glides home to the frame-0 hook (the loop into line 1)",
+     "typed": "THE RANGE BEHIND 10.0% · −43.8% TO +52.6% · 1931 TO 1954 · WORST AND BEST YEAR, 1928–2025",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Hook 'about 10% a year': the compounded (geometric) average of the S&P 500 with dividends, 1928-2025 = 10.0177% a year, rebuilt in facts.py from the file's 98 yearly returns (file's own figure 10.0177%). Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027). Framed as what people hear; the on-screen tag says COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION. Damodaran's January 2027 update (data to 2026) was not online on 2 Jan 2027.",
+  "NYU Stern data, S&P 500, 1928 to 2025: Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027), sheet 'Returns by year', column 'S&P 500 (includes dividends)', years 1928-2025 (98). File last modified 24 Aug 2026. Before 1957: Damodaran's notes: 'I use the S&P 500, which was created in 1957, and then back fill the data using other indices of large market cap companies that existed prior.' S&P Dow Jones Indices, 'Milestones timeline' (S&P 500 launched 4 Mar 1957; 90-stock index from 1926): https://www.spglobal.com/spdji/en/documents/additional-material/milestones-timeline.pdf: the S&P 500 launched 4 Mar 1957; its forerunner from 1926 was S&P's 90-stock composite (the raw index levels in the file, 24.35 at end-1928 ... 46.67 at end-1956, run as one series into the S&P 500).",
+  "Compounded 10.0% a year with dividends, before inflation: geometric average 10.0177% (asserted = file row 'Geometric Average Historical Return' 1928-2025); nominal (the file also has a separate real-returns sheet, not used). $100 at the start of 1928 -> $1,157,009 at the end of 2025 (file column; asserted = product of the 98 returns). Simple (arithmetic) average 11.8547% = 11.85% (asserted = file row 'Arithmetic Average Historical Return'); small print only, labelled simple average.",
+  "Year by year: the rack shows all 98 years, one bottle each, in 25 shelves of 4 percentage points aligned so that 8% to 12% is one shelf (-44 to -40% ... +52 to +56%); each year sits in the shelf holding its return (asserted in facts.py: every year exactly once, none within 0.02 points of a shelf edge). Bottles are in year order within a shelf. Red wax = a year below 0%, gold foil = above 20%.",
+  "Only 4 of 98 between 8% and 12%: boundary rule 8.00% <= r <= 12.00% on the file's unrounded returns: [1968, 1993, 2004, 2016]; nearest miss 1959 at +12.06%. Computed 2 Jan 2027 from Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027).",
+  "The four years: 1968 +10.81%, 1993 +9.97%, 2004 +10.74%, 2016 +11.77% (file values, 2 decimals). Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027).",
+  "26 years lost money: returns below 0% (with dividends), counted from the 98 yearly returns: 26. No year is exactly 0. Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027).",
+  "36 gained more than 20%: returns above 20.00%, counted: 36. Nearest: 1982 +20.42%, 1999 +20.89% (in). Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027).",
+  "The average is real: the compounded 10.0% is what $100 grew at over 1928-2025 (file column 'Value of $100 invested at start of 1928'); the years behind it are spread from -43.84% to +52.56% (the rack).",
+  "Wild years: 1928 +43.81% and 1931 −43.84% (file values; said and shown to one decimal: +43.8%, minus 43.8%). Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027).",
+  "Lesson (the film's, not a source's): an average return describes many years together, not what the next year will do. Damodaran's FAQ: 'The returns, especially on stocks and bonds, are noisy, with up years and down years. The averages that have been computed come with error.' On screen all film long: 'Past returns don't predict future returns. For education only. Not financial advice.'",
+  "The range 1928-2025: worst year 1931 −43.84%, best year 1954 +52.56% (asserted min and max of the 98 returns). Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year'; file updated 24 Aug 2026, data 1928-2025): https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls (downloaded 2 Jan 2027). Loops into line 1. Not financial advice."
+ ]
+}

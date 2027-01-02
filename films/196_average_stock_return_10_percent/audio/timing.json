@@ -1,0 +1,116 @@
+{
+  "total_duration": 42.104,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_data",
+      "caption": "What do stocks return on average? You'll hear: about 10% a year.",
+      "vo": "What do stocks return on average? You'll hear: about ten percent a year.",
+      "start": 0.3,
+      "end": 4.312,
+      "duration": 4.012
+    },
+    {
+      "id": 2,
+      "scene": "T01_data",
+      "caption": "NYU Stern's S&P 500 data, 1928 to 2025, agrees:",
+      "vo": "NYU Stern's S and P five hundred data, nineteen twenty-eight to twenty twenty-five, agrees:",
+      "start": 4.612,
+      "end": 9.17,
+      "duration": 4.558
+    },
+    {
+      "id": 3,
+      "scene": "T01_data",
+      "caption": "With dividends, before inflation, it compounded at 10% a year.",
+      "vo": "With dividends, before inflation, it compounded at ten percent a year.",
+      "start": 9.32,
+      "end": 12.854,
+      "duration": 3.534
+    },
+    {
+      "id": 4,
+      "scene": "T01_data",
+      "caption": "But look year by year.",
+      "vo": "But look year by year.",
+      "start": 13.204,
+      "end": 14.841,
+      "duration": 1.637
+    },
+    {
+      "id": 5,
+      "scene": "T01_data",
+      "caption": "Only 4 of those 98 years ended between 8% and 12%.",
+      "vo": "Only four of those ninety-eight years ended between eight and twelve percent.",
+      "start": 15.091,
+      "end": 18.499,
+      "duration": 3.408
+    },
+    {
+      "id": 6,
+      "scene": "T01_data",
+      "caption": "1968, 1993, 2004 and 2016.",
+      "vo": "Nineteen sixty-eight, nineteen ninety-three, two thousand four, and twenty sixteen.",
+      "start": 18.749,
+      "end": 23.324,
+      "duration": 4.575
+    },
+    {
+      "id": 7,
+      "scene": "T01_data",
+      "caption": "26 years lost money.",
+      "vo": "Twenty-six years lost money.",
+      "start": 23.624,
+      "end": 25.233,
+      "duration": 1.609
+    },
+    {
+      "id": 8,
+      "scene": "T01_data",
+      "caption": "36 gained more than 20%.",
+      "vo": "Thirty-six gained more than twenty percent.",
+      "start": 25.433,
+      "end": 27.215,
+      "duration": 1.782
+    },
+    {
+      "id": 9,
+      "scene": "T01_data",
+      "caption": "The average is real, but the years behind it are wild:",
+      "vo": "The average is real, but the years behind it are wild:",
+      "start": 27.515,
+      "end": 30.224,
+      "duration": 2.709
+    },
+    {
+      "id": 10,
+      "scene": "T01_data",
+      "caption": "up 43.8% in 1928, down 43.8% in 1931.",
+      "vo": "up forty-three point eight percent in nineteen twenty-eight, down forty-three point eight percent in nineteen thirty-one.",
+      "start": 30.374,
+      "end": 35.532,
+      "duration": 5.158
+    },
+    {
+      "id": 11,
+      "scene": "T02_lesson",
+      "caption": "An average describes decades, not next year.",
+      "vo": "An average describes decades, not next year.",
+      "start": 35.932,
+      "end": 38.927,
+      "duration": 2.995
+    },
+    {
+      "id": 12,
+      "scene": "T02_lesson",
+      "caption": "So know the range behind the average.",
+      "vo": "So know the range behind the average.",
+      "start": 39.177,
+      "end": 40.904,
+      "duration": 1.727
+    }
+  ]
+}

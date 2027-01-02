@@ -1,0 +1,20 @@
+# Average Stock Market Return: 10%, but Rarely in One Year: beat table
+
+12 lines, 0:42.1 total, timed to audio/timing.json.
+
+Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
+
+| # | Start | Len | Narration | Hero on screen | Typed |
+|---|---|---|---|---|---|
+| 1 | 0:00.3 | 4.0s | What do stocks return on average? You'll hear: about 10% a year. | frame 0, THE CHALK CELLAR BY CANDLELIGHT: an oak plank branded S&P 500 · 1928-2025 / AVERAGE STOCK / MARKET RETURN? over a big oak barrel head branded 10% A YEAR, a cream tag COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION, a smaller plank HOW MANY YEARS CAME CLOSE? | S&P 500 · 1928–2025 · AVERAGE STOCK · MARKET RETURN? · 10% · A YEAR · COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION · HOW MANY YEARS CAME CLOSE? |
+| 2 | 0:04.6 | 4.6s | NYU Stern's S&P 500 data, 1928 to 2025, agrees: | down to a wine crate end: NYU STERN brands on (tag ASWATH DAMODARAN · HISTRETSP.XLS · DATA TO 2025), then S&P 500 and 1928 TO 2025 on the words; tag S&P 500 · BEFORE 1957 ITS 90-STOCK FORERUNNER · DIVIDENDS INCLUDED | NYU STERN · ASWATH DAMODARAN · HISTRETSP.XLS · DATA TO 2025 · S&P 500 · 1928–2025 · S&P 500 · BEFORE 1957 ITS 90-STOCK FORERUNNER · DIVIDENDS INCLUDED |
+| 3 | 0:09.3 | 3.5s | With dividends, before inflation, it compounded at 10% a year. | the second crate end: WITH DIVIDENDS, BEFORE INFLATION brand on, then COMPOUNDED 10.0% A YEAR on 'ten'; small print SIMPLE AVERAGE OF THE 98 YEARS: 11.85%. UPS AND DOWNS PULL THE COMPOUNDED RATE LOWER. | WITH DIVIDENDS · BEFORE INFLATION · COMPOUNDED · 10.0% · A YEAR · SIMPLE AVERAGE OF THE 98 YEARS: 11.85%. · UPS AND DOWNS PULL THE COMPOUNDED RATE LOWER. |
+| 4 | 0:13.2 | 1.6s | But look year by year. | across to the rack, TO SCALE: a tall oak wine rack, 25 shelves of 4-point return bands (brass plates -44 TO -40% ... 52 TO 56%); 98 bottles slide in one by one, 1928 to 2025, each capsule stamped with its year (red wax for a loss, gold foil above 20%); header ONE BOTTLE = ONE YEAR | ONE BOTTLE = ONE YEAR · S&P 500 · 1928–2025 · 98 YEARS · EACH SHELF = A 4-POINT BAND OF RETURN · SHELF PLATES −44 TO −40% ... 52 TO 56% |
+| 5 | 0:15.1 | 3.4s | Only 4 of those 98 years ended between 8% and 12%. | in on the 8 TO 12% shelf: its plate and four capsules light, a branded oak slat 4 OF 98 drops into the empty cubbies beside them on 'four' | 4 OF 98 |
+| 6 | 0:18.7 | 4.6s | 1968, 1993, 2004 and 2016. | closer on the four bottles (the rest of the rack in shadow): each capsule lights on its year, the year stamped on it: 1968, 1993, 2004, 2016 | (the years stamped on the four capsules) |
+| 7 | 0:23.6 | 1.6s | 26 years lost money. | down the rack below the 0% rail: the 26 red-wax bottles glint; branded board 26 / YEARS BELOW 0% | 26 · YEARS BELOW 0% |
+| 8 | 0:25.4 | 1.8s | 36 gained more than 20%. | up above the +20% rail: the 36 gold-foil bottles glint; branded board 36 / YEARS ABOVE 20% | 36 · YEARS ABOVE 20% |
+| 9 | 0:27.5 | 2.7s | The average is real, but the years behind it are wild: | back across to the frame-0 barrel head (10% A YEAR, its tag COMPOUNDED · DIVIDENDS INCLUDED · BEFORE INFLATION): the average is real; on 'wild' the camera leaves for the top of the rack | (the hook's barrel head again) |
+| 10 | 0:30.4 | 5.2s | up 43.8% in 1928, down 43.8% in 1931. | up to the 40 TO 44% shelf: a tag on the 1928 bottle +43.8%; then a whip down to the bottom shelf: a tag on the 1931 bottle −43.8% | 1928 +43.8% · 1931 −43.8% |
+| 11 | 0:35.9 | 3.0s | An average describes decades, not next year. | across to an oak plank: THE 10.0% SUMS UP / 98 YEARS brand on, then NOT A FORECAST FOR NEXT YEAR | THE 10.0% SUMS UP · 98 YEARS · NOT A FORECAST FOR NEXT YEAR |
+| 12 | 0:39.2 | 1.7s | So know the range behind the average. | on the same plank: THE RANGE BEHIND 10.0% and −43.8% TO +52.6% brand on, a tag 1931 TO 1954 · WORST AND BEST YEAR, 1928-2025; then the camera glides home to the frame-0 hook (the loop into line 1) | THE RANGE BEHIND 10.0% · −43.8% TO +52.6% · 1931 TO 1954 · WORST AND BEST YEAR, 1928–2025 |
