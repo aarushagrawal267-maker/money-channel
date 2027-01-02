@@ -3631,5 +3631,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "190_social_security_tax_cap_192300",
+    "video_id": "NHf0mfYt1tk",
+    "url": "https://youtu.be/NHf0mfYt1tk",
+    "title": "Social Security Tax Limit 2027: It Stops at $192,300",
+    "uploaded_at": "2027-01-02T08:46:50Z",
+    "publish_at": "2027-01-24T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
