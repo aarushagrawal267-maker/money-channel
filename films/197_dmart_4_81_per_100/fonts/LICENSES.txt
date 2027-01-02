@@ -1,0 +1,8 @@
+Fonts used by 197_dmart_4_81_per_100 (all free to use in video):
+paint.ttf: Anek Latin, static instance wdth 75 / wght 800 (Condensed ExtraBold; made with fontTools varLib.instancer from AnekLatin[wdth,wght].ttf), Copyright 2022 The Anek Project Authors (Ek Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/aneklatin/AnekLatin%5Bwdth,wght%5D.ttf (floor-paint words and figures: the question, Rs 4.81, Rs 66,968, 500, EDLC / EDLP, the days, the lesson)
+paintm.ttf: Anek Latin, static instance wdth 75 / wght 700 (same source and licence) (installed, not used on screen)
+lab.ttf: Anek Latin, static instance wdth 75 / wght 600 (same source and licence) (the list labels, barcode labels, the yellow ROUNDED sticker)
+labs.ttf: Anek Latin, static instance wdth 75 / wght 500 (same source and licence) (the fixed source and disclaimer lines)
+quote.ttf: Source Serif 4, static instance opsz 20 / wght 500 (made with fontTools varLib.instancer from SourceSerif4[opsz,wght].ttf), Copyright 2014-2021 Adobe (https://www.adobe.com/), with Reserved Font Name 'Source', SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/SourceSerif4%5Bopsz,wght%5D.ttf (the typed clipboard page quoting the BRSR)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1 (fetched by get_fonts.py; captions fallback role)
+hand.ttf: Homemade Apple, Apache License 2.0 (fetched by get_fonts.py; not used on screen)

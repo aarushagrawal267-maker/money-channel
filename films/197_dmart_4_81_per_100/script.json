@@ -1,0 +1,145 @@
+{
+ "title": "How DMart Makes Money: ₹4.81 Profit on Every ₹100",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "₹4.81 from every ₹100 of sales: that's what DMart kept.",
+     "spoken": "Four rupees eighty-one from every hundred rupees of sales: that's what DMart kept.",
+     "hero": "frame 0, THE CRATE FLOOR AT NIGHT: a distribution centre's concrete floor from straight above under cool high-bay light; painted in white floor paint HOW DOES / DMART MAKE MONEY?, in signal yellow ₹4.81 with PER ₹100 OF SALES; under it a 10 x 10 block of plastic crates (1 CRATE = ₹1) where only the last 4.81 crates are yellow; a barcode label 1 CRATE = ₹1 · FY2025-26",
+     "typed": "HOW DOES · DMART MAKE MONEY? · ₹4.81 · PER ₹100 OF SALES · 1 CRATE = ₹1 · FY2025-26",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_scale",
+   "lines": [
+    {
+     "id": 2,
+     "text": "In the year to March 2026, sales were nearly ₹67,000 crore.",
+     "spoken": "In the year to March twenty twenty-six, sales were nearly sixty-seven thousand crore rupees.",
+     "hero": "a whip right to cluster B: REVENUE FROM OPERATIONS painted; ₹??,??? CRORE in unpainted stencil until 'sixty-seven', then ₹66,968 CRORE rolls on in yellow paint; FY2025-26 · YEAR TO 31 MAR 2026; label AVENUE SUPERMARTS (DMART) / STANDALONE · AUDITED / NSE FILING · 2 MAY 2026",
+     "typed": "REVENUE FROM OPERATIONS · ₹66,968 CRORE · FY2025-26 · YEAR TO 31 MAR 2026 · AVENUE SUPERMARTS (DMART) · STANDALONE · AUDITED · NSE FILING · 2 MAY 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "It ended that year with 500 stores.",
+     "spoken": "It ended that year with five hundred stores.",
+     "hero": "down to 500 painted big, STORES AT 31 MAR 2026, and a 25 x 20 field of 500 small yellow floor dots (1 DOT = 1 STORE) filling row by row; BRSR FY2025-26 · NSE, 23 JUL 2026",
+     "typed": "500 · STORES AT 31 MAR 2026 · 1 DOT = 1 STORE · BRSR FY2025-26 · NSE, 23 JUL 2026",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_split",
+   "lines": [
+    {
+     "id": 4,
+     "text": "About ₹85.70 of every ₹100 paid for the goods.",
+     "spoken": "About eighty-five rupees seventy of every hundred paid for the goods.",
+     "hero": "back to the crate block: on 'eighty-five' the first 85.70 crates take a slate-grey tint, row by row; under the block the painted list starts: COST OF GOODS SOLD ₹85.70; a ROUNDED tag",
+     "typed": "COST OF GOODS SOLD · ₹85.70 · ROUNDED · EACH PART ROUNDED TO THE PAISA",
+     "gap_after": 0.2
+    },
+    {
+     "id": 5,
+     "text": "Staff, ₹2.02. Other running costs, ₹4.43.",
+     "spoken": "Staff, two rupees two. Other running costs, four forty-three.",
+     "hero": "rows nine and ten: 2.02 crates turn blue on 'two' (EMPLOYEE BENEFITS ₹2.02), then 4.43 crates turn orange on 'four' (OTHER EXPENSES ₹4.43)",
+     "typed": "EMPLOYEE BENEFITS · ₹2.02 · OTHER EXPENSES · ₹4.43",
+     "gap_after": 0.2
+    },
+    {
+     "id": 6,
+     "text": "Depreciation and interest, ₹1.59. Tax, ₹1.63.",
+     "spoken": "Depreciation and interest, one fifty-nine. Tax, one sixty-three.",
+     "hero": "1.59 crates turn violet (DEPRECIATION + FINANCE COSTS ₹1.59), 1.63 turn red (TAX ₹1.63)",
+     "typed": "DEPRECIATION + FINANCE COSTS · ₹1.59 · TAX · ₹1.63",
+     "gap_after": 0.2
+    },
+    {
+     "id": 7,
+     "text": "With a little other income, ₹4.81 was left.",
+     "spoken": "With a little other income, four eighty-one was left.",
+     "hero": "a 0.19-crate sliver of yellow slides in beside the block (OTHER INCOME +₹0.19); the 4.62 yellow crates plus the sliver pulse: NET PROFIT ₹4.81",
+     "typed": "OTHER INCOME · +₹0.19 · NET PROFIT · ₹4.81",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T04_plan",
+   "lines": [
+    {
+     "id": 8,
+     "text": "It calls its plan \"Every Day Low Cost, Every Day Low Price\".",
+     "spoken": "It calls its plan Every Day Low Cost, Every Day Low Price.",
+     "hero": "down to cluster D: EDLC / EDLP painted big; a clipboard with the BRSR's own sentence (a recreation): …offering low prices on an everyday basis by achieving low procurement and operations cost rather than as special promotion… (BRSR FY2025-26, P. 89 · RECREATION)",
+     "typed": "EDLC / EDLP · ITS STRATEGY · BRSR FY2025-26 · BRSR FY2025-26, P. 89 · RECREATION",
+     "gap_after": 0.2
+    },
+    {
+     "id": 9,
+     "text": "Low buying and running costs, not special sales.",
+     "spoken": "Low buying and running costs, not special sales.",
+     "hero": "yellow marker highlights 'low procurement and operations cost' on 'costs', then 'rather than as special promotion' on 'special'",
+     "typed": "",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T05_turn",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Goods sold through in about 36 days.",
+     "spoken": "Goods sold through in about thirty-six days.",
+     "hero": "across to cluster E: a floor calendar (7 columns, 1 SQUARE = 1 DAY): 36 squares fill with grey crate-tint; STOCK AT 31 MAR 2026 ≈36 DAYS; INVENTORY ₹5,630 CR ÷ COST OF GOODS ₹57,391 CR × 365",
+     "typed": "STOCK AT 31 MAR 2026 · ≈36 DAYS · INVENTORY ₹5,630 CR ÷ COST OF GOODS ₹57,391 CR × 365 · 1 SQUARE = 1 DAY · YEAR-END BALANCES",
+     "gap_after": 0.2
+    },
+    {
+     "id": 11,
+     "text": "At year-end, it owed suppliers only about 8 days of purchases.",
+     "spoken": "At year-end, it owed suppliers only about eight days of purchases.",
+     "hero": "below it a second calendar: 8 squares fill in blue; TRADE PAYABLES AT 31 MAR 2026 ≈8 DAYS; TRADE PAYABLES ₹1,273 CR ÷ PURCHASES ₹58,216 CR × 365",
+     "typed": "TRADE PAYABLES AT 31 MAR 2026 · ≈8 DAYS · TRADE PAYABLES ₹1,273 CR ÷ PURCHASES ₹58,216 CR × 365",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "DMart's numbers show a thin margin can build a big business when money turns fast.",
+     "spoken": "DMart's numbers show a thin margin can build a big business when money turns fast.",
+     "hero": "LOW MARGIN / + HIGH TURNOVER painted at the bottom; the camera swoops out over the whole floor and glides home to the frame-0 hook (the loop into line 1)",
+     "typed": "LOW MARGIN · + HIGH TURNOVER · READ FROM THE FY2025-26 FILINGS · HOW DOES DMART MAKE MONEY?",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Rs 4.81 per Rs 100, FY2025-26 standalone: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: net profit Rs 3,22,393 lakh / revenue from operations Rs 66,96,803 lakh x 100 = 4.814 -> Rs 4.81 (asserted in facts.py). 'DMart' = Avenue Supermarts Ltd, which runs the DMart stores; STANDALONE results (no consolidated figure used).",
+  "Revenue Rs 66,968 crore in the year to 31 Mar 2026: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: 66,96,803 lakh = Rs 66,968.03 crore; spoken 'nearly sixty-seven thousand crore' (67,000 - 66,968 = 32 crore), shown exactly as Rs 66,968 CRORE.",
+  "500 stores at 31 Mar 2026: Avenue Supermarts Ltd, Business Responsibility and Sustainability Report FY 2025-26 (Annual Report FY 2025-26, pp. 85, 89, 119; filed on NSE) (July 23, 2026): https://nsearchives.nseindia.com/corporate/DMART_23072026180842_ASLBRSR202526.pdf: p. 85 'Number of Stores 500'; p. 119 'a standalone entity as on 31 March 2026, covering 500 stores'. Past tense only. No later (31 Dec 2026) count: no primary found on 2 Jan 2027.",
+  "Rs 85.70 for the goods: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: cost of goods sold = purchases 58,21,611 + change in inventories (82,499) = 57,39,112 lakh = 85.70% of revenue. Parts are rounded to the paisa and do not add exactly (95.37 + 4.81 = 100.18 vs 100.19): a ROUNDED tag is on screen.",
+  "Staff Rs 2.02, other running costs Rs 4.43: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: employee benefit expense 1,35,242 lakh (2.02%); other expenses 2,96,927 lakh (4.43%).",
+  "Depreciation and interest Rs 1.59, tax Rs 1.63: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: depreciation and amortisation 93,481 lakh (1.40%) + finance costs 12,993 lakh (0.19%) = 1.59%; total tax expense 1,09,457 lakh (1.63%).",
+  "Other income and Rs 4.81 left: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: other income 12,802 lakh (0.19%); exact check 100 + 0.191 - 95.377 = 4.814 (asserted). TO SCALE: 1 crate = Rs 1: 95.38 crates of costs and tax, 4.62 crates + a 0.19-crate sliver of other income = 4.81 kept.",
+  "'Every Day Low Cost / Every Day Low Price': Avenue Supermarts Ltd, Business Responsibility and Sustainability Report FY 2025-26 (Annual Report FY 2025-26, pp. 85, 89, 119; filed on NSE) (July 23, 2026): https://nsearchives.nseindia.com/corporate/DMART_23072026180842_ASLBRSR202526.pdf, p. 89: 'Value Retailing: Our business model is based on the concept of offering value retailing to our customers using the Every Day Low Cost / Every Day Low Price (EDLC/EDLP) strategy.' The clipboard quotes p. 89 exactly (with ellipses) and is labelled RECREATION.",
+  "Low buying and running costs, not special sales: Avenue Supermarts Ltd, Business Responsibility and Sustainability Report FY 2025-26 (Annual Report FY 2025-26, pp. 85, 89, 119; filed on NSE) (July 23, 2026): https://nsearchives.nseindia.com/corporate/DMART_23072026180842_ASLBRSR202526.pdf, p. 89: 'The EDLC/EDLP strategy is based on offering low prices on an everyday basis by achieving low procurement and operations cost rather than as special promotion limited to certain products or to a particular day, week or any other specific period in the year.'",
+  "About 36 days: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: inventories at 31 Mar 2026 5,63,044 lakh / cost of goods sold 57,39,112 lakh x 365 = 35.8 days (year-end balance, so 'about'; method in the description).",
+  "About 8 days: Avenue Supermarts Ltd, financial results for the quarter and year ended 31 March 2026 (standalone, audited; Integrated Filing, iXBRL on NSE; board meeting 2 May 2026) (May 2, 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html: trade payables at 31 Mar 2026 1,27,344 lakh (all current) / purchases 58,21,611 lakh x 365 = 8.0 days (year-end balance, so 'about'; method in the description).",
+  "Lesson (descriptive, the film's reading of the two figures above, not a rule for every business): a Rs 4.81 margin on a big, fast-turning business. Loops into line 1. Not financial advice."
+ ]
+}

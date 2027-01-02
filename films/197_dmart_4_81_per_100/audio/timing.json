@@ -1,0 +1,116 @@
+{
+  "total_duration": 43.145,
+  "lead_in": 0.3,
+  "tail_out": 1.5,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "\u20b94.81 from every \u20b9100 of sales: that's what DMart kept.",
+      "vo": "Four rupees eighty-one from every hundred rupees of sales: that's what DMart kept.",
+      "start": 0.3,
+      "end": 4.643,
+      "duration": 4.343
+    },
+    {
+      "id": 2,
+      "scene": "T02_scale",
+      "caption": "In the year to March 2026, sales were nearly \u20b967,000 crore.",
+      "vo": "In the year to March twenty twenty-six, sales were nearly sixty-seven thousand crore rupees.",
+      "start": 4.943,
+      "end": 9.495,
+      "duration": 4.553
+    },
+    {
+      "id": 3,
+      "scene": "T02_scale",
+      "caption": "It ended that year with 500 stores.",
+      "vo": "It ended that year with five hundred stores.",
+      "start": 9.745,
+      "end": 11.732,
+      "duration": 1.986
+    },
+    {
+      "id": 4,
+      "scene": "T03_split",
+      "caption": "About \u20b985.70 of every \u20b9100 paid for the goods.",
+      "vo": "About eighty-five rupees seventy of every hundred paid for the goods.",
+      "start": 12.082,
+      "end": 15.365,
+      "duration": 3.283
+    },
+    {
+      "id": 5,
+      "scene": "T03_split",
+      "caption": "Staff, \u20b92.02. Other running costs, \u20b94.43.",
+      "vo": "Staff, two rupees two. Other running costs, four forty-three.",
+      "start": 15.565,
+      "end": 18.999,
+      "duration": 3.434
+    },
+    {
+      "id": 6,
+      "scene": "T03_split",
+      "caption": "Depreciation and interest, \u20b91.59. Tax, \u20b91.63.",
+      "vo": "Depreciation and interest, one fifty-nine. Tax, one sixty-three.",
+      "start": 19.199,
+      "end": 23.05,
+      "duration": 3.851
+    },
+    {
+      "id": 7,
+      "scene": "T03_split",
+      "caption": "With a little other income, \u20b94.81 was left.",
+      "vo": "With a little other income, four eighty-one was left.",
+      "start": 23.25,
+      "end": 25.54,
+      "duration": 2.29
+    },
+    {
+      "id": 8,
+      "scene": "T04_plan",
+      "caption": "It calls its plan \"Every Day Low Cost, Every Day Low Price\".",
+      "vo": "It calls its plan Every Day Low Cost, Every Day Low Price.",
+      "start": 25.89,
+      "end": 28.917,
+      "duration": 3.027
+    },
+    {
+      "id": 9,
+      "scene": "T04_plan",
+      "caption": "Low buying and running costs, not special sales.",
+      "vo": "Low buying and running costs, not special sales.",
+      "start": 29.117,
+      "end": 31.763,
+      "duration": 2.646
+    },
+    {
+      "id": 10,
+      "scene": "T05_turn",
+      "caption": "Goods sold through in about 36 days.",
+      "vo": "Goods sold through in about thirty-six days.",
+      "start": 32.113,
+      "end": 34.144,
+      "duration": 2.031
+    },
+    {
+      "id": 11,
+      "scene": "T05_turn",
+      "caption": "At year-end, it owed suppliers only about 8 days of purchases.",
+      "vo": "At year-end, it owed suppliers only about eight days of purchases.",
+      "start": 34.344,
+      "end": 37.668,
+      "duration": 3.324
+    },
+    {
+      "id": 12,
+      "scene": "T06_lesson",
+      "caption": "DMart's numbers show a thin margin can build a big business when money turns fast.",
+      "vo": "DMart's numbers show a thin margin can build a big business when money turns fast.",
+      "start": 38.018,
+      "end": 41.645,
+      "duration": 3.627
+    }
+  ]
+}
