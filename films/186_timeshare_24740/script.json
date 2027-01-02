@@ -1,0 +1,154 @@
+{
+ "title": "Are Timeshares Worth It? $24,740, Then $1,550 Every Year",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$24,740: the average timeshare sale in the US.",
+     "spoken": "Twenty-four thousand, seven hundred forty dollars: the average timeshare sale in the US.",
+     "hero": "frame 0, THE BEACH AT GOLDEN HOUR (from straight above): ARE TIMESHARES WORTH IT? drawn deep in the sand; below it a turquoise beach towel with $24,740 printed across it (the price towel, to scale); AVERAGE PRICE PER SALE / US, 2025, SOLD BY DEVELOPERS, ARDA",
+     "typed": "ARE TIMESHARES · WORTH IT? · AVERAGE PRICE PER SALE · $24,740 · US · 2025 · SOLD BY DEVELOPERS · ARDA",
+     "gap_after": 0.3
+    },
+    {
+     "id": 2,
+     "text": "Then about $1,550 in fees, every single year.",
+     "spoken": "Then about fifteen hundred fifty dollars in fees, every single year.",
+     "hero": "under the price towel a coral towel begins: ONE stripe, to scale (one year's fee); THEN $1,550 EVERY YEAR drawn in the sand lands on 'fifteen'; AVERAGE MAINTENANCE FEE, PER WEEK OWNED, 2025",
+     "typed": "THEN · $1,550 · EVERY YEAR · AVERAGE MAINTENANCE FEE · PER WEEK OWNED · 2025",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_source",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Both come from the industry's own trade body.",
+     "spoken": "Both come from the industry's own trade body.",
+     "hero": "down the beach: ARDA drawn big in the sand, THE TIMESHARE DEVELOPERS' TRADE BODY / AMERICAN RESORT DEVELOPMENT ASSOCIATION on a white resort keycard; STATE OF THE VACATION TIMESHARE INDUSTRY, 2026 EDITION / PUBLISHED JUNE 23, 2026, FIGURES FOR 2025",
+     "typed": "ARDA · THE TIMESHARE DEVELOPERS’ TRADE BODY · AMERICAN RESORT DEVELOPMENT ASSOCIATION · STATE OF THE VACATION TIMESHARE INDUSTRY · 2026 EDITION · PUBLISHED JUNE 23, 2026 · FIGURES FOR 2025",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "In 2021, that fee was $1,120.",
+     "spoken": "In twenty twenty-one, that fee was eleven hundred twenty.",
+     "hero": "five coral towels laid as bars from $0 (one scale): 2021 $1,120 lands on 'eleven', then 2022 $1,170, 2023 $1,260, 2024 $1,480, 2025 $1,550 (the report's own yearly averages)",
+     "typed": "AVERAGE YEARLY FEE, PER WEEK OWNED · 2021 · $1,120 · 2022 · $1,170 · 2023 · $1,260 · 2024 · $1,480 · 2025 · $1,550 · EACH YEAR’S INDUSTRY AVERAGE · ARDA 2026 EDITION",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T03_ten",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Ten years at the 2025 fee: $15,500 more.",
+     "spoken": "Ten years at the twenty twenty-five fee: fifteen thousand, five hundred more.",
+     "hero": "back up to the price towel: the coral fee towel unrolls beside it, one stripe a year, ten stripes (TO SCALE, 1 STRIPE = 1 YEAR = $1,550); +$15,500 lands on 'fifteen'; 10 x $1,550 = $15,500; 10 YEARS AT 2025'S LEVEL",
+     "typed": "10 YEARS AT 2025’S LEVEL · +$15,500 · 10 × $1,550 = $15,500 · TO SCALE · 1 STRIPE = 1 YEAR = $1,550",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Before any increase.",
+     "spoken": "Before any increase.",
+     "hero": "BEFORE ANY INCREASES underlined in the sand; the FTC's words in small type: fees 'typically increase at rates that equal or exceed inflation'",
+     "typed": "BEFORE ANY INCREASES · FTC: FEES “TYPICALLY INCREASE AT RATES THAT EQUAL OR EXCEED INFLATION”",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_twist",
+   "lines": [
+    {
+     "id": 7,
+     "text": "You're not just buying a week of vacation.",
+     "spoken": "You're not just buying a week of vacation.",
+     "hero": "right, across the sand: a year raked into 52 squares, one lit turquoise (YOUR WEEK, 1 WEEK OF 52); a holiday snapshot (photo) on the sand; ONE WEEK A YEAR",
+     "typed": "ONE WEEK A YEAR · 1 WEEK OF 52 · YOUR WEEK · THE WEEK YOU BUY",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "You're buying a bill that comes every year, even if you don't go.",
+     "spoken": "You're buying a bill that comes every year, even if you don't go.",
+     "hero": "white envelopes (MAINTENANCE FEE, ANNUAL BILL; no amounts) drop onto the sand one after another: + A BILL EVERY YEAR; on 'don't go' the lit week is crossed out and the bills keep coming: EVEN IF YOU DON'T GO (the FTC's words in small type)",
+     "typed": "+ A BILL EVERY YEAR · EVEN IF YOU DON’T GO · MAINTENANCE FEE · ANNUAL BILL · FTC: “YOU’LL HAVE TO PAY FEES AND TAXES, EVEN IF YOU DON’T USE YOUR TIMESHARE”",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_exit",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Getting out? The FTC says selling might be hard, or even impossible.",
+     "spoken": "Getting out? The FTC says selling might be hard, or even impossible.",
+     "hero": "down the beach: GETTING OUT? in the sand beside a small FOR SALE stake sign; a white card with the FTC's own words: 'the timeshare market is overcrowded, and it might be hard, if not impossible, to sell a timeshare.'; US FTC, CONSUMER ADVICE, DEC 2023",
+     "typed": "GETTING OUT? · FOR SALE · “THE TIMESHARE MARKET IS · OVERCROWDED, AND IT MIGHT · BE HARD, IF NOT IMPOSSIBLE, · TO SELL A TIMESHARE.” · US FTC · CONSUMER ADVICE · DEC 2023",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "Don't assume you'll get back what you paid.",
+     "spoken": "Don't assume you'll get back what you paid.",
+     "hero": "a second card: 'Don't assume you'll get back what you paid for your timeshare.'",
+     "typed": "“DON’T ASSUME YOU’LL GET BACK · WHAT YOU PAID FOR YOUR · TIMESHARE.”",
+     "gap_after": 0.25
+    },
+    {
+     "id": 11,
+     "text": "Start with your timeshare company, and beware exit scams.",
+     "spoken": "Start with your timeshare company, and beware exit scams.",
+     "hero": "a third card: 'Start by contacting your timeshare company directly.'; BEWARE OF EXIT SCAMS drawn in the sand",
+     "typed": "“START BY CONTACTING YOUR · TIMESHARE COMPANY DIRECTLY.” · BEWARE OF EXIT SCAMS",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T06_lesson",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Before you sign, count every year of fees, and know the way out.",
+     "spoken": "Before you sign, count every year of fees, and know the way out.",
+     "hero": "near the waterline: a generic purchase agreement on a clipboard (ILLUSTRATION) with a pen; CHECK FIRST; two ticks in the sand: ALL THE FEES, ALL THE YEARS / HOW YOU'D GET OUT; NOT FINANCIAL ADVICE",
+     "typed": "CHECK FIRST · ALL THE FEES, ALL THE YEARS · HOW YOU’D GET OUT · PURCHASE AGREEMENT · ILLUSTRATION · NOT FINANCIAL ADVICE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 13,
+     "text": "Not just the price tag of...",
+     "spoken": "Not just the price tag of...",
+     "hero": "the camera lifts off the beach and glides back up to the price towel: the frame-0 hook ($24,740): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$24,740, the average timeshare sale in the US, 2025: ARDA (the US timeshare industry's trade body), 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (executive summary) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-executive-summary.pdf ('In 2025, sales volume was $10.7 billion, with an average transaction price of $24,740'; 'Sales price per transaction $24,740'; footnote: 'All sales discussed in the report are first generation or developer sales'). Check: $10.7 billion / 432,780 transactions = $24,724 (asserted within 0.1%). On screen: AVERAGE PRICE PER SALE, US, 2025, SOLD BY DEVELOPERS, ARDA.",
+  "About $1,550 in fees every year: ARDA (the US timeshare industry's trade body), 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (executive summary) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-executive-summary.pdf ('the average billed maintenance fee was $1,550 per weekly interval equivalent'); ARDA, 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (full report) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-full-report.pdf p. 16 ('The average annual maintenance fee billed was $1,550 per interval'; footnote: 'including contributions to reserves but excluding taxes and special assessments'). On screen: AVERAGE MAINTENANCE FEE, PER WEEK OWNED, 2025. 'About' = it is an average.",
+  "Both come from the industry's own trade body: ARDA (American Resort Development Association) commissioned the study (survey by Ernst & Young, 610 of 1,434 resorts responded); ARDA's listing dates the 2026 edition June 23, 2026 and says it covers calendar year 2025. ARDA (the US timeshare industry's trade body), 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (executive summary) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-executive-summary.pdf",
+  "In 2021 that fee was $1,120: ARDA (the US timeshare industry's trade body), 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (executive summary) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-executive-summary.pdf, KEY TIMESHARE INDUSTRY TRENDS 2021 TO 2025, Average Maintenance Fee: 2021 $1,120, 2022 $1,170, 2023 $1,260, 2024 $1,480, 2025 $1,550 (years read off the chart; the same in ARDA, 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (full report) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-full-report.pdf, Figures ES.1 and 3.1). The report notes overall averages can move with the respondent pool; all five values are shown with their years, from $0, nothing projected.",
+  "Ten years at the 2025 fee, $15,500 more: 10 x $1,550 = $15,500 (asserted), at 2025's level with no increase, labelled so on screen. The towels are to one scale: ten stripes = 62.7% of the price towel.",
+  "Before any increase: the $15,500 assumes none. US Federal Trade Commission, Consumer Advice: 'Timeshares, Vacation Clubs, and Related Scams' (December 2023; read 2 Jan 2027): https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams: 'Those fees typically increase at rates that equal or exceed inflation, so ask whether your plan has a fee cap' (quoted on screen). No future rate is assumed or shown.",
+  "A week of vacation: ARDA's weekly interval is 'seven nights worth of vacation time' (ARDA, 'State of the Vacation Timeshare Industry: United States Study, 2026 Edition' (full report) (June 23, 2026): https://www.arda.org/wp-content/uploads/2026/06/2026-state-of-industry-full-report.pdf); 1 week of 52 in a year (calendar). The holiday snapshot is a CC BY 2.0 photo (credits.md), illustration only.",
+  "A bill that comes every year, even if you don't go: US Federal Trade Commission, Consumer Advice: 'Timeshares, Vacation Clubs, and Related Scams' (December 2023; read 2 Jan 2027): https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams: 'Most timeshares have an annual maintenance fee.' 'You'll have to pay fees and taxes, even if you don't use your timeshare.' The envelopes carry no amounts.",
+  "Getting out, selling might be hard, or even impossible (the FTC's 'hard, if not impossible', quoted on screen): US Federal Trade Commission, Consumer Advice: 'Timeshares, Vacation Clubs, and Related Scams' (December 2023; read 2 Jan 2027): https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams: 'The truth is, the timeshare market is overcrowded, and it might be hard, if not impossible, to sell a timeshare.' (quoted from 'the timeshare market' on).",
+  "Don't assume you'll get back what you paid: US Federal Trade Commission, Consumer Advice: 'Timeshares, Vacation Clubs, and Related Scams' (December 2023; read 2 Jan 2027): https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams: 'Don't assume you'll get back what you paid for your timeshare.' (quoted in full).",
+  "Start with your timeshare company, beware exit scams: US Federal Trade Commission, Consumer Advice: 'Timeshares, Vacation Clubs, and Related Scams' (December 2023; read 2 Jan 2027): https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams: 'Want to explore your exit options? Start by contacting your timeshare company directly.' (quoted); section 'How To Avoid Timeshare Exit Scams'.",
+  "Before you sign, count every year of fees and know the way out: the lesson (framing), in line with US Federal Trade Commission, Consumer Advice: 'Timeshares, Vacation Clubs, and Related Scams' (December 2023; read 2 Jan 2027): https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams ('Find out the true cost.'). The purchase agreement on screen is a generic illustration (labelled), no real document or company. Not financial advice.",
+  "Not just the price tag of...: loops into line 1 ('Twenty-four thousand, seven hundred forty dollars'). No new figure."
+ ]
+}

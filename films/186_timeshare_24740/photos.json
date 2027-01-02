@@ -1,0 +1,18 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "A family walking on a beach at sunset, silhouettes (generic holiday snapshot: the week you buy)",
+   "kind": "photo",
+   "file": "P01_family_beach_sunset.jpg",
+   "asset": "family_beach_sunset",
+   "credit": "Weekend Wayfarers",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://www.flickr.com/photos/135146612@N03/21242605585",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}
