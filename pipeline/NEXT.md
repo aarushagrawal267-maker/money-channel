@@ -429,3 +429,8 @@
 - 187_401k_match_50_percent -> HtEGHClAfFo, private, publishAt 2027-01-23T01:00Z (Sat 23 Jan 06:30 IST), PT37S, processed, thumbnail set.
 - Review: all figures re-checked in Vanguard HAS 2026 (most common 50% on 6% = 12% of plans; avg promised match 4.7%, median 4.0%; nearly half vest at once; 22% 5/6-yr graded) and Better match formulas (July 2026; ~20% of $150k+ earners miss the full match). Rule-5 echoes fixed ("SOME MATCH / UNCLAIMED", "51% VEST LATER", "DON'T SAVE ENOUGH / TO CLAIM IT ALL", "= CLAIMS IT ALL"). Whisper small.en transcript clean.
 - Next: Short 188 jobs_no_degree_109910 (Sat 23 Jan 18:30 IST) in production; brief in scratchpad brief188.txt with my extra checks.
+
+## 2 Jan 2027: Short 188 uploaded (jobs without a degree, elevator installers)
+- 188_jobs_no_degree_109910 -> YiQQILY3mkc, private, publishAt 2027-01-23T13:00Z (Sat 23 Jan 18:30 IST), PT41S, processed, thumbnail set.
+- Review: BLS OOH pages fetched (elevator installers last modified 29 Oct 2026: $109,910 May 2025, $52.84/h, 10% <$59,270, 90% >$158,890, 24,700 jobs, HS diploma, 4-yr apprenticeship, apprentices ~50% pay, most states license, physically demanding, on call 24h; electricians last modified 30 Nov 2026: $63,190, 821,000 jobs). Rule-5 checker clean; line 10 re-transcribed clean with small.en and medium.en.
+- Next: Short 189 ticket_fees_27_percent (Sat 23 Jan 22:30 IST) in production; brief189.txt with my extra checks (GAO 2018 dating, FTC rule status, TICKET Act).
