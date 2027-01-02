@@ -1,0 +1,130 @@
+{
+ "id": "187_401k_match_50_percent",
+ "film": true,
+ "format": "short",
+ "title": "Is a 401(k) Match Worth It? A 50% Return Before Any Growth",
+ "description": "Is a 401(k) match worth it? The most common employer match in Vanguard's plans adds 50 cents for every dollar you save, up to 6% of your pay. That is a 50% return on the money you put in, before the market does anything, but the match is only yours once it vests.\n\nExample: on $60,000 of pay, saving 6% is $3,600 and that match adds $1,800. The lesson: find out your plan's match formula, its cap and its vesting schedule, and know what saving below the cap leaves on the table.\n\nThe numbers (US, Vanguard-recordkept plans):\n- 50% on the first 6% of pay is the single most common match formula: 12% of plans that offer a match used it in 2025.\n- The average maximum match plans promise is 4.7% of pay; the median is 4.0% (2025, data as of Dec 31, 2025). 50% on 6% promises 3% of pay.\n- Roughly 20% (about 1 in 5) of workers earning $150,000 or more don't save enough to get their full match (Vanguard's 2023 administrative data).\n- 49% of plans vest the match at once, so about half (51%) make you wait; 22% use a 5- or 6-year graded schedule (2025). Your own contributions are always 100% yours (IRS).\n- Example arithmetic (not a forecast): $60,000 x 6% = $3,600; 50% x $3,600 = $1,800. Saving 4% instead: $2,400, a $1,200 match, $600 of match not collected. On screen, one locker door = $100.\n\nSources:\n- Vanguard, 'How America Saves 2026' (25th edition), released June 16, 2026 (data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf\n- Vanguard research, 'Better match formulas for 401(k) plans' (Greig, Carranza, Choukhmane, O'Dea, Schmidt), July 2026: https://corporate.vanguard.com/content/dam/corp/research/pdf/better_match_formulas_401k_plans.pdf\n- US Internal Revenue Service, 'Retirement topics - Vesting', last reviewed April 8, 2026: https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting\n\nEverything on screen (the locker room, the paint, the notices, the padlocks) is drawn for this video. No employer or company is shown; Vanguard is named only as the source of the data; not affiliated with or endorsed by Vanguard or the IRS.\n\nFor education only. Not financial advice.\n\n#401k #RetirementSavings #PersonalFinance #EmployerMatch #MoneyTips",
+ "tags": [
+  "is a 401k match worth it",
+  "401k match",
+  "401k employer match",
+  "50% 401k match",
+  "401k match explained",
+  "how does a 401k match work",
+  "401k vesting",
+  "401k vesting schedule",
+  "average 401k match",
+  "How America Saves 2026",
+  "Vanguard 401k data",
+  "retirement savings",
+  "personal finance",
+  "financial literacy",
+  "money math"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Vale la pena el match del 401(k)? Un 50% antes de ganancias",
+   "summary": "La aportación de contrapartida más común en los planes de Vanguard añade 50 centavos por cada dólar que ahorras, hasta el 6% del sueldo: un 50% sobre ese dinero antes de cualquier rendimiento. Ejemplo: con $60,000 de sueldo, ahorras $3,600 y el empleador añade $1,800. La media prometida es del 4.7% del sueldo (2025); cerca de 1 de cada 5 personas que ganan $150,000 o más no recibe el match completo, y el 49% de los planes lo consolida de inmediato (el 22% tarda 5 o 6 años). Lección: revisa la fórmula, el tope y la consolidación de tu plan. No es asesoramiento financiero."
+  },
+  "pt": {
+   "title": "O match do 401(k) vale a pena? 50% antes de qualquer ganho",
+   "summary": "A contrapartida mais comum nos planos da Vanguard adiciona 50 centavos para cada dólar que você poupa, até 6% do salário: 50% sobre esse dinheiro antes de qualquer rendimento. Exemplo: com US$ 60.000 de salário, você poupa US$ 3.600 e o empregador adiciona US$ 1.800. A média prometida é de 4,7% do salário (2025); cerca de 1 em cada 5 pessoas que ganham US$ 150.000 ou mais não recebe o match completo, e 49% dos planos o liberam na hora (22% levam 5 ou 6 anos). Lição: confira a fórmula, o teto e o prazo de carência do seu plano. Não é recomendação financeira."
+  },
+  "hi": {
+   "title": "क्या 401(k) मैच फायदेमंद है? बढ़त से पहले ही 50% रिटर्न",
+   "summary": "Vanguard के प्लानों में सबसे आम एम्प्लॉयर मैच आपके हर बचाए डॉलर पर 50 सेंट जोड़ता है, वेतन के 6% तक: यानी किसी भी निवेश बढ़त से पहले उस पैसे पर 50%। उदाहरण: $60,000 वेतन पर 6% यानी $3,600 बचाएँ, तो एम्प्लॉयर $1,800 जोड़ता है। औसत वादा किया गया मैच वेतन का 4.7% (2025); $150,000 या अधिक कमाने वालों में लगभग 5 में से 1 पूरा मैच नहीं लेता, और 49% प्लान मैच तुरंत आपका करते हैं (22% में 5 या 6 साल लगते हैं)। सबक: अपने प्लान का फॉर्मूला, सीमा और वेस्टिंग नियम जानें। यह वित्तीय सलाह नहीं है।"
+  },
+  "id": {
+   "title": "Apakah Match 401(k) Layak? Untung 50% Sebelum Investasi Naik",
+   "summary": "Match pemberi kerja yang paling umum di paket Vanguard menambah 50 sen untuk setiap dolar yang Anda tabung, hingga 6% gaji: 50% atas uang itu sebelum ada hasil investasi. Contoh: dengan gaji $60.000, Anda menabung $3.600 dan pemberi kerja menambah $1.800. Rata-rata match yang dijanjikan 4,7% gaji (2025); sekitar 1 dari 5 pekerja bergaji $150.000 atau lebih tidak mendapat match penuh, dan 49% paket langsung memberikannya (22% butuh 5 atau 6 tahun). Pelajaran: cek formula, batas, dan jadwal vesting paket Anda. Bukan nasihat keuangan."
+  },
+  "de": {
+   "title": "Lohnt sich der 401(k)-Match? 50 % Rendite vor jedem Wachstum",
+   "summary": "Der häufigste Arbeitgeberzuschuss in Vanguard-Plänen legt auf jeden gesparten Dollar 50 Cent drauf, bis 6 % des Gehalts: 50 % auf dieses Geld, bevor die Börse überhaupt etwas tut. Beispiel: Bei 60.000 $ Gehalt sparen Sie 3.600 $, der Arbeitgeber legt 1.800 $ dazu. Im Schnitt versprechen Pläne 4,7 % des Gehalts (2025); etwa 1 von 5 Beschäftigten mit 150.000 $ oder mehr holt sich nicht den vollen Zuschuss, und 49 % der Pläne geben ihn sofort unverfallbar (22 % erst nach 5 oder 6 Jahren). Lektion: Formel, Obergrenze und Unverfallbarkeit des eigenen Plans prüfen. Keine Finanzberatung."
+  },
+  "fr": {
+   "title": "Le match 401(k) vaut-il le coup ? 50 % avant tout rendement",
+   "summary": "L'abondement le plus courant dans les plans Vanguard ajoute 50 cents pour chaque dollar épargné, jusqu'à 6 % du salaire : 50 % sur cet argent avant tout rendement. Exemple : avec 60 000 $ de salaire, vous épargnez 3 600 $ et l'employeur ajoute 1 800 $. L'abondement maximal promis est de 4,7 % du salaire en moyenne (2025) ; environ 1 personne sur 5 gagnant 150 000 $ ou plus ne touche pas l'abondement complet, et 49 % des plans l'acquièrent tout de suite (22 % en 5 ou 6 ans). Leçon : vérifiez la formule, le plafond et le calendrier d'acquisition de votre plan. Ce n'est pas un conseil financier."
+  }
+ },
+ "thumbnail": {
+  "big": "50%",
+  "line": "the most common 401(k) match",
+  "color": "gold"
+ },
+ "currency": "usd",
+ "scenes": [
+  {
+   "say": "Fifty percent.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "That's what the most common four-oh-one-K match adds to your savings.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Fifty cents per dollar you save, capped at six percent of pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Say you earn sixty thousand and put in six percent: thirty-six hundred.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Your employer adds eighteen hundred before the market does anything.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Across Vanguard plans, the average promised match is four point seven percent of pay.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Yet about one in five workers earning a hundred fifty thousand or more don't get the full match.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And the match is only yours once it vests.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "About half of plans make you wait.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "Some for up to six years.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "So find out your plan's match and vesting rules.",
+   "visual": {
+    "type": "film"
+   }
+  },
+  {
+   "say": "And know what saving below the cap leaves on the table.",
+   "visual": {
+    "type": "film"
+   }
+  }
+ ]
+}

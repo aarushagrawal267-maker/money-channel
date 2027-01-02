@@ -1,0 +1,140 @@
+{
+ "title": "Is a 401(k) Match Worth It? A 50% Return Before Any Growth",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "50%.",
+     "spoken": "Fifty percent.",
+     "hero": "frame 0, THE LOCKER ROOM AFTER THE SHIFT (straight on): IS A 401(K) MATCH WORTH IT? sign-painted in cream across the petrol-blue locker doors; below it 50% painted huge in safety yellow",
+     "typed": "IS A 401(K) MATCH · WORTH IT? · 50%",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "That's what the most common 401(k) match adds to your savings.",
+     "spoken": "That's what the most common four-oh-one-K match adds to your savings.",
+     "hero": "ON THE MONEY YOU PUT IN, BEFORE ANY GROWTH painted under 50%; a paper notice held by magnets: MOST COMMON FORMULA IN VANGUARD PLANS / 12% OF PLANS WITH A MATCH, 2025",
+     "typed": "MOST COMMON FORMULA · IN VANGUARD PLANS · 12% OF PLANS WITH A MATCH · 2025 · ON THE MONEY YOU PUT IN · BEFORE ANY GROWTH",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "50 cents per dollar you save, capped at 6% of pay.",
+     "spoken": "Fifty cents per dollar you save, capped at six percent of pay.",
+     "hero": "the rule: a cream door marked $1 and beside it a yellow door half its height marked +50¢ (to scale); 50¢ PER $1 YOU SAVE; CAP: 6% OF PAY lands on 'six'",
+     "typed": "$1 · +50¢ · 50¢ PER $1 YOU SAVE · CAP: 6% OF PAY",
+     "gap_after": 0.35
+    }
+   ]
+  },
+  {
+   "take": "T02_example",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Say you earn $60,000 and put in 6%: $3,600.",
+     "spoken": "Say you earn sixty thousand and put in six percent: thirty-six hundred.",
+     "hero": "down the wall: EXAMPLE, $60,000 PAY; 36 doors turn cream one after another (TO SCALE, 1 DOOR = $100); YOU PUT IN 6% and $3,600 painted across them on 'thirty-six'; $60,000 x 6% = $3,600",
+     "typed": "EXAMPLE · $60,000 PAY · TO SCALE · 1 DOOR = $100 · YOU PUT IN 6% · $3,600 · $60,000 × 6% = $3,600",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "Your employer adds $1,800 before the market does anything.",
+     "spoken": "Your employer adds eighteen hundred before the market does anything.",
+     "hero": "18 doors below turn safety yellow, exactly half the cream block: EMPLOYER ADDS 50%, +$1,800 on 'eighteen'; 50% x $3,600 = $1,800; the camera pulls back to both blocks; BEFORE ANY MARKET GROWTH",
+     "typed": "EMPLOYER ADDS 50% · +$1,800 · 50% × $3,600 = $1,800 · BEFORE ANY MARKET GROWTH",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_plans",
+   "lines": [
+    {
+     "id": 6,
+     "text": "Across Vanguard plans, the average promised match is 4.7% of pay.",
+     "spoken": "Across Vanguard plans, the average promised match is four point seven percent of pay.",
+     "hero": "MAXIMUM MATCH PLANS PROMISE, AS A SHARE OF PAY, VANGUARD PLANS, 2025: three yellow bars painted across the doors from 0%: 50% ON 6% (MOST COMMON) 3.0%, MEDIAN PLAN 4.0%, AVERAGE PLAN 4.7% on 'four point seven'",
+     "typed": "MAXIMUM MATCH PLANS PROMISE · AS A SHARE OF PAY · VANGUARD PLANS · 2025 · 0% · 1% · 2% · 3% · 4% · 5% · VANGUARD, HOW AMERICA SAVES 2026 · RELEASED JUNE 16, 2026 · 50% ON 6% (MOST COMMON) · 3.0% · MEDIAN PLAN · 4.0% · AVERAGE PLAN · 4.7%",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "Yet about 1-in-5 workers earning $150,000 or more don't get the full match.",
+     "spoken": "Yet about one in five workers earning a hundred fifty thousand or more don't get the full match.",
+     "hero": "across the room: EARNING $150,000+; five doors, four painted yellow and ticked (= CLAIMS IT ALL), one left bare with a red tag (SOME MATCH UNCLAIMED); ROUGHLY 20% painted big; VANGUARD RESEARCH, JUL 2026, 2023 DATA",
+     "typed": "EARNING $150,000+ · = CLAIMS IT ALL · SOME MATCH UNCLAIMED · ROUGHLY · 20% · DON’T SAVE ENOUGH · TO CLAIM IT ALL · VANGUARD RESEARCH, JUL 2026 · 2023 DATA · ROUGHLY 20%",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_vest",
+   "lines": [
+    {
+     "id": 8,
+     "text": "And the match is only yours once it vests.",
+     "spoken": "And the match is only yours once it vests.",
+     "hero": "VESTED = YOURS; a row of doors: four cream (your money, no lock) and two yellow (the match); brass padlocks snap onto the yellow doors on 'yours'; YOUR MONEY / ALWAYS 100% YOURS painted on the cream doors; notice: UNVESTED MATCH CAN BE LOST IF YOU LEAVE (IRS, APR 2026)",
+     "typed": "VESTED = YOURS · YOUR MONEY · ALWAYS 100% YOURS · MATCH · UNVESTED MATCH CAN BE · LOST IF YOU LEAVE · IRS · VESTING RULES, APR 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "About half of plans make you wait.",
+     "spoken": "About half of plans make you wait.",
+     "hero": "a bank of 100 small lockers = 100 PLANS WITH A MATCH: 49 stand open (49% VEST AT ONCE), 51 get padlocks (51% VEST LATER); VANGUARD, HOW AMERICA SAVES 2026, 2025",
+     "typed": "100 PLANS WITH A MATCH · 49% VEST AT ONCE · 51% VEST LATER · VANGUARD, HOW AMERICA SAVES 2026 · PLANS WITH A MATCH · 2025",
+     "gap_after": 0.2
+    },
+    {
+     "id": 10,
+     "text": "Some for up to 6 years.",
+     "spoken": "Some for up to six years.",
+     "hero": "22 of the padlocked lockers get red tags: 22%: 5 OR 6 YEARS",
+     "typed": "22%: 5 OR 6 YEARS",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 11,
+     "text": "So find out your plan's match and vesting rules.",
+     "spoken": "So find out your plan's match and vesting rules.",
+     "hero": "up the wall: CHECK YOUR PLAN; a paper checklist held by magnets: THE MATCH FORMULA, THE CAP, THE VESTING SCHEDULE, ticked on 'match' and 'vesting'",
+     "typed": "CHECK YOUR PLAN · THE MATCH FORMULA · THE CAP · THE VESTING SCHEDULE",
+     "gap_after": 0.25
+    },
+    {
+     "id": 12,
+     "text": "And know what saving below the cap leaves on the table.",
+     "spoken": "And know what saving below the cap leaves on the table.",
+     "hero": "a strip of 18 small yellow doors (the example's match): six go dark on 'below the cap': SAVE 4%, NOT 6%: $600 OF MATCH LEFT (same example); then the camera glides back to the frame-0 hook (50%): the loop into line 1",
+     "typed": "SAVE 4%, NOT 6%: · $600 OF MATCH LEFT · SAME EXAMPLE · $60,000 PAY · 50% ON 6%",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "50%: the most common match adds 50 cents per dollar you put in, up to the cap (line 2-3); 50% is the match on what you contribute, before any investment growth. Vanguard, 'How America Saves 2026' (25th edition) (June 16, 2026; data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf, p. 22.",
+  "The most common 401(k) match: Vanguard, 'How America Saves 2026' (25th edition) (June 16, 2026; data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf, p. 22: 'The most common match formula in Vanguard plans ... is $0.50 per dollar on the first 6% of pay. Among plans offering a match, 12% provided this formula in 2025 (Figure 6).' (Vanguard plans; 12% shown on screen. Not called 'typical'.)",
+  "50 cents per dollar, capped at 6% of pay: the same formula ($0.50 per dollar on the first 6% of pay), Vanguard, 'How America Saves 2026' (25th edition) (June 16, 2026; data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf.",
+  "EXAMPLE (computed, labelled): $60,000 x 6% = $3,600 (asserted in facts.py). One door = $100: 36 doors.",
+  "EXAMPLE (computed): 50% x $3,600 = $1,800 = 3.0% of pay (HAS 2026 p. 23: 50% on 6% 'promises ... 3% of pay'); 18 doors, exactly half of 36 (asserted). 'Before the market does anything': the match is added to contributions; no investment return is assumed or shown.",
+  "Average promised match 4.7% of pay (median 4.0%), 2025 estimated: Vanguard, 'How America Saves 2026' (25th edition) (June 16, 2026; data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf, p. 23 and Figure 7. The most common formula's 3.0% = 50% x 6% (HAS p. 23). Bars drawn to one scale from 0%.",
+  "About 1 in 5 workers earning $150,000 or more don't save enough to capture the full match: Vanguard research, 'Better match formulas for 401(k) plans' (Greig, Carranza, Choukhmane, O'Dea, Schmidt) (July 2026): https://corporate.vanguard.com/content/dam/corp/research/pdf/better_match_formulas_401k_plans.pdf, p. 3 ('Even among workers earning $150,000 or more, roughly 20% do not save enough to capture the full match'); Figure 1a: $150K-$180K 80% and >$180K 80% match maximizers; 'Results are based on the administrative population in the Vanguard data in 2023.' On screen: ROUGHLY 20%, 2023 DATA.",
+  "Only yours once it vests: US Internal Revenue Service, 'Retirement topics - Vesting' (last reviewed April 8, 2026): https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting: 'An employee's own contributions to the plan ... are always 100% vested'; employer contributions can follow a vesting schedule; 'Amounts that are not vested may be forfeited ... (for example, when the employee terminates employment)'.",
+  "About half of plans make you wait: Vanguard, 'How America Saves 2026' (25th edition) (June 16, 2026; data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf, p. 20: 'Nearly one-half of plans immediately vested participants in employer matching contributions in 2025' (Figure 3: 49% of plans); 100 - 49 = 51% use a schedule (asserted against the Figure 3 values, which sum to 100).",
+  "Some for up to six years: Vanguard, 'How America Saves 2026' (25th edition) (June 16, 2026; data as of December 31, 2025): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf, p. 20: 'Twenty-two percent of plans with employer matching contributions used a 5- or 6-year graded vesting schedule' (Figure 3: 5-year graded 13%, 6-year graded 9%); the IRS graded table ends at 100% after 6 years of service (US Internal Revenue Service, 'Retirement topics - Vesting' (last reviewed April 8, 2026): https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting).",
+  "So find out your plan's match and vesting rules: the lesson (framing), in line with the sources above. Not financial advice.",
+  "Saving below the cap leaves part of the match unclaimed: same example, at 4% of pay you put in $2,400 and the 50%-on-6% match is $1,200: $600 of match not collected (computed, asserted). Loops into line 1 ('Fifty percent')."
+ ]
+}

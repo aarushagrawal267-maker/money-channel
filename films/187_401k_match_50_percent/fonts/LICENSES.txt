@@ -1,0 +1,7 @@
+Fonts used by 187_401k_match_50_percent (all free to use in video):
+sign.ttf: League Gothic, wdth 100 static instance (made with fontTools varLib.instancer from LeagueGothic[wdth].ttf; Copyright 2010 The League Gothic Project Authors, https://github.com/theleagueof/league-gothic), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/leaguegothic/LeagueGothic%5Bwdth%5D.ttf (the sign-painted words and figures)
+lab.ttf: Public Sans, wght 800 static instance (made with fontTools instancer from PublicSans[wght].ttf; Copyright 2015 The Public Sans Project Authors, https://github.com/uswds/public-sans), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans%5Bwght%5D.ttf (notices)
+labb.ttf: Public Sans, wght 700 static instance (same source and licence) (notice headlines, tags)
+labs.ttf: Public Sans, wght 600 static instance (same source and licence) (the fixed source and disclaimer lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (installed by get_fonts.py; the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)

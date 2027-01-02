@@ -1,0 +1,116 @@
+{
+ "total_duration": 36.875,
+ "lead_in": 0.3,
+ "tail_out": 1.2,
+ "tempo": 1.0,
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_hook",
+   "caption": "50%.",
+   "vo": "Fifty percent.",
+   "start": 0.3,
+   "end": 1.199,
+   "duration": 0.899
+  },
+  {
+   "id": 2,
+   "scene": "T01_hook",
+   "caption": "That's what the most common 401(k) match adds to your savings.",
+   "vo": "That's what the most common four-oh-one-K match adds to your savings.",
+   "start": 1.399,
+   "end": 4.321,
+   "duration": 2.922
+  },
+  {
+   "id": 3,
+   "scene": "T01_hook",
+   "caption": "50 cents per dollar you save, capped at 6% of pay.",
+   "vo": "Fifty cents per dollar you save, capped at six percent of pay.",
+   "start": 4.571,
+   "end": 7.447,
+   "duration": 2.876
+  },
+  {
+   "id": 4,
+   "scene": "T02_example",
+   "caption": "Say you earn $60,000 and put in 6%: $3,600.",
+   "vo": "Say you earn sixty thousand and put in six percent: thirty-six hundred.",
+   "start": 7.797,
+   "end": 11.815,
+   "duration": 4.018
+  },
+  {
+   "id": 5,
+   "scene": "T02_example",
+   "caption": "Your employer adds $1,800 before the market does anything.",
+   "vo": "Your employer adds eighteen hundred before the market does anything.",
+   "start": 12.065,
+   "end": 14.891,
+   "duration": 2.826
+  },
+  {
+   "id": 6,
+   "scene": "T03_plans",
+   "caption": "Across Vanguard plans, the average promised match is 4.7% of pay.",
+   "vo": "Across Vanguard plans, the average promised match is four point seven percent of pay.",
+   "start": 15.291,
+   "end": 19.49,
+   "duration": 4.199
+  },
+  {
+   "id": 7,
+   "scene": "T03_plans",
+   "caption": "Yet about 1-in-5 workers earning $150,000 or more don't get the full match.",
+   "vo": "Yet about one in five workers earning a hundred fifty thousand or more don't get the full match.",
+   "start": 19.79,
+   "end": 24.118,
+   "duration": 4.327
+  },
+  {
+   "id": 8,
+   "scene": "T04_vest",
+   "caption": "And the match is only yours once it vests.",
+   "vo": "And the match is only yours once it vests.",
+   "start": 24.518,
+   "end": 26.588,
+   "duration": 2.07
+  },
+  {
+   "id": 9,
+   "scene": "T04_vest",
+   "caption": "About half of plans make you wait.",
+   "vo": "About half of plans make you wait.",
+   "start": 26.838,
+   "end": 28.505,
+   "duration": 1.667
+  },
+  {
+   "id": 10,
+   "scene": "T04_vest",
+   "caption": "Some for up to 6 years.",
+   "vo": "Some for up to six years.",
+   "start": 28.705,
+   "end": 30.136,
+   "duration": 1.431
+  },
+  {
+   "id": 11,
+   "scene": "T05_lesson",
+   "caption": "So find out your plan's match and vesting rules.",
+   "vo": "So find out your plan's match and vesting rules.",
+   "start": 30.536,
+   "end": 32.833,
+   "duration": 2.297
+  },
+  {
+   "id": 12,
+   "scene": "T05_lesson",
+   "caption": "And know what saving below the cap leaves on the table.",
+   "vo": "And know what saving below the cap leaves on the table.",
+   "start": 33.083,
+   "end": 35.675,
+   "duration": 2.592
+  }
+ ]
+}
