@@ -3653,5 +3653,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "196_average_stock_return_10_percent",
+    "video_id": "47p5HEYPzj4",
+    "url": "https://youtu.be/47p5HEYPzj4",
+    "title": "Average Stock Market Return: 10%, but Rarely in One Year",
+    "uploaded_at": "2027-01-02T15:02:58Z",
+    "publish_at": "2027-01-25T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
