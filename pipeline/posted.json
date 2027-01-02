@@ -3620,5 +3620,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "189_ticket_fees_27_percent",
+    "video_id": "zsHpnJk6PEY",
+    "url": "https://youtu.be/zsHpnJk6PEY",
+    "title": "Why Are Ticket Fees So High? A GAO Study Found 27%",
+    "uploaded_at": "2027-01-02T07:40:09Z",
+    "publish_at": "2027-01-23T17:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]

@@ -434,3 +434,9 @@
 - 188_jobs_no_degree_109910 -> YiQQILY3mkc, private, publishAt 2027-01-23T13:00Z (Sat 23 Jan 18:30 IST), PT41S, processed, thumbnail set.
 - Review: BLS OOH pages fetched (elevator installers last modified 29 Oct 2026: $109,910 May 2025, $52.84/h, 10% <$59,270, 90% >$158,890, 24,700 jobs, HS diploma, 4-yr apprenticeship, apprentices ~50% pay, most states license, physically demanding, on call 24h; electricians last modified 30 Nov 2026: $63,190, 821,000 jobs). Rule-5 checker clean; line 10 re-transcribed clean with small.en and medium.en.
 - Next: Short 189 ticket_fees_27_percent (Sat 23 Jan 22:30 IST) in production; brief189.txt with my extra checks (GAO 2018 dating, FTC rule status, TICKET Act).
+
+## 2 Jan 2027: Short 189 uploaded (ticket fees 27%)
+- 189_ticket_fees_27_percent -> zsHpnJk6PEY, private, publishAt 2027-01-23T17:00Z (Sat 23 Jan 22:30 IST), PT40S, processed, thumbnail set.
+- Review: GAO-18-347 full PDF read (pdftotext of the fetched copy): 27% / 31% averages (nongeneralizable sample), white-label "sometimes in excess of 40 percent", 3 of 11 resale sites showed fees only after payment info, venues' exclusive contracts and shared fee revenue "according to primary ticketing companies". Rule-5 checker clean; transcript clean.
+- Description fix: fee-sharing line now says "according to the primary ticketing companies GAO spoke with". Made in films/189/meta.json (upload_pending regenerates specs from meta.json, so edit meta.json, not the spec) and pushed to the live video with videos().update (snippet + localizations; status untouched).
+- Next: Short 190 social_security_tax_cap_192300 (Sun 24 Jan 06:30 IST) in production; brief190.txt (extra checks: SSA pages, 0.9% Additional Medicare Tax, no policy debate).
