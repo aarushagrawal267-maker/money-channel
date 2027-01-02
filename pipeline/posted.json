@@ -3598,5 +3598,16 @@
     "privacy": "private",
     "thumbnail": true,
     "processing": "succeeded"
+  },
+  {
+    "id": "187_401k_match_50_percent",
+    "video_id": "HtEGHClAfFo",
+    "url": "https://youtu.be/HtEGHClAfFo",
+    "title": "Is a 401(k) Match Worth It? A 50% Return Before Any Growth",
+    "uploaded_at": "2027-01-02T05:20:23Z",
+    "publish_at": "2027-01-23T01:00:00.000Z",
+    "privacy": "private",
+    "thumbnail": true,
+    "processing": "succeeded"
   }
 ]
