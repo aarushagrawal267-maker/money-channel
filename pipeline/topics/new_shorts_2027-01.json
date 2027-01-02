@@ -2129,34 +2129,52 @@
   "category": "markets",
   "currency": "inr",
   "india": true,
-  "title_idea": "Was ₹1 Equal to $1 in 1947? No, It Was About ₹3.30",
-  "hook": "About ₹3.30, not ₹1: what one US dollar cost in 1947, despite the viral myth.",
-  "story": "A popular post claims the rupee equalled the dollar at Independence, but in 1947 the rupee was tied to the British pound at 1 shilling 6 pence, ₹13.33 a pound, and a pound was worth about $4.03, so a dollar cost about ₹3.30. The pound's 1949 devaluation took it to about ₹4.75, and the rupee was devalued in 1966. Since then decades of higher inflation in India than in the US explain most of the slide. Lesson: currencies drift with inflation gaps, so compare what money buys, not just exchange rates.",
+  "title_idea": "Was ₹1 Equal to $1 in 1947? No, It Was About ₹3.32",
+  "hook": "₹3.32, not ₹1: what one US dollar cost on average in 1947-48, by the Reserve Bank of India's own table.",
+  "story": "A viral post says ₹1 equalled $1 at Independence. The Reserve Bank of India's own table says otherwise: in 1947-48 the dollar averaged ₹331.75 per 100 dollars, about ₹3.32, because the rupee was then tied to the British pound. In September 1949 the rupee was devalued 30.5% along with other sterling-area currencies, and by 1950-51 a dollar averaged about ₹4.78. In June 1966 it was devalued again, taking the dollar from ₹4.75 to ₹7.50. On 24 December 2026 the official reference rate was ₹92.83, about 28 times the 1947-48 figure. Lesson: an exchange rate alone doesn't say how rich a country is; compare what money buys at home.",
   "key_facts": [
    {
-    "fact": "RBI FAQ gives annual average rupee-dollar rates from 1945-46 (table values to be read by the spec writer)",
-    "source": "Reserve Bank of India, FAQ",
+    "fact": "RBI table 'Average of Working Days, INR to 100 USD': 1945-46 332.25; 1946-47 331.96875; 1947-48 331.75; 1948-49 331.75; 1949-50 407.4375; 1950-51 477.50 (so about ₹3.32 per dollar in 1947-48)",
+    "source": "Reserve Bank of India, FAQ 'Exchange Rate - 1945-1971' (Financial Markets Operation Department)",
     "url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=118",
     "date": "2016-09-15"
    },
    {
-    "fact": "The rupee was fixed at 1s 6d, ₹13.33 per pound; the dollar was about ₹3.3085 in 1947 (SECONDARY)",
-    "source": "Wikipedia, 'Exchange rate history of the Indian rupee'",
-    "url": "https://en.wikipedia.org/wiki/Exchange_rate_history_of_the_Indian_rupee",
-    "date": "accessed 2026-12-27 (no publication date shown)"
+    "fact": "19 Sep 1949: rupee devalued by 30.5% as a defensive measure after the devaluation by other 'sterling area' countries",
+    "source": "Reserve Bank of India, History: Chronology of Events 1935-1949",
+    "url": "https://rbi.org.in/Scripts/chro_1935.aspx",
+    "date": "accessed 2027-01-02"
    },
    {
-    "fact": "No data supports the claim that the rupee was on a par with the dollar in 1947 (citing Economic Times; SECONDARY)",
-    "source": "Oneindia",
-    "url": "https://www.oneindia.com/india/rupee-s-journey-since-independence-what-was-the-exchange-rate-of-dollar-to-inr-in-august-15-1947-3134343.html",
-    "date": "accessed 2026-12-27 (no publication date shown)"
+    "fact": "6 Jun 1966: rupee devalued by 36.5%; the US dollar, earlier equivalent to ₹4.75, rose to ₹7.50",
+    "source": "Reserve Bank of India, History: Chronology of Events 1960s",
+    "url": "https://rbi.org.in/Scripts/chro_1960.aspx",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "The RBI stopped publishing its daily USD/INR reference rate after 9 Jul 2018; Financial Benchmarks India (FBIL) computes and publishes it from 10 Jul 2018",
+    "source": "Reserve Bank of India, press release 2018-2019/35",
+    "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=44393",
+    "date": "2018-07-04"
+   },
+   {
+    "fact": "USD/INR reference rate ₹92.8311 per US$ on 24 Dec 2026 (the latest value in FBIL's data when read on 2 Jan 2027; 23 Dec 2026: ₹92.9061)",
+    "source": "Financial Benchmarks India Ltd (FBIL), reference rates data",
+    "url": "https://www.fbil.org.in/wasdm/refrates/fetchfiltered?fromDate=2026-12-15&toDate=2027-01-02&authenticated=false",
+    "date": "2026-12-24"
+   },
+   {
+    "fact": "Computed: ₹92.8311 / ₹3.3175 = 27.98, so about 28 times as many rupees per dollar as the 1947-48 average",
+    "source": "Computed",
+    "url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=118",
+    "date": "2027-01-02"
    }
   ],
-  "related_long": null,
+  "related_long": "L039_rupee_vs_dollar",
   "why_it_should_work": "Myth-busting a viral Indian WhatsApp claim with one number; it travels well with Indian viewers.",
-  "scheduling_note": "RESERVE (not in the slot plan). Sourcing is weaker: the spec writer must read the 1947-48 rate from the RBI table and add a current RBI reference rate. Keep 3+ days from zimbabwe and big_mac (currency topics). No politics.",
-  "planned_id": null,
-  "planned_slot_ist": null
+  "scheduling_note": "Reserve, now in the plan (Tue 26 Jan 18:30). Facts replaced with primary sources, all opened 2 Jan 2027: the old rbi.org.in FAQ URL now redirects to the new RBI home page, but the same FAQ page opens on the classic site at https://web.rbi.org.in/Scripts/FAQDisplay.aspx?Id=118 (chronology and press-release pages likewise). Table values are April-March fiscal-year averages, not the rate on 15 Aug 1947: say '1947-48 average'. Title changed from ₹3.30 to ₹3.32 to match the RBI figure. The RBI no longer publishes its own reference rate (since 10 Jul 2018 it is FBIL's): call it 'the official reference rate (FBIL)'. FBIL's data showed nothing after 24 Dec 2026 when read: re-check the latest rate before the spec. Wikipedia and Oneindia facts dropped. Spacing: 6 days after big_mac (20 Jan), 3 days before penny_cost (29 Jan, money/currency). No politics, no named officials. Door into L039_rupee_vs_dollar (3 Feb).",
+  "planned_id": "200",
+  "planned_slot_ist": "2027-01-26T18:30:00+05:30"
  },
  {
   "slug": "cost_of_raising_child",
@@ -2165,32 +2183,770 @@
   "currency": "usd",
   "india": false,
   "title_idea": "How Much Does It Cost to Raise a Kid? $310,605",
-  "hook": "$310,605: an estimate of what it costs to raise a US child born in 2015 to age 17, before college.",
-  "story": "The US Department of Agriculture's last report put the cost of raising a child from birth to 17 at $233,610 in 2015 dollars for a middle-income married couple. Brookings re-ran it in 2022 with 4% future inflation and got $310,605, before any college costs. Spread over 17 years that's about $18,000 a year, with housing, food and childcare the biggest pieces. Lesson: big life costs arrive monthly, so plan them as a monthly budget, not one scary number.",
+  "hook": "$310,605: Brookings' 2022 projection of what a middle-income US couple spends raising a child born in 2015 to age 17, before college.",
+  "story": "The US Department of Agriculture's last report, published in 2017, put the cost of raising a child born in 2015 to age 17 at $233,610 in 2015 dollars, for a middle-income married couple with two children. Brookings re-ran it in 2022, assuming 4% inflation from 2021, and got $310,605, before any college costs. Spread over 18 years, birth through 17, that's about $17,256 a year. Housing is the biggest piece at 29%, then food at 18% and child care and education at 16%. USDA hasn't updated the estimate since. Lesson: big life costs arrive monthly, so know the monthly number behind the scary total.",
   "key_facts": [
    {
-    "fact": "Average total expenditures on children from birth through 17: $233,610 in 2015 dollars (middle-income, married-couple, two-child family)",
-    "source": "USDA, Expenditures on Children by Families, 2015 (Jan 2017)",
-    "url": "https://www.fna.usda.gov/research/cnpp/expenditures-children-families",
+    "fact": "Estimated expense to raise a child from birth through age 17: $233,610 in 2015 dollars, middle-income (before-tax $59,200-$107,400) married-couple family with two children; with 2.2% future inflation, $284,570 for a child born in 2015",
+    "source": "USDA, Expenditures on Children by Families, 2015 (Misc. Publication 1528-2015, Jan 2017, revised Mar 2017)",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/crc2015-march2017.pdf",
     "date": "2017-01"
    },
    {
-    "fact": "Brookings recalculated with 4% future inflation: $310,605, excluding college",
-    "source": "Brookings Institution",
+    "fact": "Middle-income group: housing 29% of child-rearing expenses, food 18%, child care and education 16% (for those with the expense)",
+    "source": "USDA, Expenditures on Children by Families, 2015",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/crc2015-march2017.pdf",
+    "date": "2017-01"
+   },
+   {
+    "fact": "USDA: 'The most recent version of the report was published in 2017'; USDA 'is evaluating the methods used to inform this report' (no newer official estimate)",
+    "source": "USDA Food and Nutrition Administration, Expenditures on Children by Families page",
+    "url": "https://www.fna.usda.gov/research/cnpp/expenditures-children-families",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "Recalculated with 4% average inflation after 2020 (2.23% for 2015-2020): $310,605 total for a child born in 2015, ages 0-17 (2015-2032), excluding college; $26,011 more than the $284,594 at 2.23%",
+    "source": "Brookings Institution, M. Welch and I. Sawhill, 'Future estimated annual expenditures of raising a child, assuming a higher inflation rate of 4 percent after 2020'",
     "url": "https://www.brookings.edu/wp-content/uploads/2022/08/Brookings_Cost-to-raise-a-child_inflation-adjusted-2.pdf",
     "date": "2022-08"
    },
    {
-    "fact": "Computed: $310,605 / 17 = about $18,271 a year",
+    "fact": "Computed: $310,605 / 18 years (ages 0 through 17) = about $17,256 a year",
     "source": "Computed",
     "url": "https://www.brookings.edu/wp-content/uploads/2022/08/Brookings_Cost-to-raise-a-child_inflation-adjusted-2.pdf",
     "date": "2022-08"
+   },
+   {
+    "fact": "Computed: USDA's $233,610 (2015 dollars) x CPI-U Nov 2026 336.040 / CPI-U 2015 average 237.017 = about $331,210 in November 2026 prices",
+    "source": "Computed (BLS CPI-U, not seasonally adjusted, via FRED series CPIAUCNS)",
+    "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
+    "date": "2026-12"
    }
   ],
   "related_long": null,
   "why_it_should_work": "A huge, relatable number that parents share; a clean money-maths breakdown.",
-  "scheduling_note": "RESERVE (not in the slot plan). Data is old (USDA has not updated since 2017): label clearly; confirm the category shares in the USDA report before using them.",
-  "planned_id": null,
-  "planned_slot_ist": null
+  "scheduling_note": "Reserve, now in the plan (Tue 26 Jan 22:30). USDA 2015 figures and the Brookings $310,605 confirmed in their own PDFs (opened 2 Jan 2027). No newer official US estimate exists: USDA's page still lists the 2017 report and says the methods are under review. Private estimates exist (e.g. LendingTree 2026: $303,418, different method, not official): don't mix them in. Title can stay; if the spec prefers today's money, USDA's figure in Nov 2026 prices is about $331,210 (computed), e.g. 'How Much Does It Cost to Raise a Kid? About $331,000 Today'. Per-year figure corrected from 17 to 18 years (ages 0-17). Label the data as a 2015 estimate. Keep 3+ days from college_net_price_1920 (29 Jan). No shaming of parents.",
+  "planned_id": "201",
+  "planned_slot_ist": "2027-01-26T22:30:00+05:30"
+ },
+ {
+  "slug": "average_stock_return_10_percent",
+  "pillar": "markets",
+  "category": "money_math (markets)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "What Is the Average Stock Market Return? 10%, Almost Never in One Year",
+  "hook": "About 10% a year: the S&P 500's average return since 1928, yet only 4 of 98 years actually landed between 8% and 12%.",
+  "story": "Ask what the stock market returns and you'll usually hear about 10% a year. The data kept at NYU Stern agrees: from 1928 to 2025 the S&P 500, with dividends, compounded at 10.0% a year. But look year by year. Only 4 of those 98 years ended between 8% and 12%: 1968, 1993, 2004 and 2016. Twenty-six years lost money, and 36 years gained more than 20%. The average is real, but it's built from wild years, like plus 43.8% in 1928 and minus 43.8% in 1931. Lesson: an average return describes decades, not next year, so know the range behind the average.",
+  "key_facts": [
+   {
+    "fact": "S&P 500 total return including dividends, 1928-2025: geometric (compounded) average 10.02% a year; arithmetic average 11.85%",
+    "source": "Aswath Damodaran, NYU Stern School of Business, 'Historical Returns on Stocks, Bonds and Bills' (histretSP.xls, sheet 'Returns by year')",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls",
+    "date": "2026-08-24 (file last modified; data to 2025)"
+   },
+   {
+    "fact": "Annual S&P 500 returns from the same file: 1928 +43.81%; 1931 -43.84%; 1968 +10.81%; 1993 +9.97%; 2004 +10.74%; 2016 +11.77%; 2025 +17.72%",
+    "source": "Aswath Damodaran, NYU Stern, histretSP.xls",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls",
+    "date": "2026-08-24"
+   },
+   {
+    "fact": "Computed from the 98 annual returns 1928-2025: 4 years between 8% and 12% (1968, 1993, 2004, 2016); 26 years below 0%; 36 years above 20%",
+    "source": "Computed",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls",
+    "date": "2027-01-02"
+   }
+  ],
+  "related_long": "L020_index_funds",
+  "why_it_should_work": "A top searched question ('average stock market return') answered with the number, then a surprising twist viewers can check: the average almost never happens.",
+  "scheduling_note": "Damodaran usually adds the latest year in early January: re-open histretSP.xls before the spec. If 2026's return landed between 8% and 12% the count becomes 5 of 99, and the averages move a little. Counts computed from the 'Returns by year' sheet. Fresh angle: rule_of_72, start_early and save_for_million used assumed returns, none used this count. Keep 3+ days from loss_recovery_math (21 Jan) and mrf_share_1_35_lakh (28 Jan). Not advice: no 'expect 10%'; past returns don't predict future ones.",
+  "planned_id": "196",
+  "planned_slot_ist": "2027-01-25T06:30:00+05:30"
+ },
+ {
+  "slug": "dmart_4_81_per_100",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "How DMart Makes Money: ₹4.81 Profit on Every ₹100",
+  "hook": "₹4.81: DMart's profit from every ₹100 of sales in 2025-26, on ₹66,968 crore of revenue from 500 stores.",
+  "story": "DMart sells groceries and household goods at low prices, yet its owner, Avenue Supermarts, made ₹3,224 crore profit in 2025-26 on ₹66,968 crore of sales. Split ₹100 of sales: about ₹85.70 pays for the goods, ₹2.02 for staff, ₹4.43 for other running costs, ₹1.59 for depreciation and interest and ₹1.63 for tax, leaving about ₹4.81. The company calls its plan 'Every Day Low Cost, Every Day Low Price': keep buying and running costs low instead of running special sales. Stock sells through in about 36 days, and at year-end it owed suppliers only about 8 days of purchases. Lesson: a thin margin can still build a big business when money turns over fast.",
+  "key_facts": [
+   {
+    "fact": "FY2025-26 standalone (audited), ₹ lakh: revenue from operations 66,96,803; other income 12,802; purchases of stock-in-trade 58,21,611; change in inventories (82,499); employee benefits 1,35,242; finance costs 12,993; depreciation 93,481; other expenses 2,96,927; tax 1,09,457; net profit 3,22,393; paid-up equity 65,196 (face value ₹10)",
+    "source": "Avenue Supermarts Ltd, financial results for the year ended 31 Mar 2026 (XBRL filing on NSE, board meeting 2 May 2026)",
+    "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html",
+    "date": "2026-05-02"
+   },
+   {
+    "fact": "500 stores in 15 states, 1 union territory and the National Capital Region; 90 offices and distribution centres; 'Every Day Low Cost / Every Day Low Price (EDLC/EDLP) strategy ... offering low prices on an everyday basis by achieving low procurement and operations cost'",
+    "source": "Avenue Supermarts, Annual Report FY2025-26, Business Responsibility and Sustainability Report (filed on NSE)",
+    "url": "https://nsearchives.nseindia.com/corporate/DMART_23072026180842_ASLBRSR202526.pdf",
+    "date": "2026-07-23"
+   },
+   {
+    "fact": "Computed per ₹100 of revenue: goods sold (purchases minus stock build-up) ₹85.70; staff ₹2.02; other expenses ₹4.43; depreciation ₹1.40 + finance ₹0.19; tax ₹1.63; other income +₹0.19; profit ₹4.81 (3,22,393 / 66,96,803)",
+    "source": "Computed",
+    "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html",
+    "date": "2026-05-02"
+   },
+   {
+    "fact": "Computed from 31 Mar 2026 balances: inventories ₹5,63,044 lakh / cost of goods ₹57,39,112 lakh x 365 = 35.8 days; trade payables ₹1,27,344 lakh / purchases ₹58,21,611 lakh x 365 = 8.0 days",
+    "source": "Computed",
+    "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html",
+    "date": "2026-05-02"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "An India company story with a famous everyday brand and one clean money split (₹100 in, ₹4.81 kept); searchable as 'how DMart makes money'.",
+  "scheduling_note": "Primary only: NSE XBRL results and the FY26 annual report's BRSR, both opened 2 Jan 2027. Days figures are computed from year-end balances, so say 'about'. Don't claim DMart owns most of its stores (no current filing confirms it). Q3 FY27 results may land in January: keep the FY26 label on screen. No logo or store-front branding in the drawings; no founder story (founder-origin Shorts are weak). Only India topic on 25 Jan; 7 days after flipkart (18 Jan, retail), 1 day after campa_cola (different sub-theme).",
+  "planned_id": "197",
+  "planned_slot_ist": "2027-01-25T18:30:00+05:30"
+ },
+ {
+  "slug": "mortgage_15_vs_30_349980",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "15 vs 30-Year Mortgage: $350,000 More Interest on $400K",
+  "hook": "$349,980: the extra interest a 30-year mortgage costs over a 15-year one on a $400,000 loan, at 31 Dec 2026 average rates.",
+  "story": "Freddie Mac's weekly survey put the average 30-year fixed mortgage at 7.25% and the 15-year at 6.63% on 31 December 2026. Borrow $400,000. The 30-year payment is about $2,729 a month, and over 360 payments the interest adds up to $582,334. The 15-year costs about $3,513 a month, $784 more, but its total interest is $232,354. That's $349,980 less, because you borrow for half the time at a lower rate. The 30-year's smaller payment leaves more room in a monthly budget, and that matters too. Lesson: compare the total interest on a loan estimate, not only the monthly payment.",
+  "key_facts": [
+   {
+    "fact": "Weekly average as of 31 Dec 2026: 30-year fixed 7.25% (7.21% a week earlier; 6.15% a year earlier); 15-year fixed 6.63% (6.59%; 5.44%)",
+    "source": "Freddie Mac, Primary Mortgage Market Survey (PMMS)",
+    "url": "https://www.freddiemac.com/pmms",
+    "date": "2026-12-31"
+   },
+   {
+    "fact": "Same values in the weekly series MORTGAGE30US (7.25) and MORTGAGE15US (6.63) for 2026-12-31",
+    "source": "Federal Reserve Bank of St. Louis, FRED (source: Freddie Mac)",
+    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+    "date": "2026-12-31"
+   },
+   {
+    "fact": "Computed: payment = P x r / (1 - (1 + r)^-n), r = rate/12. $400,000 at 7.25%, n = 360: $2,728.71 a month, interest $582,334. At 6.63%, n = 180: $3,513.08 a month, interest $232,354. Difference $349,980; payment gap $784.37",
+    "source": "Computed",
+    "url": "https://www.freddiemac.com/pmms",
+    "date": "2026-12-31"
+   }
+  ],
+  "related_long": "L026_rent_vs_buy",
+  "why_it_should_work": "'15 vs 30 year mortgage' is a heavily searched money-math question; one big, surprising difference with a fair trade-off.",
+  "scheduling_note": "Rates change every Thursday: re-run the formula with the latest PMMS before the spec and update the title number. Principal and interest only (no taxes, insurance, PMI or fees). Fresh angle vs 117_mortgage_prepay (one extra payment a year, $143K) and L026_rent_vs_buy: different core comparison and number. Keep 3+ days from rent_30_percent_rule_62280 (28 Jan). Show both sides; no 'pick the 15-year' instruction.",
+  "planned_id": "198",
+  "planned_slot_ist": "2027-01-25T22:30:00+05:30"
+ },
+ {
+  "slug": "401k_limit_2027_25500",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "401(k) Limit 2027: $25,500, or $34,000 If You're 50+",
+  "hook": "$25,500: the most a US worker can put into a 401(k) in 2027, and only 14% of savers reached the 2025 limit.",
+  "story": "The IRS raised the 2027 401(k) limit to $25,500, up $1,000 from 2026. At 50 or older you can add an $8,500 catch-up, so $34,000, and workers aged 60 to 63 get a bigger catch-up of $11,750, for $37,250. The IRA limit stays at $7,500. To reach $25,500 from a salary, that's $2,125 a month, or about $981 a paycheck if you're paid every two weeks. Few people get there: Vanguard found only 14% of savers in the plans it runs reached the 2025 limit of $23,500. Lesson: the limit is a ceiling, not a target; know yours and check what your plan allows.",
+  "key_facts": [
+   {
+    "fact": "2027: 401(k)/403(b)/governmental 457/TSP employee limit $25,500 (2026: $24,500); catch-up at 50+ $8,500 (total $34,000); ages 60-63 catch-up $11,750; IRA limit stays $7,500; IRA catch-up stays $1,100",
+    "source": "IRS news release IR-2026-136 (and Notice 2026-66)",
+    "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "date": "2026-11-12"
+   },
+   {
+    "fact": "Only 14% of participants saved the statutory maximum of $23,500 ($31,000 at 50+) in 2025; in plans offering catch-ups, 17% of participants 50+ used them",
+    "source": "Vanguard, How America Saves 2026",
+    "url": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf",
+    "date": "2026-06"
+   },
+   {
+    "fact": "Computed: $25,500 / 12 = $2,125 a month; $25,500 / 26 biweekly paychecks = $980.77; $25,500 + $11,750 = $37,250",
+    "source": "Computed",
+    "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "date": "2026-11-12"
+   }
+  ],
+  "related_long": "L037_retirement_number",
+  "why_it_should_work": "A yearly, highly searched number ('401k limit 2027') in January, when people set contributions; the 14% twist holds attention.",
+  "scheduling_note": "Keep 3+ days from 401k_match_50_percent (23 Jan) and retirement_savings_median_106000 (29 Jan). Don't quote the IRS release's official or its law-name remarks (politics). The Vanguard 14% covers Vanguard-recordkept plans only: say so. No 'max it out' instruction; lesson is 'know the limit'. Door to L037 (29 Jan).",
+  "planned_id": "199",
+  "planned_slot_ist": "2027-01-26T06:30:00+05:30"
+ },
+ {
+  "slug": "eitc_8231_missed_18_percent",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "What Is the EITC? Up to $8,231, and 18% Who Qualify Miss It",
+  "hook": "$8,231: the biggest Earned Income Tax Credit on a 2026 tax return, yet about 18% of eligible workers don't claim it.",
+  "story": "The Earned Income Tax Credit is a refundable US tax credit for working people with low to moderate incomes, so it can pay out even if you owe no tax. On 2026 returns, filed in 2027, it's worth up to $664 with no children, $4,427 with one child, $7,316 with two and $8,231 with three or more. Income limits apply: for a single filer with no children, $19,540. On 2024 returns, about 24 million workers and families got $69.6 billion, an average of $2,894. Still, the IRS estimates only 82.2% of eligible people claimed it. Lesson: know which credits exist, and check whether you qualify before you file.",
+  "key_facts": [
+   {
+    "fact": "Tax year 2026 maximum EITC: $664 (no qualifying children), $4,427 (1), $7,316 (2), $8,231 (3+); maximum AGI single/head of household: $19,540 (0), $51,593 (1), $58,629 (2), $62,974 (3+); married filing jointly $26,820 / $58,863 / $65,899 / $70,244; investment income limit $12,200",
+    "source": "IRS, Earned income and EITC tables",
+    "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+    "date": "2026-12-31 (page updated)"
+   },
+   {
+    "fact": "Tax year 2026 maximum EITC $8,231 for three or more qualifying children, up from $8,046 for tax year 2025 (Revenue Procedure 2025-32)",
+    "source": "IRS news release, tax year 2026 inflation adjustments",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+    "date": "2025-10-09"
+   },
+   {
+    "fact": "Tax year 2024 (processed in 2025): about 24 million EITC claims, $69.6 billion, average $2,894",
+    "source": "IRS, Statistics for tax returns with the EITC",
+    "url": "https://www.irs.gov/tax-professionals/eitc-central/statistics-for-tax-returns-with-the-earned-income-tax-credit-eitc",
+    "date": "2026-12-08 (page updated)"
+   },
+   {
+    "fact": "National EITC participation rate: 82.2% (tax year 2023); 80.8% (2022 and 2021). Computed: 100% - 82.2% = 17.8% of eligible people did not claim",
+    "source": "IRS, EITC participation rate by state",
+    "url": "https://www.eitc.irs.gov/eitc-central/participation-rate-by-state/eitc-participation-rate-by-states",
+    "date": "2026-12-15 (page updated)"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "Timely for the January filing season; a searchable 'What is...' question with a big number and a 'money left on the table' twist, told neutrally.",
+  "scheduling_note": "Tax cluster: 5 days after tax_refund_3366 (22 Jan), 3 after social_security_tax_cap (24 Jan). Check the 2027 filing-season start date and EITC Awareness Day (usually late January) before the spec: not confirmed here. Other rules apply (age, residency, valid SSN, investment income): point to the IRS EITC Assistant as the official check. Neutral: no debate about the credit, no law or official names.",
+  "planned_id": "202",
+  "planned_slot_ist": "2027-01-27T06:30:00+05:30"
+ },
+ {
+  "slug": "lehman_40_to_1_leverage",
+  "pillar": "case_study",
+  "category": "company_story",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Did Lehman Brothers Collapse? 40-to-1 Leverage",
+  "hook": "40 to 1: Lehman Brothers' leverage by the end of 2007, when a drop of less than 3% in its assets' value could wipe out its capital.",
+  "story": "By the end of 2007, Lehman Brothers, a 157-year-old Wall Street bank, held $691 billion of assets, up from $192 billion in 2000. The US Financial Crisis Inquiry Commission found its leverage had reached 40 to 1: about $40 of assets for every $1 of its own capital. At that level, a fall of less than 3% in what the assets were worth could erase the capital. When real-estate values fell in 2008, lenders lost trust. On 15 September 2008 Lehman filed the largest bankruptcy in US history, and the Dow fell more than 500 points that day. Lesson: borrowing magnifies losses as well as gains, so know how much of any bet is borrowed.",
+  "key_facts": [
+   {
+    "fact": "As of 2007 the five major investment banks, including Lehman Brothers, had leverage ratios 'by one measure ... as high as 40 to 1, meaning for every $40 in assets, there was only $1 in capital'; 'Less than a 3% drop in asset values could wipe out a firm'; much borrowing was overnight",
+    "source": "Financial Crisis Inquiry Commission, Final Report, Conclusions, p. xix",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+    "date": "2011-01"
+   },
+   {
+    "fact": "Lehman's assets rose from $192 billion (2000) to $691 billion (2007); Morgan Stanley and Lehman both reached 40:1 leverage by the end of 2007",
+    "source": "Financial Crisis Inquiry Commission, Final Report, ch. 4, p. 65",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+    "date": "2011-01"
+   },
+   {
+    "fact": "Lehman was a '157-year-old firm' in Sep 2008; its failure was 'the largest bankruptcy in American history'; 15 Sep 2008 was 'the date of the bankruptcy of Lehman Brothers'",
+    "source": "Financial Crisis Inquiry Commission, Final Report, ch. 19-20, pp. 325 and 353",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+    "date": "2011-01"
+   },
+   {
+    "fact": "'On the day that Lehman filed for bankruptcy, the Dow plummeted more than 500 points; $700 billion in value from retirement plans, government pension funds, and other investment portfolios disappeared'",
+    "source": "Financial Crisis Inquiry Commission, Final Report, ch. 19, p. 339",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+    "date": "2011-01"
+   },
+   {
+    "fact": "Computed: at 40:1, capital = 1/40 = 2.5% of assets, so a 2.5% fall in asset values equals all the capital",
+    "source": "Computed",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+    "date": "2011-01"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A famous global collapse explained by one simple ratio viewers can feel (40 to 1, under 3%); a failure story with a money-math core, not a founder story.",
+  "scheduling_note": "Primary source: the FCIC final report PDF on govinfo.gov, opened 2 Jan 2027 (its digits use an odd font; they were decoded and read on pp. xix, 65, 325, 339, 353). '40 to 1' is the FCIC's 'by one measure': say so. Don't name executives, regulators or officials, don't debate the rescue decisions (politics), and don't cite the report's dissents. No Lehman logo. Keep 3+ days from fdic_250000_insurance (30 Jan). Global story 1 of 2.",
+  "planned_id": "203",
+  "planned_slot_ist": "2027-01-27T18:30:00+05:30"
+ },
+ {
+  "slug": "household_spending_81905",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Does the Average American Household Spend? $81,905",
+  "hook": "$81,905: what the average US household spent in 2025, and a third of it, $27,790, went to housing.",
+  "story": "The Bureau of Labor Statistics' Consumer Expenditure Survey says the average US household, which it calls a consumer unit, spent $81,905 in 2025, up 4.3% from 2024. That's about $6,825 a month. Housing took the biggest share: $27,790, or 33.9%. Next came transportation at 16.5%, food at 13.0%, or $10,633, and personal insurance and pensions at 12.4%. Healthcare was $6,470. Average income before taxes was $110,847. These are averages, not medians, so high spenders pull them up. Lesson: compare your own split, especially housing, with these shares to see where your money goes.",
+  "key_facts": [
+   {
+    "fact": "'Average annual expenditures for all consumer units in 2025 were $81,905, a 4.3-percent increase from 2024'; 'Average income before taxes was $110,847 in 2025, a 6.4-percent increase'; CPI-U rose 2.6% over the same period",
+    "source": "US Bureau of Labor Statistics, Consumer Expenditures--2025 (news release USDL-26-1619)",
+    "url": "https://www.bls.gov/news.release/cesan.nr0.htm",
+    "date": "2026-10-29"
+   },
+   {
+    "fact": "Housing $27,790 = 33.9% of spending; next largest shares: transportation 16.5%, food 13.0%, personal insurance and pensions 12.4%",
+    "source": "US Bureau of Labor Statistics, Consumer Expenditures--2025",
+    "url": "https://www.bls.gov/news.release/cesan.nr0.htm",
+    "date": "2026-10-29"
+   },
+   {
+    "fact": "Table 1, all consumer units, 2025 (2024): food $10,633 ($10,169), food at home $6,491, food away $4,142, transportation $13,492, healthcare $6,470, entertainment $4,084, personal insurance and pensions $10,175; 137,994 thousand consumer units",
+    "source": "US Bureau of Labor Statistics, Consumer Expenditures--2025, Table 1",
+    "url": "https://www.bls.gov/news.release/cesan.nr0.htm",
+    "date": "2026-10-29"
+   },
+   {
+    "fact": "Computed: $81,905 / 12 = $6,825 a month; housing $27,790 / 12 = $2,316 a month",
+    "source": "Computed",
+    "url": "https://www.bls.gov/news.release/cesan.nr0.htm",
+    "date": "2026-10-29"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A searched benchmark ('average household spending') with one number in the title and a split viewers compare with their own.",
+  "scheduling_note": "bls.gov refuses automated fetches (403) and its data API was over quota: the figures were read twice through a page-reading tool (WebFetch) with matching numbers. The spec writer must open the release and Table 1 to confirm every figure. 'Consumer unit' roughly means household: say so once. Keep 3+ days from grocery_cost_usda_family_of_four (30 Jan). No shaming about spending.",
+  "planned_id": "204",
+  "planned_slot_ist": "2027-01-27T22:30:00+05:30"
+ },
+ {
+  "slug": "rent_30_percent_rule_62280",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Rent Can You Afford? The 30% Rule Says $62,280 a Year",
+  "hook": "$62,280 a year: the income the 30% rule says you need for the median US rent of $1,557 a month (2025).",
+  "story": "US housing policy calls a home affordable if it costs no more than 30% of income. The idea began as 'a week's wages for a month's rent'; a 1969 law capped public-housing rent at 25% of income, and laws in 1981 and 1983 raised it to 30%. The Census Bureau's 2025 survey puts the median gross rent, rent plus utilities, at $1,557 a month. Times 12, divided by 0.30: you'd need $62,280 a year to stay inside the rule. Many renters don't. In 2024, 22.7 million renter households, 49.4%, paid more than 30%. Lesson: know your own rent-to-income ratio before you sign a lease.",
+  "key_facts": [
+   {
+    "fact": "Federal housing policies deem housing 'affordable' if it costs no more than 30% of family income; more than 30% = 'cost burdened', more than half = 'severely cost burdened'. Origin: 'a week's wages for a month's rent'; Brooke Amendment (1969) capped public-housing rent at 25% of income; 1981 and 1983 laws raised it to 30%. In 2024, 22.7 million renter households (49.4%) were cost burdened",
+    "source": "Congressional Research Service, 'Housing Cost Burdens in 2024: In Brief' (R48945)",
+    "url": "https://www.congress.gov/crs_external_products/R/PDF/R48945/R48945.1.pdf",
+    "date": "2026-05-13"
+   },
+   {
+    "fact": "HUD counts rental units as affordable when gross rent (contract rent plus utilities) does not exceed 30% of the income limit for the income group",
+    "source": "HUD USER (US Department of Housing and Urban Development), Worst Case Housing Needs data notes",
+    "url": "https://www.huduser.gov/portal/node/10587",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "2025 ACS 1-year, United States: median gross rent $1,557 (margin of error +/- $4); median gross rent as a percentage of household income 30.9% (tables B25064, B25071)",
+    "source": "US Census Bureau, American Community Survey 2025 1-year estimates (data.census.gov)",
+    "url": "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B25064&g=010XX00US",
+    "date": "2026-10-29"
+   },
+   {
+    "fact": "Computed: $1,557 x 12 / 0.30 = $62,280 a year",
+    "source": "Computed",
+    "url": "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B25064&g=010XX00US",
+    "date": "2026-10-29"
+   }
+  ],
+  "related_long": "L026_rent_vs_buy",
+  "why_it_should_work": "'How much rent can I afford' is a top money search; the 30% rule plus a real median gives a clear number-in-title answer.",
+  "scheduling_note": "Census API needs a key, so the 2025 figures were read from data.census.gov's table endpoint (2 Jan 2027); the 2025 ACS press release (29 Oct 2026) doesn't quote rent. Computed from the same 2025 table B25070: about 51.8% of renters with a computed ratio paid 30% or more (the CRS 49.4% is 2024 and 'more than 30%'): keep the years straight. A rule of thumb, not a law for renters; landlords use other tests. Keep 3+ days from mortgage_15_vs_30_349980 (25 Jan).",
+  "planned_id": "205",
+  "planned_slot_ist": "2027-01-28T06:30:00+05:30"
+ },
+ {
+  "slug": "mrf_share_1_35_lakh",
+  "pillar": "markets",
+  "category": "markets",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Why Is MRF's Share Price ₹1.35 Lakh? It Has Only 42 Lakh Shares",
+  "hook": "₹1,35,025: the price of one MRF share on 31 Dec 2026, because the company has only 42.4 lakh shares.",
+  "story": "One share of tyre maker MRF closed at ₹1,35,025 on the NSE on 31 December 2026. That isn't because MRF is India's biggest company. It has only 42,41,143 shares, and market reports say it hasn't issued bonus shares since 1975 or split them. Multiply price by shares and the whole company was worth about ₹57,266 crore. DMart, with 65.2 crore shares at ₹3,480, was worth about ₹2,26,882 crore, four times as much, with a share price 39 times lower. MRF began in 1946 making toy balloons in Madras, long before tyres. Lesson: a share's price alone says little; multiply it by the number of shares to see what a company is worth.",
+  "key_facts": [
+   {
+    "fact": "NSE closing prices, 31 Dec 2026: MRF ₹1,35,025.00 (30 Dec: ₹1,33,635); Avenue Supermarts (DMart) ₹3,480.00",
+    "source": "National Stock Exchange of India, capital-market bhavcopy 31 Dec 2026",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261231_F_0000.csv.zip",
+    "date": "2026-12-31"
+   },
+   {
+    "fact": "MRF Ltd total shares (shareholding pattern): 42,41,143 as on 30 Sep 2026",
+    "source": "MRF Ltd, shareholding pattern filed with NSE (XBRL, revised 11 Dec 2026)",
+    "url": "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1764841_11122026023451_WEB.xml",
+    "date": "2026-09-30"
+   },
+   {
+    "fact": "Avenue Supermarts paid-up equity ₹65,196 lakh at face value ₹10 = 65.196 crore shares (31 Mar 2026)",
+    "source": "Avenue Supermarts, FY2025-26 results (XBRL on NSE)",
+    "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155301_02052026191318_iXBRL_WEB.html",
+    "date": "2026-05-02"
+   },
+   {
+    "fact": "Computed: MRF 42,41,143 x ₹1,35,025 = ₹57,266 crore; DMart 65,19,60,000 x ₹3,480 = ₹2,26,882 crore (3.96x MRF); price ratio 1,35,025 / 3,480 = 38.8",
+    "source": "Computed",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261231_F_0000.csv.zip",
+    "date": "2026-12-31"
+   },
+   {
+    "fact": "MRF issued bonus shares in 1970 (1:2) and 1975 (3:10) and has not split or issued bonus shares since (SECONDARY: broker explainers)",
+    "source": "Angel One, 'Why won't MRF split its share?' (secondary)",
+    "url": "https://www.angelone.in/knowledge-center/share-market/why-wont-mrf-split-its-share",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "MRF started in 1946 as a toy-balloon unit in Tiruvottiyur, Madras; tread rubber from 1952; tyres from 1961 (SECONDARY)",
+    "source": "Business Today, 'The untold MRF story: How a balloon business went onto become a tyre giant' (secondary)",
+    "url": "https://www.businesstoday.in/latest/corporate/story/the-untold-mrf-story-how-a-balloon-business-went-onto-become-a-rs5600-crore-tyre-giant-546315-2026-07-31",
+    "date": "2026-07-31"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'Why is MRF share price so high' is a common Indian search; the answer is one multiplication, with a famous brand and a balloon twist.",
+  "scheduling_note": "Prices move daily: re-read the NSE close before the spec and recompute both market values. The bonus/split history and the 1946 balloon start are SECONDARY (MRF's own milestones page returned an error): confirm in MRF's annual report or exchange filings, or drop them. Don't call MRF 'India's most expensive share'. Fresh angle on 113_stock_splits (Nvidia 10-for-1) and 097_market_cap (Walmart): different core fact and number. No buy/sell or price talk beyond the dated close; no MRF logo. Promoter-family members named in the NSE filing are private individuals: never name them. 3 days after the average-return Short (25 Jan); only India topic on 28 Jan.",
+  "planned_id": "206",
+  "planned_slot_ist": "2027-01-28T18:30:00+05:30"
+ },
+ {
+  "slug": "personal_loan_vs_card_5000",
+  "pillar": "financing_traps",
+  "category": "money_math (financing)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Personal Loan vs Credit Card: 11.9% vs 22.4% on $5,000",
+  "hook": "$1,247 vs $643: interest on $5,000 paid off over 2 years at the average US credit card rate (22.36%) vs a 24-month personal loan (11.90%).",
+  "story": "The Federal Reserve tracks what banks charge. In August 2026, credit card accounts that paid interest averaged 22.36%, while 24-month personal loans averaged 11.90%. Take a $5,000 balance and pay it off in equal monthly payments over two years. On the card that's about $260 a month and $1,247 of interest. At the personal-loan rate it's about $235 a month and $643 of interest, roughly half. The catch: personal loans need approval, your rate depends on your credit, and fees can add to the cost. Lesson: compare the APR, fees and term side by side, not just the monthly payment.",
+  "key_facts": [
+   {
+    "fact": "Terms of credit, commercial banks, Aug 2026 (quarterly, not seasonally adjusted): credit card plans, accounts assessed interest 22.36%; all accounts 21.19%; personal loans, 24-month 11.90%",
+    "source": "Federal Reserve Board, Consumer Credit G.19 (release of 7 Dec 2026)",
+    "url": "https://www.federalreserve.gov/releases/g19/current/default.htm",
+    "date": "2026-12-07"
+   },
+   {
+    "fact": "Same values in FRED series TERMCBCCINTNS (22.36), TERMCBCCALLNS (21.19) and TERMCBPER24NS (11.90) for 2026-08",
+    "source": "Federal Reserve Bank of St. Louis, FRED (source: Federal Reserve Board)",
+    "url": "https://fred.stlouisfed.org/series/TERMCBPER24NS",
+    "date": "2026-12-07"
+   },
+   {
+    "fact": "Computed: payment = P x r / (1 - (1 + r)^-24), r = APR/12, P = $5,000. At 22.36%: $260.28 a month, interest $1,246.73. At 11.90%: $235.13 a month, interest $643.21. Difference $603.52",
+    "source": "Computed",
+    "url": "https://www.federalreserve.gov/releases/g19/current/default.htm",
+    "date": "2026-12-07"
+   }
+  ],
+  "related_long": "L029_debt_payoff",
+  "why_it_should_work": "A common searched comparison with both numbers in the title and a simple, fair payoff calculation.",
+  "scheduling_note": "G.19 terms of credit are quarterly (Feb, May, Aug, Nov): the Nov 2026 rates should appear in the G.19 due around 8 Jan 2027 - update and recompute. These are bank averages, not offers. 'Fees can add to the cost' rests on a CFPB snippet (page not opened): confirm at consumerfinance.gov or keep it general. Neutral: no 'consolidate your debt' instruction. Credit cluster: 8 days after card_vs_cash (20 Jan), 10 after deferred_interest (18 Jan); fresh vs 096_minimum_payment_trap and 122_avalanche_snowball.",
+  "planned_id": "207",
+  "planned_slot_ist": "2027-01-28T22:30:00+05:30"
+ },
+ {
+  "slug": "retirement_savings_median_106000",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Do Americans Have Saved for Retirement? Median $106,000",
+  "hook": "$106,000: the median retirement-account balance of US families that have one (2025), and about 45% of families have no such account.",
+  "story": "Every three years the Federal Reserve surveys family finances. Its 2025 survey found 54.9% of US families had a retirement account, such as a 401(k) or an IRA. Among them, the median balance was $106,000, up 11% since 2022. The average was far higher, $451,100, because big balances pull it up. Average balances climb with age, from $48,400 for families under 35 to $670,200 for ages 55 to 64. About 45% of families had no such account, though some have a pension instead. Lesson: medians show the typical saver better than averages; know which one a headline uses before comparing yourself.",
+  "key_facts": [
+   {
+    "fact": "Retirement accounts (IRAs and account-type plans such as 401(k), 403(b), thrift savings) held by 54.9% of families in 2025 (54.3% in 2022); conditional median $106,000 (2022: $95,200, +11%); conditional mean $451,100 (+23%), 2025 dollars",
+    "source": "Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances' (Federal Reserve Bulletin)",
+    "url": "https://www.federalreserve.gov/publications/files/scf26.pdf",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Mean retirement savings among families with an IRA or DC plan, 2025, thousands of dollars: under 35: 48.4; 35-44: 182.4; 45-54: 415.8; 55-64: 670.2 (Box 2, Table A)",
+    "source": "Federal Reserve Board, Survey of Consumer Finances 2025 article, Box 2",
+    "url": "https://www.federalreserve.gov/publications/files/scf26.pdf",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Overall retirement plan participation, counting defined benefit pensions as well, was 65.1% of families in 2025 (64.4% in 2022)",
+    "source": "Federal Reserve Board, Survey of Consumer Finances 2025 article, Box 2",
+    "url": "https://www.federalreserve.gov/publications/files/scf26.pdf",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Computed: 100% - 54.9% = 45.1% of families with no retirement account; 100% - 65.1% = 34.9% with no retirement plan of any kind",
+    "source": "Computed",
+    "url": "https://www.federalreserve.gov/publications/files/scf26.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "related_long": "L037_retirement_number",
+  "why_it_should_work": "'Average retirement savings' is a top search; a fresh, official number with a median-vs-average twist, on the day the retirement long airs.",
+  "scheduling_note": "Same survey as 155_net_worth_median_vs_average (12 Jan) but a different measure and number: say 'retirement accounts', not net worth. The Fed does not publish median balances by age in this article (only means): don't invent medians by age. Airs 29 Jan, the day of L037_retirement_number (23:30): natural door. Keep 3+ days from 401k_limit_2027_25500 (26 Jan); ppf_15_years_40_lakh (31 Jan) is India and a different product.",
+  "planned_id": "208",
+  "planned_slot_ist": "2027-01-29T06:30:00+05:30"
+ },
+ {
+  "slug": "penny_cost_3_69_cents",
+  "pillar": "markets",
+  "category": "markets (money history)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Why Did the US Stop Making Pennies? Each One Cost 3.69¢",
+  "hook": "3.69 cents: what it cost to make one US 1-cent coin, so on 12 Nov 2025 the Mint struck its last circulating penny.",
+  "story": "Over ten years, the cost of making a US penny rose from 1.3 cents to 3.69 cents, counting metal, factories and overhead, the Treasury says. In fiscal 2024 the Mint made over 3 billion pennies and lost $85.3 million on them. So on 12 November 2025 it struck its last circulating penny in Philadelphia, expecting to save $56 million a year in materials. About 114 billion pennies still exist, and they stay legal tender for good. As they disappear, shops may round cash totals to the nearest 5 cents, while card payments stay exact to the cent. Lesson: money costs money to make, and a coin can cost more than it's worth.",
+  "key_facts": [
+   {
+    "fact": "'Over the past 10 years, the total production cost of the penny has risen from 1.3 cents to 3.69 cents per penny' (materials, facilities, overhead); Mint projects $56 million a year saved in materials; roughly 114 billion pennies in existence; pennies remain legal tender 'in perpetuity'; businesses may round cash totals to the nearest five cents (non-binding guidance), non-cash payments stay exact",
+    "source": "US Department of the Treasury, 'Penny Production Cessation FAQs'",
+    "url": "https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs",
+    "date": "2025-12-23"
+   },
+   {
+    "fact": "In fiscal 2024 the Mint produced over 3 billion pennies and lost $85.3 million making them; on 12 Nov 2025 the Mint struck its final circulating penny in Philadelphia",
+    "source": "Federal Reserve Bank of St. Louis, Page One Economics, 'When a Penny Costs More Than a Penny: The Economics Behind Ending the Cent'",
+    "url": "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent",
+    "date": "2026-05-01"
+   },
+   {
+    "fact": "US Mint budget justification: 'The Mint expects a decline in orders from the FRB due to discontinued minting of the penny'",
+    "source": "US Department of the Treasury, United States Mint FY 2027 Congressional Budget Justification",
+    "url": "https://home.treasury.gov/system/files/266/19.-Mint-FY-2027-CJ.pdf",
+    "date": "2026"
+   },
+   {
+    "fact": "Computed: 3.69 cents / 1 cent = 3.69 times face value",
+    "source": "Computed",
+    "url": "https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs",
+    "date": "2025-12-23"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "A widely searched 'why did they stop making pennies' question with one absurd number, and a perfect fit for a channel called Penny to Billion.",
+  "scheduling_note": "The Treasury FAQ names the President and the Treasury Secretary: don't name them; no opinion on the decision. St. Louis Fed page read through a page-reading tool (curl blocked). US Mint pages refuse automated fetches: secondary sources report an FY2025 unit cost of 3.02 cents and a $95.6M penny loss - if the spec wants the newest year, confirm in the Mint's 2025 Annual Report. Use the Treasury's '114 billion' (the St. Louis Fed mentions '300 billion by some counts'). Rounding rules vary by state. Money/currency topic: 3 days after rupee_1947_myth (26 Jan). Unrelated to penny_doubling_30_days (compounding). Global/history story 2 of 2; no coin or Mint logo as artwork beyond a generic drawn coin.",
+  "planned_id": "209",
+  "planned_slot_ist": "2027-01-29T18:30:00+05:30"
+ },
+ {
+  "slug": "college_net_price_1920",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Does College Really Cost? $12,290 Sticker, $1,920 Paid",
+  "hook": "$1,920: what the average first-year, in-state student at a US public four-year college pays in tuition after grants in 2026-27, against a $12,290 sticker price.",
+  "story": "The College Board's 2026 report puts average published tuition and fees for 2026-27 at $12,290 for in-state students at public four-year colleges, $32,730 for out-of-state students and $46,350 at private nonprofit colleges. But most full-time students get grant aid. After grants, the average first-time, full-time in-state student at a public four-year college pays an estimated $1,920 in tuition and fees, down from a peak of $4,600 in 2012-13 after inflation. At private nonprofits the net figure is about $17,280. These numbers leave out housing, food and books. Lesson: the sticker price isn't the bill; check the net price after grants for each college.",
+  "key_facts": [
+   {
+    "fact": "2026-27 average published tuition and fees, full-time undergraduates: public four-year in-state $12,290 (+$350, 2.9%); public four-year out-of-state $32,730; public two-year in-district $4,210; private nonprofit four-year $46,350",
+    "source": "College Board, Trends in College Pricing 2026, Highlights",
+    "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Average net tuition and fees (after grants), first-time full-time in-state students at public four-year institutions: peaked at $4,600 in 2012-13 (2026 dollars), estimated $1,920 in 2026-27; private nonprofit four-year: estimated $17,280 in 2026-27",
+    "source": "College Board, Trends in College Pricing 2026, Highlights",
+    "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Average 2026-27 public four-year in-state tuition and fees range from $6,360 (Florida) to $18,710 (New Jersey)",
+    "source": "College Board, Trends in College Pricing 2026, Highlights",
+    "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+    "date": "2026-10"
+   },
+   {
+    "fact": "Computed: $12,290 - $1,920 = $10,370 covered on average by grants for that group; $1,920 / $12,290 = 15.6% of sticker",
+    "source": "Computed",
+    "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+    "date": "2026-10"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'How much does college cost' is a huge search; the sticker-vs-net gap is a true, surprising twist with a fair, non-advice lesson.",
+  "scheduling_note": "College Board is a well-known nonprofit research source; the full report PDF is linked from the highlights page (highlights opened 2 Jan 2027; PDF not opened). Net price excludes housing, food and books, and loans aren't grants. Averages for first-time full-time students; individual aid varies. Fresh angle vs 149_degree_earnings_774 (earnings, not cost) and 188_jobs_no_degree. Keep 3+ days from cost_of_raising_child (26 Jan). No college logos; no advice on which college to choose.",
+  "planned_id": "210",
+  "planned_slot_ist": "2027-01-29T22:30:00+05:30"
+ },
+ {
+  "slug": "fdic_250000_insurance",
+  "pillar": "markets",
+  "category": "money_math (banking)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "Is Your Money Safe in a Bank? The FDIC Covers $250,000",
+  "hook": "$250,000 per depositor, per bank, per ownership category: FDIC insurance, and no one has lost a penny of insured deposits since 1933.",
+  "story": "If a US bank fails, the Federal Deposit Insurance Corporation protects deposits up to $250,000 per depositor, per insured bank, for each account ownership category. Since the FDIC was founded in 1933, no depositor has lost a penny of insured funds. Categories matter: your single accounts at one bank are added together and insured up to $250,000, and each co-owner's share of joint accounts gets another $250,000. So a married couple with one single account each and a joint account can be covered up to $1 million at one bank. Stocks, bonds, mutual funds, crypto and annuities aren't covered, even if sold at a bank. Lesson: know which of your accounts are deposits, and check each one's ownership category.",
+  "key_facts": [
+   {
+    "fact": "'FDIC deposit insurance covers $250,000 per depositor, per FDIC-insured bank, for each account ownership category'; 'Since the FDIC was founded in 1933, no depositor has lost a penny of FDIC-insured funds'; not covered: stock investments, bond investments, mutual funds, crypto assets, annuities, life insurance policies, safe deposit boxes, US Treasury securities, municipal securities",
+    "source": "FDIC, Understanding Deposit Insurance",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+    "date": "2024-04-01 (last updated)"
+   },
+   {
+    "fact": "Single accounts of one owner at one bank are added together and insured up to $250,000; each co-owner's shares of all joint accounts at the same bank are added together and insured up to $250,000; FDIC example: husband $250,000 single + wife $250,000 single + $500,000 joint",
+    "source": "FDIC, 'Your Insured Deposits'",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits",
+    "date": "2024-05-14 (last updated)"
+   },
+   {
+    "fact": "Computed: $250,000 + $250,000 + 2 x $250,000 (joint) = $1,000,000 for a couple at one bank, in these three categories",
+    "source": "Computed",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits",
+    "date": "2024-05-14"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'Is my money safe in a bank / what does FDIC cover' is an evergreen search; one clear number and a practical 'know your categories' angle.",
+  "scheduling_note": "fdic.gov refuses automated fetches (403): both pages were read through a page-reading tool (WebFetch), so the spec writer must open them and confirm the quotes. The FDIC's EDIE estimator is the official check. No debate about raising the limit (policy). No FDIC logo or sign as artwork. Keep 3+ days from lehman_40_to_1_leverage (27 Jan); fresh vs 078_how_banks_make_money and 085_emergency_fund.",
+  "planned_id": "211",
+  "planned_slot_ist": "2027-01-30T06:30:00+05:30"
+ },
+ {
+  "slug": "suzuki_india_56_percent",
+  "pillar": "business",
+  "category": "company_story",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "Why Suzuki Needs India: 56% of Its Cars Are Sold Here",
+  "hook": "56%: India's share of Suzuki's worldwide car sales in the year to March 2026, 18.6 lakh cars, 2.6 times what it sold in Japan.",
+  "story": "Suzuki is a Japanese carmaker, but India is now its biggest market by far. In the year to March 2026 Suzuki sold 33,19,975 vehicles worldwide, and 18,61,704 of them in India, about 56%. Japan, its home, took 7,25,008. India also built 23,47,056 of its 35,32,868 cars, two in three, including cars shipped abroad. It began in 1982, when Suzuki signed up with the state-owned Maruti Udyog; production started in December 1983. Today Suzuki owns 58.53% of Maruti Suzuki, which sold a record 24,22,713 cars in 2025-26, exports included. Lesson: a company's home country isn't always where its business is; check where its sales come from.",
+  "key_facts": [
+   {
+    "fact": "Fiscal year 2025 (Apr 2025-Mar 2026): global sales 3,319,975; Japan sales 725,008; India sales 1,861,704 (Indian domestic wholesales); global production 3,532,868; India production 2,347,056; Japan production 975,190",
+    "source": "Suzuki Motor Corporation, 'March 2026 and Fiscal Year 2025 Automobile Production, Sales, and Export Figures'",
+    "url": "https://www.globalsuzuki.com/globalnews/2026/0427a.html",
+    "date": "2026-04-27"
+   },
+   {
+    "fact": "Apr 1982: Suzuki and the Indian national company Maruti Udyog sign a basic agreement on joint production; Oct 1982: production and distribution contract; Dec 1983: production of Suzuki cars begins at Maruti Udyog",
+    "source": "Suzuki Motor Corporation, corporate history (1980s)",
+    "url": "https://www.globalsuzuki.com/corporate/history/1980.html",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "As of 31 Mar 2026, Suzuki Motor Corporation holds 58.53% of Maruti Suzuki India's equity; Maruti is SMC's largest subsidiary",
+    "source": "Maruti Suzuki India, Annual Integrated Report 2025-26",
+    "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/pdf/company-reports/2025-2026/MSIL_IR_2025-26_HR_updated.pdf",
+    "date": "2026"
+   },
+   {
+    "fact": "FY2025-26 record total sales 2,422,713 units: domestic 1,974,939, exports 447,774",
+    "source": "Maruti Suzuki India, press release 'Financial Results for FY2025-26'",
+    "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2026/april/Press_Release_Financial_Results_FY_2025_26.pdf",
+    "date": "2026-04-28"
+   },
+   {
+    "fact": "Computed: 1,861,704 / 3,319,975 = 56.1%; 1,861,704 / 725,008 = 2.57x; 2,347,056 / 3,532,868 = 66.4% of production",
+    "source": "Computed",
+    "url": "https://www.globalsuzuki.com/globalnews/2026/0427a.html",
+    "date": "2026-04-27"
+   }
+  ],
+  "related_long": "L038_maruti_800",
+  "why_it_should_work": "An India company story with a surprising twist (a Japanese giant depends on India), one clear percentage, and a door into the Maruti 800 long.",
+  "scheduling_note": "Suzuki's 'India sales' are Indian domestic wholesales (Maruti's own-brand sales); Maruti's domestic total of 19,74,939 includes supplies to other carmakers - don't mix the two. Suzuki calls Apr 2025-Mar 2026 'Fiscal Year 2025': say 'year to March 2026'. Different core numbers from L038_maruti_800 (₹47,500, 40,000 cars, 24,22,713) though it shares the 24,22,713 fact; door into L038 (1 Feb). Drawn generic cars, no Suzuki/Maruti logos. Car sub-theme: 8 days after tata_jlr (22 Jan). Only India topic on 30 Jan.",
+  "planned_id": "212",
+  "planned_slot_ist": "2027-01-30T18:30:00+05:30"
+ },
+ {
+  "slug": "grocery_cost_usda_family_of_four",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Should Groceries Cost? USDA Says $1,028 to $1,695 a Month",
+  "hook": "$1,027.60 to $1,695.10: the USDA's monthly grocery cost for a family of four in November 2026, from its thrifty to its liberal food plan.",
+  "story": "Every month the US Department of Agriculture prices four home-cooked diets, from thrifty to liberal. For November 2026, a family of two adults under 51 and two children, aged 6 to 8 and 9 to 11, costs $1,027.60 a month on the Thrifty plan. The same family costs about $1,133.70 on the Low-Cost plan, $1,400.50 on Moderate and $1,695.10 on Liberal. For someone living alone, USDA suggests adding 20%: a man aged 19 to 50 on the Moderate plan comes to about $480 a month. All of these assume every meal is made at home. Lesson: compare your grocery bill with these four benchmarks to see which plan you're really on.",
+  "key_facts": [
+   {
+    "fact": "Thrifty Food Plan, U.S. average, November 2026: reference family (male and female 20-50, children 6-8 and 9-11) $237.10 a week, $1,027.60 a month",
+    "source": "USDA Food and Nutrition Administration, Official USDA Thrifty Food Plan, November 2026 (issued December 2026)",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/CostofFoodNov2026Thrifty.pdf",
+    "date": "2026-12"
+   },
+   {
+    "fact": "Low-Cost / Moderate-Cost / Liberal plans, November 2026, monthly: male 19-50 $319.30 / $400.20 / $489.00; female 19-50 $277.90 / $338.80 / $432.80; child 6-8 $263.20 / $307.60 / $360.60; child 9-11 $273.30 / $353.90 / $412.70. Costs are for individuals in 4-person households; add 20% for 1 person, 10% for 2, 5% for 3; monthly = weekly x 4.333",
+    "source": "USDA Food and Nutrition Administration, Official USDA Food Plans: Cost of Food at Home at Three Levels, November 2026 (issued December 2026)",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+    "date": "2026-12"
+   },
+   {
+    "fact": "Computed family of four (male and female 19-50, children 6-8 and 9-11): Low-Cost $1,133.70; Moderate $1,400.50; Liberal $1,695.10. Single man 19-50, Moderate: $400.20 x 1.2 = $480.24",
+    "source": "Computed",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+    "date": "2026-12"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'How much should I spend on groceries' is a constant search; an official benchmark range gives a number-in-title answer people check against their own bill.",
+  "scheduling_note": "Reports update monthly (December 2026 report expected mid-January): re-read the latest before the spec. Low/Moderate/Liberal family totals are computed (the report lists individuals only); the Thrifty reference family uses ages 20-50. Avoid the SNAP link (the Thrifty plan sets SNAP maximums - policy). Keep 3+ days from household_spending_81905 (27 Jan); fresh vs 162_toblerone_shrinkflation and 087_inflation_100. No diet or health claims.",
+  "planned_id": "213",
+  "planned_slot_ist": "2027-01-30T22:30:00+05:30"
+ },
+ {
+  "slug": "top_1_percent_income_675602",
+  "pillar": "earn_more",
+  "category": "money_math (earn more)",
+  "currency": "usd",
+  "india": false,
+  "title_idea": "How Much Do You Need to Earn to Be in the Top 1%? $675,602",
+  "hook": "$675,602: the income it took to be in the top 1% of US tax returns in 2023; the top 10% started at $187,608.",
+  "story": "The IRS ranks every individual tax return by adjusted gross income. For tax year 2023, the latest it has published, about 153 million returns were filed, not counting dependents. To make the top 1%, about 1.5 million returns, you needed AGI of at least $675,602. The top 5% started at $272,209, the top 10% at $187,608, the top 25% at $105,604, and the middle return at $53,801. So the top-1% line is about 12.6 times the middle. One catch: a married couple filing jointly counts as one return. Lesson: 'top 1%' depends on how it's measured; know whether a number means income or wealth, and a person or a household.",
+  "key_facts": [
+   {
+    "fact": "Tax year 2023, all individual returns excluding dependents: 153,076,443 returns; top 1% = 1,530,764 returns. AGI floor on percentiles (current dollars): top 1% $675,602; top 5% $272,209; top 10% $187,608; top 25% $105,604; top 50% $53,801",
+    "source": "IRS Statistics of Income, Table 4.1 (Publication 1304 basic tables, part 3), file 23in41ts.xlsx",
+    "url": "https://www.irs.gov/pub/irs-soi/23in41ts.xlsx",
+    "date": "2026-03-26 (file posted)"
+   },
+   {
+    "fact": "Table 4.1 covers 'Number of Returns, Shares of AGI and Total Income Tax, AGI Floor on Percentiles in Current and Constant Dollars, and Average Tax Rates', tax years 2001-2023",
+    "source": "IRS, SOI Tax Stats - Individual income tax returns complete report (Publication 1304), basic tables part 3",
+    "url": "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304-basic-tables-part-3",
+    "date": "2026-04-06 (page updated)"
+   },
+   {
+    "fact": "Computed: $675,602 / $53,801 = 12.56",
+    "source": "Computed",
+    "url": "https://www.irs.gov/pub/irs-soi/23in41ts.xlsx",
+    "date": "2026-03-26"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'How much to be top 1%' is a classic search; an official IRS number in the title plus a ladder of thresholds people place themselves on.",
+  "scheduling_note": "Neutral: don't use the table's tax-share columns (political talking points); thresholds only. Data is 2023 (the IRS publishes with a lag): say 'in 2023'. AGI per return, joint returns count once; 'middle return' = top-50% floor. Keep 3+ days from jobs_no_degree_109910 (23 Jan); fresh vs 155_net_worth_median_vs_average (wealth, not income) and 149_degree_earnings_774. No shaming of high or low earners.",
+  "planned_id": "214",
+  "planned_slot_ist": "2027-01-31T06:30:00+05:30"
+ },
+ {
+  "slug": "ppf_15_years_40_lakh",
+  "pillar": "money_math",
+  "category": "money_math",
+  "currency": "inr",
+  "india": true,
+  "title_idea": "PPF Calculator: ₹1.5 Lakh a Year for 15 Years = ₹40.68 Lakh",
+  "hook": "₹40.68 lakh: what ₹1.5 lakh a year in PPF grows to after 15 years at 7.1%, from ₹22.5 lakh of deposits.",
+  "story": "The Public Provident Fund is a government savings scheme: you can deposit ₹500 to ₹1.5 lakh each financial year, and the account matures after 15 full years. The rate is reset every quarter; it has been 7.1% since April 2020, and on 31 December 2026 it was kept at 7.1% for January to March 2027. Put in the maximum, ₹1.5 lakh, at the start of each year for 15 years: that's ₹22.5 lakh deposited. If the rate stayed at 7.1%, it would grow to about ₹40.68 lakh, so ₹18.18 lakh is interest. Deposit at the end of each year instead and it's about ₹37.99 lakh. Lesson: the rate can change every quarter, so check it, and know that timing changes the total.",
+  "key_facts": [
+   {
+    "fact": "PPF: minimum deposit ₹500 and maximum ₹1,50,000 in a financial year; the account matures on completion of fifteen complete financial years after the year of opening; can be extended in blocks of 5 years",
+    "source": "National Savings Institute (Ministry of Finance), Public Provident Fund page",
+    "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=55",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "PPF interest rate 7.1% for the period 01.04.2020 to 31.12.2026",
+    "source": "National Savings Institute, PPF interest rate table",
+    "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=178",
+    "date": "accessed 2027-01-02"
+   },
+   {
+    "fact": "Small savings rates unchanged for Q4 FY2026-27 (Jan-Mar 2027) by notification of 31 Dec 2026: PPF 7.1%; Sukanya Samriddhi and SCSS 8.2% (SECONDARY: press report of the Department of Economic Affairs notification)",
+    "source": "Business Today, 'PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2%: govt keeps small savings rates unchanged for Q4' (secondary)",
+    "url": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31",
+    "date": "2026-12-31"
+   },
+   {
+    "fact": "Computed (7.1% compounded yearly, assumed constant): deposits of ₹1,50,000 at the start of each of 15 years = ₹1,50,000 x ((1.071^15 - 1) / 0.071) x 1.071 = ₹40,68,209 (interest ₹18,18,209 on ₹22,50,000); deposits at the end of each year = ₹37,98,515",
+    "source": "Computed",
+    "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=55",
+    "date": "2027-01-02"
+   }
+  ],
+  "related_long": null,
+  "why_it_should_work": "'PPF calculator' is one of India's most searched money-math queries; the title gives the answer and the story adds a timing twist.",
+  "scheduling_note": "NSI pages read through a page-reading tool (curl couldn't connect); the 31 Dec 2026 notification keeping 7.1% for Jan-Mar 2027 was seen only in press reports: confirm on dea.gov.in or nsiindia.gov.in. The calculation assumes 7.1% for all 15 years and deposits that earn a full year's interest; PPF interest is worked out monthly on the lowest balance after the 5th - confirm that rule in the PPF Scheme, 2019 before saying 'deposit by 5 April'. Don't state tax treatment: India's new Income-tax Act applies from April 2026 and the Union Budget is usually presented on 1 Feb - check first. Next rate review end-March 2027. India savings theme: 12 days after step_up_sip (19 Jan), 18 after fd_real_return; 2 days after the US retirement Short (29 Jan), a different country and product. Only India topic on 31 Jan.",
+  "planned_id": "215",
+  "planned_slot_ist": "2027-01-31T18:30:00+05:30"
  }
 ]
