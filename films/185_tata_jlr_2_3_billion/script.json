@@ -1,0 +1,140 @@
+{
+ "title": "Jaguar Land Rover: Tata Paid $2.3B. Was It a Bargain?",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "$2.3 billion: what Tata Motors paid Ford for Jaguar Land Rover in 2008.",
+     "spoken": "Two point three billion dollars: what Tata Motors paid Ford for Jaguar Land Rover in two thousand eight.",
+     "hero": "frame 0, THE TAPE-DRAWING WALL AFTER HOURS: white drafting film on a design-studio wall, a faint blue grid (1 square = $1 billion); $2.3 BILLION laid in black crepe tape, a black tape 2.3 squares long under it, and the question WAS IT A BARGAIN? in red tape",
+     "typed": "THE PRICE TATA MOTORS PAID FORD · $2.3 BILLION · FOR JAGUAR AND LAND ROVER · 2008 · 1 GRID SQUARE = $1 BILLION · WAS IT A BARGAIN? · ≈ ₹9,747 CRORE AT ₹42.38 PER $ (2 JUN 2008) · TATA MOTORS RELEASE · 2 JUN 2008",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T02_ford",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Ford had paid $5.2 billion, in the money of the day.",
+     "spoken": "Ford had paid five point two billion, in the money of the day.",
+     "hero": "down the wall: two black tapes to scale, $2.5B JAGUAR 1989 (2.5 squares) and $2.7B LAND ROVER 2000 (2.7 squares); a pencil bracket = $5.2B (1989 + 2000 DOLLARS, NOT INFLATION-ADJUSTED)",
+     "typed": "WHAT FORD HAD PAID · $2.5B · JAGUAR · 1989 · $2.7B · LAND ROVER · 2000 · = $5.2B · 1989 + 2000 DOLLARS, NOT INFLATION-ADJUSTED · AP · 25 MAR 2008 · TATA MOTORS RELEASE · 2 JUN 2008",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Tata paid less than half.",
+     "spoken": "Tata paid less than half.",
+     "hero": "Tata's tape (2.3 squares) is laid under them; a pencil tick at HALF OF $5.2B = $2.6B; it stops short: UNDER HALF in red tape",
+     "typed": "$2.3B · TATA MOTORS · 2008 · HALF OF $5.2B = $2.6B · UNDER HALF · FORD ALSO PUT ABOUT $600M INTO JLR'S PENSION PLANS",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "Losing billions, Ford wanted to focus on its main brands.",
+     "spoken": "Losing billions, Ford wanted to focus on its main brands.",
+     "hero": "CASH-HUNGRY FORD: −$12.6B (FORD'S LOSS IN 2006) and −$2.7B (2007) in red tape, the two brands' tapes peeled off the wall",
+     "typed": "CASH-HUNGRY FORD · −$12.6B · FORD'S LOSS IN 2006 · −$2.7B · FORD'S LOSS IN 2007 · WHY IT SOLD · AP · 25 MAR 2008",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_fy25",
+   "lines": [
+    {
+     "id": 5,
+     "text": "In fiscal 2025, JLR made £2.5 billion before tax:",
+     "spoken": "In fiscal twenty twenty-five, JLR made two point five billion pounds before tax:",
+     "hero": "FY2025 (APR 2024 – MAR 2025): £2.5 BILLION in green tape lands on 'two'; JLR PROFIT BEFORE TAX & EXCEPTIONAL ITEMS",
+     "typed": "FY2025 · APR 2024 – MAR 2025 · £2.5 BILLION · JLR PROFIT BEFORE TAX & EXCEPTIONAL ITEMS",
+     "gap_after": 0.2
+    },
+    {
+     "id": 6,
+     "text": "its best in a decade, nearly the whole price even after inflation.",
+     "spoken": "its best in a decade, nearly the whole price even after inflation.",
+     "hero": "BEST PROFIT IN A DECADE; TRUE SCALE on the grid: Tata's black tape ($2.3B) with a pencil dashed run to $3.3B (the 2008 price in FY25 dollars), and the green FY25 tape ≈ $3.2B beside it: ≈ 96% OF THE PRICE, AFTER INFLATION",
+     "typed": "BEST PROFIT IN A DECADE · TATA'S PRICE, 2008: $2.3B · = $3.3B IN FY25 DOLLARS (US CPI) · FY25 PROFIT ≈ $3.2B · AT $1.28 PER £ (FY25 AVERAGE) · ≈ 96% OF THE PRICE, AFTER INFLATION · JLR FY25 RESULTS · 13 MAY 2025 · FRED",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_fall",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Then, in September 2025, a cyber attack stopped production.",
+     "spoken": "Then, in September twenty twenty-five, a cyber attack stopped production.",
+     "hero": "across the wall: CYBER ATTACK in red tape; SEP and OCT 2025 drawn as a calendar; red tape runs over the days from 2 SEP (JLR announces it) to 8 OCT (phased restart): 36 DAYS, PRODUCTION STOPPED",
+     "typed": "CYBER ATTACK · PRODUCTION STOPPED · SEP 2025 · OCT 2025 · 2 SEP: JLR ANNOUNCES IT · 8 OCT: PHASED RESTART · 36 DAYS · JLR · 14 NOV 2025 · UK GOVERNMENT · 28 SEP 2025",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "With US tariffs too, the next year made just £14 million.",
+     "spoken": "With US tariffs too, the next year made just fourteen million pounds.",
+     "hero": "FY2026: £14M lands on 'fourteen'; AFTER TAX −£244M; TRUE SCALE: the FY25 tape as a pencil ghost 3.2 squares long, and FY26 ≈ $19M as a green sliver 0.02 of a square: the camera pushes in to find it",
+     "typed": "FY2026 · APR 2025 – MAR 2026 · £14M · PROFIT BEFORE TAX & EXCEPTIONAL ITEMS · AFTER TAX: −£244M · CYBER ATTACK · US TARIFFS · CHINA · US TARIFF ON UK CARS: 27.5%, THEN 10% WITHIN A 100,000-CAR QUOTA (US-UK DEAL, MAY 2025) · FY25 ≈ $3.2B · FY26 ≈ $19M · AT $1.34 PER £ · JLR FY26 RESULTS · 14 MAY 2026",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "Latest quarter, to September 2026: £6 million.",
+     "spoken": "Latest quarter, to September twenty twenty-six: six million.",
+     "hero": "LATEST QUARTER, JUL – SEP 2026: £6M lands on 'six'; APR – JUN 2026 £109M; ONE-OFF COSTS £530M → AFTER TAX −£451M; OWNER TODAY: TATA MOTORS PASSENGER VEHICLES LTD",
+     "typed": "LATEST QUARTER · JUL – SEP 2026 · £6M · BEFORE TAX & EXCEPTIONAL ITEMS · APR – JUN 2026: £109M · ONE-OFF COSTS £530M → AFTER TAX −£451M · ≈ $8M · OWNER TODAY · TATA MOTORS PASSENGER VEHICLES LTD · (TATA MOTORS LTD, RENAMED 13 OCT 2025) · JLR Q2 FY27 RESULTS · 13 NOV 2026 · TATA MOTORS FILING · 13 OCT 2025",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T05_lesson",
+   "lines": [
+    {
+     "id": 10,
+     "text": "A business is worth what its owner can make it earn, every year,",
+     "spoken": "A business is worth what its owner can make it earn, every year,",
+     "hero": "THE LESSON in black tape: WORTH = / WHAT THE OWNER / MAKES IT EARN / EVERY YEAR (green, over three green tapes: FY25 long, FY26 and the latest quarter slivers)",
+     "typed": "THE LESSON · WORTH = · WHAT THE OWNER · MAKES IT EARN · EVERY YEAR",
+     "gap_after": 0.15
+    },
+    {
+     "id": 11,
+     "text": "not what the last owner paid.",
+     "spoken": "not what the last owner paid.",
+     "hero": "NOT THE PRICE TAG: the two price tags $5.2B FORD and $2.3B TATA struck through with red tape; NOT FINANCIAL ADVICE in pencil",
+     "typed": "NOT THE PRICE TAG · $5.2B FORD · $2.3B TATA · NOT FINANCIAL ADVICE",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "Was it a bargain at...",
+     "spoken": "Was it a bargain at...",
+     "hero": "the camera glides back across the wall to the frame-0 hook ($2.3 BILLION, WAS IT A BARGAIN?): the loop into line 1",
+     "typed": "",
+     "gap_after": 0.0
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "$2.3 billion, what Tata Motors paid Ford for Jaguar Land Rover, completed 2 Jun 2008: Tata Motors: 'Tata Motors Completes Acquisition Of Jaguar Land Rover' (JLR Media Newsroom) (Jun 2, 2008): https://media.jaguarlandrover.com/node/4917 ('Tata Motors today acquired the Jaguar Land Rover businesses from Ford Motor Company for a net consideration of US $2.3 billion'; 'acquired at a cost of US$ 2.3 billion on a cash free, debt-free basis'). On screen also: about Rs 9,747 crore = $2.3B x Rs 42.38 per $ (FRED DEXINUS, 2 Jun 2008; asserted in facts.py): FRED, Federal Reserve Bank of St. Louis: DEXINUS, EXUSUK, CPIAUCNS (read Jan 2, 2027): https://fred.stlouisfed.org/. The lead's Rs 9,200 crore (Autocar Pro, secondary) is not used. 1 grid square = $1 billion (the wall's scale).",
+  "Ford had paid $5.2 billion, in the money of the day: The Associated Press via NBC News: 'Ford sells Jaguar, Land Rover to India's Tata' (Mar 25, 2008): https://www.nbcnews.com/id/wbna23797447 ('Ford bought Jaguar for $2.5 billion in 1989 and Land Rover for $2.7 billion in 2000.'). $2.5B + $2.7B = $5.2B (asserted); the two are from different years, so the sum is always labelled 'in the money of the day'. The lead (The Daily Record, 26 Mar 2008, same AP text) answers 403; the wording is confirmed in the AP story on NBC News.",
+  "Tata paid less than half: $2.3B < $5.2B / 2 = $2.6B (asserted; in the money of the day). On screen also: Ford put about $600 million into the JLR pension plans: Tata Motors: 'Tata Motors Completes Acquisition Of Jaguar Land Rover' (JLR Media Newsroom) (Jun 2, 2008): https://media.jaguarlandrover.com/node/4917 ('Ford has contributed about US $600 million to the Jaguar Land Rover pension plans'). The Business Standard lead (27 Mar 2008: under half; largest acquisition by an Indian automobile company) answers 403; 'largest acquisition' is dropped.",
+  "Losing billions, Ford wanted to focus on its main brands: The Associated Press via NBC News: 'Ford sells Jaguar, Land Rover to India's Tata' (Mar 25, 2008): https://www.nbcnews.com/id/wbna23797447 ('Cash-hungry Ford, which lost $12.6 billion in 2006 and $2.7 billion last year'; 'wants to focus on its main brands').",
+  "In fiscal 2025 (year to 31 March 2025) JLR made GBP 2.5 billion before tax (profit before tax and exceptional items): JLR: 'JLR delivers strong full year performance' (FY25 results) (May 13, 2025): https://media.jaguarlandrover.com/news/2025/05/jlr-delivers-strong-full-year-performance ('full year profit before tax was £2.5 billion, up 15% year-on-year and the best PBT in a decade'); confirmed again in JLR: 'JLR delivers significantly improved Q4 performance in challenging year' (FY26 results) (May 14, 2026): https://media.jaguarlandrover.com/news/2026/05/jlr-delivers-significantly-improved-q4-performance-challenging-year ('down from a profit of ... £2.5bn ... a year ago').",
+  "Its best in a decade (JLR: 'JLR delivers strong full year performance' (FY25 results) (May 13, 2025): https://media.jaguarlandrover.com/news/2025/05/jlr-delivers-strong-full-year-performance), nearly the whole price even after inflation: GBP 2.5B x $1.2762 per GBP (FRED EXUSUK, average of the 12 monthly averages Apr 2024-Mar 2025) = $3.19B, about $3.2B; the 2008 price in FY25 dollars = $2.3B x 315.812 / 218.815 (FRED CPIAUCNS, FY25 average / Jun 2008) = $3.32B, about $3.3B; $3.19B / $3.32B = 96% (all asserted in facts.py): FRED, Federal Reserve Bank of St. Louis: DEXINUS, EXUSUK, CPIAUCNS (read Jan 2, 2027): https://fred.stlouisfed.org/. In the money of the day it is more than the price ($3.2B vs $2.3B); after inflation it is 'nearly the whole price'. Drawn to scale: 1 square = $1B.",
+  "Then, in September 2025, a cyber attack stopped production: JLR: 'JLR performance impacted in challenging quarter' (Q2 FY26 results) (Nov 14, 2025): https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter ('On 2 September 2025, JLR announced that it had been impacted by a cyber incident ... Following a pause in production, manufacturing restarted on a phased basis from 8 October 2025'; 'a cyber incident that stopped our vehicle production in September'); UK Government (DBT, UKEF, HM Treasury): 'Government backs Jaguar Land Rover with £1.5 billion loan guarantee' (Sep 28, 2025): https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee ('following the recent cyber-attack'). 36 days = 8 Oct - 2 Sep 2025 (asserted), labelled from the announcement to the phased restart.",
+  "With US tariffs too, the next year (FY26, year to 31 March 2026) made just GBP 14 million (profit before tax and exceptional items); loss after tax GBP 244 million: JLR: 'JLR delivers significantly improved Q4 performance in challenging year' (FY26 results) (May 14, 2026): https://media.jaguarlandrover.com/news/2026/05/jlr-delivers-significantly-improved-q4-performance-challenging-year ('£14m for the full year'; 'the loss after tax was £(244)m'; volumes 'impacted by US tariffs, China market challenges ... in addition to production stoppages following the cyber incident'). Tariff line: JLR: 'JLR delivers strong full year performance' (FY25 results) (May 13, 2025): https://media.jaguarlandrover.com/news/2025/05/jlr-delivers-strong-full-year-performance ('reduces US trade tariffs on UK auto exports to the US from 27.5% to 10%, within a quota of 100,000 vehicles'). FY26 in dollars: GBP 14M x $1.3406 (FRED EXUSUK average Apr 2025-Mar 2026) = $18.8M, about $19M, drawn to scale (0.019 of a square) beside the FY25 ghost.",
+  "Latest quarter published before 2 Jan 2027, to September 2026 (Q2 FY27, Jul-Sep 2026): GBP 6 million before tax and exceptional items; exceptional items GBP 530 million; loss after tax GBP 451 million: JLR: 'JLR delivers operating profit in second quarter and launches three luxury electric vehicles' (Q2 FY27 results) (Nov 13, 2026): https://media.jlr.com/news/2026/11/jlr-delivers-operating-profit-second-quarter-and-launches-three-luxury-electric. The quarter before (Apr-Jun 2026): GBP 109 million: JLR: 'JLR delivers profitable quarter despite supply and market challenges' (Q1 FY27 results) (Aug 13, 2026): https://media.jaguarlandrover.com/news/2026/08/jlr-delivers-profitable-quarter-despite-supply-and-market-challenges. 109 + 6 = 115 = H1 (asserted). Owner today: Tata Motors Passenger Vehicles Limited, the 2008 buyer Tata Motors Limited renamed 13 Oct 2025 under the demerger effective 1 Oct 2025: Tata Motors Passenger Vehicles Ltd: letter to BSE/NSE, 'Change in name of the Company' (Oct 13, 2025): https://cars.tatamotors.com/content/dam/tml/pv/investors/2025/governance-regulatory-information/intimation-to-stock-exchanges/NSEBSENAMECHANGE.pdf; JLR: 'JLR delivers significantly improved Q4 performance in challenging year' (FY26 results) (May 14, 2026): https://media.jaguarlandrover.com/news/2026/05/jlr-delivers-significantly-improved-q4-performance-challenging-year ('JLR is a wholly owned subsidiary of Tata Motors Passenger Vehicles Limited').",
+  "The lesson, reworded for the latest figures: a business is worth what its owner can make it earn, every year: drawn from lines 5-9 (GBP 2.5 billion in FY25, GBP 14 million in FY26, GBP 6 million in the latest quarter). No new figure.",
+  "Not what the last owner paid: lines 1-3 ($5.2B in the money of the day vs $2.3B). Not financial advice (on screen).",
+  "Was it a bargain at...: loops into line 1 ('Two point three billion dollars'). No new figure."
+ ]
+}

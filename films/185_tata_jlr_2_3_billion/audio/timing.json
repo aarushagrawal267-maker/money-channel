@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.145,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$2.3 billion: what Tata Motors paid Ford for Jaguar Land Rover in 2008.",
+      "vo": "Two point three billion dollars: what Tata Motors paid Ford for Jaguar Land Rover in two thousand eight.",
+      "start": 0.3,
+      "end": 5.184,
+      "duration": 4.884
+    },
+    {
+      "id": 2,
+      "scene": "T02_ford",
+      "caption": "Ford had paid $5.2 billion, in the money of the day.",
+      "vo": "Ford had paid five point two billion, in the money of the day.",
+      "start": 5.484,
+      "end": 8.279,
+      "duration": 2.795
+    },
+    {
+      "id": 3,
+      "scene": "T02_ford",
+      "caption": "Tata paid less than half.",
+      "vo": "Tata paid less than half.",
+      "start": 8.529,
+      "end": 9.686,
+      "duration": 1.157
+    },
+    {
+      "id": 4,
+      "scene": "T02_ford",
+      "caption": "Losing billions, Ford wanted to focus on its main brands.",
+      "vo": "Losing billions, Ford wanted to focus on its main brands.",
+      "start": 9.936,
+      "end": 12.983,
+      "duration": 3.047
+    },
+    {
+      "id": 5,
+      "scene": "T03_fy25",
+      "caption": "In fiscal 2025, JLR made \u00a32.5 billion before tax:",
+      "vo": "In fiscal twenty twenty-five, JLR made two point five billion pounds before tax:",
+      "start": 13.383,
+      "end": 18.337,
+      "duration": 4.954
+    },
+    {
+      "id": 6,
+      "scene": "T03_fy25",
+      "caption": "its best in a decade, nearly the whole price even after inflation.",
+      "vo": "its best in a decade, nearly the whole price even after inflation.",
+      "start": 18.537,
+      "end": 22.075,
+      "duration": 3.538
+    },
+    {
+      "id": 7,
+      "scene": "T04_fall",
+      "caption": "Then, in September 2025, a cyber attack stopped production.",
+      "vo": "Then, in September twenty twenty-five, a cyber attack stopped production.",
+      "start": 22.475,
+      "end": 26.067,
+      "duration": 3.592
+    },
+    {
+      "id": 8,
+      "scene": "T04_fall",
+      "caption": "With US tariffs too, the next year made just \u00a314 million.",
+      "vo": "With US tariffs too, the next year made just fourteen million pounds.",
+      "start": 26.317,
+      "end": 30.293,
+      "duration": 3.976
+    },
+    {
+      "id": 9,
+      "scene": "T04_fall",
+      "caption": "Latest quarter, to September 2026: \u00a36 million.",
+      "vo": "Latest quarter, to September twenty twenty-six: six million.",
+      "start": 30.543,
+      "end": 33.556,
+      "duration": 3.013
+    },
+    {
+      "id": 10,
+      "scene": "T05_lesson",
+      "caption": "A business is worth what its owner can make it earn, every year,",
+      "vo": "A business is worth what its owner can make it earn, every year,",
+      "start": 33.956,
+      "end": 37.145,
+      "duration": 3.19
+    },
+    {
+      "id": 11,
+      "scene": "T05_lesson",
+      "caption": "not what the last owner paid.",
+      "vo": "not what the last owner paid.",
+      "start": 37.295,
+      "end": 38.578,
+      "duration": 1.282
+    },
+    {
+      "id": 12,
+      "scene": "T05_lesson",
+      "caption": "Was it a bargain at...",
+      "vo": "Was it a bargain at...",
+      "start": 38.878,
+      "end": 39.945,
+      "duration": 1.067
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Fonts used by 185_tata_jlr_2_3_billion (all free to use in video):
+head.ttf: Anton Regular (Copyright 2020 The Anton Project Authors, Vernon Adams), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf (copied from films/192; every tape letter and figure)
+fig.ttf: Archivo Black Regular (Copyright 2017 The Archivo Black Project Authors, Omnibus-Type), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/ArchivoBlack-Regular.ttf (copied from films/192; not used on screen)
+lab.ttf: Archivo Narrow, static instance wght=700 (Copyright 2020 The Archivo Narrow Project Authors, Omnibus-Type), SIL Open Font License 1.1, of https://raw.githubusercontent.com/google/fonts/main/ofl/archivonarrow/ArchivoNarrow%5Bwght%5D.ttf (copied from films/192; pencil labels, the scale's ticks, the calendar's weekdays)
+labs.ttf: Archivo Narrow, static instance wght=600 (same source and licence) (copied from films/192; pencil notes, sources, the fixed source / disclaimer lines)
+mono.ttf: IBM Plex Mono Medium (Copyright 2017 IBM Corp.), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf (copied from films/192; the calendar's day numbers)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)
