@@ -197,63 +197,63 @@
      "id": 24,
      "text": "AAA's study adds up every part of owning a new car, year by year.",
      "spoken": "Triple A's study adds up every part of owning a new car, year by year.",
-     "hero": "PLAN 2A: the $1,072 tape comes back, re-laid in six colours as each part is named; AAA receipt",
-     "typed": "AAA 2026 · PER YEAR",
+     "hero": "2A (PER YEAR: II's own axis): the yearly tape measure ($0-$3,000) is pulled out; PER YEAR sprayed on 'year'; two rolls wait at $0 with $?,??? placeholders; the AAA receipt",
+     "typed": "PER YEAR · 1 TAPE SEGMENT = $1,000 A YEAR · AAA · YOUR DRIVING · COSTS 2026 · 15 SEP 2026",
      "gap_after": 0.4
     },
     {
      "id": 25,
      "text": "Insurance: $2,098, for full coverage and an experienced driver with no accidents.",
      "spoken": "Insurance: two thousand, ninety-eight dollars, for full coverage and an experienced driver with no accidents.",
-     "hero": "PLAN 2A: the blue insurance tape lands; AAA's driver profile on a receipt",
-     "typed": "INSURANCE · $2,098 · FULL COVERAGE",
+     "hero": "2A: the blue insurance tape lands at $2,098 on 'two'; AAA's driver profile under it",
+     "typed": "INSURANCE · $2,098 · FULL COVERAGE · DRIVER UNDER 65 · 6+ YEARS DRIVING · NO ACCIDENTS · SUBURB OR CITY",
      "gap_after": 0.4
     },
     {
      "id": 26,
      "text": "Fuel: $2,598, with gas priced at $4.15 a gallon.",
      "spoken": "Fuel: two thousand, five hundred ninety-eight dollars, with gas priced at four dollars and fifteen cents a gallon.",
-     "hero": "PLAN 2A: the yellow fuel tape; AAA priced fuel at $4.15",
-     "typed": "FUEL · $2,598 · AAA: $4.152/GAL",
+     "hero": "2A: the yellow fuel tape lands at $2,598 on 'two' (17.32 cents a mile x 15,000, COMPUTED); a generic red fuel can; AAA's gas price on a receipt, the figure on 'four'",
+     "typed": "FUEL · $2,598 · 17.32¢ A MILE × 15,000 MILES · COMPUTED · AAA · 15 SEP 2026 · PRICED AT $4.15/GAL",
      "gap_after": 0.35
     },
     {
      "id": 27,
      "text": "In November, regular gasoline averaged $3.82, says the Energy Information Administration.",
      "spoken": "In November, regular gasoline averaged three dollars and eighty-two cents, says the Energy Information Administration.",
-     "hero": "PLAN 2A: an EIA receipt beside AAA's price",
-     "typed": "EIA · NOV 2026 · REGULAR · $3.82/GAL",
+     "hero": "2A: EIA's November average on a second dated receipt beside AAA's, the figure on 'three' (never 'AAA is wrong')",
+     "typed": "EIA · NOV 2026 · REGULAR $3.82/GAL",
      "gap_after": 0.4
     },
     {
      "id": 28,
      "text": "Maintenance, repairs and tires: $1,760.",
      "spoken": "Maintenance, repairs and tires: one thousand, seven hundred sixty dollars.",
-     "hero": "PLAN 2B: the green tape",
-     "typed": "MAINTENANCE + TIRES · $1,760",
+     "hero": "2B: the green tape lands at $1,760 on 'one'; a stack of tires drops on 'tires'",
+     "typed": "THREE MORE PARTS · MAINTENANCE + TIRES · $1,760 · 11.73¢ A MILE × 15,000 = $1,759.50 ≈ $1,760 · COMPUTED",
      "gap_after": 0.3
     },
     {
      "id": 29,
      "text": "Interest on the loan: $1,184.",
      "spoken": "Interest on the loan: one thousand, one hundred eighty-four dollars.",
-     "hero": "PLAN 2B: the violet tape",
-     "typed": "LOAN INTEREST · $1,184",
+     "hero": "2B: the violet tape lands at $1,184 on 'one'",
+     "typed": "LOAN INTEREST · $1,184 · 5-YEAR LOAN · 15% DOWN · NATIONAL AVERAGE RATE",
      "gap_after": 0.3
     },
     {
      "id": 30,
      "text": "License, registration and taxes: $802.",
      "spoken": "License, registration and taxes: eight hundred two dollars.",
-     "hero": "PLAN 2B: the teal tape",
-     "typed": "LICENSE + TAXES · $802",
+     "hero": "2B: the teal tape lands at $802 on 'eight'; a BLANK plate-sized tag drops on 'License'",
+     "typed": "LICENSE + TAXES · $802 · TAXES + FEES AT PURCHASE · YEARLY LICENSE FEES",
      "gap_after": 0.4
     },
     {
      "id": 31,
      "text": "And one more block, the largest: $4,422, with no bill at all.",
      "spoken": "And one more block, the largest: four thousand, four hundred twenty-two dollars, with no bill at all.",
-     "hero": "PLAN 2C: the dashed block, no receipt",
+     "hero": "2C (revealing move: pushed in on the bill): the five parts end to end (PART_ORDER); on 'block' a DASHED, UNNAMED block is drawn on, $4,422 on 'four'; five bills on a spike beside an EMPTY spike, ringed on 'no'",
      "typed": "? · $4,422 · NO BILL",
      "gap_after": 0.45
     },
@@ -261,48 +261,48 @@
      "id": 32,
      "text": "Altogether, $12,863 a year. That's about $35 a day, or 86 cents a mile.",
      "spoken": "Altogether, twelve thousand, eight hundred sixty-three dollars a year. That's about thirty-five dollars a day, or eighty-six cents a mile.",
-     "hero": "PLAN 2C: the total with its assumptions",
-     "typed": "$12,863 / YR · $35 / DAY · 86¢ / MI · NEW CAR · 5 YEARS · 75,000 MILES",
+     "hero": "2C: the camera pulls back on 'Altogether'; AAA'S TOTAL $12,863 at the end of the tape on 'twelve' with its assumptions; $35 / DAY on 'thirty-five', 86 cents / MILE on 'eighty-six'; the tie to 1A; a colour key",
+     "typed": "THE WHOLE BILL · PER YEAR · AAA'S TOTAL · $12,863 · NEW CAR · 5 YEARS · 75,000 MILES · $35 / DAY · 86¢ / MILE · = $1,071.92 A MONTH × 12 · COMPUTED",
      "gap_after": 0.45
     },
     {
      "id": 33,
      "text": "It swings with the car: from $9,259 a year for a small sedan to $16,449 for a half-ton pickup.",
      "spoken": "It swings with the car: from nine thousand, two hundred fifty-nine dollars a year for a small sedan to sixteen thousand, four hundred forty-nine for a half-ton pickup.",
-     "hero": "PLAN 2D: seven category tapes true to scale",
-     "typed": "SMALL SEDAN $9,259 · HALF-TON PICKUP $16,449",
+     "hero": "2D: eight rows true to scale from $0: seven categories (grey tape) and AAA's average (orange); $9,259 on 'nine', $16,449 on 'sixteen', the middle five as their tapes unroll",
+     "typed": "BY TYPE OF CAR · PER YEAR · SMALL SEDAN $9,259 · 1/2-TON PICKUP $16,449 · AVERAGE $12,863 · NEW CAR · 5 YEARS · 75,000 MILES",
      "gap_after": 0.4
     },
     {
      "id": 34,
      "text": "And with the miles: $10,992 at 10,000 miles a year, $14,799 at 20,000.",
      "spoken": "And with the miles: ten thousand, nine hundred ninety-two dollars at ten thousand miles a year, fourteen thousand, seven hundred ninety-nine at twenty thousand.",
-     "hero": "PLAN 2E: three mileages",
-     "typed": "10K MI $10,992 · 15K MI $12,863 · 20K MI $14,799",
+     "hero": "2E: three mileages on 2D's axis: $10,992 on 'ten', $12,863 (AAA'S BASE, orange), $14,799 on 'fourteen'; cost a mile; a generic car rolls along the bottom",
+     "typed": "BY MILEAGE · PER YEAR · 10,000 MI/YR $10,992 $1.10 / MILE · 15,000 MI/YR $12,863 86¢ / MILE · 20,000 MI/YR $14,799 74¢ / MILE · AAA'S BASE",
      "gap_after": 0.45
     },
     {
      "id": 35,
      "text": "Electric, gas or hybrid? For medium sedans, AAA put fuel at about $713 a year for electric, against $2,215 for gas.",
      "spoken": "Electric, gas or hybrid? For medium sedans, Triple A put fuel at about seven hundred thirteen dollars a year for electric, against two thousand, two hundred fifteen for gas.",
-     "hero": "PLAN 2F: medium sedans, fuel per year",
-     "typed": "MEDIUM SEDANS · ELECTRIC $712.50 · GAS $2,215 · HYBRID $1,436",
+     "hero": "2F: MEDIUM SEDANS ONLY; three generic cars roll in on 'Electric' / 'gas' / 'hybrid'; three stacked tapes (fuel first) unroll to fuel: $712.50 on 'seven', $2,215 on 'two', $1,436 after",
+     "typed": "MEDIUM SEDANS ONLY · AAA: NOT COMPARABLE WITH THE $12,863 AVERAGE · ELECTRIC FUEL $712.50 · GAS FUEL $2,215 · HYBRID FUEL $1,436",
      "gap_after": 0.4
     },
     {
      "id": 36,
      "text": "Yet the electric car's total was the highest: $13,662, against $10,582 for gas and $10,204 for a hybrid.",
      "spoken": "Yet the electric car's total was the highest: thirteen thousand, six hundred sixty-two dollars, against ten thousand, five hundred eighty-two for gas and ten thousand, two hundred four for a hybrid.",
-     "hero": "PLAN 2F: the totals side by side within the category",
-     "typed": "$13,662 · $10,582 · $10,204 · AAA: NOT COMPARABLE WITH THE AVERAGE",
+     "hero": "2F: the tapes unroll on to the totals: $13,662 on 'thirteen', $10,582 on 'ten', $10,204 on 'ten' (2nd)",
+     "typed": "$13,662 · $10,582 · $10,204",
      "gap_after": 0.45
     },
     {
      "id": 37,
      "text": "The fuel saving was real. The biggest difference was another part: the block with no bill.",
      "spoken": "The fuel saving was real. The biggest difference was another part: the block with no bill.",
-     "hero": "PLAN 2F: the depreciation part glows; NEXT: III",
-     "typed": "NEXT: III",
+     "hero": "2F: the fuel tapes ringed on 'saving' (the gap, COMPUTED); the three dashed blocks glow on 'biggest' with their figures; NEXT and the arrow out LEFT",
+     "typed": "ELECTRIC FUEL: $1,502.50 LESS A YEAR · COMPUTED · $6,786 · $3,330 · $3,739 · NEXT: III · THE MISSING BILL",
      "gap_after": 2.8
     }
    ]
@@ -314,80 +314,80 @@
      "id": 38,
      "text": "It's depreciation: the gap between what a car cost and what it's worth when it goes.",
      "spoken": "It's depreciation: the gap between what a car cost and what it's worth when it goes.",
-     "hero": "PLAN 3A: the dashed block fills charcoal",
-     "typed": "DEPRECIATION",
+     "hero": "3A: II's whole bill; the dashed block is filled charcoal and named on 'depreciation'; answer A: a new small tag + an orange tick; AAA's definition on 'gap'",
+     "typed": "THE SIXTH PART · PER YEAR · DEPRECIATION · THE COST WITH NO BILL? · DEPRECIATION · NEW PRICE − TRADE-IN VALUE AFTER 5 YEARS · AAA",
      "gap_after": 0.4
     },
     {
      "id": 39,
      "text": "AAA puts it at $4,422 a year: $22,110 over five years.",
      "spoken": "Triple A puts it at four thousand, four hundred twenty-two dollars a year: twenty-two thousand, one hundred ten over five years.",
-     "hero": "PLAN 3A",
-     "typed": "$4,422 / YR · $22,110 · 5 YEARS",
+     "hero": "3A: $4,422 pings on 'four'; the block laid five times under itself, $22,110 on 'twenty-two' (2nd)",
+     "typed": "$4,422 · $22,110 · OVER 5 YEARS · $4,422 × 5",
      "gap_after": 0.4
     },
     {
      "id": 40,
      "text": "That's about a third of the total, the largest part.",
      "spoken": "That's about a third of the total, the largest part.",
-     "hero": "PLAN 3A: answer A ticked",
-     "typed": "34% · BIGGEST PART",
+     "hero": "3A: 34% written on the block on 'third', ringed orange",
+     "typed": "34% · ≈ 1/3 · BIGGEST OF THE SIX",
      "gap_after": 0.4
     },
     {
      "id": 41,
      "text": "It never arrives as a bill. It's paid when the car is sold, traded or written off.",
      "spoken": "It never arrives as a bill. It's paid when the car is sold, traded or written off.",
-     "hero": "PLAN 3A: sold, traded, written off",
-     "typed": "NO BILL · PAID AT THE END",
+     "hero": "3A: a generic car with a manila trade-in tag tied to its mirror, lit on the words",
+     "typed": "PAID AT THE END: · SOLD · TRADED · · WRITTEN OFF",
      "gap_after": 0.5
     },
     {
      "id": 42,
      "text": "Kelley Blue Book's average table leaves 84 percent of the value after one year.",
      "spoken": "Kelley Blue Book's average table leaves eighty-four percent of the value after one year.",
-     "hero": "PLAN 3B: KBB's table as shrinking tapes",
-     "typed": "KBB · 84% LEFT AFTER YEAR 1",
+     "hero": "3B: KBB's table as separate rows on a percent tape measure (never a curve): NEW 100%, 84% unrolls on 'eighty-four'",
+     "typed": "KBB · VALUE LEFT · % OF THE NEW PRICE · AVERAGE TABLE · YEAR MARKS ONLY · KBB · CAR DEPRECIATION · PAGE · UNDATED · READ 1 JAN 2027 · NEW 100% · 1 YEAR 84%",
      "gap_after": 0.35
     },
     {
      "id": 43,
      "text": "72 percent after two, 61 after three, and 45 after five.",
      "spoken": "Seventy-two percent after two, sixty-one after three, and forty-five after five.",
-     "hero": "PLAN 3B",
-     "typed": "72% · 61% · 45%",
+     "hero": "3B: 72% on 'Seventy-two', 61% on 'sixty-one', 52% (year 4, no word) just before 45% on 'forty-five'",
+     "typed": "2 YEARS 72% · 3 YEARS 61% · 4 YEARS 52% · 5 YEARS 45%",
      "gap_after": 0.45
     },
     {
      "id": 44,
      "text": "Other measures differ. iSeeCars put the average loss after five years at 41.8 percent, from asking prices.",
      "spoken": "Other measures differ. Eye-See-Cars put the average loss after five years at forty-one point eight percent, from asking prices.",
-     "hero": "PLAN 3C: other measures",
-     "typed": "ISEECARS · 41.8% LOST · ASKING PRICES",
+     "hero": "3C: iSeeCars: the last 41.8% of the 5-year-old car's tape peeled away on 'forty-one'; KBB's year-5 mark dashed on 'differ'; a generic car's tag ASKING PRICE on 'asking'",
+     "typed": "A SECOND MEASURE · 41.8% LOST · KBB TABLE, 5 YEARS: 45% LEFT · ASKING PRICE · ASKING PRICES OF 5-YEAR-OLD CARS · VS THEIR NEW PRICE (*INFLATION-ADJUSTED) · ISEECARS · MARCH 2026 · ASKING PRICES · 950,000+ CARS",
      "gap_after": 0.4
     },
     {
      "id": 45,
      "text": "And by model, it ranged from 9.6 to 63.1 percent.",
      "spoken": "And by model, it ranged from nine point six to sixty-three point one percent.",
-     "hero": "PLAN 3C",
-     "typed": "9.6% – 63.1% BY MODEL",
+     "hero": "3D: % lost in charcoal tape: 9.6% on 'nine', 63.1% on 'sixty-three' (no model names); the bracket",
+     "typed": "ISEECARS · BY MODEL · LOWEST 9.6% · AVERAGE 41.8% · HIGHEST 63.1% · BY MODEL: 9.6% TO 63.1%",
      "gap_after": 0.45
     },
     {
      "id": 46,
      "text": "So there's no single true number. There's a range, and it's wide.",
      "spoken": "So there's no single true number. There's a range, and it's wide.",
-     "hero": "PLAN 3D: the spread",
-     "typed": "A SPREAD, NOT ONE TRUTH",
+     "hero": "3E (revealing move): pushed in on three markers on one axis; on 'range' the camera pulls back as a hatched band unrolls 9.6-63.1%",
+     "typed": "DIFFERENT MEASURES · 41.8% ISEECARS · 55% KBB · AAA ≈ 56% · MODELS: 9.6–63.1% · EACH MEASURES SOMETHING DIFFERENT",
      "gap_after": 0.45
     },
     {
      "id": 47,
      "text": "And then there's the loan.",
      "spoken": "And then there's the loan.",
-     "hero": "PLAN 3F: NEXT: IV",
-     "typed": "NEXT: IV · THE LOAN",
+     "hero": "3F: 1A's white $773 tape on the monthly tape measure, 1B's tag B lit; NEXT and the arrow out RIGHT",
+     "typed": "PER MONTH · $773 · EXPERIAN · Q3 2026 · RELEASED 3 DEC 2026 · NEXT: IV · THE LOAN",
      "gap_after": 2.8
     }
    ]

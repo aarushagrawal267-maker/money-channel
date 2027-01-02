@@ -40,3 +40,14 @@ Stage 1 (2 Jan 2027 UTC):
                        md5s of the frozen voice files
 L044's other helpers (insert_block44_s2.py, pixdump44.py / pixcmp44.py, hdsheet44.py, ucheck44.py, camdump44.py, ...) are in
 tools/long_film/L044/: adapt "44" -> "45" and the paths before use (insert_block45_s2.py here is READY: STAGE1_MD5 = 50d86aaf75aa1d96bfeb4790f894951e, markers "# >>> STAGE-2 BLOCK BEGIN", reads facts/stage2_block.py).
+
+Stage 2 (2 Jan 2027 UTC; chapters II-III):
+  facts/stage2_block.py   the STAGE-2 BLOCK of facts.py (inserted by insert_block45_s2.py; every on-screen string of II-III, asserted)
+  heroes45_s2.py       hero / typed of lines 24-47 as ch02.py / ch03.py build them (asserts the voice fields against
+                       script_voiced.json); then run make_beats.py (0 warnings)
+  pixdump45.py / pixcmp45.py   the chapter I pixel-identical check: pixdump45.py PROJECT OUTDIR t1,t2,... (1920x1080 .npy) on a
+                       stage-1 copy (scratchpad/L045/pix_base: git show c1a1547 facts.py + the stage-1 items.py / scene.py /
+                       ch01.py, audio / fonts / assets linked, scratchpad/L045/_kit -> films/_kit) and on the film; pixcmp45.py A B
+  insert_block45_s3.py READY for stage 3: STAGE2_MD5 = 9cd9bc5cca33e28ab22c9ffac96d329a (facts.py after stage 2, incl. the review fix), markers
+                       "# >>> STAGE-3 BLOCK BEGIN (insert_block45_s3.py)" / "# <<< STAGE-3 BLOCK END", reads facts/stage3_block.py
+                       (optional args FACTS BLOCK for a dry test; dry-tested on a copy, idempotent)

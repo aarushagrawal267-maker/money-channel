@@ -28,6 +28,9 @@ not L041's stairwell. No dealer showroom, no speedometer or odometer, no ticker.
   in `F.PART_ORDER` with depreciation LAST ($703.46 -> $1,071.92 = `F.DEP_FROM`). Depreciation is a DASHED EMPTY BLOCK (the tape
   peeled away, `t_lift`) until it is named in III (stage 2 fills it charcoal with `style="ghost", t_solid=`).
 - The payment is WHITE tape (`PAY_TAPE`); the hook's full cost is ORANGE (the accent) until II splits it into its six colours.
+- PER YEAR (chapter II, stage 2): a second tape measure printed per year, floor tape jointed every $1,000 (`F.S2_UNIT`); the
+  categories' totals are grey vinyl, AAA's average orange. Percent tape measures in III (`F.PCT_TICK`): slate = value left,
+  charcoal = lost (depreciation, named from 3A on).
 - Labels: black marker on masking tape (`MaskLabel`, Mansalva). Sources and dates: thermal RECEIPTS (`Receipt`, Sometype Mono, the
   first line the source; at most ~13 characters a line at w 590-620, ~21 at w 940). Headings: sprayed through a stencil
   (`Stencil`, Stick No Bills). Figures: `ctx.Land` / ch01's `land()` in Staatliches ("?" for each digit until the word).
@@ -61,26 +64,28 @@ CHEAPER? -> V (the illustration). Each answer: a NEW small tag (or the same word
 inflation tape; level with 2019; 10% below the 2021 peak) · 1E the monthly payment (20-21: $553 -> $773, +40%) · 1F a used car
 (22-23: the new price as a dashed outline, the used asking price $26,955; a generic car rolls in; NEXT: II).
 
-### II · THE WHOLE BILL (lines 24-37, row 2, LEFT) — PLAN for stage 2
-2A (24-27) the $1,072 ORANGE tape from 1A comes back and is RE-LAID in six colours as each part is named, on the monthly tape
-measure (per month: insurance $174.83, fuel $216.50, maintenance $146.62, interest $98.67, license + taxes $66.83, depreciation
-$368.50 dashed) OR per year with its own axis ($0-$13,000) — choose one and say the unit; each part lands on its word with a
-receipt: AAA · YOUR DRIVING COSTS 2026 · 15 SEP 2026 + its own definition (insurance: full coverage, driver under 65, 6+ years, no
-accidents, suburb or city; fuel: priced at $4.152 a gallon — never "a 12-month average"); line 27: an EIA receipt EIA · NOV 2026 ·
-REGULAR · $3.82/GAL beside AAA's $4.15 (a fuel can / pump nozzle as the object). 2B (28-30) maintenance, interest, license + taxes.
-2C (31-32) the dashed block $4,422 (no receipt: an EMPTY receipt spike); $12,863 a year · $35 a day · 86¢ a mile, with
-`F.AAA_ASSUME` EVERY time. 2D (33) seven category tapes true to scale ($9,259 small sedan .. $16,449 half-ton pickup; the average
-as a line; pickups carry work: no shaming). 2E (34) miles: $10,992 / $12,863 / $14,799 at 10k / 15k / 20k. 2F (35-37) medium sedans
-EV / gas / hybrid side by side WITHIN the category only (AAA: not comparable with the overall average): fuel $712.50 / $2,215 /
-$1,436, totals $13,662 / $10,582 / $10,204; the depreciation part glows as the biggest difference; NEXT: III.
+### II · THE WHOLE BILL (lines 24-37, row 2, LEFT) — BUILT (stage 2); see `chapters/ch02.py`'s docstring and STATE.md
+II speaks YEARLY dollars, so it has its own axis: a second tape measure printed PER YEAR, floor tape jointed every $1,000
+(`F.S2_UNIT`); never one axis with monthly amounts (the one monthly figure is a note: = $1,071.92 A MONTH × 12 · COMPUTED).
+2A per year (24-27: yearly tape measure pulled out; insurance $2,098 with AAA's profile, fuel $2,598 (17.32¢ × 15,000 · COMPUTED);
+a red fuel can; AAA's PRICED AT $4.15/GAL beside EIA · NOV 2026 · REGULAR $3.82/GAL) · 2B three more parts (28-30: $1,760 with
+11.73¢ × 15,000 = $1,759.50, a tire stack; $1,184 5-year loan, 15% down; $802, a blank plate tag) · 2C the whole bill (31-32;
+the revealing move: pushed in, pull-back on "Altogether"; the hook's orange tape peeled off the five parts laid end to end in
+PART_ORDER; the DASHED, UNNAMED block $4,422; five bills on a spike and an EMPTY spike (NO BILL); AAA'S TOTAL $12,863 · NEW CAR · 5
+YEARS · 75,000 MILES · $35 / DAY · 86¢ / MILE) · 2D by type (33: seven grey category tapes + AAA's orange average, $9,259 ..
+$16,449, 1/2-TON PICKUP) · 2E by mileage (34: $10,992 / $12,863 / $14,799, cost a mile) · 2F medium sedans only (35-37: three
+generic cars; stacked tapes fuel first: $712.50 / $2,215 / $1,436, totals $13,662 / $10,582 / $10,204; the fuel saving boxed,
+$1,502.50 COMPUTED; the dashed blocks glow $6,786 / $3,330 / $3,739; NEXT: III · THE MISSING BILL).
 
-### III · THE COST WITH NO BILL (lines 38-47, row 3, RIGHT) — PLAN for stage 2
-3A (38-41) the dashed block filled charcoal at last: DEPRECIATION · $4,422 A YEAR · $22,110 OVER 5 YEARS · 34% (answer A: tag A
-ticked); "paid when the car is sold, traded or written off" as a picture (a trade-in tag / a title envelope, generic). 3B (42-43)
-KBB's average table as five tape lengths shrinking (84 / 72 / 61 / 52 / 45% of the value left; `F.KBB_LEFT`), label KBB CAR
-DEPRECIATION PAGE · READ 1 JAN 2027 (the Short's $14,311 may be referred to as "the Short's figure" only). 3C (44-45) iSeeCars 41.8%
-after five years (asking prices; range 9.6-63.1% by model; NO model names) beside KBB's "about 55%" and AAA's $22,110 ≈ 56% of its
-MSRP: a spread, never one truth. 3D-3F (46-47) "no single true number" and the turn to the loan.
+### III · THE COST WITH NO BILL (lines 38-47, row 3, RIGHT) — BUILT (stage 2); see `chapters/ch03.py`'s docstring and STATE.md
+3A the sixth part (38-41: the block filled charcoal and named DEPRECIATION; answer A: a new small tag + an orange tick; AAA's
+definition; $22,110 = the block × 5 true to scale; 34%; a trade-in tag tied to a generic car's mirror: SOLD · TRADED · WRITTEN OFF)
+· 3B KBB value left (42-43: six separate rows, never a curve: 100 / 84 / 72 / 61 / 52 (no word) / 45%; KBB CAR DEPRECIATION PAGE ·
+UNDATED · READ 1 JAN 2027) · 3C a second measure (44: iSeeCars 41.8% LOST peeled on its word, asking prices, KBB's 45% mark dashed)
+· 3D by model (45: 9.6% / 41.8% / 63.1%, no model names) · 3E different measures (46: the revealing move: pushed in on three markers
+41.8% ISEECARS / 55% KBB / AAA ≈ 56% (its own MSRP, COMPUTED), pulled back by 227.85 and still for 2.15 s; the 9.6-63.1% band
+unrolls on "range") · 3F per month
+(47: 1A's $773 white tape, 1B's tag B lit, NEXT: IV · THE LOAN).
 
 ### IV · THE LOAN (lines 48-61, row 4, LEFT) — PLAN for stage 3
 4A (48-49) Experian Q3 2026: $43,898 · 6.36% · 69 months (the formula once: payment = P × r / (1 − (1 + r)^−n), r = APR / 12).
@@ -105,6 +110,7 @@ public domain, is a lead); the set-aside piles (77-79: $149 a month for 5 years 
 the MEAN household pre-tax income $110,847, ILLUSTRATION); six questions (83-89) as six work tags or six receipts.
 
 ## The turns
+(Stage 2: the J3 panel's sub is ONE BLOCK · THREE MEASURES via `F.CHAPTERS_OVERRIDE`, so the block is first named on line 38's word.)
 In the 2.8 s pause after each chapter the scaffold owns the camera: U panel (payoff written from E(last) - 1.60, the camera lands at
 E + 0.55), a glide over the trench drain past the floor drain and the hose (zoom 0.46), the next J panel (its numeral sprayed orange
 at L(next) - 0.30). Chapters keep their keys inside [L(first) - 0.3, E(last) + 0.4].

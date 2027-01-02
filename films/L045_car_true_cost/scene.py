@@ -141,7 +141,8 @@ def build_film(doc):
     # ---------------------------------------------------------------- the board
     stations = [(*st(ch, k), f"{ch}{'ABCDEF'[k]}") for ch in range(1, NROW + 1) for k in range(NST)]
     ulabels = [(*ulabel_xy(ch), f"U{ch}") for ch in range(1, NROW + 1)]
-    jlabels = [(*jlabel_xy(ch), F.CHAPTERS[ch][0], F.CHAPTERS[ch][1], F.CHAPTERS[ch][2], f"J{ch}") for ch in range(1, NROW + 1)]
+    chap = dict(F.CHAPTERS); chap.update(getattr(F, "CHAPTERS_OVERRIDE", {}))          # (stage 2) a later stage may override a J panel
+    jlabels = [(*jlabel_xy(ch), chap[ch][0], chap[ch][1], chap[ch][2], f"J{ch}") for ch in range(1, NROW + 1)]
     board = film.add(GarageBoard(stations, ulabels, jlabels, BOARD, legend=LEGEND))
     board.film = film
     spots = [(x_, y_) for (x_, y_, _c) in stations] + [(x_, y_) for (x_, y_, _c) in ulabels] + [(j[0], j[1]) for j in jlabels]

@@ -1,11 +1,16 @@
 # L045_car_true_cost: build state (read this first, then LAYOUT.md)
 
-STATE: STAGE 1 DONE (2 Jan 2027 UTC): the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the script (lint 0
+STATE: STAGE 2 DONE (2 Jan 2027 UTC): chapters II and III (lines 24-47) built to chapter I's standard (`chapters/ch02.py`,
+`ch03.py`), the STAGE-2 BLOCK of facts.py (every assert passes), heroes 24-47 (make_beats 0 warnings), new items at the END of
+items.py (chapter I pixel-identical), answer A in 3A, U3's payoff overridden; checks45 / clear45 0 findings over 97-235 s, rule445
+clean over lines 1-47; contact sheets, strips and 720p drafts with frames sheets (see "Done (stage 2)" and "What stage 3 must know
+(from stage 2)"). Stage 1's summary follows. Nothing is uploaded, scheduled, committed or pushed.
+
+STAGE 1 DONE (2 Jan 2027 UTC): the facts (MODEL BLOCK verbatim + FILM BLOCK, every assert passes), the script (lint 0
 warnings), the voice (Chatterbox; built, checked with small.en and medium.en; lines 37 and 79 re-voiced; see "The voice"; FROZEN),
 meta.json, photos.json (no photograph), the look and LAYOUT.md, the scaffold (scene.py, items.py, probe_ch.py) and chapter I (with
 the hook) to the full standard, with self-review (probe sheet, strips, a 720p draft with a frames sheet, checks45 / clear45 / rule445
-clean). Chapters II-VI and the finale are placeholders (the film builds and probes end to end). Nothing is uploaded, scheduled,
-committed or pushed.
+clean). Chapters IV-VI and the finale are placeholders (the film builds and probes end to end).
 
 Long cinematic film, 1920x1080, **7:38.3 (458.285 s)**, 92 lines, **1,355 spoken words** (`split()` of `spoken`), 6 takes (= the 6 chapters; lines
 90-92, the finale, are inside take 6). **"How Much Does a New Car Really Cost? $1,072 a Month"** (51 characters; the research's
@@ -262,6 +267,183 @@ taxis, 115's pegboard, 111's used-car lot at night, 102's dashboard, 152's pool,
   into the next loan" (the research's STORY). Stage 3 may show the 152 Short's dated figure on screen only with its label ("Edmunds,
   Q3 2026, as reported by CBT News, 22 Oct 2026").
 
+## Done (stage 2, 2 Jan 2027 UTC): chapters II and III
+
+- **THE UNIT OF CHAPTER II**: the voice says YEARLY dollars (lines 25-34), so II has its own axis: a second steel tape measure
+  printed PER YEAR, floor tape jointed every $1,000 (`F.S2_UNIT` "1 TAPE SEGMENT = $1,000 A YEAR", on 2A, 2B, 2C, 3A). Monthly and
+  yearly never share an axis; the one monthly figure in II is a note (2C: `F.S2_MONTH` "= $1,071.92 A MONTH × 12 · COMPUTED", the
+  tie to 1A). Axes: 2A-2B $0-$3,000 (0.7 px/$), 2C and 3A $0-$13,000 (0.2 px/$), 2D-2E $0-$17,000 (0.12 px/$, "$2K" labels,
+  `F.K_TICK`), 2F $0-$14,000 (0.15 px/$); III: percent tape measures (`F.PCT_TICK`): 3B-3C 0-100% of the new price (20 px/%),
+  3D and 3E 0-70% lost (40 px/%).
+- `facts.py` **STAGE-2 BLOCK** (`insert_block45_s2.py`, source `tools/long_film/L045/facts/stage2_block.py`): every on-screen
+  string of II-III that carries a figure, computed and asserted (`S2_*`, `S2A_*` .. `S2F_*`, `S3A_*` .. `S3F_*`, `YEAR_TICK`,
+  `K_TICK`, `PCT_TICK`, `_CAT_NAME`, `ev_fuel_saving` ($1,502.50, COMPUTED), `kbb_lost_5y` (55%, KBB's table; its text "about
+  55%")); AAA's rounding asserted (the rounded parts make $12,864, the exact ones $12,863.50, AAA's total $12,863; maintenance
+  $1,759.50 = 11.73¢ × 15,000, `round()` = $1,760: the screen shows AAA's own total, never a sum of rounded parts); every source
+  phrase used on screen asserted in the research docstring (AAA's insurance profile, finance "5-year loan, with 15% down", license
+  and fees, "1/2-ton pickups", "seven vehicle categories and 34 top-selling models", AAA's "cannot be directly compared to the
+  average ownership total", AAA's depreciation definition (purchase price − trade-in value), KBB's page "undated; read 1 Jan 2027",
+  "about 55%", iSeeCars' 950,000 cars and inflation-adjusted MSRPs). `PAYOFF_OVERRIDE[3]` = ("CLOSED · III · THE COST WITH NO
+  BILL", "ANSWER A: DEPRECIATION · $4,422 A YEAR", "A RANGE, NOT ONE NUMBER"); U2 keeps stage 1's draft ($12,863 A YEAR · NEW CAR ·
+  5 YEARS · 75,000 MILES / ONE BLOCK HAS NO BILL). No AAA_2025, no Short 068/111 $14,311, no model names, no brands.
+- `script.json`: hero / typed of lines 24-47 rewritten by `heroes45_s2.py` (asserts id / text / spoken / gap_after of all 92 lines
+  against `script_voiced.json`); `make_beats.py`: **0 warnings**. Voice files unchanged (`md5sum -c voice_hash.txt` OK).
+- `items.py` (END; docstring updated): `FuelCan` (generic red jerry can, no brand), `TireStack`, `PlateTag` (BLANK plate-sized
+  tag, no letters / numbers / state, a blank teal sticker), `Spike` (receipt spike; `base=False` = just the nail over spiked
+  receipts), `GlowBox` (orange box that pulses once), `SmallTag` (manila tag on a string, optional letter ring, lines lit at times,
+  `string_to=` ties it to a mirror), `Marker` (an upright strip of tape on an axis), `PeelTape` (a strip of tape peeled off from the
+  right until nothing is left). Fixed during the stage: `TireStack` restored its layer twice (a missing restore blanked frames).
+- **Chapter I is pixel-identical** (`pixdump45.py` / `pixcmp45.py` at 0, 2.9, 14.8, 29.3, 35.6, 52.1, 66.5, 77.5, 88.1, 94.8, 97.6
+  s against a stage-1 copy: max diff 0 at every time). scene.py and ch01.py untouched.
+
+### What chapter II contains (`chapters/ch02.py`, row 2, running LEFT, stations 2A..2F at x = 27,000 ... 0; its docstring lists all)
+
+- **2A (24-27) PER YEAR**: the yearly tape measure is pulled out on line 24, PER YEAR sprayed on "year", the unit strip on "by
+  year"; two rolls wait at $0 ($?,??? placeholders): INSURANCE (blue) lands $2,098 on "two" with AAA's profile in two notes (FULL
+  COVERAGE · DRIVER UNDER 65 · 6+ YEARS DRIVING / NO ACCIDENTS · SUBURB OR CITY, on "full"); FUEL (yellow) $2,598 on "two" (17.32¢ A
+  MILE × 15,000 MILES · COMPUTED); a generic red fuel can; two dated receipts side by side, laid out on arrival with their first
+  line: AAA · 15 SEP 2026 / PRICED AT $4.15/GAL ("four") and EIA · NOV 2026 / REGULAR $3.82/GAL ("three"); the AAA receipt top
+  right.
+- **2B (28-30) THREE MORE PARTS** (same axis): MAINTENANCE + TIRES $1,760 ("one"; 11.73¢ A MILE × 15,000 = $1,759.50 ≈ $1,760 ·
+  COMPUTED; a tire stack drops on "tires"), LOAN INTEREST $1,184 ("one"; 5-YEAR LOAN · 15% DOWN · NATIONAL AVERAGE RATE), LICENSE +
+  TAXES $802 ("eight"; TAXES + FEES AT PURCHASE · YEARLY LICENSE FEES; a blank plate tag drops on "License"); the AAA receipt.
+- **2C (31-32) THE WHOLE BILL · PER YEAR** (II's revealing move: it arrives pushed in at zoom 1.28 on the bill and pulls back to the
+  whole station on "Altogether"; the heading, the unit strip, the colour key and the tape measure (pulled out during the pull-back)
+  appear with the pull-back so nothing straddles the close frame): the five parts end to end in `F.PART_ORDER` (II's colours and
+  order); the hook's ORANGE tape lies over them and is PEELED OFF as the camera lands (`PeelTape`: the cost re-laid in six colours);
+  on "block" one more block is drawn on as a DASHED, UNNAMED outline ("?"), $4,422 on "four"; five bills on a spike (the AAA receipt
+  on top) and an EMPTY spike, ringed orange with NO BILL on "no". Line 32: AAA'S TOTAL $12,863 at the end of the tape on "twelve",
+  NEW CAR · 5 YEARS · 75,000 MILES, $35 / DAY ("thirty-five"; AAA printed $35.24), 86¢ / MILE ("eighty-six"), the ÷ 12 note, a colour
+  key (INSURANCE, FUEL, MAINTENANCE + TIRES, LOAN INTEREST, LICENSE + TAXES, ? · NO BILL).
+- **2D (33) BY TYPE OF CAR · PER YEAR**: eight rows true to scale from $0: AAA's seven categories in grey vinyl, smallest first
+  (SMALL SEDAN $9,259 on "nine", the middle five as their tapes unroll, 1/2-TON PICKUP $16,449 on "sixteen"; AAA's own name; rule 5:
+  "half-ton pickup" is spoken) and AAA's AVERAGE $12,863 in ORANGE in its place; NEW CAR · 5 YEARS · 75,000 MILES; the AAA receipt.
+- **2E (34) BY MILEAGE · PER YEAR** (2D's axis): 10,000 MI/YR $10,992 ("ten"), 15,000 MI/YR $12,863 (orange; AAA'S BASE · NEW CAR
+  · 5 YEARS · 75,000 MILES), 20,000 MI/YR $14,799 ("fourteen"); AAA's cost a mile under each ($1.10 / 86¢ / 74¢, the fact sheet);
+  NEW CAR · 5 YEARS · MILES AS SHOWN; a generic car rolls along the bottom from "ten" to past "fourteen".
+- **2F (35-37) MEDIUM SEDANS ONLY** (AAA: NOT COMPARABLE WITH THE $12,863 AVERAGE; NEW CAR · 5 YEARS · 75,000 MILES): three generic
+  cars roll in on "Electric" / "gas" / "hybrid"; three stacked tapes in the six colours, FUEL FIRST (so line 35 compares fuel from
+  $0) and the dashed block last, unroll to fuel: FUEL $712.50 ("seven"; AAA printed $712.50, the voice "about $713"), FUEL $2,215
+  ("two"), FUEL $1,436 (0.85 s after; not spoken); line 36 on to the totals $13,662 ("thirteen"), $10,582 ("ten"), $10,204 ("ten",
+  nth=1); line 37: the three fuel tapes boxed on "saving" with ELECTRIC FUEL: $1,502.50 LESS A YEAR · COMPUTED, then the three
+  dashed blocks glow orange on "biggest" with $6,786 / $3,330 / $3,739 inside (still unnamed; no cause, no tax credit, no resale
+  talk); NEXT: III · THE MISSING BILL (rule 5: not "the block with no bill") and the arrow out LEFT; Veil at E(37) + 0.1. Last key
+  E(37) - 0.15.
+
+### What chapter III contains (`chapters/ch03.py`, row 3, running RIGHT, stations 3A..3F at x = 0 ... 27,000)
+
+- **3A (38-41) THE SIXTH PART · PER YEAR**: 2C's bill again (AAA'S TOTAL $12,863, NEW CAR · 5 YEARS · 75,000 MILES); the dashed
+  block fills charcoal from "depreciation" + 0.2 s (the camera lands mid-sweep) and DEPRECIATION is written on it; **ANSWER A**: a
+  new small manila tag A · THE COST WITH NO BILL? · DEPRECIATION (lit at "depreciation" + 0.6) with an orange `TickMark`; AAA's
+  definition NEW PRICE − TRADE-IN VALUE AFTER 5 YEARS · AAA on "gap". Line 39: $4,422 pings on "four"; the block laid five times
+  under itself (true to scale) and $22,110 on "twenty-two" (nth=1: the first is inside "four hundred twenty-two") with OVER 5 YEARS
+  / $4,422 × 5. Line 40: 34% written on the block on "third", boxed orange; ≈ 1/3 · BIGGEST OF THE SIX on "largest". Line 41: a
+  generic car (no badge, no plate) and a manila trade-in tag tied to its mirror: PAID AT THE END: ("paid") / SOLD · TRADED · ("sold")
+  / WRITTEN OFF ("written").
+- **3B (42-43) KBB · VALUE LEFT**: six separate rows (never a curve): NEW 100%; each year's slate value tape unrolls over a dashed
+  outline of the new price: 84% ("eighty-four"), 72% ("Seventy-two"), 61% ("sixty-one"), 52% (year 4: no word carries it; lands
+  0.42 s after "three", before "forty-five"), 45% ("forty-five"); the figures written on the tapes; % OF THE NEW PRICE · AVERAGE TABLE
+  · YEAR MARKS ONLY; the receipt KBB / CAR DEPRECIATION / PAGE · UNDATED / READ 1 JAN 2027.
+- **3C (44) A SECOND MEASURE** (iSeeCars, same axis): NEW PRICE* 100% and 5 YEARS OLD, whose last 41.8% is PEELED away on
+  "forty-one" (41.8% LOST, hidden until its word); KBB's year-5 mark as a dashed orange line on "differ" (KBB TABLE, 5 YEARS: 45%
+  LEFT); ASKING PRICES OF 5-YEAR-OLD CARS / VS THEIR NEW PRICE (*INFLATION-ADJUSTED); a generic car with a manila tag ASKING PRICE
+  (the tag appears with its words on "asking"); the receipt ISEECARS / MARCH 2026 / ASKING PRICES / 950,000+ CARS.
+- **3D (45) ISEECARS · BY MODEL** (no model names; 0-70% lost): LOWEST 9.6% ("nine"), AVERAGE 41.8%, HIGHEST 63.1%
+  ("sixty-three") in charcoal tape; a bracket and BY MODEL: 9.6% TO 63.1%; % LOST AFTER 5 YEARS · MODEL NAMES LEFT OUT.
+- **3E (46) DIFFERENT MEASURES** (III's revealing move): it arrives pushed in (zoom 1.30) and pulls back during "no single true
+  number" (227.02-227.85 s); the whole view is still from 227.85 to 230.00 (2.15 s; review fix), then the camera moves to 3F. Three
+  upright tape markers on one axis: 41.8% ISEECARS (ASKING PRICES · MAR 2026), 55% KBB (TABLE, YEAR 5 · READ 1 JAN 2027), AAA ≈ 56% ($22,110 ÷ ITS OWN /
+  $39,376 AVERAGE MSRP / COMPUTED · 15 SEP 2026: AAA's basket, never KBB's $51,091); on "range" a hatched band unrolls from 9.6% to
+  63.1% (MODELS: 9.6–63.1%), EACH MEASURES SOMETHING DIFFERENT; the heading and the axis label appear with the pull-back. None is
+  crowned.
+- **3F (47) PER MONTH** (the hand-off: the camera arrives at 230.50 and holds to 231.01; NEXT: IV · THE LOAN is on from 229.85 and
+  stays readable into the turn, under the 0.30 Veil): 1A's white $773 MONTHLY LOAN PAYMENT tape on the monthly tape measure
+  ($0-$900, 2.0 px/$ as in 1A) with EXPERIAN · Q3 2026 · RELEASED 3 DEC 2026, 1B's tag B lit (SMALLER PAYMENT, BIGGER WHAT? ANSWER:
+  CHAPTER IV), the generic car; NEXT: IV · THE LOAN and the arrow out RIGHT; Veil at E(47) + 0.1. Last key E(47) - 0.15 = 231.01.
+- Then scene.py's turn: U3 (the override above), over the trench drain, J4 (IV · THE LOAN).
+- **The J3 panel** (III · THE COST WITH NO BILL) no longer names the block before line 38: its sub is ONE BLOCK · THREE MEASURES
+  (`F.CHAPTERS_OVERRIDE[3]` in the STAGE-2 BLOCK, asserted free of "DEPRECIATION"; stage 1's `F.CHAPTERS` untouched; scene.py reads
+  the override in one line, as it reads `PAYOFF_OVERRIDE`).
+
+### Checked (stage 2; final code)
+
+- `out/contact_ch02.jpg` (a still per line + 101.2, 133.95 (the peel), 135.3, 138.6 (the pull-back), 148.5, 160.0, 183.4) and
+  `out/contact_ch03.jpg` (a still per line + 189.3, 196.5, 204.5, 213.2, 219.6, 226.9 (pushed in), 228.4 (the pull-back)); strips of
+  every move of II and the I→II and II→III turns (scratchpad/L045/strips_a.jpg): clean joins, no empty frame mid-move; 1080p sheets
+  (scratchpad/L045/hd_ii.jpg, hd_iii.jpg, hd_3c.jpg): the fuel can, the tire stack, the blank plate tag, the spikes, the cars and the
+  tags read as what they are at phone size; no brand, badge, plate number or logo; receipts carry source and date; type sharp.
+- 720p drafts with the voice: **`out/draft_ch02.mp4`** (97.8-188.6 s, incl. both turns) and **`out/draft_ch03.mp4`** (185.6-234.2 s),
+  frames at every landing (`out/draft_ch02_frames.jpg`, 42 frames before / after; `out/draft_ch03_frames.jpg`, 34): "?" before,
+  the value at once, never a value in between; every figure on its word.
+- `checks45.py films/L045_car_true_cost 97 235 0.25`: **0 findings**; `clear45.py ... 97 235 0.25` (24 px): **0 findings**;
+  `rule445.py ... 1 47`: **clean**; `make_beats.py`: **0 warnings**; `facts.py`: every assert passes; voice md5s OK.
+- Fixed after the passes: a `TireStack` layer left open blanked every later frame (restore added); 2B's notes sat 7-9 px under their
+  tapes (rows re-spaced: labels at row - 100, notes at row + 158, pitch 350); 2F's FUEL figure 12 px over the gas tape (raised);
+  3E's KBB note reached the pushed frame's 5 % edge (shortened to TABLE, YEAR 5 · READ 1 JAN 2027); 3D's bracket ran into its
+  receipt (the axis widened to 0-70 %, the receipt moved bottom right, three lines); 2C's close frame would have cut the "$2,000"
+  tick label and the heading (the tape measure is pulled out and the heading / key appear with the pull-back; the empty spike moved
+  up above the close frame's 74 % line); 3C's "??.?% LOST" placeholder sat on the slate tape before the peel (now hidden until the
+  word); the ASKING PRICE and trade-in tags were blank before their words (they now appear with them); the hatched band's roll
+  lifted away as a grey box (roll off).
+- md5 after stage 2: **facts.py 9cd9bc5cca33e28ab22c9ffac96d329a** (stage 3's protected base), items.py
+  5b3b0c9bce006f1562ee98036b39de2f, scene.py 8bfd70d2606d0c547540fda8e830493a (one reader line for `F.CHAPTERS_OVERRIDE`, review fix), chapters/ch01.py
+  525f4d8bbb9d51143134b00e494638f2 (unchanged), chapters/ch02.py 4d5667872ff796d9f92c6c6dfb9985c5, chapters/ch03.py
+  1a6acde3c07cff388f0a66ee21b8c355, script.json fab9d6e6e7d8b1afd535749c28e85417, audio/narration.m4a fa199fba0777c48cd7f9a3046c1c49d4
+  (unchanged).
+
+### Review fixes (stage 2, after the coordinator's review)
+
+- J3's sub no longer names depreciation before line 38 (`F.CHAPTERS_OVERRIDE`, see above); 3E's whole view holds 2.15 s (pull-back
+  227.02-227.85, still to 230.00). Re-checked: chapter I pixel-identical (11 times, max diff 0); `checks45` / `clear45` over 224-236
+  s: 0 findings; `rule445` 38-47: clean; facts.py: every assert passes; strips of the II→III turn and of 3E → 3F → the turn
+  (scratchpad/L045/strips_b.jpg); `out/contact_ch03.jpg` re-made (+ 188.2 (J3), 228.0, 229.9); `out/draft_ch03.mp4` and
+  `out/draft_ch03_frames.jpg` re-rendered. `insert_block45_s3.py`'s `STAGE2_MD5` updated to the new facts.py md5.
+
+### Unsure (stage 2)
+
+- **2F's order is fuel first** (then insurance, maintenance, interest, license + taxes, the block last), not `F.PART_ORDER`, so the
+  three fuel tapes start at $0 and compare true to scale on line 35. Everywhere else (2C, 3A) the order is `F.PART_ORDER`.
+- **3F holds about 0.5 s** at rest (230.50-231.01; line 47 is 1.0 s) after a 0.5 s move from 3E; NEXT: IV is on screen from the
+  arrival into the turn. 3E's whole view now holds 2.15 s (review fix), which shortened the 3E -> 3F move.
+- **2A's heading** is sprayed on "year" (2.4 s after the camera lands); the station is laid out before it (rolls, labels,
+  placeholders, receipts, the can). **2A's right middle** is a little bare (the can sits lower right).
+- **$712.50** is shown (AAA printed it); the voice says "about seven hundred thirteen". **KBB 55%** on 3E is KBB's table (100% −
+  45%) with its date (READ 1 JAN 2027); KBB's text says "about 55%" and its FAQ "about 60%" (not shown).
+- (Fixed in review: the J3 panel's sub no longer reads DEPRECIATION during the II→III turn.)
+
+## What stage 3 must know (from stage 2)
+
+- **Protected base**: facts.py md5 after stage 2 = **9cd9bc5cca33e28ab22c9ffac96d329a**. `insert_block45_s3.py` is READY (scratchpad
+  and `tools/long_film/L045/`): `STAGE2_MD5` set, markers `# >>> STAGE-3 BLOCK BEGIN (insert_block45_s3.py)` / `# <<< STAGE-3 BLOCK
+  END`, reads `facts/stage3_block.py` (dry-tested on a copy, idempotent). Names already bound by stage 2 (scan before adding):
+  `S2_*`, `S2A_*` .. `S2F_*`, `S3A_*` .. `S3F_*`, `YEAR_TICK`, `K_TICK`, `PCT_TICK`, `_CAT_NAME`, `ev_fuel_saving`, `kbb_lost_5y`,
+  `CHAPTERS_OVERRIDE` (holds 3: J3's sub; a later stage adds to it with `.update`); `PAYOFF_OVERRIDE` holds 3 (U3); U4 / U5 are
+  stage 1's drafts. `heroes45_s2.py` is the pattern for `heroes45_s3.py` (lines 48-71;
+  `n == 24`); run make_beats after.
+- **Chapter IV starts at L(48) = 233.97** on 4A (x 27,000, y 9,000, travelling LEFT); III's last key is E(47) - 0.15 = 231.01 on
+  3F (x 27,000, y 6,000). 3F hands over with 1A's white $773 payment tape on the monthly tape measure and 1B's tag B lit: answer B
+  in IV (a new small tag or masking strip + an orange `TickMark`, as 3A's `SmallTag(letter="A")` + `TickMark`).
+- **IV's loan grid**: payments on the MONTHLY axis (2.0 px/$, `F.A_TICK`, the white `PAY_TAPE`, 1 TAPE SEGMENT = $100 A MONTH) and
+  the interest totals on their OWN axis, said on screen (a total over the loan is neither monthly nor yearly: e.g. "TOTAL INTEREST ·
+  WHOLE LOAN" on its own tape measure). If $761 (the payment on the average loan) appears, say the average payment ($773) need not
+  equal it.
+- **V's used vs new** (5-year totals $64,315 / $55,401 / $59,800 / $64,199) can reuse II's yearly language (`F.S2_UNIT`, the six
+  `PART_RGB` colours in `F.PART_ORDER`, depreciation charcoal now that III named it) on its own per-5-year axis ($0-$70,000; the
+  price tape measure stops at $60,000); 3A already laid depreciation × 5 = $22,110 true to scale at 0.2 px/$. Items ready: `PeelTape`
+  (peel a tape off), `GlowBox` (box the part that differs), `SmallTag` (answers, tags on cars), `Marker`, `Spike`, `PlateTag`,
+  `TireStack`, `FuelCan`, `CarTop`.
+- **For stage 4**: the finale's $1,072 tape in six colours must reuse II's colours (`items.PART_RGB`) and order (`F.PART_ORDER`,
+  depreciation last from `F.DEP_FROM` on the monthly axis) exactly: the finale is MONTHLY ($1,072 = `F.PART_MONTHLY`), so label the
+  parts per month (2C's bill is the same bill per year: $12,863 = $1,071.92 × 12). Depreciation is NAMED and charcoal from 3A on
+  (the dashed "?" block belongs to I-II only). 2C's `PeelTape` shows how the hook's orange tape comes off.
+- **Layout lessons from II-III**: text under a tape needs about 40 world px (at 0.9105) to pass clear45's bar rule; a close frame
+  (push-in) must keep every tick label of a tape measure wholly in or out (pull the tape measure out with the pull-back, or let items
+  appear with it); the close frame's own 74 % line applies while it rests; a blank tag or card must not wait for its words (give it
+  `t_in` = its first line's time - 0.2); `Tape(..., roll=False)` for bands that draw on (the roll lifts away as a grey box).
+- **W() traps met in II-III**: "twenty-two" in line 39 (first inside "four hundred twenty-two": nth=1); "ten" in line 36 (nth=1 for
+  the hybrid); "two" in line 35 is the gas figure; "half-ton pickup" / "miles a year" are spoken (rule 5: 1/2-TON PICKUP, MI/YR);
+  "gas priced at" (line 26: the receipt says PRICED AT $4.15/GAL).
+
 ## The voice (Chatterbox; built, checked, FROZEN)
 
 - **Chatterbox** (`films/_kit/voice.json`: exaggeration 0.5, cfg 0.5, temperature 0.7), lead 0.4 s, tail **6.918 s** (`meta.json`; set
@@ -303,8 +485,8 @@ taxis, 115's pegboard, 111's used-car lot at night, 102's dashboard, 152's pool,
 | Ch | Module | Lines | Start (L first) | End (E last) | Length | Words | Row, direction | State |
 |---|---|---|---|---|---|---|---|---|
 | 1 I The price of entry (with the hook) | `chapters/ch01.py` | 1-23 | 0.40 | 97.79 | 97.4 s | 314 | row 1 (y 0), right | BUILT (stage 1) |
-| 2 II The whole bill | `chapters/ch02.py` | 24-37 | 100.59 | 185.65 | 85.1 s | 256 | row 2 (y 3,000), left | placeholder (stage 2) |
-| 3 III The cost with no bill | `chapters/ch03.py` | 38-47 | 188.45 | 231.16 | 42.7 s | 139 | row 3 (y 6,000), right | placeholder (stage 2) |
+| 2 II The whole bill | `chapters/ch02.py` | 24-37 | 100.59 | 185.65 | 85.1 s | 256 | row 2 (y 3,000), left | BUILT (stage 2) |
+| 3 III The cost with no bill | `chapters/ch03.py` | 38-47 | 188.45 | 231.16 | 42.7 s | 139 | row 3 (y 6,000), right | BUILT (stage 2) |
 | 4 IV The loan | `chapters/ch04.py` | 48-61 | 233.97 | 296.14 | 62.2 s | 193 | row 4 (y 9,000), left | placeholder (stage 3) |
 | 5 V The budget · used or new | `chapters/ch05.py` | 62-71 | 298.94 | 356.02 | 57.1 s | 168 | row 5 (y 12,000), right | placeholder (stage 3) |
 | 6 VI What you can take | `chapters/ch06.py` | 72-89 | 358.82 | 439.69 | 80.9 s | 254 | row 6 (y 15,000), left | placeholder (stage 4) |
@@ -480,6 +662,10 @@ heights), `clear45.py` (Tape, TapeMeasure, CarTop counted as bars), `rule445.py`
 `strips.py`, `frames.py`; `insert_block45_s2.py` (READY for stage 2: `STAGE1_MD5` = 50d86aaf75aa1d96bfeb4790f894951e; write
 `facts/stage2_block.py`, markers `# >>> STAGE-2 BLOCK BEGIN` / `# <<< STAGE-2 BLOCK END`). L044's pixdump / pixcmp (the chapter I
 pixel-identical check), ucheck, camdump and the stage-4 sound helpers are in `tools/long_film/L044/` (adapt "44" -> "45").
+Stage 2 wrote (scratchpad and `tools/long_film/L045/`, listed in its README): `facts/stage2_block.py` (the STAGE-2 BLOCK's source),
+`heroes45_s2.py` (hero / typed 24-47), `pixdump45.py` / `pixcmp45.py` (the chapter I pixel check against a stage-1 copy:
+scratchpad/L045/pix_base + scratchpad/L045/_kit -> films/_kit), `insert_block45_s3.py` (READY for stage 3: `STAGE2_MD5` =
+9cd9bc5cca33e28ab22c9ffac96d329a).
 
 ## Remaining checklist
 
@@ -490,8 +676,8 @@ pixel-identical check), ucheck, camdump and the stage-4 sound helpers are in `to
 - [ ] Commit `audio/takes/*.wav`, `audio/narration.m4a`, `audio/timing.json`, `audio/words.json`, `audio/voice_check*.json` and
       `fonts/` with the film (the owner's job: this stage does not commit or push).
 - [ ] `pipeline/briefs/looks_used.txt`: add THE GARAGE FLOOR AT FOUR (L045) (pipeline is read-only for film stages: the owner's job).
-- [ ] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 24-47); answer A (III); STAGE-2 BLOCK; heroes 24-47; chapter I
-      pixel-identical.
+- [x] Stage 2: chapters II-III (`ch02.py`, `ch03.py`; lines 24-47); answer A (3A); STAGE-2 BLOCK; heroes 24-47; chapter I
+      pixel-identical; checks45 / clear45 0 findings (97-235 s), rule445 clean (1-47); drafts and contact sheets.
 - [ ] Stage 3: chapters IV-V (`ch04.py`, `ch05.py`; lines 48-71); answers B (IV) and C (V); STAGE-3 BLOCK; heroes 48-71.
 - [ ] Stage 4: chapter VI (`ch06.py`; lines 72-89), the finale (`finale.py`; lines 90-92), continuity, sound and score, the full render
       and captions, the thumbnail, the pipeline files, credits.md final.

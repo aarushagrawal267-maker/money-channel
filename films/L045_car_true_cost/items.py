@@ -39,6 +39,15 @@ Written for L045 (stage 1):
     CarTop        a GENERIC car from straight above (no badge, no grille, no plate) that can roll along a path
     PayoffBoard, NumeralLit, Inlay, LitTxt, RecCard, Rule, Arrow, Bracket, Ring, Ping, TickMark, BoardBand, Veil, Flash,
     Disclaimer, wrap_words, type_fade   (the scaffold and marks; adapted from L044's items)
+Added by stage 2 (chapters II-III; at the END of this file, chapter I unchanged):
+    FuelCan       a GENERIC red fuel can (a jerry can lying flat) from above: X emboss, triple handle, spout; no brand
+    TireStack     a stack of tires from above (maintenance + tires)
+    PlateTag      a BLANK license-plate-sized aluminium tag (no letters, no numbers, no state) with a blank teal sticker
+    Spike         a receipt spike: a round base and the nail (base=False: only the point, over receipts spiked on it)
+    GlowBox       a safety-orange marker box with a soft glow that pulses once and stays (the part that differs most)
+    SmallTag      a small manila tag on a string (an answered question with its letter; a trade-in tag tied to a mirror)
+    Marker        a short upright strip of floor tape (a marker on an axis), drawn on
+    PeelTape      a strip of floor tape peeled off from the right until nothing is left (the hook's orange tape comes off the bill)
 All in world px, with t_in / t_out and bounds(). Later stages: add new reusable items at the END (a line in this docstring).
 """
 import math
@@ -1589,3 +1598,308 @@ class Disclaimer(Item):
         c.drawRRect(skia.RRect.MakeRectXY(R, fs * 0.3, fs * 0.3), paint((252, 250, 244), 0.80 * a, blur=fs * 0.10))
         draw_text(c, res, self.text, W * self.rf, y, fs, "condb", INK, 0.92 * a, 0.05, "right")
         c.restore()
+
+
+# ====================================================================== stage 2 (chapters II-III): objects that move and change
+# (added at the END; chapter I draws exactly as before)
+class _Faded(Item):
+    """base for a drawn object that fades in at t_in (0.3 s) and can drop in from above-left (drop=world px)"""
+
+    def __init__(self, t_in, t_out=None, z=None, sfx=False, drop=0.0):
+        super().__init__(t_in, t_out, z, sfx)
+        self.drop = drop
+
+    def _begin(self, c, t, R):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return None
+        off = (1 - ease_out_cubic(ramp(t, self.t_in, 0.35))) * self.drop
+        c.saveLayerAlpha(R.makeOutset(300, 300).makeOffset(-off, -off), int(255 * clamp(a)))
+        c.translate(-off, -off)
+        return a
+
+
+class FuelCan(_Faded):
+    """A GENERIC red fuel can (a jerry can lying flat) seen from straight above: the X emboss, the triple handle, the spout and its
+    cap; no brand, no label. (x, y) = centre, s = its length."""
+    z = 38
+
+    def __init__(self, x, y, s, t_in, rot=0.0, t_out=None, z=None, drop=0.0):
+        super().__init__(t_in, t_out, z, False, drop)
+        self.x, self.y, self.s, self.rot = x, y, s, rot
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.s, self.y - self.s, 2 * self.s, 2 * self.s)
+
+    def draw(self, c, res, t):
+        s = self.s
+        c.save()
+        if self._begin(c, t, self.bounds(res)) is None:
+            c.restore(); return
+        c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-s * 0.5, -s * 0.36, s, s * 0.72)
+        red, red_dk = (186, 42, 34), (128, 26, 22)
+        drop(c, R, 0.42, s * 0.10, s * 0.05, rr=s * 0.07)
+        c.drawRRect(skia.RRect.MakeRectXY(R, s * 0.07, s * 0.07), paint(red, 1.0))
+        c.drawRRect(skia.RRect.MakeRectXY(R, s * 0.07, s * 0.07),
+                    _vgrad(R.left(), R.top(), R.left(), R.bottom(), [(255, 255, 255, 0.20), (0, 0, 0, 0.0), (0, 0, 0, 0.22)]))
+        E = skia.Rect.MakeLTRB(R.left() + s * 0.10, R.top() + s * 0.16, R.right() - s * 0.06, R.bottom() - s * 0.07)
+        c.drawRRect(skia.RRect.MakeRectXY(E, s * 0.04, s * 0.04), paint(red_dk, 0.55, stroke=s * 0.018))
+        for (ax, ay, bx, by) in ((E.left(), E.top(), E.right(), E.bottom()), (E.left(), E.bottom(), E.right(), E.top())):
+            c.drawLine(ax + s * 0.02, ay, bx - s * 0.02, by, paint(red_dk, 0.75, stroke=s * 0.045))
+            c.drawLine(ax + s * 0.02, ay - s * 0.008, bx - s * 0.02, by - s * 0.008, paint((236, 110, 96), 0.45, stroke=s * 0.012))
+        H = skia.Rect.MakeLTRB(R.left() + s * 0.10, R.top() - s * 0.02, R.left() + s * 0.62, R.top() + s * 0.13)
+        c.drawRRect(skia.RRect.MakeRectXY(H, s * 0.03, s * 0.03), paint(red_dk, 1.0))
+        for i in range(3):
+            slot = skia.Rect.MakeXYWH(H.left() + s * 0.04 + i * s * 0.165, H.top() + s * 0.035, s * 0.12, s * 0.07)
+            c.drawRRect(skia.RRect.MakeRectXY(slot, s * 0.02, s * 0.02), paint(SH, 0.75))
+        c.drawRect(skia.Rect.MakeXYWH(R.right() - s * 0.20, R.top() - s * 0.08, s * 0.13, s * 0.14), paint((60, 60, 62), 1.0))
+        c.drawCircle(R.right() - s * 0.135, R.top() - s * 0.04, s * 0.075, paint((36, 36, 38), 1.0))
+        c.drawCircle(R.right() - s * 0.135, R.top() - s * 0.04, s * 0.04, paint((90, 90, 94), 1.0))
+        c.restore(); c.restore()
+
+
+class TireStack(_Faded):
+    """A stack of tires from above (the top tire's tread and rim hole; the ones below peeking out). (x, y) = top tire centre."""
+    z = 38
+
+    def __init__(self, x, y, r, t_in, n=3, t_out=None, z=None, drop=0.0):
+        super().__init__(t_in, t_out, z, False, drop)
+        self.x, self.y, self.r, self.n = x, y, r, n
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.r * 1.6, self.y - self.r * 1.6, self.r * 3.4, self.r * 3.4)
+
+    def draw(self, c, res, t):
+        c.save()
+        if self._begin(c, t, self.bounds(res)) is None:
+            c.restore(); return
+        for i in range(self.n - 1, -1, -1):
+            draw_tires(c, self.x + i * self.r * 0.10, self.y + i * self.r * 0.07, self.r)
+        c.restore(); c.restore()
+
+
+class PlateTag(_Faded):
+    """A BLANK license-plate-sized aluminium tag (no letters, no numbers, no state): embossed border, four bolt slots and a small
+    blank registration sticker in the license-and-taxes teal. (x, y) = centre, w = width (the tag is w x w/2)."""
+    z = 38
+
+    def __init__(self, x, y, w, t_in, rot=0.0, sticker=(20, 146, 156), t_out=None, z=None, drop=0.0):
+        super().__init__(t_in, t_out, z, False, drop)
+        self.x, self.y, self.w, self.rot, self.sticker = x, y, w, rot, sticker
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.w, 2 * self.w, 2 * self.w)
+
+    def draw(self, c, res, t):
+        w = self.w
+        c.save()
+        if self._begin(c, t, self.bounds(res)) is None:
+            c.restore(); return
+        c.translate(self.x, self.y); c.rotate(self.rot)
+        R = skia.Rect.MakeXYWH(-w / 2, -w / 4, w, w / 2)
+        drop(c, R, 0.38, w * 0.05, w * 0.03, rr=w * 0.05)
+        c.drawRRect(skia.RRect.MakeRectXY(R, w * 0.05, w * 0.05), paint((218, 222, 226), 1.0))
+        c.drawRRect(skia.RRect.MakeRectXY(R, w * 0.05, w * 0.05),
+                    _vgrad(R.left(), R.top(), R.right(), R.bottom(), [(255, 255, 255, 0.45), (0, 0, 0, 0.0), (0, 0, 0, 0.12)]))
+        Bd = R.makeInset(w * 0.035, w * 0.035)
+        c.drawRRect(skia.RRect.MakeRectXY(Bd, w * 0.035, w * 0.035), paint((150, 156, 162), 1.0, stroke=w * 0.012))
+        c.drawRRect(skia.RRect.MakeRectXY(Bd.makeOffset(w * 0.004, w * 0.004), w * 0.035, w * 0.035),
+                    paint((255, 255, 255), 0.6, stroke=w * 0.005))
+        for sx in (-0.30, 0.30):
+            for sy in (-0.16, 0.16):
+                slot = skia.Rect.MakeXYWH(sx * w - w * 0.035, sy * w - w * 0.013, w * 0.07, w * 0.026)
+                c.drawRRect(skia.RRect.MakeRectXY(slot, w * 0.013, w * 0.013), paint((70, 72, 76), 1.0))
+        st = skia.Rect.MakeXYWH(R.right() - w * 0.19, R.top() + w * 0.06, w * 0.12, w * 0.09)
+        c.drawRRect(skia.RRect.MakeRectXY(st, w * 0.01, w * 0.01), paint(self.sticker, 1.0))
+        c.restore(); c.restore()
+
+
+class Spike(Item):
+    """A receipt spike seen from straight above: a heavy round base and the upright nail (its point and its long afternoon shadow).
+    base=False draws only the point and its shadow (over receipts spiked on it). (x, y) = the nail."""
+    z = 48
+
+    def __init__(self, x, y, t_in, base=True, r=110, t_out=None, z=None):
+        super().__init__(t_in, t_out, z, False)
+        self.x, self.y, self.base, self.r = x, y, base, r
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - 400, self.y - 400, 800, 800)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, r = self.x, self.y, self.r
+        if self.base:
+            c.drawCircle(x + r * 0.25, y + r * 0.18, r * 1.04, paint(SH, 0.40 * a, blur=r * 0.12))
+            c.drawCircle(x, y, r, paint((54, 56, 60), a))
+            c.drawCircle(x, y, r, _rgrad(x - r * 0.3, y - r * 0.3, r * 1.2, [(255, 255, 255, 0.28), (0, 0, 0, 0.0)], None, a))
+            c.drawCircle(x, y, r * 0.86, paint((96, 100, 106), a, stroke=r * 0.05))
+        sp = paint(SH, 0.55 * a, stroke=9); sp.setStrokeCap(skia.Paint.kRound_Cap)
+        c.drawLine(x, y, x + 150 * SH_DX, y + 150 * SH_DY, sp)
+        c.drawCircle(x, y, 17, paint((150, 154, 160), a))
+        c.drawCircle(x - 5, y - 5, 7, paint((240, 242, 246), a))
+
+
+class GlowBox(Item):
+    """A safety-orange marker box drawn round a block, with a soft glow that pulses once and stays (the part that differs most)."""
+    z = 58
+
+    def __init__(self, x0, y0, x1, y1, t_in, rgb=ACC, width=14, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.R = skia.Rect.MakeLTRB(x0, y0, x1, y1)
+        self.rgb, self.wd = rgb, width
+
+    def bounds(self, res):
+        return self.R.makeOutset(200, 200)
+
+    def cues(self):
+        return [("marker", self.t_in, 0.35, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ease_out_cubic(ramp(t, self.t_in, 0.35))
+        if a <= 0 or u <= 0:
+            return
+        pulse = 1.0 + 0.9 * (1 - ramp(t, self.t_in, 1.0)) ** 2
+        g = paint(self.rgb, 0.30 * a * u * min(pulse, 1.6), stroke=self.wd * 3.2, blur=22)
+        c.drawRect(self.R.makeOutset(10, 10), g)
+        c.drawRect(self.R.makeOutset(10, 10), paint(self.rgb, a * u, stroke=self.wd))
+
+
+class SmallTag(Item):
+    """A small manila tag tied on with a string: an optional letter in an orange ring (the open question it answers) and lines
+    lit at their times (lines=[(text, size, font, rgb, lit_t)]; lit_t None = with the tag). (x, y) = top-left. string_to=(x, y)
+    ties the string to a point (a mirror); else it trails down."""
+    z = 47
+
+    def __init__(self, x, y, w, h, t_in, lines, letter=None, rot=0.0, string_to=None, t_out=None, z=None, sfx=True, pad=64):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y, self.w, self.h, self.lines, self.letter, self.rot, self.string_to, self.pad = \
+            x, y, w, h, list(lines), letter, rot, string_to, pad
+
+    def bounds(self, res):
+        R = skia.Rect.MakeXYWH(self.x - 300, self.y - 300, self.w + 600, self.h + 600)
+        if self.string_to:
+            R.join(skia.Rect.MakeXYWH(self.string_to[0] - 50, self.string_to[1] - 50, 100, 100))
+        return R
+
+    def cues(self):
+        return [("paper", self.t_in, 0.3, {})] if (self.sfx and self.t_in > 0.05) else []
+
+    def _tx(self):
+        return self.x + (120 if not self.letter else 360)
+
+    def _rows(self, res):
+        out = []
+        y = self.y + self.pad * 0.6
+        for (s, size, font, rgb, lt) in self.lines:
+            size = min(size, kit.fit(res, s, self.x + self.w - 40 - self._tx(), font, 0.02))
+            y += size * 1.22
+            out.append((s, size, font, rgb, lt, y))
+        return out
+
+    def texts_for_check(self, res, t=None):
+        return [(s, size, font, (self._tx() + kit.text_width(res, s, size, font, 0.02) / 2, yy))
+                for (s, size, font, rgb, lt, yy) in self._rows(res) if t is None or lt is None or t >= lt]
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.3)
+        if a <= 0:
+            return
+        x, y, w, h = self.x, self.y, self.w, self.h
+        ex, ey = x + 56, y + h / 2
+        sp = paint((236, 232, 220), a, stroke=9)
+        pth = skia.Path(); pth.moveTo(ex, ey)
+        if self.string_to:
+            sx, sy = self.string_to
+            pth.cubicTo(ex - 120, ey + 40, sx + 80, sy + 160, sx, sy)
+        else:
+            pth.cubicTo(ex - 60, ey + 120, ex + 60, y + h - 20, ex - 20, y + h + 90)
+        c.drawPath(_off(pth, 10, 12), paint(SH, 0.25 * a, stroke=9, blur=4))
+        c.drawPath(pth, sp)
+        c.save(); c.translate(x, y); c.rotate(self.rot); c.translate(-x, -y)
+        cut = min(90, h * 0.3)
+        path = skia.Path()
+        path.moveTo(x + cut, y); path.lineTo(x + w, y); path.lineTo(x + w, y + h); path.lineTo(x + cut, y + h)
+        path.lineTo(x, y + h - cut); path.lineTo(x, y + cut); path.close()
+        c.drawPath(_off(path, 30 * SH_DX, 30 * SH_DY), paint(SH, 0.30 * a, blur=14))
+        c.drawPath(path, paint((232, 210, 158), a))
+        c.drawPath(path, _vgrad(x, y, x + w, y + h, [(255, 255, 255, 0.15), (0, 0, 0, 0.0), (90, 70, 30, 0.10)], None, a))
+        c.drawCircle(ex, ey, 34, paint((206, 184, 130), a))
+        c.drawCircle(ex, ey, 17, paint((120, 116, 110), a))
+        if self.letter:
+            c.drawCircle(x + 225, y + h / 2, 92, paint(ACC, a, stroke=14))
+            draw_text(c, res, self.letter, x + 225, y + h / 2 + 48, 136, "head", ACC, a, 0.0, "center")
+        for (s, size, font, rgb, lt, yy) in self._rows(res):
+            v = 1.0 if lt is None else ramp(t, lt, 0.18)
+            if v > 0:
+                draw_text(c, res, s, self._tx(), yy, size, font, rgb, a * v, 0.02, "left")
+        c.restore()
+
+
+class Marker(Item):
+    """A short strip of floor tape laid upright (a marker on an axis), drawn on from y0 to y1. (x = its centre line)"""
+    z = 40
+
+    def __init__(self, x, y0, y1, t_in, rgb=ACC, w=40, dur=0.35, t_out=None, z=None, sfx=True):
+        super().__init__(t_in, t_out, z, sfx)
+        self.x, self.y0, self.y1, self.rgb, self.w, self.dur = x, y0, y1, rgb, w, dur
+
+    def bounds(self, res):
+        return skia.Rect.MakeLTRB(self.x - 200, min(self.y0, self.y1) - 200, self.x + 200, max(self.y0, self.y1) + 200)
+
+    def bar_rect(self, t=None):
+        return skia.Rect.MakeLTRB(self.x - self.w / 2, min(self.y0, self.y1), self.x + self.w / 2, max(self.y0, self.y1))
+
+    def cues(self):
+        return [("tape", self.t_in, 0.35, {"dur": self.dur})] if (self.sfx and self.t_in > 0.05) else []
+
+    def draw(self, c, res, t):
+        a = self.fade(t)
+        u = ease_out_cubic(ramp(t, self.t_in, self.dur))
+        if a <= 0 or u <= 0:
+            return
+        yb = self.y0 + (self.y1 - self.y0) * u
+        R = skia.Rect.MakeLTRB(self.x - self.w / 2, min(self.y0, yb), self.x + self.w / 2, max(self.y0, yb))
+        c.drawRect(R.makeOffset(6, 8), paint(SH, 0.25 * a, blur=5))
+        c.drawRect(R, paint(self.rgb, a))
+        c.drawRect(R, _vgrad(R.left(), 0, R.right(), 0, [(255, 255, 255, 0.25), (255, 255, 255, 0.0), (0, 0, 0, 0.12)], None, a))
+
+
+class PeelTape(Tape):
+    """A strip of floor tape (laid from t_in, 0 .. v1) that is PEELED OFF from the right at t_peel, its curled end lifting, until
+    nothing is left: what lies under it shows (II re-lays the hook's orange tape as the six parts' colours)."""
+    z = 35
+
+    def __init__(self, x0, y, h, ppu, v1, rgb, t_in, t_peel, dur=0.7, seg=100.0, t_out=None, z=None, sfx=True):
+        super().__init__(x0, y, h, ppu, [dict(v0=0.0, v1=v1, rgb=rgb)], t_in, unroll=[(t_in, v1)], seg=seg, t_out=t_out, z=z, sfx=sfx,
+                         roll=False)
+        self.t_peel, self.dur, self.rgb = t_peel, dur, rgb
+
+    def visible(self, t):
+        return self.t_in - 0.01 <= t < self.t_peel + self.dur + 0.1
+
+    def cues(self):
+        return [("tape", self.t_peel, 0.45, {"dur": self.dur})] if (self.sfx and self.t_peel > 0.05) else []
+
+    def bar_rect(self, t=None):
+        u = 0.0 if t is None else ease_in_out(ramp(t, self.t_peel, self.dur))
+        return skia.Rect.MakeLTRB(self.x0, self.y - self.h / 2, self.x0 + (self.x_at(self.vmax) - self.x0) * (1 - u), self.y + self.h / 2)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) * ramp(t, self.t_in, 0.25)
+        u = ease_in_out(ramp(t, self.t_peel, self.dur))
+        if a <= 0 or u >= 1:
+            return
+        y0, y1 = self.y - self.h / 2, self.y + self.h / 2
+        xa, xb = self.x0, self.x_at(self.vmax)
+        xe = xb - (xb - xa) * u
+        if xe > xa + 1:
+            self._solid(c, skia.Rect.MakeLTRB(xa, y0, xe, y1), self.rgb, a, 0.0)
+        if 0 < u < 1:                                                 # the lifted end, curling up
+            cl = skia.Rect.MakeLTRB(xe - 10, y0 - 22, xe + 70, y1 + 22)
+            c.drawRect(cl.makeOffset(18, 16), paint(SH, 0.3 * a, blur=10))
+            c.drawRect(cl, paint(_shade(self.rgb, 1.12), a))
