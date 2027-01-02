@@ -1,0 +1,9 @@
+Fonts used by 188_jobs_no_degree_109910 (all free to use in video):
+paint.ttf: Big Shoulders Display, wght 800 static instance (made with fontTools varLib.instancer from BigShouldersDisplay[wght].ttf; Copyright 2019 The Big Shoulders Project Authors, https://github.com/xotypeco/big_shoulders), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf (the marking-paint words and figures)
+paintl.ttf: Big Shoulders Display, wght 600 static instance (same source and licence) (the diploma's title)
+stencil.ttf: Big Shoulders Stencil Display, wght 800 static instance (Copyright 2019 The Big Shoulders Project Authors), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersstencildisplay/BigShouldersStencilDisplay%5Bwght%5D.ttf (the stencilled floor numbers)
+plateb.ttf: Archivo, wdth 87.5 wght 700 static instance (made with fontTools instancer from Archivo[wdth,wght].ttf; Copyright 2020 The Archivo Project Authors, https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/Archivo%5Bwdth,wght%5D.ttf (engraved plates)
+plate.ttf: Archivo, wdth 87.5 wght 500 static instance (same source and licence) (engraved plates, small rows)
+labs.ttf: Archivo, wdth 87.5 wght 600 static instance (same source and licence) (the fixed source and disclaimer lines)
+cond.ttf: Bebas Neue, SIL Open Font License 1.1, from https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf (installed by get_fonts.py; the burned captions)
+hand.ttf: Homemade Apple, Apache License 2.0, from https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/HomemadeApple-Regular.ttf (installed by get_fonts.py; not used on screen)

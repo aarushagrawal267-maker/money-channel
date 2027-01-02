@@ -1,0 +1,116 @@
+{
+  "total_duration": 40.602,
+  "lead_in": 0.3,
+  "tail_out": 1.2,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "$109,910 a year.",
+      "vo": "One hundred nine thousand, nine hundred ten dollars a year.",
+      "start": 0.3,
+      "end": 3.186,
+      "duration": 2.886
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "The median pay of US elevator installers in 2025.",
+      "vo": "The median pay of US elevator installers in twenty twenty-five.",
+      "start": 3.386,
+      "end": 6.606,
+      "duration": 3.22
+    },
+    {
+      "id": 3,
+      "scene": "T02_in",
+      "caption": "The typical way in: a high school diploma.",
+      "vo": "The typical way in: a high school diploma.",
+      "start": 6.906,
+      "end": 9.194,
+      "duration": 2.288
+    },
+    {
+      "id": 4,
+      "scene": "T02_in",
+      "caption": "Median means the middle worker, not a starting salary.",
+      "vo": "Median means the middle worker, not a starting salary.",
+      "start": 9.494,
+      "end": 12.198,
+      "duration": 2.704
+    },
+    {
+      "id": 5,
+      "scene": "T03_path",
+      "caption": "Training typically begins with a 4-year paid apprenticeship.",
+      "vo": "Training typically begins with a four-year paid apprenticeship.",
+      "start": 12.548,
+      "end": 15.246,
+      "duration": 2.698
+    },
+    {
+      "id": 6,
+      "scene": "T03_path",
+      "caption": "Apprentices usually start at about half a trained worker's pay.",
+      "vo": "Apprentices usually start at about half a trained worker's pay.",
+      "start": 15.496,
+      "end": 18.288,
+      "duration": 2.791
+    },
+    {
+      "id": 7,
+      "scene": "T03_path",
+      "caption": "Most states require a license.",
+      "vo": "Most states require a license.",
+      "start": 18.488,
+      "end": 20.039,
+      "duration": 1.551
+    },
+    {
+      "id": 8,
+      "scene": "T04_catch",
+      "caption": "The work is physically demanding; some are on call around the clock.",
+      "vo": "The work is physically demanding; some are on call around the clock.",
+      "start": 20.389,
+      "end": 23.376,
+      "duration": 2.987
+    },
+    {
+      "id": 9,
+      "scene": "T05_scarce",
+      "caption": "Elevator work is a small trade: about 24,700 jobs.",
+      "vo": "Elevator work is a small trade: about twenty-four thousand, seven hundred jobs.",
+      "start": 23.726,
+      "end": 27.58,
+      "duration": 3.854
+    },
+    {
+      "id": 10,
+      "scene": "T05_scarce",
+      "caption": "Electricians take a similar path: 821,000 jobs, with a median of $63,190.",
+      "vo": "Electricians take a similar path: eight hundred twenty-one thousand jobs, with a median of sixty-three thousand, one hundred ninety.",
+      "start": 27.88,
+      "end": 33.693,
+      "duration": 5.813
+    },
+    {
+      "id": 11,
+      "scene": "T06_lesson",
+      "caption": "Pay tends to follow skills that are scarce and hard to learn.",
+      "vo": "Pay tends to follow skills that are scarce and hard to learn.",
+      "start": 34.043,
+      "end": 36.987,
+      "duration": 2.944
+    },
+    {
+      "id": 12,
+      "scene": "T06_lesson",
+      "caption": "Some of those, you can learn while being paid.",
+      "vo": "Some of those, you can learn while being paid.",
+      "start": 37.237,
+      "end": 39.402,
+      "duration": 2.166
+    }
+  ]
+}
