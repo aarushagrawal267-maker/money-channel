@@ -445,3 +445,9 @@
 - NHf0mfYt1tk, private, publishAt 2027-01-24T01:00Z (Sun 24 Jan 06:30 IST), PT40S, processed, thumbnail set. Look THE NEON BENCH AT NIGHT.
 - Facts checked: IRS Topic 751 (reviewed 17 Dec 2026) states the 2027 wage base $192,300, 6.2% / 1.45%, no Medicare limit; IRS Additional Medicare Tax Q&A (25 Oct 2026) and Topic 560 (25 Nov 2026): employers withhold 0.9% above $200,000, no employer match; Journal of Accountancy 14 Oct 2026: $184,500 in 2026. ssa.gov refuses curl and the web-fetch agent (403); an ssa.gov-only WebSearch confirmed the figures and showed the fact sheet URL is https://www.ssa.gov/news/en/cola/factsheets/2027.html (the agent had /cola/factsheets/; fixed in meta.json before upload).
 - Land timing checked against Whisper word times (6.2%, 1.45%, 0.9% all light on the spoken word). Pay-stub example figures recomputed (Medicare $278.85, Add'l $173.08, YTD $230,769.23).
+
+## Short 191 Campa Cola comeback — uploaded (2 Jan 2027)
+- VZaDhMgu4Pc, private, publishAt 2027-01-24T13:00Z (Sun 24 Jan 18:30 IST), PT44S, processed, thumbnail set. Look THE CARROM BOARD AT NIGHT.
+- Facts checked: RIL Q4 FY26 presentation (24 Apr 2026, curl) "Campa brand has achieved ₹4,700+ Cr gross sales in FY26 making it India's 4th largest carbonated soft drinks brand" and "greenfield plants in 12 states"; PTI/Tribune 1 Sep 2022 (₹22 crore, "said sources"); PTI/Tribune 22 Jun 2025 (60% of shares + formula; comeback Oct 1993); ₹10 for 200 ml confirmed by WebSearch (Deccan Herald refuses curl).
+- I changed the title (and all six translated titles) to say the ₹22 crore was REPORTED: "Campa Cola Comeback: Reported ₹22 Cr Buy, ₹4,700 Cr Sales".
+- Next: L045 car stage 1 (brief scratchpad/briefL045_1.txt). Shorts buffer now runs to Sun 24 Jan 18:30 IST; news Short 193 on Sat 9 Jan for Sun 10 Jan 22:30.
